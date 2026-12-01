@@ -1,9 +1,9 @@
 """Call any OCR model behind llama-swap with the standard OpenAI SDK.
 
     pip install openai
-    python scripts/client_example.py indra-ocr samples/page.png
-    python scripts/client_example.py teleocr:photo photo.jpg
-    python scripts/client_example.py teleocr report.pdf
+    python client_example.py indra-ocr samples/page.png
+    python client_example.py teleocr:photo photo.jpg
+    python client_example.py teleocr report.pdf
 """
 
 import base64

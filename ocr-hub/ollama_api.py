@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Ollama-style model listing in front of llama-swap (stdlib only, no venv needed).
 
-    python3 scripts/ollama_api.py                         # listen 127.0.0.1:11435
-    python3 scripts/ollama_api.py --listen 0.0.0.0:11435 --upstream http://127.0.0.1:8080
+    python3 ollama_api.py                         # listen 127.0.0.1:11435
+    python3 ollama_api.py --listen 127.0.0.1:11435 --upstream http://127.0.0.1:8080
 
 Routes
   GET  /              "Ollama is running"  (Ollama reachability probe)
