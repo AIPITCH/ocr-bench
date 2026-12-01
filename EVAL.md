@@ -30,13 +30,13 @@ $ pip install -r requirements.txt
 Download and untar llama-swap
 
 ```.bash
+cd ocr-hub
 wget https://github.com/mostlygeek/llama-swap/releases/download/v278/llama-swap_278_linux_amd64.tar.gz
 tar xvzf llama-swap_278_linux_amd64.tar.gz -C llama-swap llama-swap
 ```
 
 Setup then start ocr-hub server
 ```.bash
-cd ocr-hub
 ./setup.sh
 LLAMA_SWAP=llama-swap/llama-swap ./start.sh
 ```
