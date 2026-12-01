@@ -4,3 +4,8 @@ nvidia-ml-py
 questionary
 pymupdf
 tqdm
+cv2
+easyocr
+torchmetrics
+numpy
+pyyaml

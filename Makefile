@@ -3,14 +3,13 @@ all: run
 run:
 	@./run.py
 
-dry-run:
+dry_run:
 	@./run.py -d
 
-clean-samples:
-	@rm -f samples/*.pdf-*
-	@rm -f samples/*_bboxes.png
+clean_samples:
+	@rm -f samples/*.pdf-*png
 
-clean-run-results:
+clean_run_results:
 	@rm -f run_results/*
 
 .PHONY: run dry-run clean-samples clean-run-results

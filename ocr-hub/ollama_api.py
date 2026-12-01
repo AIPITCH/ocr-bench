@@ -1,0 +1,114 @@
+#!/usr/bin/env python3
+"""Ollama-style model listing in front of llama-swap (stdlib only, no venv needed).
+
+    python3 scripts/ollama_api.py                         # listen 127.0.0.1:11435
+    python3 scripts/ollama_api.py --listen 0.0.0.0:11435 --upstream http://127.0.0.1:8080
+
+Routes
+  GET  /              "Ollama is running"  (Ollama reachability probe)
+  GET  /api/version   {"version": ...}
+  GET  /api/tags      llama-swap's /v1/models, in Ollama's /api/tags shape
+  *    anything else  forwarded unchanged to llama-swap (/v1/..., /upstream/..., /running, /unload)
+
+So a client only needs this one URL: list models the Ollama way, run them the
+OpenAI way (/v1/chat/completions).
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import urllib.error
+import urllib.request
+from datetime import datetime, timezone
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+
+VERSION = "0.1.0-ocr-hub"
+HOP_BY_HOP = {"connection", "keep-alive", "transfer-encoding", "te", "trailer", "upgrade",
+              "proxy-authorization", "proxy-authenticate", "host", "content-length"}
+
+
+def to_ollama(m: dict) -> dict:
+    mid = m["id"]
+    created = m.get("created") or 0
+    return {
+        "name": mid,
+        "model": mid,
+        "modified_at": datetime.fromtimestamp(created, timezone.utc).isoformat(),
+        "size": 0,
+        "digest": hashlib.sha256(mid.encode()).hexdigest(),
+        "details": {
+            "parent_model": "",
+            "format": "ocrserve",
+            "family": mid.split(":", 1)[0],
+            "families": [mid.split(":", 1)[0]],
+            "parameter_size": "",
+            "quantization_level": "",
+        },
+    }
+
+
+class Handler(BaseHTTPRequestHandler):
+    upstream = "http://127.0.0.1:8080"
+
+    def _send(self, code: int, body: bytes, ctype: str = "application/json", headers=()) -> None:
+        self.send_response(code)
+        for k, v in headers:
+            if k.lower() not in HOP_BY_HOP and k.lower() != "content-type":
+                self.send_header(k, v)
+        self.send_header("Content-Type", ctype)
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        if self.command != "HEAD":
+            self.wfile.write(body)
+
+    def _json(self, code: int, obj) -> None:
+        self._send(code, json.dumps(obj).encode())
+
+    def _forward(self) -> None:
+        n = int(self.headers.get("Content-Length") or 0)
+        data = self.rfile.read(n) if n else None
+        req = urllib.request.Request(self.upstream + self.path, data=data, method=self.command,
+                                     headers={k: v for k, v in self.headers.items() if k.lower() not in HOP_BY_HOP})
+        try:
+            with urllib.request.urlopen(req, timeout=None) as r:
+                self._send(r.status, r.read(), r.headers.get("Content-Type", "application/json"), r.headers.items())
+        except urllib.error.HTTPError as e:
+            self._send(e.code, e.read(), e.headers.get("Content-Type", "application/json"), e.headers.items())
+        except urllib.error.URLError as e:
+            self._json(502, {"error": f"llama-swap unreachable at {self.upstream}: {e.reason}"})
+
+    def _route(self) -> None:
+        path = self.path.split("?", 1)[0].rstrip("/") or "/"
+        if path == "/" and self.command in ("GET", "HEAD"):
+            return self._send(200, b"Ollama is running", "text/plain")
+        if path == "/api/version" and self.command == "GET":
+            return self._json(200, {"version": VERSION})
+        if path == "/api/tags" and self.command == "GET":
+            auth = {k: v for k, v in self.headers.items() if k.lower() in ("authorization", "x-api-key")}
+            try:
+                req = urllib.request.Request(self.upstream + "/v1/models", headers=auth)
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    data = json.load(r).get("data", [])
+            except (urllib.error.URLError, ValueError) as e:
+                return self._json(502, {"error": f"cannot list models from {self.upstream}: {e}"})
+            return self._json(200, {"models": [to_ollama(m) for m in data]})
+        return self._forward()
+
+    do_GET = do_POST = do_PUT = do_DELETE = do_HEAD = _route
+
+
+def main() -> None:
+    p = argparse.ArgumentParser("ollama_api")
+    p.add_argument("--listen", default="127.0.0.1:11435", help="host:port (Ollama itself uses 11434)")
+    p.add_argument("--upstream", default="http://127.0.0.1:8080", help="llama-swap base URL")
+    a = p.parse_args()
+    host, _, port = a.listen.rpartition(":")
+    Handler.upstream = a.upstream.rstrip("/")
+    print(f"Ollama-style API on http://{a.listen} -> {Handler.upstream}")
+    ThreadingHTTPServer((host or "127.0.0.1", int(port)), Handler).serve_forever()
+
+
+if __name__ == "__main__":
+    main()
