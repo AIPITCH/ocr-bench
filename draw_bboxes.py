@@ -92,6 +92,6 @@ for result in data['results']:
         sys.stderr.write("Processing {} output... ".format(result['model']))
 
         model_response_bboxes = [ item['bbox'] for item in items ]
-        draw_bboxes(image_file, result['model'], model_response_bboxes)
+        draw_bboxes(image_file, result['model'] + ("_" + result['prompt'] if 'prompt' in result else ""), model_response_bboxes)
         sys.stderr.write("done\n")
 
