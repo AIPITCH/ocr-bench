@@ -31,11 +31,11 @@ models/
 llama-swap/
   config.yaml               models, groups, TTLs, aliases
   models.d/                 one extra YAML per added model (-config-dir)
-scripts/
-  setup.sh                  uv sync every model env
-  client_example.py         OpenAI SDK client
-  ollama_api.py             Ollama-style /api/tags + /api/version in front of llama-swap
-  start.sh                  start llama-swap + ollama_api.py together
+
+setup.sh                  uv sync every model env
+client_example.py         OpenAI SDK client
+ollama_api.py             Ollama-style /api/tags + /api/version in front of llama-swap
+start.sh                  start llama-swap + ollama_api.py together
 ```
 
 ## Setup
@@ -46,8 +46,8 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 # llama-swap: binary from https://github.com/mostlygeek/llama-swap/releases (or brew / docker)
 
 # 2. environments (one .venv per model folder)
-./scripts/setup.sh                 # all
-./scripts/setup.sh indra-ocr       # just one
+./setup.sh                 # all
+./setup.sh indra-ocr       # just one
 
 # 3. run
 export OCR_HUB=$PWD
@@ -58,14 +58,14 @@ llama-swap -config llama-swap/config.yaml -config-dir llama-swap/models.d \
 Optional, for Ollama-style clients (e.g. ocr-bench) that list models with `/api/tags`:
 
 ```bash
-python3 scripts/ollama_api.py --listen 127.0.0.1:11435 --upstream http://127.0.0.1:8080
+python3 ollama_api.py --listen 127.0.0.1:11435 --upstream http://127.0.0.1:8080
 curl localhost:11435/api/tags      # Ollama format
 ```
 
 Or start both at once (Ctrl-C stops both; override `SWAP_LISTEN`, `OLLAMA_LISTEN`, `LLAMA_SWAP`):
 
 ```bash
-./scripts/start.sh
+./start.sh
 ```
 
 It is stdlib only (no venv). `/`, `/api/version` and `/api/tags` are answered the
@@ -79,11 +79,11 @@ Python < 3.13). Indra OCR and TrOCR run on CPU.
 
 ```bash
 curl localhost:8080/v1/models
-python scripts/client_example.py indra-ocr scan.png
-python scripts/client_example.py teleocr report.pdf
-python scripts/client_example.py teleocr:photo phone_picture.jpg
-python scripts/client_example.py teleocr:table table_crop.png
-python scripts/client_example.py trocr-printed word1.png word2.png
+python client_example.py indra-ocr scan.png
+python client_example.py teleocr report.pdf
+python client_example.py teleocr:photo phone_picture.jpg
+python client_example.py teleocr:table table_crop.png
+python client_example.py trocr-printed word1.png word2.png
 ```
 
 Request format = standard OpenAI chat:
@@ -132,7 +132,7 @@ Made with llama-swap `filters.setParamsByID`, which replaces the request's `ocr_
    like `models/trocr/pyproject.toml` does.
 3. In `backend.py`, implement `load()` (weights) and `ocr()` (images in, `Page`s out).
    PDFs are rasterized for you unless `accepts_pdf = True`.
-4. `./scripts/setup.sh <name>`, then test it alone:
+4. `./setup.sh <name>`, then test it alone:
    `cd models/<name> && .venv/bin/ocrserve --backend backend:MyBackend --port 5900`
 5. Add an entry in `llama-swap/models.d/<name>.yaml` (see `examples.yaml.disabled`) and
    put its id in the `cpu` or `gpu` group in `config.yaml`.
