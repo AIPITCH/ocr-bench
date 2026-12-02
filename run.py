@@ -7,6 +7,7 @@ import sys
 import argparse
 import json
 import datetime
+import itertools
 import requests
 import questionary
 from httpx import TimeoutException
@@ -265,7 +266,7 @@ parser.add_argument("-d", "--dry-run", help = "Dry run, only list files & models
 parser.add_argument("-m", "--all-models", help = "Select all models", action = "store_true")
 parser.add_argument("-f", "--all-files", help = "Select all files", action = "store_true")
 parser.add_argument("-p", "--all-prompts", help = "Select all prompts", action = "store_true")
-parser.add_argument("-i", "--iterations", help = "Number of iterations", nargs='?', const=1, type=int)
+parser.add_argument("-i", "--iterations", help = "Number of times each model is run (default: 1)", nargs='?', const=1, type=int)
 args = parser.parse_args()
 
 iterations = 1
@@ -360,10 +361,10 @@ def main() -> int:
         sys.stdout.write("done")
         sys.stdout.write("\n{} loaded in {}\n".format(model_name, model_load_time_spent))
         model_begin_time = datetime.datetime.now()
-        for prompt in prompts:
+        for iteration, prompt in itertools.product(range(1, iterations + 1), prompts):
             for file in files:
-                current_result = {'model': model_name, 'vram_usage': vram_usage, 'file': file['path'].name, 'prompt': prompt['name']}
-                print("Processing " + file['path'].name + " with " + model_name + " (prompt: " + prompt['name'] + ")")
+                current_result = {'model': model_name, 'vram_usage': vram_usage, 'file': file['path'].name, 'prompt': prompt['name'], 'iteration': iteration}
+                print("Processing " + file['path'].name + " with " + model_name + " (prompt: {}, iteration: {}/{})".format(prompt['name'], iteration, iterations))
             
                 current_result['status'] = 'ok'
                 image_begin_time = datetime.datetime.now()
