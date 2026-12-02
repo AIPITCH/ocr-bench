@@ -53,3 +53,21 @@ Regular run:
 $ ./run.py
 ```
 
+Run each model several times (default: 1 iteration):
+```.bash
+$ ./run.py -i|--iterations 3
+```
+
+The model is loaded once, then the selected prompts and files are processed
+`N` times. Each result records its `iteration` (starting at 1) and the model's
+`run_time_spent` covers all iterations. `extract_text.py` and `draw_bboxes.py`
+add `_iter<N>` to their output file names from the second iteration on.
+
+Run processing with all available models or all image files, or with all
+configured prompts:
+```
+  -m, --all-models      Select all available models
+  -f, --all-files       Select all available files
+  -p, --all-prompts     Select all available prompts
+```
+

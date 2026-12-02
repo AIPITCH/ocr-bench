@@ -78,7 +78,7 @@ for result in data['results']:
             for item in items:
                 fulltext += item['text']+"\n"
 
-        filename = "{}_{}_{}{}.txt".format(result_id, image_file, result['model'], "_" + result['prompt'] if 'prompt' in result else "")
+        filename = "{}_{}_{}{}.txt".format(result_id, image_file, result['model'], ("_" + result['prompt'] if 'prompt' in result else "") + ("_iter{}".format(result['iteration']) if result.get('iteration', 1) > 1 else ""))
         with open(output_dir + '/' + filename, "w") as fulltext_file:
             fulltext_file.write(fulltext)
 
