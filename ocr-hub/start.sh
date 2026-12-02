@@ -8,7 +8,7 @@ echo $HUB
 export OCR_HUB="$HUB"
 SWAP_LISTEN="${SWAP_LISTEN:-127.0.0.1:8080}"
 OLLAMA_LISTEN="${OLLAMA_LISTEN:-127.0.0.1:11435}"
-LLAMA_SWAP="${LLAMA_SWAP:-llama-swap}"
+LLAMA_SWAP="${LLAMA_SWAP:-llama-swap/llama-swap}"
 
 "$LLAMA_SWAP" -config "$HUB/llama-swap/config.yaml" -config-dir "$HUB/llama-swap/models.d" \
               -listen "$SWAP_LISTEN" -watch-config &
