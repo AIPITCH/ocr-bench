@@ -2,6 +2,30 @@
 
 OCR tools and models benchmarking framework in the context of AIL-project.
 
+
+## Installation & setup
+
+Install dependencies & models:
+
+```.bash
+python -m venv venv
+source venv/bin/activate
+python -m pip install uv
+uv pip install -r requirements.txt
+make install
+```
+
+Start ocr_hub service:
+
+```.bash
+make start_ocr_hub
+```
+
+Run evaluation interactively:
+```.bash
+./run.py
+```
+
 ## Terminology and capabilities to be considered:
 - **Text Detection**: localize text regions
 - **Text Recognition**: transcribe those regions into machine-readable text
