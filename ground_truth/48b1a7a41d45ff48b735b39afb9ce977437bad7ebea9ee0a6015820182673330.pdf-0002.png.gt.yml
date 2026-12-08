@@ -1,0 +1,233 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: 48b1a7a41d45ff48b735b39afb9ce977437bad7ebea9ee0a6015820182673330.pdf-0002.png
+sha256: 9e8d1d57eca0b1650b9617d971db7bcad0e2c163b7f50238be0dd485973ee872
+prompts:
+  json-bboxes:
+    items:
+    - text: Вижу БПЛА! Что делать?
+      bbox: [60, 35, 585, 55]
+      polygon: [60, 35, 585, 35, 585, 55, 60, 55]
+    - text: ЛЕТИТ НА МЕНЯ!
+      bbox: [50, 100, 665, 180]
+      polygon: [50, 100, 665, 100, 665, 180, 50, 180]
+    - text: ЧТО
+      bbox: [50, 185, 215, 215]
+      polygon: [50, 185, 215, 185, 215, 215, 50, 215]
+    - text: ДЕЛАТЬ?
+      bbox: [50, 218, 415, 255]
+      polygon: [50, 218, 415, 218, 415, 255, 50, 255]
+    - text: Внимание! Запоминаем!
+      bbox: [50, 305, 515, 330]
+      polygon: [50, 305, 515, 305, 515, 330, 50, 330]
+    - text: 'Если вы дома:'
+      bbox: [50, 340, 320, 365]
+      polygon: [50, 340, 320, 340, 320, 365, 50, 365]
+    - text: Прячемся за вторую стену от окна или в
+      bbox: [50, 370, 830, 395]
+      polygon: [50, 370, 830, 370, 830, 395, 50, 395]
+    - text: ванную/туалет.
+      bbox: [50, 400, 340, 425]
+      polygon: [50, 400, 340, 400, 340, 425, 50, 425]
+    - text: 'Если в машине:'
+      bbox: [50, 450, 345, 475]
+      polygon: [50, 450, 345, 450, 345, 475, 50, 475]
+    - text: Выбираемся из авто и бежим подальше, чтобы
+      bbox: [50, 480, 935, 505]
+      polygon: [50, 480, 935, 480, 935, 505, 50, 505]
+    - text: не рвануло.
+      bbox: [50, 510, 260, 535]
+      polygon: [50, 510, 260, 510, 260, 535, 50, 535]
+    - text: 'На улице:'
+      bbox: [50, 545, 235, 570]
+      polygon: [50, 545, 235, 545, 235, 570, 50, 570]
+    - text: Прячемся за любое укрытие или падаем на
+      bbox: [50, 575, 875, 600]
+      polygon: [50, 575, 875, 575, 875, 600, 50, 600]
+    - text: землю, прикрывая голову руками.
+      bbox: [50, 605, 690, 630]
+      polygon: [50, 605, 690, 605, 690, 630, 50, 630]
+    - text: майнор
+      bbox: [55, 935, 935, 965]
+      polygon: [55, 935, 935, 935, 935, 965, 55, 965]
+  plain-text-ocr:
+    text: |-
+      ВИЖУ БПЛА! ЧТО ДЕЛАТЬ?
+
+      ЛЕТИТ НА МЕНЯ!
+      ЧТО
+      ДЕЛАТЬ?
+
+      ВНИМАНИЕ! ЗАПОМИНАЕМ!
+
+      ЕСЛИ ВЫ ДОМА:
+      ПРЯЧЕМСЯ ЗА ВТОРУЮ СТЕНУ ОТ ОКНА ИЛИ В
+      ВАННУЮ/ТУАЛЕТ.
+
+      ЕСЛИ В МАШИНЕ:
+      ВЫБИРАЕМСЯ ИЗ АВТО И БЕЖИМ ПОДАЛЬШЕ, ЧТОБЫ
+      НЕ РВАНУЛО.
+
+      НА УЛИЦЕ:
+      ПРЯЧЕМСЯ ЗА ЛЮБОЕ УКРЫТИЕ ИЛИ ПАДАЕМ НА
+      ЗЕМЛЮ, ПРИКРЫВАЯ ГОЛОВУ РУКАМИ.
+
+      m a h r o c m
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a Russian-language infographic poster giving safety advice on what to do if you spot an unmanned aerial vehicle (drone). It uses a blue color scheme over a crumpled-paper-textured background, combining instructional text with several illustrative images.
+
+      ## Text Content
+
+      **Header (top):** "Вижу БПЛА! Что делать?" (I see a drone! What to do?)
+
+      **Main title (large blue letters):** "ЛЕТИТ НА МЕНЯ! ЧТО ДЕЛАТЬ?" (It's flying at me! What to do?)
+
+      **Logo (upper right):** A circular black badge containing a rainbow-colored letter "M" with two small eyes, giving it a cat-like appearance.
+
+      **Body instructions:**
+
+      > **Внимание! Запоминаем!** (Attention! Remember this!)
+
+      > **Если вы дома:** Прьемся за вторую стену от окна или в ванную/туалет. (If you're at home: Hide behind the second wall from the window, or go into the bathroom/toilet.)
+
+      > **Если в машине:** Выбираемся из авто и бежим подальше, чтобы не рвануло. (If you're in a car: Get out of the vehicle and run away, so you don't get caught in the blast.)
+
+      > **На улице:** Прьемся за любое укрытие или падаем на землю, прикрывая голову руками. (On the street: Hide behind any shelter or drop to the ground, covering your head with your hands.)
+
+      **Bottom signature:** Spaced-out letters spelling "мадрон" (likely a handle/credit).
+
+      ## Visual Elements
+
+      - A faded, large portrait of a man's face fills the background behind the text.
+      - A freestanding clawfoot bathtub appears mid-image, tilted as if floating.
+      - Lower left: a man in a striped shirt stands beside an open car door.
+      - Lower center and right: two people are crouched on the ground, arms over their heads in a protective posture—one curled near the bathtub, one in the bottom right corner.
+
+      The imagery visually corresponds to the three scenarios described (home/bathroom, car, street).
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | mixed'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] bathtub | color | blue'
+    - '[OBJECT] car | color | blue'
+    - '[OBJECT] logo | shape | circle'
+    - '[OBJECT] logo | color | rainbow M on black circle'
+    - '[OBJECT] person 1 | state | leaning on car door'
+    - '[OBJECT] person 2 | state | crouching on bathtub'
+    - '[OBJECT] person 3 | state | crouching with hands on head'
+    - '[OBJECT] person 4 | state | crouching with hands on face'
+    - '[OBJECT] face | state | faded translucent in background'
+    - '[COUNT] person | number | 4'
+    - '[COUNT] bathtub | number | 1'
+    - '[COUNT] car | number | 1'
+    - '[POSITION] bathtub | location | center'
+    - '[POSITION] car | location | bottom-left'
+    - '[POSITION] person 1 | location | bottom-left'
+    - '[POSITION] person 2 | location | center-right'
+    - '[POSITION] person 3 | location | bottom-center'
+    - '[POSITION] person 4 | location | bottom-right'
+    - '[POSITION] logo | location | top-right'
+    - '[POSITION] face | location | center'
+    - '[SETTING] poster | type | informational'
+    - '[SETTING] poster | color scheme | blue monochrome'
+    - '[TEXT] top line | content | Вижу БПЛА! Что делать?'
+    - '[TEXT] headline | content | ЛЕТИТ НА МЕНЯ!'
+    - '[TEXT] headline | content | ЧТО ДЕЛАТЬ?'
+    - '[TEXT] subheading | content | Внимание! Запоминаем!'
+    - '[TEXT] section header | content | Если вы дома:'
+    - '[TEXT] body | content | Прячемся за вторую стену от окна или в ванную/туалет.'
+    - '[TEXT] section header | content | Если в машине:'
+    - '[TEXT] body | content | Выбираемся из авто и бежим подальше, чтобы не рвануло.'
+    - '[TEXT] section header | content | На улице:'
+    - '[TEXT] body | content | Прячемся за любое укрытие или падаем на землю, прикрывая голову руками.'
+    - '[TEXT] bottom text | content | [unclear]'
+    - '[STYLE] poster | medium | designed graphic'
+    - '[STYLE] poster | dominant color | blue'
+    - '[LIMITATION] bottom text | readability | partially legible'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color mode | color'
+    - '[OBJECT] bathtub 1 | color | blue'
+    - '[OBJECT] car 1 | color | blue'
+    - '[OBJECT] logo 1 | color | rainbow'
+    - '[OBJECT] person 1 | color | blue'
+    - '[OBJECT] person 2 | color | blue'
+    - '[OBJECT] person 3 | color | blue'
+    - '[OBJECT] person 4 | color | blue'
+    - '[OBJECT] person 5 | color | blue'
+    - '[COUNT] person | number | 5'
+    - '[COUNT] bathtub | number | 1'
+    - '[COUNT] car | number | 1'
+    - '[POSITION] bathtub 1 | location | center-right'
+    - '[POSITION] car 1 | location | bottom-left'
+    - '[POSITION] logo 1 | location | top-right'
+    - '[POSITION] person 1 | location | bottom-left'
+    - '[POSITION] person 2 | location | center'
+    - '[POSITION] person 3 | location | center-right'
+    - '[POSITION] person 4 | location | bottom-center'
+    - '[POSITION] person 5 | location | bottom-right'
+    - '[ACTION] person 1 | pose | sitting in car'
+    - '[ACTION] person 3 | pose | lying in bathtub'
+    - '[ACTION] person 4 | pose | crouching with arms over head'
+    - '[ACTION] person 5 | pose | crouching with hands on head'
+    - '[SETTING] poster | background | light cream paper'
+    - '[TEXT] top header | content | Вижу БПЛА! Что делать?'
+    - '[TEXT] top header | location | top'
+    - '[TEXT] main title | content | ЛЕТИТ НА МЕНЯ! ЧТО ДЕЛАТЬ?'
+    - '[TEXT] main title | location | upper-center'
+    - '[TEXT] intro line | content | Внимание! Запоминаем!'
+    - '[TEXT] intro line | location | upper-center'
+    - '[TEXT] home heading | content | Если вы дома:'
+    - '[TEXT] home heading | location | center-left'
+    - '[TEXT] home instructions | content | Прячемся за вторую стену от окна или в ванную/туалет.'
+    - '[TEXT] home instructions | location | center'
+    - '[TEXT] car heading | content | Если в машине:'
+    - '[TEXT] car heading | location | center-left'
+    - '[TEXT] car instructions | content | Выбираемся из авто и бежим подальше, чтобы не рвануло.'
+    - '[TEXT] car instructions | location | center'
+    - '[TEXT] street heading | content | На улице:'
+    - '[TEXT] street heading | location | center-left'
+    - '[TEXT] street instructions | content | Прячемся за любое укрытие или падаем на землю, прикрывая голову руками.'
+    - '[TEXT] street instructions | location | center-lower'
+    - '[TEXT] bottom text | content | магопром (uncertain)'
+    - '[TEXT] bottom text | location | bottom'
+    - '[WATERMARK] logo 1 | content | M'
+    - '[STYLE] poster | medium | graphic design'
+    - '[STYLE] poster | dominant color | blue'
+  empty:
+    text: |-
+      This is a Russian-language safety poster about what to do if a drone (БПЛА = беспилотный летательный аппарат, i.e., UAV) is heading toward you. Here's a breakdown:
+
+      ## The header
+      - **"Вижу БПЛА! Что делать?"** — "I see a drone! What to do?"
+      - **"ЛЕТИТ НА МЕНЯ! ЧТО ДЕЛАТЬ?"** — "IT'S FLYING AT ME! WHAT TO DO?"
+
+      ## The instructions ("Внимание! Запоминаем!" = "Attention! Remember this!")
+
+      **Если вы дома** (If you're at home):
+      > Прячемся за вторую стену от окна или в ванную/туалет.
+      > "Hide behind the second wall from the window, or in the bathroom/toilet."
+
+      **Если в машине** (If you're in a car):
+      > Выбираемся из авто и бежим подальше, чтобы не рвануло.
+      > "Get out of the car and run away, so it doesn't blow up."
+
+      **На улице** (On the street):
+      > Прячамся за любое укрытие или падаем на землю, прикрывая голову руками.
+      > "Hide behind any shelter or drop to the ground, covering your head with your hands."
+
+      ## Visual notes
+      - There's a rainbow **"M"** logo with eyes in the corner.
+      - The imagery is surreal/collage-style: a floating bathtub, people crouching in defensive poses, and a man leaning on a car.
+      - Scattered letters at the bottom appear to spell out a brand/company name.
+
+      ## A quick caveat
+      This poster has the look of a **meme or satirical take** on official emergency guidance rather than an authoritative source. The advice (like hiding in the bathroom) is a common folk recommendation, but for genuine safety information about drones or air threats, it's worth checking official government/emergency services guidance.
+
+      Would you like a more literal word-for-word translation, or is there a specific part you'd like me to explain?

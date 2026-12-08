@@ -1,0 +1,297 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: 74eafc90167cd37e0b0ce74103518c8fdfa0fc5c23080cf40d56aa367fd88fa6.pdf-0004.png
+sha256: 285cf89603aecea8f040b0f1329d75b01b7bcb3b7628580f5628688a0165cb42
+prompts:
+  json-bboxes:
+    items:
+    - text: 3. Додаємо місце зльоту на Сцену (об'єкт КСП).
+      bbox: [133, 132, 866, 159]
+      polygon: [133, 132, 866, 132, 866, 159, 133, 159]
+    - text: Таким самим чином через меню ФУНКЦІЇ «Перейти на координати» переходимо
+      bbox: [133, 171, 912, 190]
+      polygon: [133, 171, 912, 171, 912, 190, 133, 190]
+    - text: 'до координат КСП і через меню Арта/Бойовий Порядок/КСП додаємо новий об''єкт:'
+      bbox: [133, 197, 851, 215]
+      polygon: [133, 197, 851, 197, 851, 215, 133, 215]
+    - text: ФУНКЦІЇ КАРТО ТОП
+      bbox: [163, 232, 318, 243]
+      polygon: [163, 232, 318, 232, 318, 243, 163, 243]
+    - text: Бойовий порядок
+      bbox: [187, 260, 268, 279]
+      polygon: [187, 260, 268, 260, 268, 279, 187, 279]
+    - text: Вогневі позиції
+      bbox: [187, 290, 278, 302]
+      polygon: [187, 290, 278, 290, 278, 302, 187, 302]
+    - text: КСП
+      bbox: [187, 311, 214, 322]
+      polygon: [187, 311, 214, 311, 214, 322, 187, 322]
+    - text: Цілі
+      bbox: [187, 331, 213, 342]
+      polygon: [187, 331, 213, 331, 213, 342, 187, 342]
+    - text: цц_БТ_1
+      bbox: [196, 370, 244, 382]
+      polygon: [196, 370, 244, 370, 244, 382, 196, 382]
+    - text: цц_БТ_2
+      bbox: [196, 390, 244, 402]
+      polygon: [196, 390, 244, 390, 244, 402, 196, 402]
+    - text: цц_БТ_3
+      bbox: [196, 410, 244, 422]
+      polygon: [196, 410, 244, 410, 244, 422, 196, 422]
+    - text: Орієнтири
+      bbox: [187, 449, 252, 461]
+      polygon: [187, 449, 252, 449, 252, 461, 187, 461]
+    - text: 1 км
+      bbox: [145, 542, 173, 553]
+      polygon: [145, 542, 173, 542, 173, 553, 145, 553]
+    - text: ФУНКЦІЇ КАРТО ТОП
+      bbox: [563, 232, 717, 243]
+      polygon: [563, 232, 717, 232, 717, 243, 563, 243]
+    - text: КСП
+      bbox: [633, 260, 663, 272]
+      polygon: [633, 260, 663, 260, 663, 272, 633, 272]
+    - text: Змін. позн.
+      bbox: [701, 296, 759, 308]
+      polygon: [701, 296, 759, 296, 759, 308, 701, 308]
+    - text: Назва ксп КСП 1
+      bbox: [633, 319, 719, 331]
+      polygon: [633, 319, 719, 319, 719, 331, 633, 331]
+    - text: Колір Синій
+      bbox: [633, 343, 719, 355]
+      polygon: [633, 343, 719, 343, 719, 355, 633, 355]
+    - text: 'Створено: 04.07.2024 20:18:33'
+      bbox: [633, 363, 789, 375]
+      polygon: [633, 363, 789, 363, 789, 375, 633, 375]
+    - text: Координати
+      bbox: [633, 386, 719, 401]
+      polygon: [633, 386, 719, 386, 719, 401, 633, 401]
+    - text: 'X: 56-92600'
+      bbox: [633, 411, 719, 423]
+      polygon: [633, 411, 719, 411, 719, 423, 633, 423]
+    - text: 'Y: 56-67909'
+      bbox: [633, 429, 719, 441]
+      polygon: [633, 429, 719, 429, 719, 441, 633, 441]
+    - text: 'h: 147 м'
+      bbox: [633, 449, 699, 461]
+      polygon: [633, 449, 699, 449, 699, 461, 633, 461]
+    - text: Малювати кутомірну сітку
+      bbox: [662, 476, 789, 488]
+      polygon: [662, 476, 789, 476, 789, 488, 662, 488]
+    - text: Пересилання
+      bbox: [633, 499, 728, 514]
+      polygon: [633, 499, 728, 499, 728, 514, 633, 514]
+    - text: LT PROF
+      bbox: [682, 539, 729, 551]
+      polygon: [682, 539, 729, 539, 729, 551, 682, 551]
+    - text: 'В результаті має бути така сцена:'
+      bbox: [133, 599, 430, 618]
+      polygon: [133, 599, 430, 599, 430, 618, 133, 618]
+    - text: Сцена 2
+      bbox: [201, 614, 249, 625]
+      polygon: [201, 614, 249, 614, 249, 625, 201, 625]
+    - text: ФУНКЦІЇ КАРТО ТОП
+      bbox: [622, 614, 759, 625]
+      polygon: [622, 614, 759, 614, 759, 625, 622, 625]
+    - text: 'x: 56-95915 y: 56-70362 h: 157'
+      bbox: [145, 876, 349, 888]
+      polygon: [145, 876, 349, 876, 349, 888, 145, 888]
+  plain-text-ocr:
+    text: |-
+      3. Додаємо місце зльоту на Сцену (об'єкт КСП).
+      Таким самим чином через меню ФУНКЦІЇ «Перейти на координати» переходимо до координат КСП і через меню Арта/Бойовий Порядок/КСП додаємо новий об'єкт:
+
+      ФУНКЦІЇ КАРТА ТОПО
+      Бойовий порядок
+      Вогневі позиції
+      КСП
+      Ціли
+      цц_БТ_1
+      цц_БТ_2
+      цц_БТ_3
+      Орієнтири
+      1 км
+
+      ФУНКЦІЇ КАРТА ТОПО
+      КСП
+      Змін. позн.
+      Назва ксп КСП 1
+      Колір Синій
+      Створено: 04.07.2024 20:18:33
+      Координати
+      X: 56-92600
+      Y: 56-67909
+      h: 147 м
+      Малювати кут мірну сітку
+      Пересилання
+      LT PROF
+
+      В результаті має бути такая сцена:
+
+      Сцена 2
+      ФУНКЦІЇ КАРТА ТОПО
+      Бронетехніка цц_БТ_2
+      Бронетехніка цц_БТ_1
+      Бронетехніка цц_БТ_3
+      x: 56-95915 y: 56-70362 h: 157
+      1 км
+
+      [WATERMARK] BEREGIN
+      [WATERMARK] BEREGIN
+      [WATERMARK] BEREGIN
+      [WATERMARK] BEREGIN
+      [WATERMARK] BEREGIN
+      [WATERMARK] BEREGIN
+      [WATERMARK] BEREGIN
+      [WATERMARK] BEREGIN
+      [WATERMARK] BEREGIN
+      [WATERMARK] BEREGIN
+      [WATERMARK] BEREGIN
+      [WATERMARK] BEREGIN
+      [WATERMARK] BEREGIN
+      [WATERMARK] BEREGIN
+      [WATERMARK] BEREGIN
+      [WATERMARK] BEREGIN
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a page from a Ukrainian-language instructional guide (likely a PDF) for a tactical mapping application. It shows **Step 3**, explaining how to add a landing/pickup location ("місце зльоту") to a "Scene" as a КСП object. The page contains explanatory text, two side-by-side mobile app screenshots with annotated callouts, and one larger bottom screenshot showing the resulting map. A faint diagonal "Beregyni" watermark repeats across the whole page, and a shield-and-eye logo sits at the top.
+
+      ## Header
+
+      - A decorative header bar with a shield containing an eye icon.
+      - **Title:** "3. Додаємо місце зльоту на Сцену (об'ект КСП)."
+      - **Body text:** "Таким самим чином через меню ФУНКЦІЇ «Перейти на координати» переходимо до координат КСП і через меню Арта/Бойовий Порядок/КСП додаємо новий об'єкт:"
+
+      ## Left screenshot (menu navigation)
+
+      Shows a dark-themed menu panel over a map. Elements include:
+      - Top bar: search icon, tabs **ФУНКЦІЇ КАРТА ТОПО**, a gun icon, and a three-dot menu.
+      - Menu tree: **Бойовий порядок**, **Вогневі позиції**, **КСП**, **Цілі**, **Орієнтири**.
+      - Under **Цілі**, three entries with red "X" markers: **цц_BT_1**, **цц_BT_2**, **цц_BT_3** (the last highlighted in blue, with document, calculator, and pencil icons).
+      - **Red annotations:** boxes highlight the gun icon (top), the "Бойовий порядок" row, and a **+** button beside КСП; red arrows point from these to the right screenshot.
+
+      ## Right screenshot (object settings)
+
+      The **КСП** settings panel opened for object КСП 1:
+      - Top bar: **КСП** (boxed in red) with a back arrow, plus two icon buttons.
+      - Fields:
+        - **Назва ксп:** КСП 1
+        - **Колір:** Синій (blue swatch)
+        - **Створено:** 04.07.2024 20:18:33
+      - **Координати** section:
+        - **X:** 56-92600
+        - **Y:** 56-67909
+        - **h:** 147 м
+      - Checkbox: **Малювати кутмірну сітку**
+      - **Пересилання** section with a person icon and **LT PROF**.
+
+      ## Caption
+
+      "В результаті має бути сцена:" (In the result, the scene should look like this:)
+
+      ## Bottom screenshot (resulting map)
+
+      A wider map view:
+      - Top bar: hamburger menu, **Сцена 2** (with a person icon), a chat icon; tabs **ФУНКЦІЇ КАРТОПО**; and search/three-dot icons.
+      - A toolbar of icons (+, letter "A", pin, reticle, map pin).
+      - Map shows terrain with a grid, roads, and three red diamond markers labeled **Бронтехніка цц_BT_2**, **Бронтехніка цц_BT_1**, **Бронтехніка цц_BT_3**.
+      - A blue triangle labeled **КСП 1** marks a location; a red circle highlights a point.
+      - Bottom status line: **x: 56-95915 y: 56-70362 h: 157**; a "1 км" scale indicator.
+
+      ## Note on quality
+
+      Text is fully legible throughout. The recurring watermark partially overlays the screenshots but does not obscure the readable content.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | screenshot'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[SETTING] scene | location type | document tutorial'
+    - '[OBJECT] screenshot 1 | location | top-left'
+    - '[OBJECT] screenshot 2 | location | top-right'
+    - '[OBJECT] screenshot 3 | location | bottom'
+    - '[TEXT] step heading | content | 3. Додаємо місце зльоту на Сцену (об''ект КСП).'
+    - '[TEXT] instruction paragraph | content | Таким самим чином через меню ФУНКЦІЇ «Перейти на координати» переходимо до
+      координат КСП і через меню Арта/Бойовий Порядок/КП додаємо новий об''єкт:'
+    - '[TEXT] caption | content | В результаті має бути така сцена:'
+    - '[TEXT] menu bar | content | ФУНКЦІЇ КАРТА ТОПО'
+    - '[TEXT] menu item | content | Бойовий порядок'
+    - '[TEXT] menu item | content | Вогневі позиції'
+    - '[TEXT] menu item | content | КСП'
+    - '[TEXT] menu item | content | Цілі'
+    - '[TEXT] menu item | content | Орієнтири'
+    - '[TEXT] object name | content | цц_БТ_1'
+    - '[TEXT] object name | content | цц_БТ_2'
+    - '[TEXT] object name | content | цц_БТ_3'
+    - '[TEXT] panel title | content | КСП'
+    - '[TEXT] toggle label | content | Змін. позн.'
+    - '[TEXT] field label | content | Назва ксп'
+    - '[TEXT] field value | content | КСП 1'
+    - '[TEXT] field label | content | Колір'
+    - '[TEXT] field value | content | Синій'
+    - '[TEXT] creation timestamp | content | Створено: 04.07.2024 20:18:33'
+    - '[TEXT] section title | content | Координати'
+    - '[TEXT] coordinate label | content | X:'
+    - '[TEXT] coordinate value | content | 56-92600'
+    - '[TEXT] coordinate label | content | Y:'
+    - '[TEXT] coordinate value | content | 56-67909'
+    - '[TEXT] coordinate label | content | h:'
+    - '[TEXT] coordinate value | content | 147 м'
+    - '[TEXT] checkbox label | content | Малювати кутомірну сітку'
+    - '[TEXT] section title | content | Пересилання'
+    - '[TEXT] user label | content | LT PROF'
+    - '[TEXT] scene title | content | Сцена 2'
+    - '[TEXT] coordinate display | content | x: 56-95915 y: 56-70362 h: 157'
+    - '[TEXT] object label | content | Бронтехніка цц_БТ_2'
+    - '[TEXT] object label | content | Бронтехніка цц_БТ_1'
+    - '[TEXT] object label | content | Бронтехніка цц_БТ_3'
+    - '[DATA] coordinate X | value | 56-92600'
+    - '[DATA] coordinate Y | value | 56-67909'
+    - '[DATA] coordinate h | value | 147 м'
+    - '[WATERMARK] watermark | content | BEREGIN REGION'
+    - '[COUNT] screenshot | number | 3'
+    - '[POSITION] screenshot 1 | relative position | left of screenshot 2'
+    - '[POSITION] screenshot 3 | relative position | below screenshot 1 and screenshot 2'
+    - '[POSITION] screenshot 2 | relative position | right of screenshot 1'
+    - '[POSITION] red arrow | relative position | connecting screenshot 1 to screenshot 2'
+    - '[STYLE] dominant color | color | green map background'
+    - '[STYLE] dominant color | color | black UI panels'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+  empty:
+    text: |-
+      I can see this is a tutorial/documentation page in Ukrainian for what appears to be a tactical mapping application. Here's what it shows:
+
+      ## Overview
+
+      **Section 3: Adding the landing/start point to the Scene (KSP object)**
+
+      The document walks through a workflow with three screenshots:
+
+      1. **Left panel** — Shows the application's menu structure:
+         - **Бойовий порядок** (Order of battle) — expanded to reveal sub-items
+         - **Вогневі позиції** (Fire positions)
+         - **КСП** (the KSP object)
+         - **Цілі** (Targets) — listing items like ци_БТ_1, ци_БТ_2, ци_БТ_3
+         - **Оріентири** (Landmarks)
+         - Red arrows highlight where to tap the "+" button to add a new object
+
+      2. **Right panel** — The KSP object properties form:
+         - Name: КСП 1
+         - Color: Blue (Синій)
+         - Coordinates: X: 56-92600, Y: 56-67909, h: 147 м
+         - Created: 04.07.2024 20:18:33
+
+      3. **Bottom image** — The resulting map scene showing the KSP marker (blue triangle) placed on the terrain along with other objects.
+
+      ## How can I help?
+
+      Since you shared this without a specific question, could you let me know what you'd like? For example, I can:
+      - **Translate** the text to English
+      - **Explain** the workflow or what "КСП" refers to
+      - **Describe** the interface elements in more detail
+      - **Help** you with something specific related to this application
+
+      Just let me know what you need!

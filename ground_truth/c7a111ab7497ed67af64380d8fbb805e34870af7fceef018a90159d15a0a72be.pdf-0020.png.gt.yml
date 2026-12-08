@@ -1,0 +1,266 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0020.png
+sha256: be6d5d84627bdc731fdc4af97387d31948355ff7446226dee56cc393a28e5a35
+prompts:
+  json-bboxes:
+    items:
+    - text: '21'
+      bbox: [485, 44, 512, 67]
+      polygon: [[485, 44], [512, 44], [512, 67], [485, 67]]
+    - text: Принцип действия взывателя
+      bbox: [391, 67, 607, 91]
+      polygon: [[391, 67], [607, 67], [607, 91], [391, 91]]
+    - text: В невзведенном взывателе капсуль-детонатор отведен в сторону от оси
+      bbox: [105, 93, 894, 113]
+      polygon: [[105, 93], [894, 93], [894, 113], [105, 113]]
+    - text: жала ударника, движок с капсулем-детонатором забпорен от поворота вокруг
+      bbox: [105, 115, 894, 135]
+      polygon: [[105, 115], [894, 115], [894, 135], [105, 135]]
+    - text: своей оси жалом ударника, входящего в несквозной канал движка. Ударник
+      bbox: [105, 137, 894, 157]
+      polygon: [[105, 137], [894, 137], [894, 157], [105, 157]]
+    - text: находится в крайнем нижнем положении, упирается во втулку продольного
+      bbox: [105, 159, 894, 179]
+      polygon: [[105, 159], [894, 159], [894, 179], [105, 179]]
+    - text: перемещения, предохранительная пружина сжата (см. Изображение 69).
+      bbox: [105, 181, 850, 201]
+      polygon: [[105, 181], [850, 181], [850, 201], [105, 201]]
+    - text: 69. Положение деталей ударного механизма и узла взведенияневзведенного взывателя.
+      bbox: [105, 296, 937, 318]
+      polygon: [[105, 296], [937, 296], [937, 318], [105, 318]]
+    - text: Для взвода взывателя на контакты электромотора узла взвода по выводным
+      bbox: [105, 320, 894, 340]
+      polygon: [[105, 320], [894, 320], [894, 340], [105, 340]]
+    - text: проводам подается электрический ток напряжением 12 В, вал электромотора
+      bbox: [105, 342, 894, 362]
+      polygon: [[105, 342], [894, 342], [894, 362], [105, 362]]
+    - text: начинает вращаться и приводит в действие элементы редуктора, на.val которого
+      bbox: [105, 364, 894, 384]
+      polygon: [[105, 364], [894, 364], [894, 384], [105, 384]]
+    - text: установлена резьбовая втулка. Резбовая втулка вращается вместе с валом
+      bbox: [105, 386, 894, 406]
+      polygon: [[105, 386], [894, 386], [894, 406], [105, 406]]
+    - text: редуктора, при этом вкручивается по резбе во вдоль продольного перемещения
+      bbox: [105, 408, 894, 428]
+      polygon: [[105, 408], [894, 408], [894, 428], [105, 428]]
+    - text: которая при этом движется вдоль соединяющей муфты в сторону редуктора. При
+      bbox: [105, 430, 894, 450]
+      polygon: [[105, 430], [894, 430], [894, 450], [105, 450]]
+    - text: вкрувании резбовой втуки во втуку продольного перемещения
+      bbox: [105, 452, 894, 472]
+      polygon: [[105, 452], [894, 452], [894, 472], [105, 472]]
+    - text: контрпредoхранительная пружина прижимает ударник с жalom к нижней
+      bbox: [105, 474, 894, 494]
+      polygon: [[105, 474], [894, 474], [894, 494], [105, 494]]
+    - text: плоскости продольной втуки перемещения, постепенно выводя жало из
+      bbox: [105, 496, 894, 516]
+      polygon: [[105, 496], [894, 496], [894, 516], [105, 516]]
+    - text: несквозного канала движка детонирующего устройства. После окончательного
+      bbox: [105, 518, 894, 538]
+      polygon: [[105, 518], [894, 518], [894, 538], [105, 538]]
+    - text: выходажала ударника из несквозного канала движка, последний, под действием
+      bbox: [105, 540, 894, 560]
+      polygon: [[105, 540], [894, 540], [894, 560], [105, 560]]
+    - text: пружины, начинает вращаться на своей оси до момента, когда капсуль
+      bbox: [105, 562, 894, 582]
+      polygon: [[105, 562], [894, 562], [894, 582], [105, 582]]
+    - text: детонатора, размещенный в нем, станет напротив жала ударника. Вращение
+      bbox: [105, 584, 894, 604]
+      polygon: [[105, 584], [894, 584], [894, 604], [105, 604]]
+    - text: двика замедляется временным механизмом. Положение деталей узла взвода и
+      bbox: [105, 606, 894, 626]
+      polygon: [[105, 606], [894, 606], [894, 626], [105, 626]]
+    - text: ударного механизма взведенного взывателя приведено на изображении 70.
+      bbox: [105, 628, 894, 648]
+      polygon: [[105, 628], [894, 628], [894, 648], [105, 648]]
+    - text: 70. Положение деталей ударного механизма и узла взведения взведенного взывателя.
+      bbox: [105, 755, 937, 777]
+      polygon: [[105, 755], [937, 755], [937, 777], [105, 777]]
+    - text: В момент встречи с препятствием ударник, в результате действия силы
+      bbox: [105, 779, 894, 799]
+      polygon: [[105, 779], [894, 779], [894, 799], [105, 799]]
+    - text: инерции, сжимает контрпредoхранительную пружину и накаливает своим жalom
+      bbox: [105, 801, 894, 821]
+      polygon: [[105, 801], [894, 801], [894, 821], [105, 821]]
+    - text: капсуль-детонатор в движке детонаторного устройства, вызывая его взрыв.
+      bbox: [105, 823, 894, 843]
+      polygon: [[105, 823], [894, 823], [894, 843], [105, 843]]
+    - text: Инициирующий импульс капсуля-детонатора через передаточный заряд
+      bbox: [105, 845, 894, 865]
+      polygon: [[105, 845], [894, 845], [894, 865], [105, 865]]
+    - text: инициирует детонатор боевой части, вызывая взрыв ее разрывного заряда.
+      bbox: [105, 867, 894, 887]
+      polygon: [[105, 867], [894, 867], [894, 887], [105, 887]]
+    - text: t.me/skaz_engineera
+      bbox: [105, 965, 340, 985]
+      polygon: [[105, 965], [340, 965], [340, 985], [105, 985]]
+    - text: t.me/combat_engineer
+      bbox: [640, 965, 894, 985]
+      polygon: [[640, 965], [894, 965], [894, 985], [640, 985]]
+  plain-text-ocr:
+    text: |-
+      21
+      Принцил действия взрывателя
+      В невзведенном взрывателе капсуль-детонатор отведен в сторону от оси
+      жала ударника, движок с капсулем-детонатором засторонен от поворота вокруг
+      своей оси жалом ударника, входящего в несквозной канал движка. Ударник
+      находится в крайнем нижнем положении, упирается во втулку продольного
+      перемещения, предохранительная пружина сжата (см. Изображение 69).
+      69. Положение деталей ударного механизма и узла взведения невзведенного взрывателя.
+      Для взвода взрывателя на контакты электромотора узла взвода по выводным
+      проводом подается электрический ток напряжением 12 В, вал электромотора
+      начинает вращаться и приводит в действо элементы редуктора, на вал которого
+      установлена резьбовая втулка. Резбояая втулка вращается вместе с валом
+      редуктора, при этом вкручивается по резьбе во вдоль продольного перемещения,
+      которая при этом движется вдоль соединяющей муфты в сторону редуктора. При
+      вкручивании резьбовой втулки во втуку продольного перемещения
+      контрпредохранительная пружина прижимает ударник с жалом к нижней
+      плоскости продольной втулки перемещения, постепенно выводя жало из
+      несквозного канала движка детонирующего устройства. После окончательного
+      выходажала ударника из несквозного канала движка, последний, под действием
+      пруины, начинает вращаться на своей оси до момента, когда капсуль
+      детонатора, размещенный в нем, станет напротив жала ударника. Вращение
+      движка замедляется временным механизмом. Положение деталей узла взвода и
+      ударного механизма взведенного взрывателя приведено на изображении 70.
+      70. Положение деталей ударного механизма и узла взведения взведенного взрывателя.
+      В момент встречи с препятствием ударник, в результате действия силы
+      инерции, сжимает контрпредохранительную пружину и накаливает своим жалом
+      капсуль-детонатор в движке детонаторного устройства, вызывая его взрыв.
+      Инициирующий импульс капсуля-детонатора через передаточный заряд
+      инициирует детонатор боевой части, вызывая взрыв ее разрывного заряда.
+      t.me/skaz_engineera
+      t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned page (page 21) of a Russian-language technical document describing the operating principle of an explosive fuze (взрыватель). The page combines body text with two photographs of a brass-colored cylindrical mechanical assembly, showing its internal components in disassembled/cutaway view.
+
+      ## Page Structure
+
+      **Header:** Page number "21" centered at top, followed by the section title *Принцип действия взрывателя* ("Principle of operation of the fuze").
+
+      **First paragraph** describes the unarmed fuze: the capsule-detonator is offset from the striker's axis, the slider with capsule is locked, the striker rests in its lowest position against the longitudinal displacement bushing, and the safety spring is compressed (referencing Image 69).
+
+      **Image 69** — A photograph of the cylindrical brass assembly shown horizontally, with the outer casing removed to expose internal components (a slider, spring, and striker mechanism).
+
+      > **Caption 69:** *Положение деталей ударного механизма и узла взведения невзведенного взрывателя.* ("Position of the components of the striking mechanism and arming unit of the unarmed fuze.")
+
+      **Second paragraph** explains the arming process: electric current of 12 V is applied to the electric motor contacts; the shaft rotates the gear train; a threaded bushing screws into the longitudinal displacement bushing, moving it and gradually compressing the anti-safety spring, withdrawing the striker's jab from the slider channel; the slider then rotates until the capsule-detonator aligns with the jab, a motion slowed by a temporary mechanism. It references Image 70 for the armed state.
+
+      **Image 70** — A nearly identical photograph of the same brass cylindrical assembly, again showing exposed internal components.
+
+      > **Caption 70:** *Положение деталей ударного механизма и узла взведения взведенного взрывателя.* ("Position of the components of the striking mechanism and arming unit of the armed fuze.") — The word *взведенного* ("armed") appears in red.
+
+      **Third paragraph** (below Image 70) describes the detonation moment: upon striking an obstacle, the striker, by inertia, compresses the anti-safety spring and fires the capsule-detonator, which triggers the transfer charge and then the warhead's breakage charge.
+
+      ## Footer
+
+      Two faint pink Telegram URLs appear at the bottom: `t.me/skaz_engineera` (left) and `t.me/combat_engineer` (right).
+
+      ## Notes
+
+      - The document content concerns the design and function of an explosive fuze. The images are illustrative photographs of a physical device.
+      - The watermark/logo in the top-right corner is partially cut off and not fully legible.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] photograph 1 | content | photograph of cylindrical mechanical device'
+    - '[OBJECT] photograph 2 | content | photograph of cylindrical mechanical device'
+    - '[OBJECT] device 1 | color | gold'
+    - '[OBJECT] device 2 | color | gold'
+    - '[COUNT] photograph | number | 2'
+    - '[POSITION] photograph 1 | location | center'
+    - '[POSITION] photograph 2 | location | center'
+    - '[POSITION] photograph 2 | relative position | below photograph 1'
+    - '[TEXT] page number | location | top'
+    - '[TEXT] page number | content | 21'
+    - '[TEXT] heading | location | top'
+    - '[TEXT] heading | content | Принцип действия взравателя'
+    - '[TEXT] paragraph | location | upper'
+    - '[TEXT] paragraph | content | В незведённом взравателе капсуль-детонатор отведён в сторону от оси жала ударника, движок
+      с капсулем-детонатором застпорен от поворота вокруг своей оси жала ударника, входящего в несквозной канал движка. Ударник
+      находится в крайнем нижнем положении, упирается во втуку продольного перемещения, предохранительная пружина сжата (см.
+      Изображение 69).'
+    - '[TEXT] caption 69 | location | middle'
+    - '[TEXT] caption 69 | content | 69. Положение деталей ударного механизма и узла взведения невзведенного взравателя.'
+    - '[TEXT] paragraph | location | middle'
+    - '[TEXT] paragraph | content | Для взвода взравателя на контакты электромотора узла взвода по выводным проводам подается
+      электрический ток напряжением 12 В, вал электромотора начинает вращаться и приводит в действие элементы редуктора...'
+    - '[TEXT] caption 70 | location | lower'
+    - '[TEXT] caption 70 | content | 70. Положение деталей ударного механизма и узла взведения взведенного взравателя.'
+    - '[TEXT] caption 70 | highlighted text | взведенного'
+    - '[TEXT] caption 70 | highlighted text color | red'
+    - '[TEXT] paragraph | location | lower'
+    - '[TEXT] paragraph | content | В момент встречи с препятствием ударник, в результате силы инерции, сжимает контрпредохранинительную
+      пружину и накаливает своим жала капсуль-детонатор в движке детонаторного устройства, вызывая его взрыв...'
+    - '[TEXT] watermark | location | bottom-left'
+    - '[TEXT] watermark | content | t.me/skaz_engineera'
+    - '[TEXT] watermark | location | bottom-right'
+    - '[TEXT] watermark | content | t.me/combat_engineer'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] device 1 | color | brass'
+    - '[OBJECT] device 1 | material | metal'
+    - '[OBJECT] device 1 | state | unfired'
+    - '[OBJECT] device 2 | color | brass'
+    - '[OBJECT] device 2 | material | metal'
+    - '[OBJECT] device 2 | state | armed'
+    - '[COUNT] device | number | 2'
+    - '[COUNT] photograph | number | 2'
+    - '[POSITION] page number | location | top center'
+    - '[POSITION] heading | location | top center'
+    - '[POSITION] photograph 1 | location | center'
+    - '[POSITION] device 1 | location | center'
+    - '[POSITION] photograph 2 | location | center'
+    - '[POSITION] device 2 | location | center'
+    - '[POSITION] caption 69 | location | below photograph 1'
+    - '[POSITION] caption 70 | location | below photograph 2'
+    - '[POSITION] watermark 1 | location | bottom left'
+    - '[POSITION] watermark 2 | location | bottom right'
+    - '[TEXT] caption 69 | content | 69. Положение деталей ударного механизма и узла взятя невзведенного взрывятеля.'
+    - '[TEXT] caption 70 | content | 70. Положение деталей ударного механизма и узла взятя взведения взрывятеля.'
+    - '[TEXT] heading | content | Принцип дейстние взрывятеля'
+    - '[TEXT] page number | content | 21'
+    - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+  empty:
+    text: |-
+      This page (page 21) is from a Russian technical document describing the operating principle of a detonator/explosive fuze (взрыватель). Here's a summary of what it covers:
+
+      **Main topic: "Принцип действия взрывателя" (Operating Principle of the Detonator)**
+
+      The document describes a two-part mechanism:
+
+      **Unarmed state (Figure 69):**
+      - The primer-detiator (капсюль-детонатор) is offset from the striker's axis
+      - The striker is in its lowest position, pressed against a longitudinal moving bushing
+      - The safety spring is compressed
+
+      **Arming sequence:**
+      - Electrical current (12 V) is applied to the arming motor's contacts
+      - The motor rotates the gearbox elements, turning a threaded bushing
+      - The threaded bushing screws into the moving bushing, pushing it back toward the gearbox
+      - This pushes the striker's pin out of the non-through channel of the detonating device's slider
+      - The slider then rotates on its axis until the primer aligns opposite the striker
+      - A timing mechanism slows the rotation
+
+      **Armed state (Figure 70):**
+      - Upon impact with an obstacle, inertia compresses the safety spring
+      - The striker's pin strikes the primer-detiator, detonating it
+      - The primer's impulse travels through the transfer charge to initiate the warhead's explosive charge
+
+      ---
+
+      Is there something specific you'd like help with? I can:
+      - Provide a full English translation of the text
+      - Explain any of the mechanical components in more detail
+      - Discuss the technical concepts
+
+      Just let me know what you're looking for.

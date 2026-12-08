@@ -1,0 +1,265 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0024.png
+sha256: 0eb2ed4a8cf365994ad15d4ca4e7825a1d0c81ae0d0d8bdb67123278c740e47c
+prompts:
+  json-bboxes:
+    items:
+    - text: '25'
+      bbox: [495, 44, 533, 65]
+      polygon: [495, 44, 533, 44, 533, 65, 495, 65]
+    - text: Электродвигатели EA1 и EA2 расположены в горизонтальных гнездах
+      bbox: [163, 73, 948, 98]
+      polygon: [163, 73, 948, 73, 948, 98, 163, 98]
+    - text: каркаса. Выводные провода электродвигателей припаяны к контактам
+      bbox: [111, 98, 948, 121]
+      polygon: [111, 98, 948, 98, 948, 121, 111, 121]
+    - text: электронной платы узла питания (провода электродвигателя EA1 – к контактам
+      bbox: [111, 121, 948, 142]
+      polygon: [111, 121, 948, 121, 948, 142, 111, 142]
+    - text: 17 и 18, провода электродвигателя EA2 – к контактам 20 и 21).
+      bbox: [111, 142, 948, 163]
+      polygon: [111, 142, 948, 142, 948, 163, 111, 163]
+    - text: Электродвигатель EA1 предназначен для одновременного зажигания заряда
+      bbox: [111, 163, 948, 186]
+      polygon: [111, 163, 948, 163, 948, 186, 111, 186]
+    - text: пиротехнического стопора и пиротехнического заряда во втулке самоликвидации.
+      bbox: [111, 186, 948, 207]
+      polygon: [111, 186, 948, 186, 948, 207, 111, 207]
+    - text: Электровоспламенитель EA2 предназначен для моментального инициирования
+      bbox: [111, 207, 948, 229]
+      polygon: [111, 207, 948, 207, 948, 229, 111, 229]
+    - text: капсула-детонатора в движке.
+      bbox: [111, 229, 436, 248]
+      polygon: [111, 229, 436, 229, 436, 248, 111, 248]
+    - text: Электропиротехнический переключатель (см. изображение 82) расположен
+      bbox: [163, 250, 948, 271]
+      polygon: [163, 250, 948, 250, 948, 271, 163, 271]
+    - text: в вертикальном гнезде каркаса. С одной стороны корпуса
+      bbox: [111, 271, 948, 292]
+      polygon: [111, 271, 948, 271, 948, 292, 111, 292]
+    - text: электропиротехнического переключателя выведены 2 провода его
+      bbox: [111, 292, 948, 313]
+      polygon: [111, 292, 948, 292, 948, 313, 111, 313]
+    - text: электродвигателя, с противоположной стороны – 2 пары проводов. Провода
+      bbox: [111, 313, 948, 334]
+      polygon: [111, 313, 948, 313, 948, 334, 111, 334]
+    - text: первой пары припаяны к контактам 7 и 10, провода второй пары припаяны к
+      bbox: [111, 334, 948, 355]
+      polygon: [111, 334, 948, 334, 948, 355, 111, 355]
+    - text: контактам 3 и 9 электронной платы узла питания. До срабатывания
+      bbox: [111, 355, 948, 376]
+      polygon: [111, 355, 948, 355, 948, 376, 111, 376]
+    - text: электропиротехнического переключателя провода первой пары замкнуты,
+      bbox: [111, 376, 948, 397]
+      polygon: [111, 376, 948, 376, 948, 397, 111, 397]
+    - text: проводы второй пары – разомкнуты. При подаче электрического тока на провода
+      bbox: [111, 397, 948, 418]
+      polygon: [111, 397, 948, 397, 948, 418, 111, 418]
+    - text: электродвигателя электропиротехнического переключателя давление газов
+      bbox: [111, 418, 948, 439]
+      polygon: [111, 418, 948, 418, 948, 439, 111, 439]
+    - text: электродвигателя выталкивает контактную втулку, которая замыкает между
+      bbox: [111, 439, 948, 460]
+      polygon: [111, 439, 948, 439, 948, 460, 111, 460]
+    - text: собой провода второго пара и размыкает провода первого пара.
+      bbox: [111, 460, 757, 479]
+      polygon: [111, 460, 757, 460, 757, 479, 111, 479]
+    - text: '2'
+      bbox: [296, 465, 310, 481]
+      polygon: [296, 465, 310, 465, 310, 481, 296, 481]
+    - text: '1'
+      bbox: [216, 577, 229, 592]
+      polygon: [216, 577, 229, 577, 229, 592, 216, 592]
+    - text: '3'
+      bbox: [807, 577, 820, 592]
+      polygon: [807, 577, 820, 577, 820, 592, 807, 592]
+    - text: Изображение 82. Электропиротехнический переключатель.
+      bbox: [259, 660, 808, 680]
+      polygon: [259, 660, 808, 660, 808, 680, 259, 680]
+    - text: 1-проводы второй пары, 2-проводы первой пары, 3-проводы электродвигателя.
+      bbox: [174, 681, 892, 700]
+      polygon: [174, 681, 892, 681, 892, 700, 174, 700]
+    - text: Соленоид (см. Изображение 78) расположен в вертикальном гнезде каркаса.
+      bbox: [163, 717, 948, 738]
+      polygon: [163, 717, 948, 717, 948, 738, 163, 738]
+    - text: Соленоид, в невозведенном взрывателе, своим штоком блокирует движок от
+      bbox: [111, 738, 948, 761]
+      polygon: [111, 738, 948, 738, 948, 761, 111, 761]
+    - text: перемещения в боевое положение. 2 выводные провода соленоид припаяны к
+      bbox: [111, 761, 948, 782]
+      polygon: [111, 761, 948, 761, 948, 782, 111, 782]
+    - text: контактам 19 и 23 платы узла питания. При подаче электрического тока на провода
+      bbox: [111, 782, 948, 803]
+      polygon: [111, 782, 948, 782, 948, 803, 111, 803]
+    - text: соленоид его шток утапливается в полость каркаса освобождая движок с
+      bbox: [111, 803, 948, 824]
+      polygon: [111, 803, 948, 803, 948, 824, 111, 824]
+    - text: капсулой детонатором.
+      bbox: [111, 824, 345, 843]
+      polygon: [111, 824, 345, 824, 345, 843, 111, 843]
+    - text: Датчик удара (см. 83, 84) расположен в вертикальном гнезде каркаса и
+      bbox: [163, 844, 948, 865]
+      polygon: [163, 844, 948, 844, 948, 865, 163, 865]
+    - text: представляет собой инерционный замыкач электрической цепи. Датчик удара
+      bbox: [111, 865, 948, 886]
+      polygon: [111, 865, 948, 865, 948, 886, 111, 886]
+    - text: имеет 2 неподвижных контакта и подвижный контакт с инерционным телом
+      bbox: [111, 886, 948, 907]
+      polygon: [111, 886, 948, 886, 948, 907, 111, 907]
+    - text: (стальной шарик диаметром 9,6 мм) и контрпредохранинительной пружиной. 2
+      bbox: [111, 907, 948, 928]
+      polygon: [111, 907, 948, 907, 948, 928, 111, 928]
+    - text: провода подвижных контактов припаяны к контактам 22, 23 платы узла
+      bbox: [111, 928, 948, 949]
+      polygon: [111, 928, 948, 928, 948, 949, 111, 949]
+    - text: питания. До удара в препятствие подвижный контакт отведен от подвижных
+      bbox: [111, 949, 948, 970]
+      polygon: [111, 949, 948, 949, 948, 970, 111, 970]
+    - text: контактов. В момент удара в препятствие подвижный контакт 2 с инерционным
+      bbox: [111, 970, 948, 991]
+      polygon: [111, 970, 948, 970, 948, 991, 111, 991]
+    - text: '[WATERMARK] t.me/skaz_engineera'
+      bbox: [122, 970, 373, 991]
+      polygon: [122, 970, 373, 970, 373, 991, 122, 991]
+    - text: '[WATERMARK] t.me/combat_engineer'
+      bbox: [649, 970, 900, 991]
+      polygon: [649, 970, 900, 970, 900, 991, 649, 991]
+  plain-text-ocr:
+    text: |-
+      25
+
+      Электродвигатели EA1 и EA2 расположены в горизонтальных гнездах корпуса. Выводные провода электродвигателей припаны к контактам электронной платы узла питания (провода электродвигателя EA1 – к контактам 17 и 18, провода электродвигателя EA2 – к контактам 20 и 21). Электродвигатель EA1 предназначен для одновременного зажигания заряда пиротехнического стопора и пиротехнического заряда вотулке самоликвидации. Электровоспламенитель EA2 предназначен для моментального иницирования капсуля-детонатора в движке.
+
+      Электропиротехнический переключатель (см. изображение 82) расположен в вертикальном гнезде корпуса. С одной стороны корпуса электропиротехнического переключателя выведены 2 провода его электродвигателя, с противоположной стороны – 2 пары проводов. Провода первой пары припаны к контактам 7 и 10, провода второй пары припаны к контактам 3 и 9 электронной платы узла питания. До срабывания электропиротехнического переключателя провода первой пары замкнуты, провода второй пары – разкнуты. При подаче электрического тока на провода электродвигателя электропиротехнического переключателя давление газов электродвигателя выталкивает контактную втулку, которая замыкает между собой провода второго пара и размыкает провода первого пара.
+
+      Изображение 82. Электропиротехнический переключатель.
+      1-провода второй пары, 2-провода первой пары, 3-провода электродвигателя.
+
+      Соленоид (см. Изображение 78) расположен в вертикальном гнезде корпуса. Соленоид, в невозеденном взрывателе, своим штоком блокирует движок от перемещения в боевое положение. 2 выводных провода соноида припаны к контактам 19 и 23 платы узла питания. При подаче электрического тока на провода соноида его шток утапливается в полость корпуса освобождая движок с капсулем детонатором.
+
+      Датчик удара (см. 83, 84) расположен в вертикальном гнезде корпуса и представляет собой инерционный замыкатель электрической цепи. Датчик удара имеет 2 неподвижных контакта и подвижный контакт с инерционным телом (стльной шарик диаметром 9,6 мм) и контрпредохранительной пружиной. 2 провода неподвижных контактов припаны к контактам 22, 23 платы узла питания. До удара в препятствие подвижный контакт отведен от неподвижных контактов. В момент удара в препятствие подвижный контакт 2 с инерционным
+
+      t.me/skaz_engineera t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned page (page 25) from a Russian-language technical document describing electronic ignition and pyrotechnical components of some device. The page consists of body text interrupted by a single embedded color photograph (labeled "Изображение 82"), followed by more text. A watermark from two Telegram channels is visible along the bottom margin.
+
+      ## The embedded photograph
+
+      The photograph shows a small brass cylindrical component lying horizontally on a light surface, with a metric ruler positioned below it for scale.
+
+      - On the **left side**, a bundle of insulated wires emerges: some are **orange** and some are **black**, held together by white insulation/tape where they meet the brass body.
+      - On the **right side**, two thin, bare (uninsulated) wires curve away from the brass cylinder.
+      - Three **red arrows** with red numbers point to specific wire groups:
+        - **1** → points to the black/orange insulated wires (left).
+        - **2** → points to the orange insulated wires (left).
+        - **3** → points to the two bare wires (right).
+
+      **Caption:** *"Изображение 82. Электропиротехнический переключатель."* (Image 82. Electro-pyrotechnical switch.)
+
+      **Legend below caption:** *"1-провода второй пары, 2-провода первой пары, 3-провода электроподжигателя."* (1 — wires of the second pair; 2 — wires of the first pair; 3 — wires of the electro-pyrotechnical switch igniter.)
+
+      ## Text transcription
+
+      The text describes how components are mounted and wired:
+
+      - **First section** describes electronic igniters EA1 and EA2 located in horizontal slots of the frame, with lead wires soldered to power-unit board contacts (EA1 → contacts 17, 18; EA2 → contacts 20, 21). EA1 ignites both the pyrotechnic stop charge and the self-destruction charge; EA2 initiates the cap-detonator in the mover.
+
+      - **Second section** describes the electro-pyrotechnical switch (ref. Image 82) in a vertical slot. Two igniter wires and two wire pairs exit the housing; the first pair solders to contacts 7 and 10, the second pair to contacts 3 and 9. Before activation the first pair is closed and the second open; igniter-gas pressure pushes out the contact sleeve, joining the second pair and breaking the first pair.
+
+      - **Solenoid section** (ref. Image 78): located in a vertical slot; in the unprimed detonator its plunger blocks the mover from moving into combat position. Two lead wires solder to contacts 19 and 23.
+
+      - **Impact sensor section** (ref. 83, 84): an inertial electric-circuit switch with two fixed contacts and a movable contact with an inertial body (a steel ball 9.6 mm diameter) and a counter-safety spring; two wires solder to contacts 22 and 23.
+
+      ## Additional notes
+
+      - A faint red watermark appears at the bottom: *"t.me/skaz_engineera"* (left) and *"t.me/combat_engineer"* (right).
+      - No illegible or partially readable passages were encountered in the body text.
+  image-facts:
+    facts:
+    - '[TYPE] document | kind | scanned document'
+    - '[TYPE] document | orientation | portrait'
+    - '[TYPE] document | color | color'
+    - '[OBJECT] embedded photograph | position | center of page'
+    - '[OBJECT] brass component | color | gold'
+    - '[OBJECT] brass component | shape | cylindrical'
+    - '[OBJECT] orange wires | color | orange'
+    - '[OBJECT] black wires | color | black'
+    - '[OBJECT] connectors | color | white'
+    - '[OBJECT] thin wires | color | transparent'
+    - '[OBJECT] ruler | color | black and white'
+    - '[OBJECT] arrows | color | red'
+    - '[OBJECT] numbers | color | red'
+    - '[COUNT] red arrows | number | 3'
+    - '[COUNT] red numbers | number | 3'
+    - '[POSITION] embedded photograph | location | center of page'
+    - '[POSITION] ruler | relative position | below brass component'
+    - '[POSITION] photograph | relative position | below first paragraph'
+    - '[POSITION] thin wires | relative position | right of brass component'
+    - '[TEXT] page | content | 25'
+    - '[TEXT] caption | content | Изображение 82. Электропиротехнический переключатель.'
+    - '[TEXT] sub-caption | content | 1-провода второй пары, 2-провода первой пары, 3-провода электроподжигателя.'
+    - '[WATERMARK] watermark | content | t.me/skaz_engineer'
+    - '[WATERMARK] watermark | content | t.me/combat_engineer'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] embedded photograph | location | center of page'
+    - '[OBJECT] switch body | color | gold'
+    - '[OBJECT] switch body | shape | cylindrical'
+    - '[OBJECT] wire | color | orange'
+    - '[OBJECT] wire | color | black'
+    - '[OBJECT] wire | color | white'
+    - '[OBJECT] wire | color | transparent'
+    - '[OBJECT] ruler | location | bottom of photograph'
+    - '[OBJECT] red arrow | color | red'
+    - '[COUNT] red arrow | number | 3'
+    - '[POSITION] switch body | location | center of photograph'
+    - '[POSITION] wire | location | left of switch body'
+    - '[POSITION] wire | location | right of switch body'
+    - '[POSITION] red arrow 1 | location | left of photograph'
+    - '[POSITION] red arrow 2 | location | left of photograph'
+    - '[POSITION] red arrow 3 | location | right of photograph'
+    - '[TEXT] page number | content | 25'
+    - '[TEXT] caption | content | Изображение 82. Электропиротехнический переключатель.'
+    - '[TEXT] sub-caption | content | 1- провода второй пары, 2- провода первой пары, 3- провода электроподжигателя.'
+    - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+  empty:
+    text: |-
+      This appears to be page 25 of a Russian technical/maintenance manual describing the internal electrical components of a device (likely a fuze or self-destructing munition). Here's a transcription and English translation:
+
+      ## Transcription
+
+      **Электроподжигатели EA1 и EA2** расположены в горизонтальных гнездах каркаса. Выводные провода электроподжигателей припаяны к контактам электронной платы узла питания (провода электроподжигателя EA1 – к контактам 17 и 18, провода электроподжигателя EA2 – к контактам 20 и 21). Электроподжигатель EA1 предназначен для одновременного зажигания заряда пиротехнического стопора и пиротехнического заряда во втулке самоликвидации. Электровоспламенитель EA2 предназначен для моментального инициирования капсуля-детонатора в движке.
+
+      **Электропиротехнический переключатель** (см. изображение 82) расположен в вертикальном гнезде каркаса. С одной стороны корпуса электропиротехнического переключателя выведены 2 провода его электроподжигателя, с противоположной стороны – 2 пара проводов. Провода первой пары припаяны к контактам 7 и 10, провода второй пары припаяны к контактам 3 и 9 электронной платы узла питания. До срабатывания электропиротехнического переключателя провода первой пары замкнуты, провода второй пары – разкнуты. При подаче электрического тока на провода электроподжигателя электропиротехнического переключателя давление газов электроподжигателя выталкивает контактную втулку, которая замыкает между собой провода второго пара и разкывает провода первого пара.
+
+      **Изображение 82. Электропиротехнический переключатель.**
+      1 – провода второй пары, 2 – провода первой пары, 3 – провода электроподжигателя.
+
+      **Соленоид** (см. Изображение 78) расположен в вертикальном гнезде каркаса. Соленоид, в невозведенном взывателе, своим штоком блокирует движок от перемещения в боевое положение. 2 выводных провода соленоида припаяны к контактам 19 и 23 платы узла питания. При подаче электрического тока на провода соленоида его шток утапливается в полость каркаса освобождая движок с капсулем детонатором.
+
+      **Датчик удара** (см. 83, 84) расположен в вертикальном гнезде каркаса и представляет собой инерционный замыкач электрической цепи. Датчик удара имеет 2 неподвижных контакта и подвижный контакт с инерционным телом (стальной шарик диаметром 9,6 мм) и контрпредохранительной пружиной. 2 провода неподвижных контактов припаяны к контактам 22, 23 платы узла питания. До удара в препятствие подвижный контакт отведен от неподвижных контактов. В момент удара в препятствие подвижный контакт 2 с инерционным...
+
+      ## English Translation
+
+      **Electroboosters EA1 and EA2** are located in horizontal sockets of the frame. The lead wires of the electroboosters are soldered to the contacts of the electronic board of the power unit (EA1 boost wires – to contacts 17 and 18, EA2 boost wires – to contacts 20 and 21). The EA1 booster is intended for simultaneous ignition of the pyrotechnic stop charge and the pyrotechnic charge in the self-destruct sleeve. The EA2 igniter is intended for instant initiation of the detonator cap in the slider.
+
+      **The electropyrotechnic switch** (see Image 82) is located in a vertical socket of the frame. On one side of the body of the electropyrotechnic switch, 2 wires of its electrobooster are led out, on the opposite side – 2 pairs of wires. The wires of the first pair are soldered to contacts 7 and 10, the wires of the second pair to contacts 3 and 9 of the electronic board of the power unit. Before the electropyrotechnic switch is triggered, the wires of the first pair are closed, the wires of the second pair – open. When electric current is applied to the wires of the electrobooster of the electropyrotechnic switch, the gas pressure of the electrobooster ejects the contact sleeve, which connects the wires of the second pair together and opens the wires of the first pair.
+
+      **Image 82. Electropyrotechnic switch.**
+      1 – wires of the second pair, 2 – wires of the first pair, 3 – wires of the electrobooster.
+
+      **The solenoid** (see Image 78) is located in a vertical socket of the frame. The solenoid, in an unset/armed... detonator, blocks the slider from moving into the combat position with its plunger. 2 lead wires of the solenoid are soldered to contacts 19 and 23 of the power unit board. When electric current is applied to the solenoid wires, its plunger retracts into the cavity of the frame, freeing the slider with the detonator cap.
+
+      **The impact sensor** (see 83, 84) is located in a vertical socket of the frame and is an inertial closing of the electrical circuit. The impact sensor has 2 stationary contacts and a moving contact with an inertial body (a steel ball 9.6 mm in diameter) and a counter-safety spring. 2 wires of the stationary contacts are soldered to contacts 22, 23 of the power unit board. Before impact with an obstacle, the moving contact is moved away from the stationary contacts. At the moment of impact with an obstacle, the moving contact 2 with the inertial...
+
+      ---
+
+      Note: The text cuts off at the end of the page. If you need the continuation, I'd be happy to help with a subsequent page. Let me know if you have a specific question about this content.

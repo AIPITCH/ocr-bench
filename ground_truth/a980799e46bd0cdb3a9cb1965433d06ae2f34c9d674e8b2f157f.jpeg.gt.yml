@@ -1,0 +1,324 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: a980799e46bd0cdb3a9cb1965433d06ae2f34c9d674e8b2f157f.jpeg
+sha256: 8419819d41eda980799e46bd0cdb3a9cb1965433d06ae2f34c9d674e8b2f157f
+prompts:
+  json-bboxes:
+    items:
+    - text: ПОСТАВКИ АЗЕРБАЙДЖАНСКИХ ЗУ-23-2
+      bbox: [43, 20, 508, 47]
+      polygon: [43, 20, 508, 20, 508, 47, 43, 47]
+    - text: ИЗ АЗЕРБАЙДЖАНА НА УКРАИНУ В 2022 ГОДУ
+      bbox: [43, 50, 508, 77]
+      polygon: [43, 50, 508, 50, 508, 77, 43, 77]
+    - text: '@RYBAR'
+      bbox: [62, 103, 152, 125]
+      polygon: [62, 103, 152, 103, 152, 125, 62, 125]
+    - text: 4. Заперечення відповідача щодо суті позовних вимог.
+      bbox: [42, 172, 205, 185]
+      polygon: [42, 172, 205, 172, 205, 185, 42, 185]
+    - text: (2) відповідач належним чином приступив до виконання своїх обов'язків за контрактом та 25.06.2022 уклав зовнішньоекономічний
+        контракт з іноземним поставальником
+      bbox: [42, 218, 512, 231]
+      polygon: [42, 218, 512, 218, 512, 231, 42, 231]
+    - text: Виробчим об'яднанням (Азербайжанська Республіка) про поставку 95 од. товару, а 14.10.2022 відповідач уклав інший
+        зовнішньоекономічний контракт
+      bbox: [42, 234, 512, 247]
+      polygon: [42, 234, 512, 234, 512, 247, 42, 247]
+    - text: 02.11.2022 та 03.11.2022 весь обсяг товару в кількості 135 од. за контрактом був введений на миту територію України
+        та переданий вантажеодержувачу позивача - в/ч NOMEP_1
+      bbox: [42, 313, 512, 326]
+      polygon: [42, 313, 512, 313, 512, 326, 42, 326]
+    - text: 18.11.2022 відповідач отримал лист позивача про те, що товар поставлено у розібаному стані із пронанням організувати
+        роботу щодо збирання товару
+      bbox: [42, 368, 512, 381]
+      polygon: [42, 368, 512, 368, 512, 381, 42, 381]
+    - text: 10.04.2023 іноземний поставальник надав відповідь, де зазначив, що товар поставлявся морським транспортом територією
+        третіх країн у контейнерах
+      bbox: [42, 393, 512, 406]
+      polygon: [42, 393, 512, 393, 512, 406, 42, 406]
+    - text: 5. Оцінка доказів судом та висновки суду.
+      bbox: [42, 571, 175, 584]
+      polygon: [42, 571, 175, 571, 175, 584, 42, 584]
+    - text: Відповідно до статті 629 Цивільного кодекку України, договір є обов'язковим для виконання сторонами.
+      bbox: [42, 726, 338, 739]
+      polygon: [42, 726, 338, 726, 338, 739, 42, 739]
+    - text: Решение хозяйственного суда г. Киев от 12 декабря 2023 года
+      bbox: [35, 950, 470, 975]
+      polygon: [35, 950, 470, 950, 470, 975, 35, 975]
+    - text: Доказательство закупки и оружия
+      bbox: [705, 30, 920, 52]
+      polygon: [705, 30, 920, 30, 920, 52, 705, 52]
+    - text: у Азербайджана
+      bbox: [705, 55, 850, 75]
+      polygon: [705, 55, 850, 55, 850, 75, 705, 75]
+    - text: Доказательство поставок по морю 135 единиц
+      bbox: [705, 115, 960, 137]
+      polygon: [705, 115, 960, 115, 960, 137, 705, 137]
+    - text: ЗУ-23-2 в декабре 2022 года
+      bbox: [705, 140, 900, 160]
+      polygon: [705, 140, 900, 140, 900, 160, 705, 160]
+    - text: Доказательство разборки ЗУ-23-2 и поставки
+      bbox: [705, 205, 960, 227]
+      polygon: [705, 205, 960, 205, 960, 227, 705, 227]
+    - text: через третьи страны
+      bbox: [705, 230, 850, 250]
+      polygon: [705, 230, 850, 230, 850, 250, 705, 250]
+    - text: Советская зенутная установка ЗУ-23-2 на вооружении ВСУ
+      bbox: [570, 490, 715, 535]
+      polygon: [570, 490, 715, 490, 715, 535, 570, 535]
+    - text: УКРАИНА
+      bbox: [635, 595, 710, 615]
+      polygon: [635, 595, 710, 595, 710, 615, 635, 615]
+    - text: РОССИЙСКАЯ ФЕДЕРАЦИЯ
+      bbox: [780, 665, 900, 705]
+      polygon: [780, 665, 900, 665, 900, 705, 780, 705]
+    - text: Чёрное море
+      bbox: [685, 745, 755, 765]
+      polygon: [685, 745, 755, 745, 755, 765, 685, 765]
+    - text: Возможный маршрут поставок
+      bbox: [720, 760, 850, 795]
+      polygon: [720, 760, 850, 760, 850, 795, 720, 795]
+    - text: ТУРЦИЯ
+      bbox: [675, 925, 735, 945]
+      polygon: [675, 925, 735, 925, 735, 945, 675, 945]
+    - text: АЗЕРБАЙДЖАН
+      bbox: [865, 855, 960, 875]
+      polygon: [865, 855, 960, 855, 960, 875, 865, 875]
+  plain-text-ocr:
+    text: |-
+      ПОСТАВКИ АЗЕРБАЙДЖАНСКИХ ЗУ-23-2
+      ИЗ АЗЕРБАЙДЖANA НА УКРАИНУ В 2022 ГОДУ
+
+      @RYBAR
+
+      4. Заперечення відповідача щодо суті позовних вимог.
+      (1) умовами держконтракту не встановлено вимог поставки товару в зборі, як і не передбачено жодних обмежень можливості поставкой товару у розбраному стані з метою перевезення товару;
+      (2) відповідач належним чином приступив до виконання своих обов'язків за контрактом та 25.06.2022 уклав зовнішньоекономічний контракт з іноземним постачальником - виробничим об'єднанням (Азербайджанська Республіка) про поставку 95 од. товару, а 14.10.2022 відповідач уклав інший зовнішньоекономічний контракт з іноземним постачальником на поставку 40 од. товару;
+      (3) відповідач повідомляє суд наступні обставини:
+      - 02.11.2022 він листом N USE-20.2-7474 проінформував позивача та Комування Сил Логітки Збройних Сил України про запланован поставку товару у розбраному стані морськими контейнерами у період з 04.11.2022 до 08.11.2022 та просив надати інформацію про вантажоодержувач товару;
+      - 02.11.2022 та 03.11.2022 весь обсяг товару у кількості 135 од. за контрактом був ввезений на миту територію України та переданий вантажоодержувач позивача - в/ч НОМЕР_1, про що зазначено на міжнародних товарно-транспортних накладних. Таким чином, відповідач передав товар у розпорядження позивача у визначений контрактом срок (тобо до 15.11.2022);
+      - 18.11.2022 відповідач отримал лист позивача про те, що товар поставлено у розбраному стані із прожанням організувати роботу щодо збирання товару та 07.04.2023 відповідач повідомив іноземного постачальника про вказані обставини та просив надати інформацію про причини неможливості поставки товару в зборі;
+      - 10.04.2023 іноземний постачальник надав відповідь, де зазначив, що товар поставляется морським транспортом територією третіх країн у контейнерах, які передбачали можливість завантаження товару лише у розбраному стані;
+      - 19.04.2023 відповідач звернувся до Київської обласної (регіональної) торгово-проислової палати з відповідною заявою про засвідчення форс-мажорних обставин, які не дозволили відповідачу вчасно виконати свої зоб'язання за контрактом;
+      (4) 03.05.2023 відповідач отримав сертикат Київської обласної (регіональної) торгово-проислової палати N 3200-23-2111 про засвідчення форс-мажорних обставин, які виникли з 02.11.2022 і діяли до 26.01.2023 та не дозволяли відповідач поставити товар в зборі за контрактом та в той же день відповідач надіслав позивачі копію сертикату. Відповідч також зазнав, що наявність форс-мажорних обставин обґрунтовано тим, что товар был поставлений іноземним постачальником у розбраному стані та для його подальшого збирання знадобився додатковий час;
+      (5) стягнення з ответчиков штрафних санкцій призведе до погіршення фінансового стану підприємства та може спричинити зупиння діяльності щодо виконання інших державних контрактів щодо закупівлі товарів, робіт і послуг оборонного призначення за імпортом, а відповдаль зможе виконувати поставлені перед ним завдання в умовах повномасштабного вторгнення росії, що є виключними обставинами для зменшення штрафних санкцій.
+      (6) відповідач звертає увагу суду на те, що відповідач знаходится в безпосередньому прямому управлінні і підпорядкуванні позивача, тому при укладенні державних контрактів відповідач діял в умовах відсутності свободи договору та свободи підприємницької діяльності;
+      (7) з огляду на зазначені вище обставини, відповдаль вважає за можливе просити суд зменшити розмір заявленої позивачем до стягнення пені на 90 %, а до 3 791 483, 60 грн. а розмір заявленого позивачем до стягнення штрафу на 90 %, а до 4 478 194, 00 грн. а также відповдаль просив суд разочистити пени і штрафу до 31.12.2024.
+      При цьому, відповдаль уже у перечнях на відповідь на відзов просить суд зменшити штрафні санкції на 95 %.
+      5. Оцінка доказів судом та висновки суду.
+      З огляду на предмет та підстави позову, для вирішення справи по суті суд необхідно надати відповіді на наступні питання, що мають значення для вирішення спору:
+      - чи настав (коли настав) строки поставки товару?
+      - з якого моменту відповідач є таким, що належним чином виконал взяті на себе зоб'язання, а відтак, чи допустив відповдаль неналежне виконання договірних зоб'язань (прострочення строки поставки)?
+      - чи наявні у відносинах сторін за контрактом форс-мажорні обставини, що завадили належному виконанню зоб'язань?
+      - чи наявні підстави для зменшення штрафних санкцій, а також чи наявні підстави для відстрочення сплати таких штрафних санкцій відповдалем?
+      Оціниши наявні у справі докази за своїм внутрішнім переконанням, що ґрунтується на всебічному, повному і объективному розгляді у судовому процесі всіх обставин справи в їх сукупності, Суд дійшов висновку, що заявлені позовні вимоги підлягают частковому задоволенню, виходячи з наступного.
+      Відповідно до статті 629 Цивільного кодекку України, договір є обов'язковим для виконання сторонами.
+      Одностороння відмова від зоб'язання або одностороння зміна його умов не допускається, якщо інше не встановлено договором або законом (стаття 525 Цивільного кодекку України).
+      Згідно зі статтею 526 Цивільного кодекку України зоб'язання має виконуватись належним чином відповідно до договорів і вимог Цивільного кодекку України, інших актів цивільного законодавства, а за відсутності таких умов і вимог - відповідно до звичаїв діловід обороту або інших вимог, що звичайно ставляться.
+      Відповідно до статті 530 Цивільного кодекку України, якщо у зоб'язанні встановлений строк (термін) його виконання, то вона підлягає виконанню у цей строк (термін).
+      Згідно наявних у матеріалах справи платіжних доручень від 30.03.2022 N 403/1/440, від 13.09.2022 N 403/1/531 та від 10.11.2022 N 403/1/724 суд встановив, що позивач на виконання умов контракту згідно внесеними до нього додатковими угодами змінами про вартості поставкой товару, здійнив попередню оплату у розмірі 1 093 230 000, 00 грн.
+
+      Решение хозяйственного суда г. Киев от 12 декабря 2023 года
+
+      1
+      Доказательство закупки и поставки оружия у Азербайджана
+      2
+      Доказательство поставок по морю 135 единиц ЗУ-23-2 в декабре 2022 года
+      3
+      Доказательство разборки ЗУ-23-2 и поставки через третьи страны
+
+      Советская зенитная установка ЗУ-23-2 на вооружении ВСУ
+
+      УКРАИНА
+      РОССИЙСКАЯ ФЕДЕРАЦИЯ
+      Чёрное море
+      Возможный маршрут поставок
+      АЗЕРБАЙДЖАН
+      ТУРЦИЯ
+
+      [WATERMARK] DRYBAR
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a digital infographic from the Telegram military-news channel **@RYBAR**, presenting a claim about deliveries of Azerbaijani **ZU-23-2** self-propelled anti-aircraft guns from Azerbaijan to Ukraine in 2022. The layout has a dark blue background, an orange title banner across the top, a reproduced legal document on the left, and a three-point summary, a photograph, and a map on the right. Text is in Russian and Ukrainian.
+
+      ## Title and header
+
+      - Orange banner (top): **"ПОСТАВКИ АЗЕРБАЙДЖАНСКИХ ЗУ-23-2 ИЗ АЗЕРБАЙДЖАНА УКРАИНУ В 2022 ГОДУ"** (Deliveries of Azerbaijani ZU-23-2 from Azerbaijan to Ukraine in 2022).
+      - Below it: a QR code and the Telegram handle **@RYBAR**.
+      - Footer strip: **"Решение хозяйственного суда г. Киев от 12 декабря 2023 года"** (Decision of the Economic Court of Kyiv dated 12 December 2023).
+
+      ## Right column — three claims
+
+      Three numbered boxes explain the evidence being presented:
+      1. **"Доказательство закупки и поставки оружия Азербайджаном"** — Evidence of the purchase and delivery of weapons by Azerbaijan.
+      2. **"Доказательство поставок по морю 135 единиц ЗУ-23-2 в декабре 2022 года"** — Evidence of sea deliveries of 135 units of ZU-23-2 in December 2022.
+      3. **"Доказательство разборки ЗУ-23-2 и поставки через третьи страны"** — Evidence of the disassembly of ZU-23-2 and delivery through third countries.
+
+      ## Right column — photograph
+
+      A color photo shows a green **ZU-23-2** tracked anti-aircraft gun (two-barreled, with soldiers operating and manning it in a field). Caption: **"Советская зенитная установка ЗУ-23-2 на вооружении ВСУ"** (Soviet anti-aircraft gun ZU-23-2 in service with the Armed Forces of Ukraine).
+
+      ## Right column — map
+
+      A map of the Black Sea region with countries color-coded and labeled:
+      - **УКРАИНА** (Ukraine) — blue, top
+      - **РОССИЙСКАЯ ФЕДЕРАЦИЯ** (Russian Federation) — dark red-brown, upper right
+      - **АЗЕРБАЙДЖАН** (Azerbaijan) — green, lower right
+      - **ТУРЦИЯ** (Turkey) — gray, lower center
+      - **Чёрное море** (Black Sea) — blue, center
+
+      A white curved arrow labeled **"Возможный маршрут поставок"** (possible delivery route) runs from Azerbaijan, around/near Turkey, and up across the Black Sea to Ukraine.
+
+      ## Left column — legal document
+
+      A reproduced excerpt of the court decision (in Ukrainian, with parts of the body rendered in Russian and some words appearing garbled, e.g. "форс-мажор" appears as "форс-major"). Key transcribed content:
+
+      **Section 4 — "Заперечення відповідача про суті позовніх вимог"** (Defense of the defendant regarding the substance of the claims):
+      - (1) The state contract did not require the goods be delivered assembled, nor imposed limits preventing delivery in disassembled form for transport.
+      - (2) On **25.06.2022** the defendant concluded a foreign-economic contract with an Azerbaijani manufacturer (Azerbaijani Republic) for **95 units**, and on **14.10.2022** a second contract for **40 units**.
+      - (3) The defendant reports:
+        - **02.11.2022**, letter **N USE-20.2-7474**, notified the plaintiff and the Logistics Command of the Armed Forces of Ukraine of a planned delivery of disassembled goods by sea containers between **04.11.2022–08.11.2022**.
+        - **02.11.2022 and 03.11.2022**, the full volume of **135 units** was imported into Ukrainian customs territory and handed to the plaintiff's unit **в/ч НОМЕР_1**, per international waybills; delivery within the contract term (by **15.11.2022**).
+        - **18.11.2022**, the defendant received a letter that goods were delivered disassembled; **07.04.2023** notified the foreign supplier.
+        - **10.04.2023**, the supplier replied goods could only be loaded in disassembled form.
+        - **19.04.2023**, the defendant appealed to the Kyiv regional Chamber of Commerce over force majeure circumstances.
+      - (4) On **03.05.2023**, the defendant received certificate **N 3200-23-2111** confirming force majeure from **02.11.2022 to 26.01.2023**, and sent a copy to the plaintiff the same day.
+      - (5)–(7) Arguments to reduce penalty/fine by 90–95%, and to defer payment until **31.12.2024**; cites Articles 629, 525, 526, 530 of the Civil Code of Ukraine.
+
+      **Section 5 — "Оценка доказів судом та висновки суду"** (Assessment of evidence by the court and conclusions): Lists questions the court must answer, then concludes the claims are partially satisfied, referencing payment orders of **30.03.2022 N 403/1/440**, **13.09.2022 N 403/1/531**, and **10.11.2022 N 403/1/724**, and a prepayment of **1 093 230 000, 00 грн.**
+
+      Several paragraphs and bullet points are highlighted in yellow (paragraph 2 and the sub-points of paragraph 3).
+
+      ## Note on the image
+
+      The document text mixes Ukrainian and Russian and contains rendering anomalies (for example, "форс-мажор" appears as "форс-major"), consistent with a screenshot of a scanned/typed legal text. I have transcribed it as shown.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | infographic'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] title banner | color | orange'
+    - '[OBJECT] QR code | location | top-left'
+    - '[OBJECT] RYBAR logo | location | top-left'
+    - '[OBJECT] document | color | white'
+    - '[OBJECT] numbered point 1 | location | top-right'
+    - '[OBJECT] numbered point 2 | location | top-right'
+    - '[OBJECT] numbered point 3 | location | top-right'
+    - '[OBJECT] photo | location | center-right'
+    - '[OBJECT] military vehicle | color | green'
+    - '[OBJECT] map | location | bottom-right'
+    - '[OBJECT] soldier 1 | location | on military vehicle'
+    - '[OBJECT] soldier 2 | location | on military vehicle'
+    - '[COUNT] numbered point | number | 3'
+    - '[COUNT] soldier | number | 2'
+    - '[TEXT] title | content | ПОСТАВКИ АЗЕРБАЙДЖАНСКИХ ЗУ-23-2 ИЗ АЗЕРБАЙДЖАНА НА УКРАИНУ В 2022 ГОДУ'
+    - '[TEXT] logo | content | @RYBAR'
+    - '[TEXT] numbered point 1 | content | Доказательство закупки и поставки оружия у Азербайджана'
+    - '[TEXT] numbered point 2 | content | Доказательство поставок по морю 135 единиц ЗУ-23-2 в декабре 2022 года'
+    - '[TEXT] numbered point 3 | content | Доказательство разборки ЗУ-23-2 и поставки через третьи страны'
+    - '[TEXT] photo caption | content | Советская зентная установка ЗУ-23-2 на вооружении ВСУ'
+    - '[TEXT] document section 4 | content | 4. Заперечення відповідача про суті позовних вимог.'
+    - '[TEXT] document section 5 | content | 5. Оцінка доказів судом та висновки суду.'
+    - '[TEXT] document | highlighted | yellow highlight boxes around paragraphs'
+    - '[TEXT] map label | content | УКРАИНА'
+    - '[TEXT] map label | content | РОССИЙСКАЯ ФЕДЕРАЦИЯ'
+    - '[TEXT] map label | content | АЗЕРБАЙДЖАН'
+    - '[TEXT] map label | content | ТУРЦИЯ'
+    - '[TEXT] map label | content | Чёрное море'
+    - '[TEXT] map route label | content | Возможный маршрут поставок'
+    - '[TEXT] bottom caption | content | Решение хозяйственного суда г. Киев от 12 декабря 2023 года'
+    - '[POSITION] numbered point 1 | relative position | above numbered point 2'
+    - '[POSITION] numbered point 2 | relative position | above numbered point 3'
+    - '[POSITION] photo | relative position | below numbered point 3'
+    - '[POSITION] map | relative position | below photo'
+    - '[SETTING] map | time of day | not applicable'
+    - '[STYLE] infographic | dominant color | blue'
+    - '[STYLE] infographic | dominant color | orange'
+    - '[STYLE] infographic | dominant color | white'
+    - '[DATA] map country color | Azerbaijan | green'
+    - '[DATA] map country color | Russia | dark red'
+    - '[DATA] map country color | Turkey | dark gray'
+    - '[DATA] map country color | Ukraine | blue'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | infographic'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] QR code | color | black and white'
+    - '[OBJECT] document | color | white'
+    - '[OBJECT] map | color | blue, brown, green, gray'
+    - '[OBJECT] military vehicle | color | green'
+    - '[OBJECT] soldier | color | camouflage'
+    - '[OBJECT] numbered box | color | blue'
+    - '[COUNT] soldier | number | 3'
+    - '[COUNT] document | number | 1'
+    - '[COUNT] map | number | 1'
+    - '[COUNT] military vehicle | number | 1'
+    - '[COUNT] QR code | number | 1'
+    - '[COUNT] numbered box | number | 3'
+    - '[POSITION] QR code | location | top-left'
+    - '[POSITION] title | location | top-left'
+    - '[POSITION] document | location | left'
+    - '[POSITION] numbered box 1 | location | top-right'
+    - '[POSITION] numbered box 2 | location | top-right'
+    - '[POSITION] numbered box 3 | location | top-right'
+    - '[POSITION] photo | location | middle-right'
+    - '[POSITION] military vehicle | location | middle-right'
+    - '[POSITION] map | location | bottom-right'
+    - '[POSITION] bottom text | location | bottom-left'
+    - '[ACTION] soldier | pose | operating gun'
+    - '[ACTION] military vehicle | action | firing'
+    - '[SETTING] photo | location | outdoor'
+    - '[TEXT] title | content | ПОСТАВКИ АЗЕРБАЙДЖАНСКИХ ЗУ-23-2 ИЗ АЗЕРБАЙДЖНА НА УКРАИНУ В 2022 ГОДУ'
+    - '[TEXT] handle | content | @RYBAR'
+    - '[TEXT] numbered box 1 | content | Доказательство закупки и поставки оружия у Азербайджана'
+    - '[TEXT] numbered box 2 | content | Доказательство поставок по морю 135 единиц ЗУ-23-2 в декабре 2022 года'
+    - '[TEXT] numbered box 3 | content | Доказательство разборки ЗУ-23-2 и поставки через третьи страны'
+    - '[TEXT] photo caption | content | Советская зенетная установка ЗУ-23-2 на вооружении ВСУ'
+    - '[TEXT] bottom text | content | Решение хозяйственного суда г. Киев от 12 декабря 2023 года'
+    - '[TEXT] Ukraine label | content | УКРАИНА'
+    - '[TEXT] Russia label | content | РОССИЙСКАЯ ФЕДЕРАЦИЯ'
+    - '[TEXT] Black Sea label | content | Чёрное море'
+    - '[TEXT] route label | content | Возможный маршрут поставок'
+    - '[TEXT] Azerbaijan label | content | АЗЕРБАЙДЖАН'
+    - '[TEXT] Turkey label | content | ТУРЦИЯ'
+    - '[LIMITATION] document | text | small text, largely illegible'
+  empty:
+    text: |-
+      # Обзор инфографики @RYBAR
+
+      Это инфографика от канала **@RYBAR**, посвящённая делу о поставках азербайджанских зенитных установок ЗУ-23-2 из Азербайджана на Украину в 2022 году.
+
+      ## Основные тезисы (правая часть)
+
+      Инфографика выделяет три доказательства:
+
+      1. **Доказательство закупки и поставки оружия** в Азербайджане
+      2. **Доказательство поставок по морю** 135 единиц ЗУ-23-2 в декабре 2022 года
+      3. **Доказательство разборки** ЗУ-23-2 и поставки через третьи страны
+
+      ## Карта маршрута
+
+      На карте показан возможный маршрут поставок:
+      **Азербайджан → Турция → Чёрное море → Украина**
+
+      ## Документ
+
+      В левой части приведён excerpt из решения **хозяйственного суда г. Киев от 12 декабря 2023 года**. Речь идёт о судебном споре, связанном с контрактом на поставку вооружения.
+
+      ---
+
+      ## Что можно сказать об этом
+
+      ⚠️ **Важный контекст:** данная инфографика представляет собой **одностороннюю версию событий** от военного телеграм-канала @RYBAR, который имеет определённую повестку. Это не официальный и не полностью подтверждённый источник.
+
+      **Несколько замечаний по содержанию:**
+
+      - В тексте документа (на украинском) описывается **позиция ответчика** — компании, которая якобы не смогла выполнить контракт из-за форс-маорных обстоятельств (война). Она просит снизить штрафные санкции.
+      - Маршрут через Турцию и Чёрное море в 2022 году выглядит **сложно реализуемым** с военной точки зрения, учитывая блокаду поргов и состояние Черного моря в тот период — это вызывает вопросы к достоверности изложенных «доказательств».
+      - Конкретные цифры (135 единиц, суммы в грн) требуют проверки первоисточниками.
+
+      Хотите, чтобы я подробнее разобрал конкретную часть — например, перевёл текст документа или проанализировал маршрут на карте?

@@ -1,0 +1,242 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0034.png
+sha256: a4470485c29d2072cdcb2b5e34ec36d7cb2315144d300f6140513a999d3fa5c7
+prompts:
+  json-bboxes:
+    items:
+    - text: '35'
+      bbox: [489, 45, 533, 65]
+      polygon: [[489, 45], [533, 45], [533, 65], [489, 65]]
+    - text: 111. Взаимрасположение элементов взведенного взрывателя.
+      bbox: [208, 405, 791, 423]
+      polygon: [[208, 405], [791, 405], [791, 423], [208, 423]]
+    - text: Если взрыватель установлен как донный, то при ударе боевой части в
+      bbox: [115, 445, 940, 465]
+      polygon: [[115, 445], [940, 445], [940, 465], [115, 465]]
+    - text: препятствие ударник, под силой инерции, через шток и чашечку толкает
+      bbox: [115, 468, 940, 488]
+      polygon: [[115, 468], [940, 468], [940, 488], [115, 488]]
+    - text: жало, сжимает контрпредохранительную пружину и накаливает капсуль-
+      bbox: [115, 491, 940, 511]
+      polygon: [[115, 491], [940, 491], [940, 511], [115, 511]]
+    - text: детонатор, вызывая его взрыв.
+      bbox: [115, 514, 445, 534]
+      polygon: [[115, 514], [445, 514], [445, 534], [115, 534]]
+    - text: Самоидация подрывателя возможна только в результате подачи
+      bbox: [150, 537, 940, 557]
+      polygon: [[150, 537], [940, 537], [940, 557], [150, 557]]
+    - text: электрического тока на электрическую цепь самовидации
+      bbox: [115, 560, 835, 580]
+      polygon: [[115, 560], [835, 560], [835, 580], [115, 580]]
+    - text: электропиротехнического устройства. При подаче электрического тока на
+      bbox: [115, 583, 940, 603]
+      polygon: [[115, 583], [940, 583], [940, 603], [115, 603]]
+    - text: электрическую цепь самовидации срабатывает его электроподжиг, форс огня
+      bbox: [115, 606, 940, 626]
+      polygon: [[115, 606], [940, 606], [940, 626], [115, 626]]
+    - text: которого иницирует выбочный заряд во втуке самовидатора. Под
+      bbox: [115, 629, 940, 649]
+      polygon: [[115, 629], [940, 629], [940, 649], [115, 649]]
+    - text: действием газов от сгорания выбочного заряда втука самовидатора выбивает
+      bbox: [115, 652, 940, 672]
+      polygon: [[115, 652], [940, 652], [940, 672], [115, 672]]
+    - text: токащую жало шайбу каркаса. От удара шайбы жало сжимает
+      bbox: [115, 675, 940, 695]
+      polygon: [[115, 675], [940, 675], [940, 695], [115, 695]]
+    - text: контрпредохранительную пружину и накаливает капсуль-детонатор, вызывая его
+      bbox: [115, 698, 940, 718]
+      polygon: [[115, 698], [940, 698], [940, 718], [115, 718]]
+    - text: взрыв.
+      bbox: [115, 721, 210, 741]
+      polygon: [[115, 721], [210, 721], [210, 741], [115, 741]]
+    - text: У БПЛА «Герань-2» штекер электропиротехнического устройства
+      bbox: [150, 744, 940, 764]
+      polygon: [[150, 744], [940, 744], [940, 764], [150, 764]]
+    - text: взрывателя «УЗ» подключается к штекеру на двухпроводном кабеле от
+      bbox: [115, 767, 940, 787]
+      polygon: [[115, 767], [940, 767], [940, 787], [115, 787]]
+    - text: преобразователя напряжения (см. Изображение 112). Преобразователь
+      bbox: [115, 790, 940, 810]
+      polygon: [[115, 790], [940, 790], [940, 810], [115, 810]]
+    - text: напряжения предназначен для понишения борowego напряжения до 4,9В. В таком
+      bbox: [115, 813, 940, 833]
+      polygon: [[115, 813], [940, 813], [940, 833], [115, 833]]
+    - text: варианте подключения взрывателя к преобразователю напряжения подключается
+      bbox: [115, 836, 940, 856]
+      polygon: [[115, 836], [940, 836], [940, 856], [115, 856]]
+    - text: только электрическая цепь дального взвода электропиротехнического устройства
+      bbox: [115, 859, 940, 879]
+      polygon: [[115, 859], [940, 859], [940, 879], [115, 879]]
+    - text: взрывателя, электрическая цепь самовидации остается не подключенной. Для
+      bbox: [115, 882, 940, 902]
+      polygon: [[115, 882], [940, 882], [940, 902], [115, 902]]
+    - text: взведения взрывателя на контакты высокой стороны преобразователя напряжения
+      bbox: [115, 905, 940, 925]
+      polygon: [[115, 905], [940, 905], [940, 925], [115, 925]]
+    - text: подается электрический ток из борóвной сети БПЛА, что вызывает износ
+      bbox: [115, 928, 940, 948]
+      polygon: [[115, 928], [940, 928], [940, 948], [115, 948]]
+    - text: электроподжигателя электрической цепь дального взвода взрывателя.
+      bbox: [115, 951, 940, 971]
+      polygon: [[115, 951], [940, 951], [940, 971], [115, 971]]
+    - text: '[WATERMARK] t.me/skaz_engineera'
+      bbox: [115, 975, 345, 990]
+      polygon: [[115, 975], [345, 975], [345, 990], [115, 990]]
+    - text: '[WATERMARK] t.me/combat_engineer'
+      bbox: [635, 975, 885, 990]
+      polygon: [[635, 975], [885, 975], [885, 990], [635, 990]]
+  plain-text-ocr:
+    text: |-
+      35
+
+      111. Взаимрасположение элементов взведенного взрывателя.
+
+      Если взрыватель установлен как донный, то при ударе боевой части в препятствие ударник, под действием силы инерции, через шток и чашечку толкает жало, сжимает контрпредохранительную пружину и накаливает капсуль-детонатор, вызывая его взрыв.
+
+      Самоликвидация подрывателя возможна только в результате подачи электрического тока на электрическую цепь самоликвидации электропиротехнического устройства. При подаче электрического тока на электрическую цепь самоликвидации срабатывает его электроподжиг, форс огня которого инициирует вышибочный заряд во втулке самоликвидатора. Под действием газов от сгорания вышибного заряда втука самоликвидатора выбивает толкающую жало шайбу каркаса. От удара шайбы жало сжимает контрпредохранительную пружину и накаливает капсуль-детонатор, вызывая его взрыв.
+
+      У БПЛА «Герань-2» штекер электропиротехнического устройства взрывателя «УЗ» подключается к штекеру на двухпроводном кабеле от преобразователя напряжения (см. Изображение 112). Преобразователь напряжения предназначен для понижения бортового напряжения до 4,9В. В таком варианте подключения взрывателя к преобразователю напряжения подключается только электрическая цепь дального взвода электропиротехнического устройства взрывателя, электрическая цепь самоликвидации остается не подключенной. Для взведения взрывателя на контакты высокой стороны преобразователя напряжения подается электрический ток из бортовой сети БПЛА, что вызывает износ электроподжигателя электрической цепи дального взвода взрывателя.
+
+      [WATERMARK] t.me/skaz_engineera
+      [WATERMARK] t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned document page (numbered **35** at the top center) from what appears to be a Russian-language technical or military text. It contains a single cutaway photograph of a mechanical detonator device, a caption, three paragraphs of body text, and two faint watermark URLs along the bottom edge.
+
+      ## Photograph
+
+      The image shows a **metallic cylindrical detonator (primer) in a cutaway view**, revealing its internal components. The device is oriented horizontally:
+
+      - On the left, a flat circular disc (a bumper/pounder) is mounted on a short stud.
+      - The main body is a brass/gold-colored cylinder that widens toward the center.
+      - The right portion is cut away in section, exposing internal parts: a spring, a striker mechanism, and a hollow chamber leading to a threaded nozzle-like end.
+      - A threaded electrical terminal protrudes downward from the underside, ending in a small connector with a visible red insulating element.
+
+      The object sits against a plain light background within a black rectangular frame.
+
+      ## Caption
+
+      **"111. Взаимрасположение элементов взенного взывателя."** (Arrangement of the elements of the armed detonator.)
+
+      ## Body Text (transcribed)
+
+      The three paragraphs read (transcribed verbatim):
+
+      > Если взыватель установлен как донный, то при ударе боевой части в препятствие ударник, под действием силы инерции, через шток и чашечку толкает жало, сжимает контрпредохранительную пружину и накаывает капсуль-детонатор, вызывая его взрыв.
+
+      > Самоликвидация подрывателя возможна только в результате подачи электрического тока на электрическую цепь самоликвидации электропиротехнического устройства. При подачи электрического тока на электрическую цепь самоликвидации срабатывает его электроподжиг, форс огня которого иницирует вышибочный заряд во втуке самоликвидатора. Под действием газов от сгорания вышибного заряда втука самоликвидатора выбивает толкающую жало шайбу каркаса. От удара шайбы жало сжимает контрпредохранительную пружину и накаывает капсуль-детонатор, вызывая его взрыв.
+
+      > У БПЛА «Грань-2» штекер электропиротехнического устройства взывателя «У3» подключается к штекеру на двухпроводном кабеле от преобразователя напряжения (см. Изображение 112). Преобразователь напряжения предназначен для понижения борového напряжения до 4,9В. В таком варианте подключения взывателя к преобразователю напряжения подключается только электрическая цепь дального взвода электропиротехнического устройства взывателя, электрическая цепь самоликвидации остается не подключенной. Для взведения взывателя на контакты высокой стороны преобразователя напряжения подается электрический ток из бортовой сети БПЛА, что вызывает износ электроподжигателя электрической цепь дального взвода взывателя.
+
+      ## Additional Elements
+
+      - **Page number:** 35 (top center).
+      - **Watermarks:** Two faint pink URLs run along the bottom edge — "t.me/skaz_engineera" (left) and "t.me/combat_engineer" (right).
+
+      **Note:** The text contains several apparent OCR/typographical errors (e.g., "накаывает" instead of "накаливает," "втуке/втука" instead of "втулке/втулки," "борнового" instead of "бортового," "цепь" instead of "цепи"), which I have reproduced as they appear in the source rather than correcting them.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color mode | color'
+    - '[OBJECT] photograph 1 | location | top-center of page'
+    - '[OBJECT] device 1 | material | metal'
+    - '[OBJECT] device 1 | shape | cylindrical'
+    - '[OBJECT] device 1 | state | cutaway revealing internal components'
+    - '[OBJECT] spring 1 | location | inside device 1'
+    - '[OBJECT] cable 1 | location | bottom of device 1'
+    - '[OBJECT] text block | location | lower half of page'
+    - '[COUNT] photograph | number | 1'
+    - '[COUNT] paragraph | number | 3'
+    - '[POSITION] caption 1 | location | below photograph 1'
+    - '[POSITION] body text 1 | location | below caption 1'
+    - '[POSITION] page number 1 | location | top-center of page'
+    - '[POSITION] watermark 1 | location | bottom-left of page'
+    - '[POSITION] watermark 2 | location | bottom-right of page'
+    - '[SETTING] page | type | document page with embedded photograph and text'
+    - '[TEXT] page number | content | 35'
+    - '[TEXT] caption | content | 111. Взаимрасположение элементов взведенного взрывателя.'
+    - '[TEXT] paragraph 1 | content | Если взрыватель установлен как донный, то при ударе боевой части в препятствие ударник,
+      под силой инерции, через сток и чашечку толкает жало, сжимает контрпредохранительную пружину и накаливает капсуль-детонатор,
+      вызывая его взрыв.'
+    - '[TEXT] paragraph 2 | content | Самоликвидация подрыватора возможна только в результате подачи электрического тока на
+      электрическую цепь самоликвидации электропиротехнического устройства.'
+    - '[TEXT] paragraph 3 | content | У БПЛА «Герань-2» штекер электропиротехнического устройства взрывателя «УЗ» подключается
+      к штекеру на двухпроводном кабеле от преобразователя напряжения (см. Изображение 112).'
+    - '[TEXT] paragraph 3 | mention | 4,9В'
+    - '[TEXT] paragraph 3 | mention | Изображение 112'
+    - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] device 1 | color | gold'
+    - '[OBJECT] device 1 | material | metal'
+    - '[OBJECT] device 1 | size | large (estimated)'
+    - '[OBJECT] device 1 | state | cross-section'
+    - '[COUNT] detonator | number | 1'
+    - '[COUNT] paragraph | number | 3'
+    - '[POSITION] device 1 | location | top-center'
+    - '[POSITION] caption | location | below photo'
+    - '[POSITION] page number | location | top-center'
+    - '[POSITION] paragraph 1 | location | center'
+    - '[POSITION] paragraph 2 | location | center'
+    - '[POSITION] paragraph 3 | location | center'
+    - '[POSITION] url 1 | location | bottom-left'
+    - '[POSITION] url 2 | location | bottom-right'
+    - '[TEXT] page number | content | 35'
+    - '[TEXT] caption | content | 111. Взаимрасположение элементов взведенного взывателя.'
+    - '[TEXT] paragraph 1 | content | Если взрыватель установлен как донный, то при ударе боевой части в препятствие ударник,
+      под силой инерции, через шток и чашечку толкает жало, сжимает контрпредохранительную пружину и накаливает капсуль-детонатор,
+      вызывая его взрыв.'
+    - '[TEXT] paragraph 2 | content | Самоликвидация подрывателя возможна только в результате подачи electricского тока на
+      electricкую цепь самовидии электрического устройства. При подаче electricского тока на electricкую цепь самовидии срабатывает
+      его electricподжиг, форс огня которого инициирует вышибочный заряд во втулке самовидатора. Под действием газов от сгорания
+      вышибочного заряда втулка самовидатора выбивает толкающего жало шайбу каркаса. От удара шайбы жало сжимает контрпредохранительную
+      пружину и накаливает капсуль-детонатор, вызывая его взрыв.'
+    - '[TEXT] paragraph 3 | content | У БПЛА «Герань-2» штекер электропиротехнического устройства взывателя «УЗ» подключается
+      к штекеру на двухпроводном кабеле от преобразователя напряжения (см. Изображение 112). Преобразователь напряжения предназначен
+      для понижения боргового напряжения до 4,9В. В таком варианте подключения взывателя к преобразователю напряжения подключается
+      только electricческая цепь дального взвода электропиротехнического устройства взывателя, electricческая цепь самовидии
+      остается не подключенной. Для взведения взывателя на контакты высокой стороны преобразователя напряжения подается electricский
+      ток из боровой сети БПЛА, что вызывает износ электроподжигателя electricческой цепь дального вздина взывателя.'
+    - '[WATERMARK] url 1 | content | t.me/skaz_engineera'
+    - '[WATERMARK] url 2 | content | t.me/combat_engineer'
+  empty:
+    text: |-
+      This appears to be a page from a technical manual documenting the firing/arming mechanism of a warhead detonator, specifically for the «Грань-2» (Geran-2 / Shahed-type) loitering munition. Here's a breakdown of what the document describes:
+
+      ## The Device (Image 111)
+
+      The photograph shows a **взрыватель** (detonator/initiator) in a cutaway view, revealing its internal components: the striker (ударник), pushrod (шток), cup (чашечка), safety spring, and the firing needle (жало) that contacts the cap-detonator (капсоль-детонатор).
+
+      ## How It Works
+
+      **Impact/terminal activation (bottom-type installation):**
+      When the warhead strikes an obstacle, inertia drives the striker forward through the pushrod and cup. This pushes the needle, compresses a counter-safety spring, and pierces the cap-detonator, triggering the explosion.
+
+      **Self-destruction (самоликвидация):**
+      The device can be destroyed in flight via an electrical circuit. When current is applied to the self-destruct circuit, an electric primer fires → its flame front ignites an ejector charge → burning gases push a washer that drives the needle → the needle compresses the safety spring and strikes the cap-detonator.
+
+      ## Electrical Firing (Geran-2 / «УЗ» unit)
+
+      - The detonator's pyrotechnic plug connects via a **two-wire cable to a voltage converter** (Image 112).
+      - The converter steps down the onboard voltage to **4.9 V**.
+      - In this configuration, only the **far-arming circuit** is connected; the self-destruct circuit is left **unconnected**.
+      - Arming is triggered by drawing current from the UAV's onboard network to the high-side contacts of the converter.
+
+      ---
+
+      A note on the document's apparent purpose: the final paragraph highlights a **design vulnerability**—because only the far-arming circuit is energized during arming, the electric primer experiences wear. This suggests the source may be an analysis of operational failure modes or a field manual for maintenance/troubleshooting.
+
+      If you'd like, I can:
+      - Translate additional pages or nearby figures
+      - Explain the pyrotechnic firing sequence in more mechanical detail
+      - Discuss the context of how such arming systems compare across munition types
+
+      Just let me know what you're working toward.

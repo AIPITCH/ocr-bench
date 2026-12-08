@@ -1,0 +1,21 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+prompt_specs:
+  json-bboxes:
+    format: bbox_items
+    prompt_sha256: 3a3575058e03ec94836a630194b21c0f3b6be816940803679ab27b2ded3e2238
+  plain-text-ocr:
+    format: text
+    prompt_sha256: d511198e36c1afbc3c6df915602f16a643f389aed97527516a2cd1c25dbe1418
+  image-description:
+    format: text
+    prompt_sha256: 9457106930d4367870d56ea0db557ff5dab594d6b2bdae717b1f4f23f83156bc
+  image-facts:
+    format: fact_lines
+    prompt_sha256: 5a283cb7e0b7a4abcfd6fd22c9506c4a38e0b7b4f50a7bbde418743c8222199f
+  image-facts-json:
+    format: fact_json
+    prompt_sha256: d83ba507e19b67b1dbe0e6fdf84a338c0c757bc7d8c2b7ec4f2ffc122f7bbe0d
+  empty:
+    format: text
+    prompt_sha256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855

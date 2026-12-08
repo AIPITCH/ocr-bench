@@ -1,0 +1,237 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0004.png
+sha256: 349882d4a8074e394906705287619f77550a616118f7c316b9b6653f09b96983
+prompts:
+  json-bboxes:
+    items:
+    - text: '5'
+      bbox: [494, 48, 507, 68]
+      polygon: [494, 48, 507, 48, 507, 68, 494, 68]
+    - text: Предзаряд снаряжается зарядом бригантного взрывного вещества, в состав
+      bbox: [170, 73, 945, 93]
+      polygon: [170, 73, 945, 73, 945, 93, 170, 93]
+    - text: которого входит тротил и гексоген (см. рисунок 13) или зарядом пластизольного
+      bbox: [111, 97, 945, 117]
+      polygon: [111, 97, 945, 97, 945, 117, 111, 117]
+    - text: бригантного взрывного вещества на основе гексогена и алюминия (см. рисунок
+      bbox: [111, 121, 945, 141]
+      polygon: [111, 121, 945, 121, 945, 141, 111, 141]
+    - text: 14).
+      bbox: [111, 142, 143, 161]
+      polygon: [111, 142, 143, 142, 143, 161, 111, 161]
+    - text: 13, 14. Вид взрывного вещества предзарада тандемной боевой части.
+      bbox: [144, 422, 815, 439]
+      polygon: [144, 422, 815, 422, 815, 439, 144, 439]
+    - text: Для окончательного снаряжения предзарада используется донный
+      bbox: [129, 457, 945, 477]
+      polygon: [129, 457, 945, 457, 945, 477, 129, 477]
+    - text: электромеханический взрыватель.
+      bbox: [111, 479, 435, 499]
+      polygon: [111, 479, 435, 479, 435, 499, 111, 499]
+    - text: Фугасно-зажигательная боевая часть «БСТ-52»(см. Изображение 15- 17)
+      bbox: [129, 509, 945, 532]
+      polygon: [129, 509, 945, 509, 945, 532, 129, 532]
+    - text: состоит из корпуса с крышкой, разрывного заряда, восьми гермоэлементов,
+      bbox: [111, 537, 945, 556]
+      polygon: [111, 537, 945, 537, 945, 556, 111, 556]
+    - text: стальной облицовки кумулятивной выемки, порошкообразного зажигательного
+      bbox: [111, 559, 945, 579]
+      polygon: [111, 559, 945, 559, 945, 579, 111, 579]
+    - text: заряда в кумулятивной выемке, крышки кумулятивной выемки, алюминиевого
+      bbox: [111, 581, 945, 601]
+      polygon: [111, 581, 945, 581, 945, 601, 111, 601]
+    - text: стакана с деканом. Корпус, крышка корпуса, зажигательный стакан, корпуса
+      bbox: [111, 603, 945, 623]
+      polygon: [111, 603, 945, 603, 945, 623, 111, 623]
+    - text: гермоэлементов изготовлены из алюминия, облицовка кумулятивной выемки,
+      bbox: [111, 625, 945, 645]
+      polygon: [111, 625, 945, 625, 945, 645, 111, 645]
+    - text: крышка облицовки кумулятивной выемки и крышки гермоэлементов изготовлены
+      bbox: [111, 647, 945, 667]
+      polygon: [111, 647, 945, 647, 945, 667, 111, 667]
+    - text: из стали.
+      bbox: [111, 669, 196, 689]
+      polygon: [111, 669, 196, 669, 196, 689, 111, 689]
+    - text: Крышка корпуса боевой части вставлена в корпус и приручена винтами
+      bbox: [164, 691, 945, 711]
+      polygon: [164, 691, 945, 691, 945, 711, 164, 711]
+    - text: через отверстия в боковой стенке корпуса. восемь гермоэлементов расположены
+      bbox: [111, 713, 945, 733]
+      polygon: [111, 713, 945, 713, 945, 733, 111, 733]
+    - text: в полости корпуса, в массе разрывного заряда, вкручены в резьбовые отверстия на
+      bbox: [111, 735, 945, 755]
+      polygon: [111, 735, 945, 735, 945, 755, 111, 755]
+    - text: внутренней поверхности крышки и расположены симметрично по длине корпуса
+      bbox: [111, 757, 945, 777]
+      polygon: [111, 757, 945, 757, 945, 777, 111, 777]
+    - text: (см. 18). Облицовка кумулятивной выемки изготовлена из стали, имеет форму
+      bbox: [111, 779, 945, 799]
+      polygon: [111, 779, 945, 779, 945, 799, 111, 799]
+    - text: полусферы, расположенную в центре дна корпуса боевой части. В полость
+      bbox: [111, 801, 945, 821]
+      polygon: [111, 801, 945, 801, 945, 821, 111, 821]
+    - text: кумулятивной выемки засыпан порошкообразный зажигательный заряд, закрытый
+      bbox: [111, 823, 945, 843]
+      polygon: [111, 823, 945, 823, 945, 843, 111, 843]
+    - text: стальной крышкой, которая вместе с кумулятивной выемкой приручена винтами
+      bbox: [111, 845, 945, 865]
+      polygon: [111, 845, 945, 845, 945, 865, 111, 865]
+    - text: ко дну корпуса боевой части (см. Изображение 20, 21).
+      bbox: [111, 867, 659, 887]
+      polygon: [111, 867, 659, 867, 659, 887, 111, 887]
+    - text: '[WATERMARK] t.me/skaz_engineera'
+      bbox: [111, 962, 345, 982]
+      polygon: [111, 962, 345, 962, 345, 982, 111, 982]
+    - text: '[WATERMARK] t.me/combat_engineer'
+      bbox: [634, 962, 879, 982]
+      polygon: [634, 962, 879, 962, 879, 982, 634, 982]
+  plain-text-ocr:
+    text: |-
+      5
+
+      Предзаряд снаряжается зарядом бриантного взрывного вещества, в состав
+      которого входит тротил и гексоген (см. рисунок 13) или зарядом пластизольного
+      бриантного взрывного вещества на основе гексогена и алюминия (см. рисунок
+      14).
+
+      13, 14. Вид взрывного вещества предзаряда тандемной боевой части.
+
+      Для окончательного снаряжения предзаряда используется донный
+      электромеханический взрыватель.
+
+      Фугасно-зажигательная боевая часть «БСТ-52»(см. Изображение 15- 17)
+      состоит из корпуса с крышкой, разрывного заряда, восьми гермоэлементов,
+      стальной облицовки кумулятивной выемки, порошкообразного зажигательного
+      заряда в кумулятивной выемке, крышки кумулятивной выемки, алюминиевого
+      стакана с деканом. Корпус, крышка корпуса, зажигательный стакан, корпуса
+      гермоэлементов изготовлены из алюминия, облицовка кумулятивной выемки,
+      крышка облицовки кумулятивной выемки и крышки гермоэлементов изготовлены
+      из стали.
+
+      Крышка корпуса боевой части вставлена в корпус и прикручена винтами
+      через отверстия в боковой стенке корпуса. восемь гермоэлементов расположены
+      в полости корпуса, в массе разрывного заряда, вкручены в резьбовые отверстия на
+      внутренней поверхности крышки и расположены симметрично по长度 корпуса
+      (см. 18). Облицовка кумулятивной выемки изготовлена из стали, имеет форму
+      полусферы, расположенную в центре дна корпуса боевой части. В полость
+      кумулятивной выемки засыпан порошкообразный зажигательный заряд, закрытый
+      стальной крышкой, которая вместе с кумулятивной выемкой прикручена винтами
+      ко дну корпуса боевой части (см. Изображение 20, 21).
+
+      [WATERMARK] t.me/skaz_engineera
+      [WATERMARK] t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Visual Overview
+
+      This is a scanned page (page 5) of a Russian-language technical document, likely a manual or reference on munitions/warhead construction. The page contains body text in Russian, two embedded color photographs side by side, a caption, and two watermark URLs at the bottom. A faint decorative watermark/logo appears in the top-right corner.
+
+      **Photographs (labeled 13 and 14):**
+      - **Left (Figure 13):** A round container viewed from directly above, resting on a white grid surface (graph paper for scale). It holds a lumpy, tan-brown granular substance filling most of the interior. A circular depression or hollow sits near the center, and the substance shows cracks. The rim is pale yellowish, with a small protruding tab on the right edge containing a dark circular hole.
+      - **Right (Figure 14):** A similar round object held by a hand (fingers visible on the left edge). Its interior is filled with a smoother, grayish-gray substance with scattered white residue and a faint curved mark. The rim appears darker, possibly scorched.
+
+      ---
+
+      ## Transcription
+
+      **Page header:** 5
+
+      Предзаряд снаряжается зарядом бризантного взрывного вещества, в состав которого входит тротил и гексоген (см. рисунок 13) или зарядом пластизольного бризантного взрывного вещества на основе гексогена и алюминия (см. рисунок 14).
+
+      **Caption under images:** 13, 14. Вид взрывного вещества предзаряда тандемной боевой части.
+
+      Для окончательного снаряжения предзаряда используется донный электромеханический взрыватель.
+
+      **Фугасно-зажигательная боевая часть «БСТ-52»** (см. Изображение 15-17) состоит из корпуса с крышкой, разрывного заряда, восьми гермоэлементов, стальной облицовки кумулятивной выемки, порошкообразного зажигательного заряда в кумулятивной выемке, крышки кумулятивной выемки, алюминиевого стакана с деканом. Корпус, крышка корпуса, зажигательный стакан, корпуса гермоэлементов изготовлены из алюминия, облицовка кумулятивной выемки, крыша облицовки кумулятивной выемки и крышки гермоэлементов изготовлены из стали.
+
+      Крышка корпуса боевой части вставлена в корпус и прикручена винтами через отверстия в боковой стенке корпуса. восемь гермоэлементов расположены в полости корпуса, в массе разрывного заряда, вкручены в резьбовые отверстия на внутренней поверхности крышки и расположены симметрично по длине корпуса (см. 18). Облицовка кумулятивной выемки изготовлена из стали, имеет форму полусферы, расположенную в центре дна корпуса боевой части. В полость кумулятивной выемкиасыпан порошкообразный зажигательный заряд, закрытый стальной крышкой, которая вместе с кумулятивной выемкой прикручена винтами ко дну корпуса боевой части (см. Изображение 20, 21).
+
+      **Footer:** t.me/skaz_engineera (left) — t.me/combat_engineer (right)
+
+      ---
+
+      **Note:** The text describes the composition and assembly of a tandem warhead's pre-charge (Figures 13–14) and a fragmentation-incendiary warhead ("BST-52"), including its body, cap, burst charge, hermetic elements, and steel/aluminum components.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] text | size | large'
+    - '[OBJECT] photograph 1 | size | medium'
+    - '[OBJECT] photograph 2 | size | medium'
+    - '[OBJECT] watermark | size | small'
+    - '[POSITION] page number | location | top-center'
+    - '[POSITION] photograph 1 | location | center-left'
+    - '[POSITION] photograph 2 | location | center-right'
+    - '[POSITION] caption | location | center'
+    - '[POSITION] watermark 1 | location | bottom-left'
+    - '[POSITION] watermark 2 | location | bottom-right'
+    - '[TEXT] page number | content | 5'
+    - '[TEXT] paragraph | content | Предзаряд снаряжается зарядом бризантного взрывчатого вещества, в состав которого входит
+      тротил и гексоген (см. рисунок 13) или зарядом пластизольного бризантного взрывчатого вещества на основе гексогена и
+      алюминия (см. рисунок 14).'
+    - '[TEXT] caption | content | 13, 14. Вид взрывного вещества предзаряда тандемной боевой части.'
+    - '[TEXT] paragraph | content | Для окончательного снаряжения предзаряда используется донный электромеханический взрыватель.'
+    - '[TEXT] paragraph | content | Фугасно- зажигательная боевая часть «БСТ-52»(см. Изображение 15- 17) состоит из корпуса
+      с крышкой, разрывного заряда, восьми гермоэлементов, стальной облицовки кумулятивной выемки, порошкообразного зажигательного
+      заряда в кумулятивной выемке, крышки кумулятивной выемки, алюминиевого стакана с деканом.'
+    - '[TEXT] paragraph | content | Крышка корпуса боевой части вставлена в корпус и прикручена винтами через отверстия в
+      боковой стенке корпуса.'
+    - '[TEXT] watermark 1 | content | t.me/skaz_engineera'
+    - '[TEXT] watermark 2 | content | t.me/combat_engineer'
+    - '[DATA] figure reference | content | рисунок 13'
+    - '[DATA] figure reference | content | рисунок 14'
+    - '[DATA] figure reference | content | Изображение 15- 17'
+    - '[DATA] figure reference | content | Изображение 20, 21'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] photograph 1 | location | center-left'
+    - '[OBJECT] photograph 2 | location | center-right'
+    - '[OBJECT] page | number | 5'
+    - '[COUNT] photograph | number | 2'
+    - '[POSITION] page number | location | top-center'
+    - '[POSITION] photograph 1 | location | center-left'
+    - '[POSITION] photograph 2 | location | center-right'
+    - '[POSITION] caption | location | center'
+    - '[POSITION] watermark 1 | location | bottom-left'
+    - '[POSITION] watermark 2 | location | bottom-right'
+    - '[TEXT] page number | content | 5'
+    - '[TEXT] caption 1 | content | 13, 14. Вид взрывного вещества предзаряда тандемной боевой части.'
+    - '[TEXT] watermark 1 | content | t.me/skaz_engineera'
+    - '[TEXT] watermark 2 | content | t.me/combat_engineer'
+    - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+  empty:
+    text: |-
+      It looks like you've shared a page from a Russian technical document about explosive warhead construction. You haven't asked a specific question, so let me provide a translation and summary of the content, and you can tell me what you'd like to do with it.
+
+      ## Translation
+
+      **Page 5**
+
+      The precartridge is loaded with a charge of brisant explosive containing TNT and hexogen (see figure 13), or with a charge of plastizole brisant explosive based on hexogen and aluminum (see figure 14).
+
+      **13, 14.** View of the explosive of the precartridge of a tandem warhead.
+
+      For the final loading of the precartridge, a base electromechanical detonator is used.
+
+      **The fragmentation-incendiary warhead "BST-52"** (see Image 15–17) consists of a body with a lid, a breaking charge, eight hermetic elements, steel facing of the cumulative recess, a powder incendiary charge in the cumulative recess, a lid for the cumulative recess, and an aluminum cup with decant. The body, body lid, incendiary cup, and hermetic element bodies are made of aluminum; the facing of the cumulative recess, the facing lid of the cumulative recess, and the hermetic element lids are made of steel.
+
+      The body lid of the warhead is inserted into the body and secured with screws through holes in the side wall of the body. Eight hermetic elements are located in the body cavity, within the mass of the breaking charge, screwed into threaded holes on the inner surface of the lid and positioned symmetrically along the length of the body (see 18). The facing of the cumulative recess is made of steel and has a hemispherical shape, located in the center of the bottom of the warhead body. A powder incendiary charge is packed into the cavity of the cumulative recess, covered by a steel lid, which together with the cumulative recess is screwed to the bottom of the warhead body (see Image 20, 21).
+
+      ## Notes on the text
+      - There are some typos in the original (e.g., "кумлятивной" appears where "кумулятивной" / cumulative is meant).
+      - The document references figures/images (13–21) that aren't all shown on this page.
+
+      ---
+
+      What would you like me to do? For example, I could:
+      - Translate the full document if you share more pages
+      - Summarize or explain specific technical concepts
+      - Help with the structure or terminology
+
+      Just let me know what you need.

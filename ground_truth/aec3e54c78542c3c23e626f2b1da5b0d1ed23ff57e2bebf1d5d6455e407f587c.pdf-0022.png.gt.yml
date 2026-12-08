@@ -1,0 +1,54 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0022.png
+sha256: b6cc98287a30147b61d67f1623e83ea69d8e0d87d4b392fee89cbf8b0501ccab
+prompts:
+  json-bboxes:
+    items:
+    - text: '23'
+      bbox: [945, 932, 981, 958]
+      polygon: [[945, 932], [981, 932], [981, 958], [945, 958]]
+  plain-text-ocr:
+    text: '23'
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned or digital document page that is almost entirely blank. The page is white with no visible text, graphics, or other content except for a single page number.
+
+      ## Details
+
+      - **Content**: The page is otherwise empty, with no text, images, tables, or other markings.
+      - **Page number**: The number "23" appears in the bottom-right corner, printed in a simple black serif font.
+      - **Background**: Uniform white throughout.
+
+      The layout is consistent with a page from a book, report, or similar publication, where the preceding page (page 22) likely contained content.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[TEXT] page number | content | 23'
+    - '[TEXT] page number | position | bottom-right'
+    - '[SETTING] scene | lighting | uniform'
+    - '[OBJECT] page | color | white'
+    - '[OBJECT] page | state | blank'
+    - '[COUNT] page | number | 1'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[TEXT] number 23 | content | 23'
+    - '[POSITION] number 23 | location | bottom-right'
+  empty:
+    text: |-
+      This image is almost entirely blank. The only visible content is the number **"23"** in the bottom-right corner, which appears to be a page number.
+
+      There's no other text, image, diagram, or question visible on the page. If you were expecting content here, you may want to:
+
+      - Re-check the document (the page may not have rendered properly)
+      - Share a different page or image
+      - Let me know what you'd like me to help with
+
+      Is there something specific you were hoping to see or work with?

@@ -1,0 +1,254 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0021.png
+sha256: c9cf819548b141995f5281b28817c1852f2b38d8aac01a7430929464672ab639
+prompts:
+  json-bboxes:
+    items:
+    - text: '22'
+      bbox: [484, 48, 506, 68]
+      polygon: [[484, 48], [506, 48], [506, 68], [484, 68]]
+    - text: Исходя из приведенных выше конструкций взывателя, очевидно,
+      bbox: [125, 88, 935, 105]
+      polygon: [[125, 88], [935, 88], [935, 105], [125, 105]]
+    - text: что взрыв взведенного взывателя возможен в результате резкого продольного
+      bbox: [95, 108, 940, 125]
+      polygon: [[95, 108], [940, 108], [940, 125], [95, 125]]
+    - text: движения (от удара по боевой части, снаряженным таким взывателем или ее падения
+      bbox: [62, 128, 940, 145]
+      polygon: [[62, 128], [940, 128], [940, 145], [62, 145]]
+    - text: с определенной высоты) независимо от того, подключен ли Детонатор к бортовой
+      bbox: [60, 150, 940, 167]
+      polygon: [[60, 150], [940, 150], [940, 167], [60, 167]]
+    - text: электросети БПЛА. Выру такого взывателя из зажигательного стакана БЖД не
+      bbox: [60, 172, 940, 189]
+      polygon: [[60, 172], [940, 172], [940, 189], [60, 189]]
+    - text: представляет опасности несанкционированного взрыва при этой
+      bbox: [60, 194, 612, 211]
+      polygon: [[60, 194], [612, 194], [612, 211], [60, 211]]
+    - text: операции без резких ударов по подрывателю или по боевой части.
+      bbox: [60, 216, 712, 233]
+      polygon: [[60, 216], [712, 216], [712, 233], [60, 233]]
+    - text: Следует учитывать, что если в результате бокового удара по взывателю (при
+      bbox: [125, 240, 940, 257]
+      polygon: [[125, 240], [940, 240], [940, 257], [125, 257]]
+    - text: падении БЧ, падении конструкций на нее и др.) взыватель был деформирован
+      bbox: [60, 262, 940, 279]
+      polygon: [[60, 262], [940, 262], [940, 279], [60, 279]]
+    - text: возможна ситуация осечки, то есть жало ударника наколола капсуль-детонатор, но тот
+      bbox: [60, 284, 940, 301]
+      polygon: [[60, 284], [940, 284], [940, 301], [60, 301]]
+    - text: не взорвался, а жало находится в массе капсульного состава через деформированный
+      bbox: [60, 306, 940, 323]
+      polygon: [[60, 306], [940, 306], [940, 323], [60, 323]]
+    - text: ' корпус соединяющей муфты и отвести жало от капсуля-детонатора. В такой ситуации'
+      bbox: [60, 328, 940, 345]
+      polygon: [[60, 328], [940, 328], [940, 345], [60, 345]]
+    - text: не исключен взрыв капсуля-детонатора в движении в результате движения жала в массе
+      bbox: [60, 350, 940, 367]
+      polygon: [[60, 350], [940, 350], [940, 367], [60, 367]]
+    - text: капсульного состава при попытке вырутировать деформированный взыватель.
+      bbox: [60, 372, 832, 389]
+      polygon: [[60, 372], [832, 372], [832, 389], [60, 389]]
+    - text: Учитывая указанные особенности, при работе с боевой частью, в
+      bbox: [125, 396, 940, 413]
+      polygon: [[125, 396], [940, 396], [940, 413], [125, 413]]
+    - text: зажигательном стакане которой находится взыватель данного типа в
+      bbox: [60, 418, 940, 435]
+      polygon: [[60, 418], [940, 418], [940, 435], [60, 435]]
+    - text: деформированном состоянии, обособление взывателя не допускается.
+      bbox: [60, 440, 812, 457]
+      polygon: [[60, 440], [812, 440], [812, 457], [60, 457]]
+    - text: При транспортировке следует разместить БЖД в транспортном средстве поперек
+      bbox: [125, 464, 940, 481]
+      polygon: [[125, 464], [940, 464], [940, 481], [125, 481]]
+    - text: направления движения и зафиксировать от перемещения.
+      bbox: [60, 486, 650, 503]
+      polygon: [[60, 486], [650, 486], [650, 503], [60, 503]]
+    - text: Детонатор «493М» (см. изображение 71-73) является донным взывателем
+      bbox: [125, 510, 940, 527]
+      polygon: [[125, 510], [940, 510], [940, 527], [125, 527]]
+    - text: инерционного действия, применяется для снаряжения боевой части «БСТ-52» и боевой
+      bbox: [60, 532, 940, 549]
+      polygon: [[60, 532], [940, 532], [940, 549], [60, 549]]
+    - text: части «БСФ».
+      bbox: [60, 554, 200, 571]
+      polygon: [[60, 554], [200, 554], [200, 571], [60, 571]]
+    - text: '1'
+      bbox: [92, 522, 105, 540]
+      polygon: [[92, 522], [105, 522], [105, 540], [92, 540]]
+    - text: '2'
+      bbox: [300, 515, 315, 532]
+      polygon: [[300, 515], [315, 515], [315, 532], [300, 532]]
+    - text: '3'
+      bbox: [295, 630, 308, 648]
+      polygon: [[295, 630], [308, 630], [308, 648], [295, 648]]
+    - text: '8'
+      bbox: [190, 675, 205, 693]
+      polygon: [[190, 675], [205, 675], [205, 693], [190, 693]]
+    - text: 493M Ø 6-24
+      bbox: [425, 552, 522, 570]
+      polygon: [[425, 552], [522, 552], [522, 570], [425, 570]]
+    - text: '366'
+      bbox: [463, 575, 492, 592]
+      polygon: [[463, 575], [492, 575], [492, 592], [463, 592]]
+    - text: '5'
+      bbox: [618, 520, 632, 538]
+      polygon: [[618, 520], [632, 520], [632, 538], [618, 538]]
+    - text: '6'
+      bbox: [840, 542, 853, 560]
+      polygon: [[840, 542], [853, 542], [853, 560], [840, 560]]
+    - text: '4'
+      bbox: [620, 668, 633, 686]
+      polygon: [[620, 668], [633, 668], [633, 686], [620, 686]]
+    - text: '7'
+      bbox: [768, 693, 782, 711]
+      polygon: [[768, 693], [782, 693], [782, 711], [768, 711]]
+    - text: Изображение 71-73. Детонатор «493М».
+      bbox: [322, 725, 677, 742]
+      polygon: [[322, 725], [677, 725], [677, 742], [322, 742]]
+    - text: 1-крышка корпуса, 2- корпус, 3-штекер подключения борпитающей сети,
+      bbox: [148, 747, 852, 762]
+      polygon: [[148, 747], [852, 747], [852, 762], [148, 762]]
+    - text: 4-крышка передаточного заряда, 5-винты крышки корпуса, 6-отверстия для винтов крепления взывателя
+      bbox: [60, 765, 940, 780]
+      polygon: [[60, 765], [940, 765], [940, 780], [60, 780]]
+    - text: к корпусу боевой части, 7-заглушка, 8-шток заземления.
+      bbox: [268, 783, 732, 798]
+      polygon: [[268, 783], [732, 783], [732, 798], [268, 798]]
+    - text: t.me/skaz_engineera
+      polygon: [[128, 1385], [347, 1385], [347, 1405], [128, 1405]]
+    - text: t.me/combat_engineer
+      polygon: [[648, 1385], [872, 1385], [872, 1405], [648, 1405]]
+  plain-text-ocr:
+    text: |-
+      22
+
+      Исходя из приведенных выше особенностей конструкции взывателя, очевидно, что взрыв взведенного взывателя возможен в результате резкого продольного движения (от удара по боевой части, снаряженной таким взывателем или ее падения с определенной высоты) независимо от того, подключен ли Детонатор к бортовой электросети БПЛА. Выкрутка такого взывателя из зажигательного стакана БЖД не представляет опасности несанкционированного взрыва при условии совершения этой операции без резких ударов по подрывателю или по боевой части.
+
+      Следует учитывать, что если в результате бокового удара по взывателю (при падении БЧ, падении конструкций на нее и др.) взыватель был деформирован возможна ситуация осечки, то есть жало ударника накололо капсуль-детонатор, но тот не взвался, а жало находится в массе капсульного состава через деформированный корпус соединяющей муфты и отвести жало от капсуля-детонтора. В такой ситуации не исключен взрыв капсуля-детонатора в движке в результате движения жало в массе капсульного состава при попытке вырутить деформированный взыватель.
+
+      Учитывая указанные особенности, при работе с боевой частью, в зажигательном стакане которой находится взыватель данного типа в деформированном состоянии, обособление взывателя не допускается.
+
+      При транспортировке следует разместить БЖД в транспортном средстве поперек направления движения и зафиксировать от перемещения.
+
+      Детонатор «493М» (см. изображение 71-73) является донным взывателем инерционного действия, применяется для снаряжения боевой части «БСТ-52» и боевой части «БСФ».
+
+      [WATERMARK] 1-крышка корпуса, 2-корпус, 3-текер подключения борпитания, 4-крышка передаточного заряда, 5-винты крышки корпуса, 6-отверстия для винтов крепления взывателя к корпусу боевой части, 7-заглушка, 8-шток заземления.
+
+      [WATERMARK] t.me/skaz_engineera [WATERMARK] t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned page (page 22) of a Russian-language technical document. The page contains a multi-paragraph body of text about the safety handling of an explosive detonator, followed by three photographs of a cylindrical metal device (a detonator) with red leader lines labeling components, plus a caption and parts list. A faint watermark appears in the upper-right corner, and two Telegram URLs appear at the bottom margin.
+
+      ## Text
+
+      **Page number:** 22
+
+      **Body text:**
+
+      > исходя из приведенных выше особенностей конструкции взрывателя, очевидно, что взрыв взведенного взрыватора возможен в результате резкого продольного движения (от удара по боевой части, снаряженной таким взрывателем или ее падения с определенной высоты) независимо от того, подключен ли Детонатор к бортовой электросети БПЛА. Вырутка такого взрыватора из зажигательного стакана БЖД не представляет опасности несанкционированного взрыва при условии совершения этой операции без резких ударов по подрывателю или по боевой части.
+      >
+      > Следует учитывать, что если в результате бокового удара по взрывателю (при падении БЧ, падении конструкций на нее и др.) взрыватель был деформирован возможна ситуация осечки, то есть жало ударника накололо капсуль-детонатор, но тот не взорвался, а жало находится в массе капсульного состава через деформированный корпус соединяющей муфты и отвести жало от капсуля-детонатора. В такой ситуации не исключен взрыв капсуля-детонатора в движке в результате движения жала в массе капсульного состава при попытке вырутить деформированный взрыватель.
+      >
+      > **Учитывая указанные особенности, при работе с боевой частью, в зажигательном стакане которой находится взрыватель данного типа в деформированном состоянии, обособление взрывателя не допускается.**
+      >
+      > При транспортировке следует разместить БЖД в транспортном средстве поперек направления движения и зафиксировать от перемещения.
+      >
+      > **Детонатор «493М» (см. изображение 71-73) является донным взрывателем инерционного действия, применяется для снаряжения боевой части «БСТ-52» и боевой части «БСФ».**
+
+      ## Images and caption
+
+      **Изображение 71-73. Детонатор «493М».**
+
+      Three photographs show the detonator from different angles; a yellow ruler is placed below each for scale. Red arrows with numbers point to labeled parts.
+
+      - **Left photo:** The cylindrical body in profile. Callouts: **1** = top edge of the cap, **2** = the body (cylinder), **8** = lower side, **3** = a connector plug protruding from the right side.
+      - **Middle photo:** A flat circular end face with engraved markings reading **"493М Ø 6-24"** and below it **"366"**, with a small square component in the center.
+      - **Right photo:** The opposite circular end face showing mounting hardware. Callouts: **5** = screws on the cap, **6** = a mounted connector, **4** = left-side screws, **7** = a central plug/cap.
+
+      **Parts legend (caption):**
+
+      > 1-крышка корпуса, 2-корпус, 3-штекер подключения борпитающей сети, 4-крышка передаточного заряда, 5-винты крышки корпуса, 6-отверстия для винтов крепления взрывателя к корпусу боевой части, 7-заглушка, 8-шток заземления.
+
+      ## Footer
+
+      Two faint red URLs appear at the bottom margin: **t.me/skaz_engineera** (left) and **t.me/combat_engineer** (right).
+
+      ---
+
+      Note: A few words in the transcribed body text are slightly garbled by the scan (e.g., "взворателя"/"взвор"), so minor inaccuracies may exist in the transcription above; the meaning follows the visible letterforms.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] detonator | material | metal'
+    - '[OBJECT] ruler 1 | color | yellow'
+    - '[OBJECT] ruler 2 | color | yellow'
+    - '[OBJECT] ruler 3 | color | yellow'
+    - '[OBJECT] arrow | color | red'
+    - '[COUNT] ruler | number | 3'
+    - '[COUNT] photograph | number | 3'
+    - '[COUNT] arrow | number | 8'
+    - '[POSITION] text block | location | top'
+    - '[POSITION] photograph 1 | location | left'
+    - '[POSITION] photograph 2 | location | center'
+    - '[POSITION] photograph 3 | location | right'
+    - '[POSITION] photograph 1 | relative position | left of photograph 2'
+    - '[POSITION] photograph 3 | relative position | right of photograph 2'
+    - '[POSITION] caption | location | below photographs'
+    - '[POSITION] watermark 1 | location | bottom-left'
+    - '[POSITION] watermark 2 | location | bottom-right'
+    - '[SETTING] page | background | white'
+    - '[SETTING] scene | lighting | even'
+    - '[TEXT] page number | content | 22'
+    - '[TEXT] body text | content | Учитывая указанные особенности, при работе с боевой частью, в зажигательном стакане которой
+      находится взыватель данного типа в деформированном состоянии, обособление взывателя не допускается.'
+    - '[TEXT] figure caption | content | Изображение 71-73. Детонатор «493М».'
+    - '[TEXT] legend | content | 1-крышка корпуса, 2-корпус, 3-штекер подключения бортовой питающей сети,'
+    - '[TEXT] legend | content | 4-рышка передаточного заряда, 5-винты крышки корпуса, 6-отверстия для винтов крепления взывателя'
+    - '[TEXT] legend | content | к корпусу боевой части, 7-заглушка, 8-шток заземления.'
+    - '[TEXT] engraving | content | 493M Ø 6-24'
+    - '[TEXT] engraving | content | 366'
+    - '[WATERMARK] watermark | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark | content | t.me/combat_engineer'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+  empty:
+    text: |-
+      It looks like you've shared a page from a Russian technical/military document describing the **"493M" (493М) detonator** and its safety handling. Since you didn't include a specific question, here's a translation and overview of the content — let me know what you'd like to focus on.
+
+      ## Text Translation
+
+      **Paragraph 1:** Based on the design features of the detonator described above, it is clear that detonation of an armed detonator is possible as a result of a sharp longitudinal impact (a strike on the warhead charged with such a detonator, or its fall from a certain height) — regardless of whether the detonator is connected to the UAV's onboard electrical network. Unscrewing such a detonator from the igniting cup of the BJD does not pose a risk of accidental detonation, provided the operation is done **without sharp blows** to the booster or warhead.
+
+      **Paragraph 2:** Note that if a side impact on the detonator (fall of the warhead, structures falling onto it, etc.) causes deformation such that a "hangfire" (осечка) situation could occur — i.e., the striker punch scratched the cap-detonator but it didn't explode, with the punch now lodged in the mass of the capsular composition through the deformed coupling sleeve — then detonation of the cap-detonator is still possible during motion, caused by the punch moving within the capsular composition while attempting to unscrew the deformed detonator.
+
+      **Paragraph 3:** Given these features, when working with a warhead whose igniting cup contains a detonator of this type in a **deformed state**, separating/detaching the detonator is **not permitted**.
+
+      **Paragraph 4:** During transportation, place the BJD across the direction of travel in the transport vehicle and secure it against displacement.
+
+      **Paragraph 5:** The **"493M" detonator** (see Images 71-73) is a **bottom-type inertial detonator**, used for charging the "BST-52" (БСТ-52) warhead and the "BSF" (БСФ) warhead.
+
+      ## Image Labels (Изображение 71-73)
+      1. Body cap (крышка корпуса)
+      2. Body (корпус)
+      3. Connector for onboard power supply (штекер подключения бортовой питающей сети)
+      4. Transfer charge cap (крышка передаточного заряда)
+      5. Screws of the body cap (винты крышки корпуса)
+      6. Holes for screws fixing the detonator to the warhead body
+      7. Plug (заглушка)
+      8. Grounding stem (шток заземления)
+
+      ---
+
+      Would you like me to:
+      - Explain any specific technical concept (e.g., how an inertial detonator works, what "осечка"/hangfire means)?
+      - Discuss the safety implications described?
+      - Translate another section?
+
+      Just let me know what you're after.

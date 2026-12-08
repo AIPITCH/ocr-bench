@@ -8,29 +8,31 @@ run:
 dry_run:
 	@./run.py -d
 
-install: install_llama-swap setup_ocr-hub
+install: setup_ocr_hub
 
 install_llama-swap:
-	@wget https://github.com/mostlygeek/llama-swap/releases/download/v278/llama-swap_278_linux_amd64.tar.gz -O ocr-hub/llama-swap_278_linux_amd64.tar.gz
-	@tar xvzf ocr-hub/llama-swap_278_linux_amd64.tar.gz -C ocr-hub/llama-swap llama-swap
+	@wget https://github.com/mostlygeek/llama-swap/releases/download/v278/llama-swap_278_linux_amd64.tar.gz -O ocr_hub/llama-swap_278_linux_amd64.tar.gz
+	@tar xvzf ocr_hub/llama-swap_278_linux_amd64.tar.gz -C ocr_hub/llama-swap llama-swap
 
-setup_ocr-hub:
-	@cd ocr-hub; ./setup.sh
+setup_ocr_hub:
+	@cd ocr_hub; ./setup.sh
 
-start_ocr-hub:
-	@cd ocr-hub; ./start.sh
+start_ocr_hub:
+	@cd ocr_hub; ./start.sh
 
-clean_ocr-hub:
-	@rm -f ocr-hub/models/*/uv.lock
-	@rm -Rf ocr-hub/models/*/.venv
-	@rm -Rf ocr-hub/models/*/__pycache__
-	@rm -Rf ocr-hub/core/src/ocrserve/__pycache__
+clean_ocr_hub:
+	@rm -f ocr_hub/models/*/uv.lock
+	@rm -Rf ocr_hub/models/*/.venv
+	@rm -Rf ocr_hub/models/*/__pycache__
+	@rm -Rf ocr_hub/core/src/ocrserve/__pycache__
+	@rm -Rf ocr_eval/metrics/__pycache__
+	@rm -Rf ocr_eval/__pycache__
 
 clean_llama-swap:
-	@rm -f ocr-hub/llama-swap/llama-swap
-	@rm -f ocr-hub/llama-swap*gz
+	@rm -f ocr_hub/llama-swap/llama-swap
+	@rm -f ocr_hub/llama-swap*gz
 
-clean_setup: clean_ocr-hub clean_llama-swap
+clean_setup: clean_ocr_hub clean_llama-swap
 
 clean_samples:
 	@rm -f samples/*.pdf-*png
@@ -38,4 +40,7 @@ clean_samples:
 clean_run_results:
 	@rm -f run_results/*
 
-.PHONY: run dry-run install_llama-swap setup_ocr-hub start_ocr-hub clean_llama-swap clean_ocr-hub clean-samples clean-run-results
+clean_eval_results:
+	@rm -f eval_results/*
+
+.PHONY: run dry-run install_llama-swap setup_ocr_hub start_ocr_hub clean_llama-swap clean_ocr_hub clean_samples clean_run_results clean_eval_results

@@ -1,0 +1,215 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0011.png
+sha256: dc0ca80a141cf48396ca57c1811cab126ff425541af28995c59df690c23af6fd
+prompts:
+  json-bboxes:
+    items:
+    - text: '12'
+      bbox: [470, 46, 493, 66]
+      polygon: [470, 46, 493, 46, 493, 66, 470, 66]
+    - text: 37. Корпус, крышка и зажигательный заряд гермоэлемента.
+      bbox: [235, 361, 771, 380]
+      polygon: [235, 361, 771, 361, 771, 380, 235, 380]
+    - text: Шесть гермоэлементов установлены в алюминиевый каркас (2 алюминиевых
+      bbox: [94, 390, 943, 409]
+      polygon: [94, 390, 943, 390, 943, 409, 94, 409]
+    - text: пластины с отверстиями, соединены тремя штоками) и размещены в полости корпуса
+      bbox: [64, 411, 945, 430]
+      polygon: [64, 411, 945, 411, 945, 430, 64, 430]
+    - text: БЧ, в массе разрывного заряда.
+      bbox: [64, 433, 373, 452]
+      polygon: [64, 433, 373, 433, 373, 452, 64, 452]
+    - text: Разрывной заряд – бризантное взрывчатое вещество ТГФ-35П2 массой 16 кг. Вид
+      bbox: [94, 455, 945, 474]
+      polygon: [94, 455, 945, 455, 945, 474, 94, 474]
+    - text: разрывного заряда со стороны нижней крышки приведён на изображении 38, вид
+      bbox: [64, 477, 945, 496]
+      polygon: [64, 477, 945, 477, 945, 496, 64, 496]
+    - text: разрывного заряда, гермоэлементов и каркаса в полости корпуса со стороны главной
+      bbox: [64, 499, 945, 518]
+      polygon: [64, 499, 945, 499, 945, 518, 64, 518]
+    - text: крышки приведён на изображении 39 (часть разрывного заряда извлечена, крышка
+      bbox: [64, 521, 945, 540]
+      polygon: [64, 521, 945, 521, 945, 540, 64, 540]
+    - text: одного гермоэлемента снята, вырезана часть).
+      bbox: [64, 543, 339, 562]
+      polygon: [64, 543, 339, 543, 339, 562, 64, 562]
+    - text: Изображение 38, 39. Разрывного заряда и гермоэлементов в корпусе боевой части ОФБЧ-
+      bbox: [64, 843, 945, 862]
+      polygon: [64, 843, 945, 843, 945, 862, 64, 862]
+    - text: 50(объяснение в тексте, стрелкой обозначена одна из пластин каркаса).
+      bbox: [244, 865, 776, 884]
+      polygon: [244, 865, 776, 865, 776, 884, 244, 884]
+    - text: Боевая часть ОФБЧ-50 снаряжается главным взрывателем У3.
+      bbox: [120, 891, 761, 910]
+      polygon: [120, 891, 761, 891, 761, 910, 120, 910]
+    - text: t.me/skaz_engineera
+      bbox: [120, 969, 345, 989]
+      polygon: [120, 969, 345, 969, 345, 989, 120, 989]
+    - text: t.me/combat_engineer
+      bbox: [620, 969, 896, 989]
+      polygon: [620, 969, 896, 969, 896, 989, 620, 989]
+  plain-text-ocr:
+    text: |-
+      12
+
+      37. Корпус, крышка и зажигательный заряд гермоэлемента.
+
+      Шсть гермоэлементов установлены в алюминиевый каркас (2 алюминиевых пластины с отверстиями, соединены тремя штоками) и размещены в полости корпуса БЧ, в массе разрывного заряда.
+
+      Разрывной заряд – брантное взрывчатое вещество ТГФ-35П2 массой 16 кг. Вид разрывного заряда со стороны донной крышки приведен на изображении 38, вид разрывного заряда, гермоэлементов и каркаса в полости корпуса со стороны главной крышки приведен на изображении 39 (часть разрывного заряда извлечена, крышка одного гермоэлемента снята, вырезана часть).
+
+      Изображение 38, 39. Вид разрывного заряда и гермоэлементов в корпусе боевой части ОФБЧ-50(объяснение в тексте, стрелкой обозначена одна из пластин каркаса).
+
+      Боевая часть ОФБЧ-50 снаряжается главным взрывателем У3.
+
+      [WATERMARK] t.me/skaz_engineera
+      [WATERMARK] t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned document page (page 12) containing Russian text and three photographs documenting the components and internal structure of a warhead ( боевая часть / БЧ). It appears to be a technical or forensic description of an explosive device's construction.
+
+      ## Photographs
+
+      **Top image (labeled 37):** On a white surface, three objects are arranged horizontally above a yellow ruler. At top is a long, smooth, silver metal cylinder (the housing/corpus). In the center is a pile of coarse black granular powder. To the right is a small flat metal disc (the ignition charge). The caption reads: *"37. Корпус, крышка и зажигательный заряд гермоэлемента."*
+
+      **Bottom-left image (labeled 38):** A top-down view of a circular metal container filled with a smooth, yellowish-tan substance (the explosive charge). A small dark rectangular object sits near the upper-left edge, and a yellow ruler is placed along the bottom.
+
+      **Bottom-right image (labeled 39):** A top-down view of the hollow cylindrical housing interior. Six silver metal rods/pins are arranged in a ring around a central opening, surrounded by reddish-brown fragmented material (the explosive charge with a portion removed). A red arrow points to one of the metal plates. The caption reads: *"Изображение 38, 39. Вид разрывного заряда и гермоэлементов в корпусе боевой части ОФБЧ-50 (объяснение в тексте, стрелкой обозначена одна из пластин каркаса)."*
+
+      ## Text
+
+      The body text reads:
+
+      > Шесть гермоэлементов установлены в алюминиевый каркас (2 алюминиевых пластины с отверстиями, соединены тремя штоками) и размещены в полости корпуса БЧ, в массе разрывного заряда.
+      >
+      > Разрывной заряд – бранзитное взывчатое вещество ТГФ-35П2 массой 16 кг. Вид разрывного заряда со стороны донной крышки приведен на изображении 38, вид разрывного заряда, гермоэлементов и каркаса в корпусе со стороны главной крышки приведен на изображении 39 (часть разрывного заряда извлечена, крышка одного гермоэлемента снята, вырезана часть).
+
+      The final sentence:
+
+      > Боевая часть ОФБЧ-50 снаряжается главным взывателем У3.
+
+      ## Footer
+      Two watermarks appear at the bottom: *t.me/skaz_engineera* and *t.me/combat_engineer*.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | document page'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color mode | color'
+    - '[OBJECT] cylinder 1 | color | silver'
+    - '[OBJECT] cylinder 1 | shape | tube'
+    - '[OBJECT] powder pile | color | black'
+    - '[OBJECT] metal disc 1 | color | silver'
+    - '[OBJECT] ruler 1 | color | yellow'
+    - '[OBJECT] ruler 2 | color | yellow'
+    - '[OBJECT] container 1 | rim color | silver'
+    - '[OBJECT] container 1 | content color | yellowish'
+    - '[OBJECT] device 1 | color | silver'
+    - '[OBJECT] device 1 | content color | reddish-brown'
+    - '[OBJECT] red arrow 1 | color | red'
+    - '[COUNT] ruler | number | 2'
+    - '[COUNT] photograph | number | 3'
+    - '[POSITION] cylinder 1 | location | top of photograph 1'
+    - '[POSITION] powder pile | location | center of photograph 1'
+    - '[POSITION] metal disc 1 | location | right of photograph 1'
+    - '[POSITION] ruler 1 | location | bottom of photograph 1'
+    - '[POSITION] photograph 1 | location | top of page'
+    - '[POSITION] photograph 2 | location | bottom-left'
+    - '[POSITION] photograph 3 | location | bottom-right'
+    - '[POSITION] container 1 | location | photograph 2'
+    - '[POSITION] device 1 | location | photograph 3'
+    - '[SETTING] scene | environment | indoor'
+    - '[SETTING] scene | lighting | artificial light'
+    - '[TEXT] page number | location | top-center'
+    - '[TEXT] page number | content | 12'
+    - '[TEXT] caption | location | below photograph 1'
+    - '[TEXT] caption | content | 37. Корпус, крышка и зажигательный заряд гермоэлемента.'
+    - '[TEXT] paragraph | location | middle of page'
+    - '[TEXT] paragraph | content | Шесть гермоэлементов установлены в алюминиевый каркас (2 алюминиевых пластины с отверстиями,
+      соединены тремя штоками) и размещены в полости корпуса БЧ, в массе разрывного заряда.'
+    - '[TEXT] paragraph | location | middle of page'
+    - '[TEXT] paragraph | content | Разрывной заряд – бризантное взрывчатое вещество ТГФ-35П2 массой 16 кг. Вид разрывного
+      заряда со стороны донной крышки приведен на изображении 38, вид разрывного заряда, гермоэлементов и каркаса в полости
+      корпуса со стороны главной крышки приведен на изображении 39 (часть разрывного заряда извлечена, крышка одного гермоэлемента
+      снята, вырезана часть).'
+    - '[TEXT] caption | location | below photographs 2 and 3'
+    - '[TEXT] caption | content | Изображение 38, 39. Вид разрывного заряда и гермоэлементов в корпусе боевой части ОФБЧ-50(объяснение
+      в тексте, стрелкой обозначена одна из пластин каркаса).'
+    - '[TEXT] line | location | below caption'
+    - '[TEXT] line | content | Боевая часть ОФБЧ-50 снаряжается главным взрывателем У3.'
+    - '[TEXT] footer | location | bottom-left'
+    - '[TEXT] footer | content | t.me/skaz_engineera'
+    - '[TEXT] footer | location | bottom-right'
+    - '[TEXT] footer | content | t.me/combate_engineer'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] cylinder | color | gray'
+    - '[OBJECT] powder | color | black'
+    - '[OBJECT] cap | color | silver'
+    - '[OBJECT] ruler 1 | color | yellow'
+    - '[OBJECT] container 1 | color | gray'
+    - '[OBJECT] substance 1 | color | yellow'
+    - '[OBJECT] container 2 | color | gray'
+    - '[OBJECT] substance 2 | color | reddish-brown'
+    - '[OBJECT] protrusion | color | silver'
+    - '[OBJECT] arrow | color | red'
+    - '[COUNT] photograph | number | 3'
+    - '[COUNT] ruler | number | 2'
+    - '[COUNT] protrusion | number | 5'
+    - '[POSITION] cylinder | location | top'
+    - '[POSITION] powder | location | center'
+    - '[POSITION] cap | location | right'
+    - '[POSITION] container 1 | location | bottom-left'
+    - '[POSITION] container 2 | location | bottom-right'
+    - '[TEXT] page number | content | 12'
+    - '[TEXT] caption 37 | content | 37. Корпус, крышка и зажигательный заряд гермоэлемента.'
+    - '[TEXT] paragraph 1 | content | Шесть гермоэлементов установлены в алюминиевый каркас (2 алюминиевых пластины с отверстиями,
+      соединены тремя ствоками) и размещены в полости корпуса БЧ, в массе разрывного заряда.'
+    - '[TEXT] paragraph 2 | content | Разрывной заряд – бризантное взрывчатое вещество ТГФ-35П2 массой 16 кг. Вид разрывного
+      заряда со стороны донной крышки приведен на изображении 38, вид разрывного заряда, гермоэлементов и каркаса в полости
+      корпуса со стороны главной крышки приведен на изображении 39 (часть разрывного заряда извлечена, крышка одного гермоэлемента
+      снята, вырезана часть).'
+    - '[TEXT] caption 38 39 | content | Изображение 38, 39. Вид разрывного заряда и гермоэлементов в корпусе боевой части
+      ОФЗБЧ-50(объяснение в тексте, стрелкой обозначена одна из пластин каркаса).'
+    - '[TEXT] bottom text | content | Боевая часть ОФЗБЧ-50 снаряжается главным взрывателем У3.'
+    - '[TEXT] footer left | content | t.me/skaz_engineera'
+    - '[TEXT] footer right | content | t.me/combat_engineer'
+    - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+    - '[POSITION] paragraph 1 | location | center'
+    - '[POSITION] paragraph 2 | location | center'
+    - '[POSITION] footer left | location | bottom-left'
+    - '[POSITION] footer right | location | bottom-right'
+  empty:
+    text: |-
+      This is a page from a technical document (in Russian) describing the construction of a **ФГБЧ-50** — a Russian fuel-air explosive (FAE / thermobaric) warhead, likely for a rocket artillery system. Here's a summary of what it covers:
+
+      **Image 37 (top):** Shows the components of a single *гермоэлемент* (thermo-element/charge cell):
+      - A cylindrical **body/casing** (the metal tube)
+      - A pile of dark granular **fuel/powder** (the fuel-air mixture)
+      - A small disc (the **cap**)
+      - A yellow ruler for scale
+
+      **Main text describes:**
+      - **Six thermo-elements** are mounted in an aluminum frame (two perforated aluminum plates joined by three connecting rods) and placed inside the warhead body within the mass of the breakup charge.
+      - The **breakup charge** (разрывной заряд) is 16 kg of **ТГФ-35П2**, a brisant explosive used to disperse the fuel-air mixture.
+      - **Images 38 & 39** show the interior of the warhead — the orange-brown brisant explosive charge and the six thermo-element cells (the arrow points to one of the frame plates). One element's cap has been removed for inspection.
+      - The warhead is armed with the main detonator **УЗ**.
+
+      In short: this explains how a thermobaric warhead is assembled — a brisant explosive shell charge surrounding six cells of aerofuel, which are ignited to create a fuel-air explosion.
+
+      ---
+
+      Is there something specific you'd like help with? For example:
+      - A full translation of the Russian text
+      - An explanation of how FAE/thermobaric warheads work
+      - The context or platform this warhead belongs to
+      - Something else
+
+      Let me know what you're looking for.

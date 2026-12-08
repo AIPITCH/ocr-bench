@@ -1,0 +1,237 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0029.png
+sha256: 4b4de9545b97a2e89c435139cde94b6c6c0a87cc7154551eac0582004e99b621
+prompts:
+  json-bboxes:
+    items:
+    - text: '30'
+      bbox: [470, 50, 495, 65]
+      polygon: [[470, 50], [495, 50], [495, 65], [470, 65]]
+    - text: Изображение 93, 94. Детонатор «493М» на боевой части «БСФ» подготовлен к
+      bbox: [110, 255, 840, 270]
+      polygon: [[110, 255], [840, 255], [840, 270], [110, 270]]
+    - text: отражению зарядом ПР и виду боевой части после отражения взывателя этим
+      bbox: [110, 272, 850, 287]
+      polygon: [[110, 272], [850, 272], [850, 287], [110, 287]]
+    - text: зарядом.
+      bbox: [435, 289, 510, 304]
+      polygon: [[435, 289], [510, 289], [510, 304], [435, 304]]
+    - text: Детонатор У3 (см. Изображение 95) является подрывателем реакционно-
+      bbox: [110, 318, 940, 335]
+      polygon: [[110, 318], [940, 318], [940, 335], [110, 335]]
+    - text: инерционного действия с электропиротехническим устройством дальнего взвода и
+      bbox: [110, 340, 940, 356]
+      polygon: [[110, 340], [940, 340], [940, 356], [110, 356]]
+    - text: самоликвидации, применяется для снаряжения боевой части «ОФЗБЧ-50». Детонатор
+      bbox: [110, 359, 940, 376]
+      polygon: [[110, 359], [940, 359], [940, 376], [110, 376]]
+    - text: данного типа может устанавливаться как главный, так и донный. Боевая часть ОФЗБЧ-
+      bbox: [110, 380, 940, 397]
+      polygon: [[110, 380], [940, 380], [940, 397], [110, 397]]
+    - text: 50 устанавливается в БПЛА Герань-2 с размещением взывателя У3 как главного.
+      bbox: [110, 401, 890, 418]
+      polygon: [[110, 401], [890, 401], [890, 418], [110, 418]]
+    - text: '1'
+      bbox: [240, 605, 250, 620]
+      polygon: [[240, 605], [250, 605], [250, 620], [240, 620]]
+    - text: '2'
+      bbox: [295, 618, 305, 633]
+      polygon: [[295, 618], [305, 618], [305, 633], [295, 633]]
+    - text: '3'
+      bbox: [330, 648, 340, 663]
+      polygon: [[330, 648], [340, 648], [340, 663], [330, 663]]
+    - text: '4'
+      bbox: [580, 590, 590, 605]
+      polygon: [[580, 590], [590, 590], [590, 605], [580, 605]]
+    - text: '5'
+      bbox: [580, 470, 590, 485]
+      polygon: [[580, 470], [590, 470], [590, 485], [580, 485]]
+    - text: '6'
+      bbox: [580, 435, 590, 450]
+      polygon: [[580, 435], [590, 435], [590, 450], [580, 450]]
+    - text: '7'
+      bbox: [755, 555, 765, 570]
+      polygon: [[755, 555], [765, 555], [765, 570], [755, 570]]
+    - text: 95. Детонатор «У3».
+      bbox: [410, 710, 590, 725]
+      polygon: [[410, 710], [590, 710], [590, 725], [410, 725]]
+    - text: 1-площадка, 2-крышка корпуса, 3-кабель, 4-тулка сигнального
+      bbox: [250, 727, 780, 742]
+      polygon: [[250, 727], [780, 727], [780, 742], [250, 742]]
+    - text: устройства, 5-тулка механического предохранителя, 6-
+      bbox: [290, 745, 760, 760]
+      polygon: [[290, 745], [760, 745], [760, 760], [290, 760]]
+    - text: предохранительная чека, 7-штекер.
+      bbox: [340, 763, 640, 778]
+      polygon: [[340, 763], [640, 763], [640, 778], [340, 778]]
+    - text: Детонатор состоит из корпуса, электропиротехнического устройства, ударного механизма и детонирующего устройства.
+      bbox: [110, 782, 940, 814]
+      polygon: [[110, 782], [940, 782], [940, 814], [110, 814]]
+    - text: Корпус взывателя изготовлен из алюминия. Верхняя часть корпуса закрывается вин крышкой, нижняя часть корпуса закрывается
+        заглушкой, закрепленной лаком. Крышка корпуса в центре имеет винтовую втулку
+      bbox: [110, 818, 940, 882]
+      polygon: [[110, 818], [940, 818], [940, 882], [110, 882]]
+    - text: t.me/skaz_engineera
+      bbox: [110, 970, 340, 985]
+      polygon: [[110, 970], [340, 970], [340, 985], [110, 985]]
+    - text: t.me/combat_engineer
+      bbox: [630, 970, 880, 985]
+      polygon: [[630, 970], [880, 970], [880, 985], [630, 985]]
+  plain-text-ocr:
+    text: |-
+      30
+
+      Изображение 93, 94. Детонатор «493М» на боевой части «БСФ» подготовлен к отражению зарядом ПВР и виду боевой части после отражения взрывателя этим зарядом.
+
+      Детонатор УЗ (см. Изображение 95) является подрывателем реакционно-инерционного действия с электропиротехническим устройством дального взвода и самоликвидации, применяется для снаряжения боевой части «ОФЗБЧ-50». Детонатор данного типа может устанавливаться как главный, так и донный. Боевая часть ОФЗБЧ-50 устанавливается в БПЛА Герань-2 с размещением взрывателя УЗ как главного.
+
+      95. Детонатор «УЗ».
+      1-площадка, 2-крышка корпуса, 3-кабель, 4-тулка сигнального устройства, 5-тулка механического предохранителя, 6-предохранительная чека, 7-штекер.
+
+      Детонатор состоит из корпуса, электропиротехнического устройства, ударного механизма и детонирующего устройства.
+
+      Корпус взрывателя изготовлен из алюминия. Верхняя часть корпуса закрывается винтовой крышкой, нижняя часть корпуса закрывается заглушкой, закрепленной лаком. Крышка корпуса в центре имеет винтовую втулку
+
+      t.me/skaz_engineera
+      t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned page (page 30) of a Russian-language technical document. It contains three photographs of explosive triggering devices (detonators) with captions and labeled diagrams, interspersed with descriptive Russian text. Two informal Telegram channel watermarks appear at the bottom.
+
+      ## Photographs
+
+      **Top images (labeled "Изображение 93, 94"):** Two color photographs side by side.
+      - Left (93): A small cylindrical metal detonator mounted on top of a larger flat circular component (a warhead), with blue and thin white electrical wires connected to it. It sits on a dark, debris-strewn surface.
+      - Right (94): A close-up of a cylindrical, pale-gray component viewed end-on, showing a flat circular face with several bolt holes; it appears worn and is surrounded by dirt/debris.
+
+      **Bottom image (labeled 95):** A single color photograph of a brass-colored cylindrical detonator on a plain white background, with a yellow ruler placed below it for scale. Red arrows point to seven numbered parts.
+
+      ## Transcribed text
+
+      **Top caption:**
+      > Изображение 93, 94. Детонатор «493М» на боевой части «БСФ» подготовлен к отражению зарядом ПР и виду боевой части после отражения взрывателя этим зарядом.
+
+      **Body paragraph 1:**
+      > Детонатор УЗ (см. Изображение 95) является подрывателем реакционно-инерционного действия с электропиротехническим устройством дальнего взвода и самоликвидации, применяется для снаряжения боевой части «ОФБЧ-50». Детонатор данного типа может устанавливаться как главный, так и донный. Боевая часть ОФБЧ-50 устанавливается в БПЛА Герань-2 с размещением взрывателя УЗ как главного.
+
+      **Photograph 95 caption and labeled parts:**
+      > 95. Детонатор «УЗ».
+      > 1-площадка, 2-крышка корпуса, 3-кабель, 4-тулка сигнального устройства, 5-тулка механического предохранителя, 6-предохранительная чека, 7-штекер.
+
+      **Body paragraphs 2–3:**
+      > Детонатор состоит из корпуса, электропиротехнического устройства, ударного механизма и детонирующего устройства.
+      > Корпус взрывателя изготовлен из алюминия. Верхняя часть корпуса закрается винтовой крышкой, нижняя часть корпуса закрается глушкой, закрепленной лаком. Крышка корпуса в центре имеет винтовую втулку
+
+      **Bottom watermarks:** `t.me/skaz_engineera` (left) and `t.me/combat_engineer` (right).
+
+      ## Note on content
+
+      The document describes the physical construction and mounting of detonators used in UAV warheads. The text ends mid-sentence at the bottom of the page, consistent with it being a single page from a larger work.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] page | subject | document page'
+    - '[OBJECT] photo 1 | location | top left'
+    - '[OBJECT] photo 2 | location | top right'
+    - '[OBJECT] detonator | location | center'
+    - '[OBJECT] ruler | location | below detonator'
+    - '[OBJECT] detonator | color | brass'
+    - '[OBJECT] ruler | color | yellow'
+    - '[OBJECT] photo 1 | color | gray'
+    - '[OBJECT] photo 2 | color | gray'
+    - '[OBJECT] photo 1 | has | blue wires'
+    - '[COUNT] photo | number | 3'
+    - '[COUNT] numbered label | number | 7'
+    - '[POSITION] page number | location | top center'
+    - '[POSITION] photo 1 | relative position | left of photo 2'
+    - '[POSITION] photo 2 | relative position | right of photo 1'
+    - '[POSITION] ruler | relative position | below detonator'
+    - '[TEXT] page number | content | 30'
+    - '[TEXT] caption | content | Изображение 93, 94. Детонатор «493М»...'
+    - '[TEXT] caption | content | 95. Детонатор «УЗ».'
+    - '[TEXT] legend | content | 1-площадка, 2-крышка корпуса, 3-кабель, 4-тулка сигнального устройства, 5-тулка механического
+      предохранителя, 6-предохранительная чека, 7-шекер'
+    - '[TEXT] body | content | Детонатор УЗ'
+    - '[TEXT] body | content | ОФЗЧ-50'
+    - '[TEXT] body | content | Герань-2'
+    - '[TEXT] footer | content | t.me/skaz_engineera'
+    - '[TEXT] footer | content | t.me/combat_engineer'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] detonator 1 | color | brass'
+    - '[OBJECT] detonator 1 | material | metal'
+    - '[OBJECT] ruler | color | yellow'
+    - '[COUNT] detonator | number | 1'
+    - '[POSITION] detonator 1 | location | center'
+    - '[POSITION] ruler | location | bottom-center'
+    - '[POSITION] top image 1 | location | top-left'
+    - '[POSITION] top image 2 | location | top-right'
+    - '[POSITION] page number | location | top-center'
+    - '[POSITION] caption | location | below top images'
+    - '[POSITION] paragraph 1 | location | center'
+    - '[POSITION] image 95 | location | center'
+    - '[POSITION] legend | location | below image 95'
+    - '[POSITION] paragraph 2 | location | bottom-center'
+    - '[POSITION] paragraph 3 | location | bottom-center'
+    - '[POSITION] footer 1 | location | bottom-left'
+    - '[POSITION] footer 2 | location | bottom-right'
+    - '[TEXT] page number | content | 30'
+    - '[TEXT] caption | content | Изображение 93, 94. Детонатор «493М» на боевой части «БСФ» подготовлен к отражению зарядом
+      ПР и виду боевой части после отражения взрывателя этим зарядом.'
+    - '[TEXT] paragraph 1 | content | Детонатор У3 (см. Изображение 95) является подрывателемreactionно-инерционного действия
+      с электропиротехническим устройством дального взвода и самоликвидации, применяется для снаряжения боевой части «ОФЗБЧ-50».
+      Детонатор данного типа может устанавливаться как главный, так и донный. Боевая часть ОФЗБЧ-50 устанавливается в БПЛА
+      Герань-2 с размещением взрывателя У3 как главного.'
+    - '[TEXT] image 95 | content | 95. Детонатор «У3».'
+    - '[TEXT] legend | content | 1-площадка, 2-крышка корпуса, 3-кабель, 4-тулка сигнального устройства, 5-тулка механического
+      предохранителя, 6-предохранительная чека, 7-штекер.'
+    - '[TEXT] paragraph 2 | content | Детонатор состоит из корпуса, электропиротехнического устройства, ударного механизма
+      и детонирующего устройства.'
+    - '[TEXT] paragraph 3 | content | Корпус взрывателя изготовлен из алюминия. Верхняя часть корпуса закрывается винтовой
+      крышкой, нижняя часть корпуса закрывается заглушкой, закрепленной лаком. Крышка корпуса в центре имеет винтовую втулку'
+    - '[TEXT] footer 1 | content | t.me/skaz_engineera'
+    - '[TEXT] footer 2 | content | t.me/combat_engineer'
+    - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+  empty:
+    text: |-
+      This appears to be a page from an intelligence/military analysis document (in Russian) describing Russian detonators used in loitering munitions. Here's a breakdown of the content:
+
+      ## Image 93, 94 — Detonator "493M"
+      Shows the "493M" detonator on the "BSF" (БСФ) warhead:
+      - **Left:** Prepared for detonation by a shaped charge (ПВР)
+      - **Right:** The warhead view after the explosive was triggered by this charge
+
+      ## Detonator "U3" (УЗ) — Image 95
+      The text describes this as a **reaction-inertial type detonator** with:
+      - A pyrotechnic long-delay firing device
+      - A self-destruction mechanism
+      - Used for arming the **OFZCH-50 (ОФЗЧ-50)** warhead
+      - Can be mounted as either the **main** or **bottom** detonator
+      - The OFZCH-50 warhead is installed in the **"Geran-2" (Грань-2)** UAV (this is the Iranian Shahed-class drone)
+
+      ### Labeled components (Image 95):
+      1. **Base pad** (площадка)
+      2. **Case cover** (крышка корпуса)
+      3. **Cable** (кабель)
+      4. **Sleeve of signaling device** (тулка сигнального устройства)
+      5. **Sleeve of mechanical safety** (тулка механического предохранителя)
+      6. **Safety pin** (предохранительная чека)
+      7. **Plug/connector** (штекер)
+
+      ### Construction details:
+      The detonator consists of a case, pyrotechnic device, impact mechanism, and detonating device. The case is aluminum, closed at top by a screw cover and bottom by a plug secured with varnish.
+
+      ---
+
+      This appears to be part of open-source intelligence reporting (likely Ukrainian defense intelligence) documenting Russian drone components for identification purposes. The watermarks suggest it's from defense analysis Telegram channels.
+
+      Is there something specific you'd like to know about this document?

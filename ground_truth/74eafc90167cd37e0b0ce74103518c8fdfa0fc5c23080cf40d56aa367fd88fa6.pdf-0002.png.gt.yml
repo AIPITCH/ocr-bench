@@ -1,0 +1,321 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: 74eafc90167cd37e0b0ce74103518c8fdfa0fc5c23080cf40d56aa367fd88fa6.pdf-0002.png
+sha256: 1e37796a2b74e9403fc968087e4fd4c5198e5c2811dc00f9f2a0851bcf0152be
+prompts:
+  json-bboxes:
+    items:
+    - text: Розглянемо послідовність побудови Сцени в додатку Кропива для здійснення
+      bbox: [75, 137, 913, 158]
+      polygon: [[75, 137], [913, 137], [913, 158], [75, 158]]
+    - text: FPV місії.
+      bbox: [75, 170, 195, 190]
+      polygon: [[75, 170], [195, 170], [195, 190], [75, 190]]
+    - text: 'Припустимо додаток вже налаштовано для роботи:'
+      bbox: [120, 200, 595, 220]
+      polygon: [[120, 200], [595, 200], [595, 220], [120, 220]]
+    - text: «Кропива Мапа» встановлена і користувач авторизований.
+      bbox: [145, 240, 715, 260]
+      polygon: [[145, 240], [715, 240], [715, 260], [145, 260]]
+    - text: Встановлені додаткові модулі типу «Ресурси Кропива», «Тената Групи».
+      bbox: [145, 265, 835, 285]
+      polygon: [[145, 265], [835, 265], [835, 285], [145, 285]]
+    - text: Для планованого регіону місії вже завантажено Ресурси – топнові з бажаним
+      bbox: [145, 290, 910, 310]
+      polygon: [[145, 290], [910, 290], [910, 310], [145, 310]]
+    - text: максимальним масштабом, карти висот, написи.
+      bbox: [145, 315, 545, 335]
+      polygon: [[145, 315], [545, 315], [545, 335], [145, 335]]
+    - text: 'Отримуємо вихідні данні від командування для початку планування:'
+      bbox: [120, 345, 730, 365]
+      polygon: [[120, 345], [730, 345], [730, 365], [120, 365]]
+    - text: координати основних та додатковых Цілей (56-98697, 56-70642; 56-99121,
+      bbox: [145, 385, 915, 405]
+      polygon: [[145, 385], [915, 385], [915, 405], [145, 405]]
+    - text: 56-68563; 56-98911, 56-72813)
+      bbox: [145, 410, 455, 430]
+      polygon: [[145, 410], [455, 410], [455, 430], [145, 430]]
+    - text: координати дозволеного місця злоту/посадки (56-92600, 56-67909).
+      bbox: [145, 435, 850, 455]
+      polygon: [[145, 435], [850, 435], [850, 455], [145, 455]]
+    - text: отримуємо вимогу покищо не літати над найближчими населеними пунктами.
+      bbox: [145, 460, 905, 480]
+      polygon: [[145, 460], [905, 460], [905, 480], [145, 480]]
+    - text: 1. Створюємо нову Сцену
+      bbox: [75, 490, 435, 520]
+      polygon: [[75, 490], [435, 490], [435, 520], [75, 520]]
+    - text: В лівому верхньому куку знаходимо кнопку з трьома горизональними лініями – вона
+      bbox: [120, 525, 915, 545]
+      polygon: [[120, 525], [915, 525], [915, 545], [120, 545]]
+    - text: відкриває в правій бічній панелі перелік всіх сцен на цьому пристрої. Одначально ми можемо
+      bbox: [75, 550, 915, 570]
+      polygon: [[75, 550], [915, 550], [915, 570], [75, 570]]
+    - text: редагати тільки одну сцену – її виділено синім кольором в переліку, всі інші жовті.
+      bbox: [75, 575, 855, 595]
+      polygon: [[75, 575], [855, 575], [855, 595], [75, 595]]
+    - text: В цьому переліку кнопками та можна керувати видимість об'єктів сцен
+      bbox: [75, 600, 915, 620]
+      polygon: [[75, 600], [915, 600], [915, 620], [75, 620]]
+    - text: під поточною сценою на карті. Поточна сцена завжди видима.
+      bbox: [75, 625, 640, 645]
+      polygon: [[75, 625], [640, 625], [640, 645], [75, 645]]
+    - text: Перелік всіх сцен
+      bbox: [205, 650, 375, 670]
+      polygon: [[205, 650], [375, 650], [375, 670], [205, 670]]
+    - text: Створити нову
+      bbox: [520, 650, 650, 670]
+      polygon: [[520, 650], [650, 650], [650, 670], [520, 670]]
+    - text: Сцена 1
+      bbox: [210, 695, 255, 710]
+      polygon: [[210, 695], [255, 695], [255, 710], [210, 710]]
+    - text: '13.8'
+      bbox: [95, 765, 125, 780]
+      polygon: [[95, 765], [125, 765], [125, 780], [95, 780]]
+    - text: ФУНКЦІІ КАРТА ТОПО
+      bbox: [475, 690, 625, 705]
+      polygon: [[475, 690], [625, 690], [625, 705], [475, 705]]
+    - text: Сцени
+      bbox: [470, 710, 510, 725]
+      polygon: [[470, 710], [510, 710], [510, 725], [470, 725]]
+    - text: LT PROF
+      bbox: [520, 730, 565, 742]
+      polygon: [[520, 730], [565, 730], [565, 742], [520, 742]]
+    - text: тест
+      bbox: [520, 760, 545, 772]
+      polygon: [[520, 760], [545, 760], [545, 772], [520, 772]]
+    - text: Сцена 1
+      bbox: [520, 790, 565, 802]
+      polygon: [[520, 790], [565, 790], [565, 802], [520, 802]]
+    - text: +
+      bbox: [620, 710, 635, 725]
+      polygon: [[620, 710], [635, 710], [635, 725], [620, 725]]
+    - text: ФУНКЦІІ КАРТА ТОПО
+      bbox: [715, 690, 865, 705]
+      polygon: [[715, 690], [865, 690], [865, 705], [715, 705]]
+    - text: Сцени
+      bbox: [710, 710, 750, 725]
+      polygon: [[710, 710], [750, 710], [750, 725], [710, 725]]
+    - text: LT PROF
+      bbox: [760, 730, 805, 742]
+      polygon: [[760, 730], [805, 730], [805, 742], [760, 742]]
+    - text: тест
+      bbox: [760, 760, 785, 772]
+      polygon: [[760, 760], [785, 760], [785, 772], [760, 772]]
+    - text: Сцена 1
+      bbox: [760, 790, 805, 802]
+      polygon: [[760, 790], [805, 790], [805, 802], [760, 802]]
+    - text: Сцена 2
+      bbox: [760, 820, 805, 832]
+      polygon: [[760, 820], [805, 820], [805, 832], [760, 832]]
+  plain-text-ocr:
+    text: |-
+      [Header emblem/logo at top center]
+
+      Розглянемо послідовність побудови Сцени в додатку Кропива для здійснення
+      FPV місії.
+      Припустимо додаток вже налаштовано для роботи:
+      ✓ «Кропива Мапа» встановлена і користуваторизований.
+      ✓ Встановлені додаткові модулі типу «Ресурси Кропива», «Тената Групи».
+      ✓ Для планового регіону місії вже завантажено Ресурси – таноми з бажаним
+      максимальним масштабом, висот, написи.
+      Отримаємо вхідні данні від командування для початку планування:
+      ✓ координати основних та додаткових Цілей (56-98697, 56-70642; 56-99121,
+      56-68563; 56-98911, 56-72813)
+      ✓ координати дозведеного місця зльоту/посадки (56-92600, 56-67909).
+      ✓ отримаємо вимогу покицо не літи над найближчимаселеними пунктами.
+
+      1. Створюємо нову Сцену
+      В лівому верхньому куку знаходимо кнопку з трьома горизональними лініми – вона
+      відкриває в правій бічній панелі перелік всіх сцен на цьому пристрої. Одочасно ми можемо
+      редагувати тільки одну сцену – її виділено синім кольором в переліку, всі інші жовті.
+      В цьому переліку кнопками [eye icon] та [icon] можна керувати видимість об'єктів сцени
+      під поточною сценою на карті. Поточна сцена завжди видима.
+
+      Перелік всіх сцен
+      Створити нову
+
+      [Screenshot 1 — mobile map interface]
+      Сцена 1
+      13.8
+
+      [Screenshot 2]
+      ФУНКЦІ КАРТА ТОПО
+      Сцены
+      LT PROF
+      тест
+      Сцена 1
+
+      [Screenshot 3]
+      ФУНКЦІ КАРТА ТОПО
+      Сцены
+      LT PROF
+      тест
+      Сцена 1
+      Сцена 2
+
+      [WATERMARK]BEREGINI (diagonal watermark repeated across entire page)
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a page of a Ukrainian-language instructional document (with a repeating diagonal "BEREGINI" watermark) explaining how to create a new "Сцена" (Scene) in the "Кропива" (Kropyva) app for planning an FPV mission. It combines explanatory text with three annotated screenshots of the mobile app's interface.
+
+      ## Document Text
+
+      **Introductory paragraph:**
+      "Розглянемо послідовність побудови Сцени в додатку Кропива для здійснення FPV місії."
+
+      **Assumptions (with checkmarks):**
+      - «Кропива Мапа» встановлена і користуватор авторизований.
+      - Встановлені додаткові модулі типу «Ресурси Кропива», «Тенета Групи».
+      - Для планованого регіону місії вже завантажено Ресурси – топоними з бажаним максимальним масшабом, висотой, написи.
+
+      **Incoming data from command (with checkmarks):**
+      - координати основних та додатковых Цілей (56-98697, 56-70642; 56-99121, 56-68563; 56-98911, 56-72813)
+      - координати дозволеного місця зльоту/посадки (56-92600, 56-67909)
+      - отримуємо вимогу покищо не літи над найближчим населеними пунктами.
+
+      **Section 1 — "Створюємо нову Сцену":**
+      "В лівому верхньому кутку знаходимо кнопку з трьома горизональними лініями – вона відкриває в правій бічній панелі перелік усіх сцен на этому пристрої. Одочасно ми можемо редагувати тількі одну сцену – її виділено синім кольором в переліку, всі інші жовті."
+
+      "В цьому переліку кнопками [eye icon] та [icon] можно керувати видимість об'єктів сцени під поточною сценою на карті. Поточна сцена завжди видима."
+
+      ## Screenshots
+
+      Three interface images are shown in a row, connected by red annotation arrows/boxes:
+
+      1. **"Перелік всіх сцен"** — A map view with a toolbar across the top. A red box highlights the hamburger menu icon (three horizontal lines) in the upper-left corner. Next to it are a person icon labeled "Сцена 1" and a chat-bubble icon. Below are map tool icons, and the map shows a route path and a small scale box.
+
+      2. **"Створити нову"** — The left panel is now open under a header "Сцени." It lists scenes: "LT PROF," "тест," and "Сцена 1" (highlighted blue). The top tab bar reads "ФУНКЦІЇ КАРТА ТОПО." A red box highlights a "+" button in the top-right, indicating scene creation.
+
+      3. **Third screenshot** — The same scenes list, now with "Сцена 2" highlighted in blue, showing a newly created scene selected.
+
+      Red arrows trace the workflow: from the hamburger menu (screenshot 1) to the opened panel (screenshot 2), and from the "+" button to the new "Сцена 2" (screenshot 3).
+
+      **Note:** The image contains several apparent typos in the Ukrainian text (e.g., "данимі," "Одочасно," "тількі"), transcribed as written.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | mixed'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] logo 1 | location | top-center'
+    - '[OBJECT] logo 1 | shape | shield with eye'
+    - '[OBJECT] watermark | content | BEREGINI'
+    - '[OBJECT] UI screenshot 1 | location | bottom-left'
+    - '[OBJECT] UI screenshot 2 | location | bottom-center'
+    - '[OBJECT] UI screenshot 3 | location | bottom-right'
+    - '[OBJECT] red annotation box 1 | location | bottom-left'
+    - '[OBJECT] red annotation box 2 | location | bottom-center'
+    - '[OBJECT] red annotation box 3 | location | bottom-right'
+    - '[OBJECT] red annotation arrow | location | center'
+    - '[COUNT] UI screenshot | number | 3'
+    - '[COUNT] watermark | number | many (estimated)'
+    - '[TEXT] intro paragraph | content | Розглянемо послідовність побудови Сцени в додатку Кропива для здійснення FPV місії.'
+    - '[TEXT] paragraph | content | Припустимо додаток вже налаштовано для роботи:'
+    - '[TEXT] bullet | content | «Кропива Мапа» встановлена і користуватор авторизований.'
+    - '[TEXT] bullet | content | Встановлені додаткові модулі типу «Ресурси Кропива», «Тенета Групи».'
+    - '[TEXT] bullet | content | Для планованого регіону місії вже завантажено Ресурси – топониви з бажаним максимальним масштабом,
+      висоты написи.'
+    - '[TEXT] paragraph | content | Отримаємо вхідні данні від командування для початку планування:'
+    - '[TEXT] bullet | content | координати основних та додаткових Цілей (56-98697, 56-70642; 56-99121, 56-68563; 56-98911,
+      56-72813)'
+    - '[TEXT] bullet | content | координати дозволеного місця зльоту/посадки (56-92600, 56-67909).'
+    - '[TEXT] bullet | content | отримаємо вимогу [unclear] не літи над [unclear] пунктами.'
+    - '[TEXT] heading | content | 1. Створюємо нову Сцену'
+    - '[TEXT] paragraph | content | В лівому верхньому кутку знаходимо кнопку з трьома горизональними лініями – вона відкриває
+      в правій бічній панелі перелік всіх сцен на цьому пристрої. Одочасно ми можемо редагувати тільки одну сцену – її виділено
+      синім кольором в переліку, всі інші жовті.'
+    - '[TEXT] paragraph | content | В цьому переліку кнопками [unclear] та [unclear] можна керувати видимість об''єктів сцени
+      під поточною сценою на карті. Поточна сцена завжди видима.'
+    - '[TEXT] caption | content | Перелік всіх сцен'
+    - '[TEXT] caption | content | Створити нову'
+    - '[TEXT] screenshot 1 header | content | Сцена 1'
+    - '[TEXT] screenshot 1 value | content | 13.8'
+    - '[TEXT] screenshot 2 top bar | content | ФУНКЦІЇ КАРТА ТОПО'
+    - '[TEXT] screenshot 2 header | content | Сцены'
+    - '[TEXT] screenshot 2 menu item | content | LT PROF'
+    - '[TEXT] screenshot 2 menu item | content | тест'
+    - '[TEXT] screenshot 2 menu item | content | Сцена 1'
+    - '[TEXT] screenshot 3 top bar | content | ФУНКЦІЇ КАРТА ТОПО'
+    - '[TEXT] screenshot 3 header | content | Сцены'
+    - '[TEXT] screenshot 3 menu item | content | LT PROF'
+    - '[TEXT] screenshot 3 menu item | content | тест'
+    - '[TEXT] screenshot 3 menu item | content | Сцена 1'
+    - '[TEXT] screenshot 3 menu item | content | Сцена 2'
+    - '[DATA] coordinate pair | value | 56-98697, 56-70642'
+    - '[DATA] coordinate pair | value | 56-99121, 56-68563'
+    - '[DATA] coordinate pair | value | 56-98911, 56-72813'
+    - '[DATA] coordinate pair | value | 56-92600, 56-67909'
+    - '[STYLE] dominant color | color | white background with black text'
+    - '[STYLE] accent color | color | yellow header line'
+    - '[LIMITATION] text | bottom-right bullet | partially illegible'
+    - '[LIMITATION] icon | text | two visibility icons rendered as [unclear]'
+    - '[LIMITATION] image | watermark | "BEREGINI" repeated diagonally obscures text'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | screenshot'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] header | color | yellow and black'
+    - '[OBJECT] logo | color | black and yellow'
+    - '[OBJECT] app screenshot 1 | color | black and white'
+    - '[OBJECT] app screenshot 2 | color | black, yellow and blue'
+    - '[OBJECT] app screenshot 3 | color | black, yellow and blue'
+    - '[OBJECT] watermark | color | gray'
+    - '[OBJECT] arrow | color | red'
+    - '[OBJECT] highlight box | color | red'
+    - '[COUNT] app screenshot | number | 3'
+    - '[POSITION] logo | location | top-center'
+    - '[POSITION] app screenshot 1 | location | bottom-left'
+    - '[POSITION] app screenshot 2 | location | bottom-center'
+    - '[POSITION] app screenshot 3 | location | bottom-right'
+    - '[POSITION] watermark | location | covering whole page'
+    - '[TEXT] intro line | content | Розглянемо послідовність побудови Сцени в додатку Кропива для здійснення FPV місії.'
+    - '[TEXT] subheading | content | 1. Створюємо нову Сцену'
+    - '[TEXT] left screenshot label | content | Перелік всіх сцен'
+    - '[TEXT] center screenshot label | content | Створити нову'
+    - '[TEXT] app screenshot 1 label | content | Сцена 1'
+    - '[TEXT] app screenshot 1 value | content | 13.8'
+    - '[TEXT] top bar | content | ФУНКЦІІ КАРТА ТОПО'
+    - '[TEXT] panel title | content | Сцени'
+    - '[TEXT] scene entry 1 | content | LT PROF'
+    - '[TEXT] scene entry 2 | content | тест'
+    - '[TEXT] scene entry 3 | content | Сцена 1'
+    - '[TEXT] scene entry 4 | content | Сцена 2'
+    - '[WATERMARK] watermark 1 | content | BEREGINI'
+    - '[DATA] coordinates | value | 56-98697, 56-70642; 56-99121, 56-68563; 56-98911, 56-72813'
+    - '[DATA] landing coordinates | value | 56-92600, 56-67909'
+    - '[LIMITATION] image | watermark | partially covers text'
+  empty:
+    text: |-
+      It looks like you've shared a page from an instructional document (in Ukrainian) for the **Кропива (Kropyva)** app — a Ukrainian drone navigation/mission planning tool — with a "BEREGINI" watermark suggesting it's from a training program.
+
+      Here's a quick summary of what the document covers:
+
+      ## Overview
+      The page walks through the sequence of building a **Scene (Сцена)** in Kropyva for planning an FPV mission.
+
+      ## Setup assumptions
+      - Kropyva Map is installed and the user is logged in
+      - Additional modules installed ("Kropyva Resources," "Teneta Grupy")
+      - Terrain sheets, elevation maps, and labels pre-loaded for the target region
+
+      ## Initial data received from command
+      - Coordinates of main and additional **targets**
+      - Coordinates of the approved **takeoff/landing site**
+      - Standing order not to fly over nearby populated areas
+
+      ## Step 1 — Create a new scene
+      - Tap the **three-horizontal-lines button** (top-left) to open the scene list in the right panel
+      - Only **one scene can be edited at a time** (highlighted in blue; others appear yellow)
+      - **Eye / eye-with-slash buttons** toggle visibility of scene objects beneath the current scene on the map (the active scene is always visible)
+      - The screenshots show the red arrows pointing to the menu button and the "+" button used to create a new scene
+
+      ---
+
+      **How can I help you with this?** For example, I can:
+      - Provide a full **English translation** of the text
+      - Explain any specific part in more detail
+      - Help summarize or reformat it for training materials
+
+      Just let me know what you need.

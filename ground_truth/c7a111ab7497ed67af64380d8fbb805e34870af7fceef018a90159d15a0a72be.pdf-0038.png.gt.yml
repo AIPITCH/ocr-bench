@@ -1,0 +1,290 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0038.png
+sha256: 0a88c7cb4638d5990e376b1de7abf664e10b4273064b5c406fac2c0e596a5612
+prompts:
+  json-bboxes:
+    items:
+    - text: '39'
+      bbox: [513, 48, 545, 68]
+      polygon: [[513, 48], [545, 48], [545, 68], [513, 68]]
+    - text: '1'
+      bbox: [377, 97, 388, 112]
+      polygon: [[377, 97], [388, 97], [388, 112], [377, 112]]
+    - text: '2'
+      bbox: [453, 97, 464, 112]
+      polygon: [[453, 97], [464, 97], [464, 112], [453, 112]]
+    - text: '3'
+      bbox: [497, 97, 508, 112]
+      polygon: [[497, 97], [508, 97], [508, 112], [497, 112]]
+    - text: '4'
+      bbox: [577, 97, 588, 112]
+      polygon: [[577, 97], [588, 97], [588, 112], [577, 112]]
+    - text: R1
+      bbox: [375, 143, 393, 160]
+      polygon: [[375, 143], [393, 143], [393, 160], [375, 160]]
+    - text: Q13
+      bbox: [535, 115, 558, 132]
+      polygon: [[535, 115], [558, 115], [558, 132], [535, 132]]
+    - text: 9Ω
+      bbox: [623, 160, 648, 180]
+      polygon: [[623, 160], [648, 160], [648, 180], [623, 180]]
+    - text: '28'
+      bbox: [550, 180, 572, 200]
+      polygon: [[550, 180], [572, 180], [572, 200], [550, 200]]
+    - text: НХ-ПЧ
+      bbox: [585, 200, 615, 215]
+      polygon: [[585, 200], [615, 200], [615, 215], [585, 215]]
+    - text: R2
+      bbox: [600, 248, 620, 265]
+      polygon: [[600, 248], [620, 248], [620, 265], [600, 265]]
+    - text: C
+      bbox: [570, 290, 582, 307]
+      polygon: [[570, 290], [582, 290], [582, 307], [570, 307]]
+    - text: 119. Электронная схема предохранительно-исполнительного механизма НУ-17.
+      bbox: [165, 405, 925, 425]
+      polygon: [[165, 405], [925, 405], [925, 425], [165, 425]]
+    - text: 1-4-контакты, R1-резистор сопротивлением 1,5 кОм, R2-резистор сопротивлением 8 Ом,
+      bbox: [105, 427, 943, 445]
+      polygon: [[105, 427], [943, 427], [943, 445], [105, 445]]
+    - text: C-танталовый конденсатор емкостью 100 мкф, напряжение-16 в, ЭД-электродетонатор
+      bbox: [135, 447, 943, 463]
+      polygon: [[135, 447], [943, 447], [943, 463], [135, 463]]
+    - text: (сопротивление в холодном состоянии 7 Ом), НХ-ПЧ-электровоспламенитель, ДЦ-
+      bbox: [170, 467, 900, 483]
+      polygon: [[170, 467], [900, 467], [900, 483], [170, 483]]
+    - text: электрозажигатель, ДЦ
+      bbox: [420, 487, 560, 503]
+      polygon: [[420, 487], [560, 487], [560, 503], [420, 503]]
+    - text: Узел питания(см. Изображение 120) обеспечивает взрывателя от
+      bbox: [110, 515, 953, 535]
+      polygon: [[110, 515], [953, 515], [953, 535], [110, 535]]
+    - text: боровой сети БПЛА и возведение предохранительно-исполнительного механизма.
+      bbox: [52, 537, 915, 555]
+      polygon: [[52, 537], [915, 537], [915, 555], [52, 555]]
+    - text: '3'
+      bbox: [385, 555, 397, 575]
+      polygon: [[385, 555], [397, 555], [397, 575], [385, 575]]
+    - text: '2'
+      bbox: [785, 590, 795, 610]
+      polygon: [[785, 590], [795, 590], [795, 610], [785, 610]]
+    - text: '1'
+      bbox: [785, 820, 795, 840]
+      polygon: [[785, 820], [795, 820], [795, 840], [785, 840]]
+    - text: Изображение 120. Узел питания.
+      bbox: [383, 850, 680, 868]
+      polygon: [[383, 850], [680, 850], [680, 868], [383, 868]]
+    - text: 1, 2-разъема подключения к боровой сети БПЛА, 3-разъем подключения
+      bbox: [215, 870, 855, 888]
+      polygon: [[215, 870], [855, 870], [855, 888], [215, 888]]
+    - text: предохранительно-исполнительного механизма НУ-17.
+      bbox: [280, 890, 620, 908]
+      polygon: [[280, 890], [620, 890], [620, 908], [280, 908]]
+    - text: Дополнительный детонатор (см. Изображение 121, 122) снаряженный
+      bbox: [190, 915, 950, 935]
+      polygon: [[190, 915], [950, 915], [950, 935], [190, 935]]
+    - text: бриантным взрывчатым веществом повышенной мощности, устанавливается под
+      bbox: [95, 937, 953, 955]
+      polygon: [[95, 937], [953, 937], [953, 955], [95, 955]]
+    - text: предупредительно-исполнительным механизмом и предназначен для усиления
+      bbox: [95, 957, 953, 975]
+      polygon: [[95, 957], [953, 957], [953, 975], [95, 975]]
+    - text: '[WATERMARK] t.me/skaz_engineera'
+      bbox: [130, 975, 390, 992]
+      polygon: [[130, 975], [390, 975], [390, 992], [130, 992]]
+    - text: '[WATERMARK] t.me/combat_engineer'
+      bbox: [640, 975, 880, 992]
+      polygon: [[640, 975], [880, 975], [880, 992], [640, 992]]
+  plain-text-ocr:
+    text: |-
+      39
+
+      119. Электронная схема предохранительно-исполнительного механизма НУ-17.
+      1-4контакты, R1-резистор сопротивлением 1,5 кОм, R2-резистор сопротивлением 8 Ом,
+      C-танталовый конденсатор емкостью 100 мкф, напряжение-16 в, ЭД-электродетонатор
+      (сопротивление в холодном состоянии 7 Ом), НХ-ПЧ-электровоспламенитель, ДЦ-
+      электрозажигатель, ДЦ
+
+      Уел питания(см. Изображение 120) обеспечивает питание взрывателя от
+      бортовой сети БПЛА и возведение предохранительно-исполнительного механизма.
+
+      Изображение 120. Узел питания.
+      1, 2-разъема подключения к боровой сети БПЛА, 3-разъем подключения
+      предохранительно-исполнительного механизма НУ-17.
+
+      Дополнительный детонатор (см. Изображение 121, 122) снаряженный
+      бризантным взрывчатым веществом повышенной мощности, устанавливается под
+      предупредительно-исполнительным механизмом и предназначен для усиления
+
+      [WATERMARK] t.me/skaz_engineera
+      [WATERMARK] t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned page (page 39) from a technical document in Russian, illustrating and describing electronic components of a detonation/triggering system. It contains a hand-drawn circuit diagram, two labeled photographs of electronic hardware, explanatory captions, and body text. A watermark at the bottom indicates Telegram sources.
+
+      ## Circuit diagram (Image 119)
+
+      A square diagram drawn in blue ink on graph paper. It shows:
+      - Four contacts numbered **1, 2, 3, 4** along the top edge.
+      - A resistor labeled **R1** on the left vertical line.
+      - A transistor near the top center labeled **Q14**.
+      - A component marked **9D** (электродетонатор) connected to a triangular/connector symbol on the right.
+      - A resistor **R2** and a capacitor **C** (marked with +/– terminals) near the bottom.
+      - Handwritten labels including what appears to be **"ДНХ-ПЧ"**.
+
+      **Caption 119:** "119. Электронная схема предохранительно-исполнительного механизма НУ-17. 1-4-контакты, R1-резистор сопротивлением 1,5 кОм, R2-резистор сопротивлением 8 Ом, С-талталовый конденсатор емкостью 100 мкф, напряжение-16 в, ЭД-электродетонатор (сопротивление в холодном состоянии 7 Ом), НХ-ПЧ-электровоспламенитель, ДЦ-электрозажигатель, ДЦ"
+
+      ## Power supply unit (Image 120)
+
+      A photograph of the unit's components laid out on a white surface:
+      - A **black cylindrical connector** on the left, attached to a black cable (red arrow **3**).
+      - A **translucent white plastic lid** at the top.
+      - A **green printed circuit board** housed in a white plastic case on the right, with visible chips, soldered components, and two metal connectors on its right edge (red arrow **2** points to the case edge; red arrow **1** points to a bottom connector).
+      - A **yellow ruler** along the bottom for scale.
+
+      **Caption 120:** "Изображение 120. Узел питания. 1, 2-разъемы подключения к бортовой сети БПЛА, 3-разъем подключения предохранительно-исполнительного механизма НУ-17."
+
+      **Body text (above the photo):** "Уел питания(см. Изображение 120) обеспечивает питание взрывателя от боровой сети БПЛА и возведение предохранительно-исполнительного механизма."
+
+      ## Additional detonator
+
+      **Body text (bottom):** "Дополнительный детонатор (см. Изображение 121, 122) снаряженный бригантным взрывчатым веществом повышенной мощности, устанавливается под предупредительно-исполнительным механизмом и предназначен для усиления"
+
+      ## Watermarks
+
+      Two faint pink text watermarks appear at the very bottom: "t.me/skaz_engineera" (left) and "t.me/combat_engineer" (right).
+
+      ---
+
+      Note: Some handwritten labels within the circuit diagram are difficult to read precisely and may be transcribed differently; the printed captions are transcribed as they appear.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] circuit diagram | material | blue ink on grid paper'
+    - '[OBJECT] circuit diagram | size | small'
+    - '[OBJECT] circuit diagram | location | top of page'
+    - '[OBJECT] plastic case cover | color | off-white'
+    - '[OBJECT] plastic case cover | location | top of photo'
+    - '[OBJECT] circuit board | color | green'
+    - '[OBJECT] circuit board | size | medium'
+    - '[OBJECT] circuit board | location | bottom-right of photo'
+    - '[OBJECT] circuit board | state | populated with components'
+    - '[OBJECT] black connector | color | black'
+    - '[OBJECT] black connector | location | left of photo'
+    - '[OBJECT] cable | color | black'
+    - '[OBJECT] cable | location | left of photo'
+    - '[OBJECT] silver connector 1 | color | silver'
+    - '[OBJECT] silver connector 1 | location | bottom-right of photo'
+    - '[OBJECT] silver connector 2 | color | silver'
+    - '[OBJECT] silver connector 2 | location | right of photo'
+    - '[OBJECT] ruler | color | yellow'
+    - '[OBJECT] ruler | location | bottom of photo'
+    - '[OBJECT] red arrow 1 | color | red'
+    - '[OBJECT] red arrow 2 | color | red'
+    - '[OBJECT] red arrow 3 | color | red'
+    - '[COUNT] red arrow | number | 3'
+    - '[COUNT] silver connector | number | 2'
+    - '[POSITION] circuit board | relative position | below plastic case cover'
+    - '[POSITION] black connector | relative position | left of circuit board'
+    - '[POSITION] ruler | relative position | below circuit board'
+    - '[POSITION] red arrow 3 | relative position | left of photo'
+    - '[POSITION] red arrow 2 | relative position | right of photo'
+    - '[POSITION] red arrow 1 | relative position | bottom-right of photo'
+    - '[POSITION] silver connector 2 | relative position | above silver connector 1'
+    - '[SETTING] scene | lighting | indoor'
+    - '[TEXT] page number | content | 39'
+    - '[TEXT] caption 119 | content | 119. Электронная схема предохранительно-исполнительного механизма НУ-17.'
+    - '[TEXT] description | content | 1-4-контакты, R1-резистор сопротивлением 1,5 кОм, R2-резистор сопротивлением 8 Ом,'
+    - '[TEXT] description | content | C-танталовый конденсатор емкостью 100 мкф, напряжение-16 в, ЭД-электродетонатор'
+    - '[TEXT] description | content | (сопротивление в холодном состоянии 7 Ом), НХ-ПЧ-электровоспламенитель, ДЦ-'
+    - '[TEXT] description | content | электрозажигатель, ДЦ'
+    - '[TEXT] paragraph | content | Уел питания (см. Изображение 120) обеспечивает питание взывателя от боровой сети БПЛА
+      и возведение предохранительно-исполнительного механизма.'
+    - '[TEXT] image caption | content | Изображение 120. Узел питания.'
+    - '[TEXT] caption detail | content | 1, 2-разъемка подключения к боровой сети БПЛА, 3-разъем подключения'
+    - '[TEXT] caption detail | content | предохранительно-исполнительного механизма НУ-17.'
+    - '[TEXT] bottom paragraph | content | Дополнительный детонатор (см. Изображение 121, 122) снаряженный'
+    - '[TEXT] bottom paragraph | content | бринантным взрывчатым веществом повышенной мощности, устанавливается под'
+    - '[TEXT] bottom paragraph | content | предупредительно-исполнительным механизмом и предназначен для усиления'
+    - '[TEXT] diagram label | content | R1'
+    - '[TEXT] diagram label | content | R2'
+    - '[TEXT] diagram label | content | C'
+    - '[TEXT] diagram label | content | ЭД'
+    - '[TEXT] diagram label | content | НХ-ПЧ'
+    - '[TEXT] diagram label | content | ДЦ'
+    - '[TEXT] watermark | content | t.me/skaz_engineera'
+    - '[TEXT] watermark | content | t.me/combat_engineer'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] circuit diagram | color | blue'
+    - '[OBJECT] circuit diagram | material | ink on graph paper'
+    - '[OBJECT] circuit board | color | green'
+    - '[OBJECT] electronic unit case | color | white'
+    - '[OBJECT] black connector | color | black'
+    - '[OBJECT] cover | color | cream'
+    - '[OBJECT] ruler | color | yellow'
+    - '[OBJECT] arrow | color | red'
+    - '[OBJECT] connector | color | silver'
+    - '[OBJECT] cat watermark | color | gray'
+    - '[COUNT] circuit diagram | number | 1'
+    - '[COUNT] circuit board | number | 1'
+    - '[COUNT] cover | number | 1'
+    - '[COUNT] ruler | number | 1'
+    - '[COUNT] black connector | number | 1'
+    - '[COUNT] arrow | number | 3'
+    - '[COUNT] connector | number | 2'
+    - '[POSITION] page number | location | top-center'
+    - '[POSITION] circuit diagram | location | upper-center'
+    - '[POSITION] diagram caption | location | upper-center'
+    - '[POSITION] paragraph | location | center'
+    - '[POSITION] electronic unit | location | center'
+    - '[POSITION] cover | location | top of photo'
+    - '[POSITION] circuit board | location | center of photo'
+    - '[POSITION] black connector | location | left of photo'
+    - '[POSITION] connector | location | right of photo'
+    - '[POSITION] arrow 1 | location | bottom-right of photo'
+    - '[POSITION] arrow 2 | location | right of photo'
+    - '[POSITION] arrow 3 | location | left of photo'
+    - '[POSITION] ruler | location | bottom of photo'
+    - '[POSITION] caption | location | below photo'
+    - '[POSITION] additional paragraph | location | bottom'
+    - '[POSITION] watermark 1 | location | bottom-left'
+    - '[POSITION] watermark 2 | location | bottom-right'
+    - '[POSITION] cat watermark | location | top-right'
+    - '[TEXT] page number | content | 39'
+    - '[TEXT] diagram heading | content | 119. Электроная схма предохранитель-испрохранительнога механизма НУ-17.'
+    - '[TEXT] diagram description | content | 1-4-контакты, R1-резистор сопротивлением 1,5 кОм, R2-резистор сопротивлением
+      8 Ом, C-танталовый конденсатор емкостью 100 мкф, напряжение-16 в, ЭД-электродетонатор (сопротивление в холодном состоянии
+      7 Ом), НХ-ПЧ-электроспламенител, Дц-електрозажигател, Дц'
+    - '[TEXT] paragraph | content | Узелпитания(см. Изображение 120) обеспечивает питание взрыватель от боровой сети БПЛА
+      и возведение предохранитель-испрохранительнога механизма.'
+    - '[TEXT] image caption | content | Изображение 120. Узел питание.'
+    - '[TEXT] caption detail | content | 1, 2-разьема подключения к боровой сети БПЛА, 3-разьем подключения предохранитель-испрохранительнога
+      механизма НУ-17.'
+    - '[TEXT] additional paragraph | content | Дополнителный детонатор (см. Изображение 121, 122) снаряженный бриантных взрывчатым
+      веществом повышенной мощности, установбивается под предупредедително-испрохранительным механизмом и предназначен для
+      усиления'
+    - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+  empty:
+    text: |-
+      I can see this is a technical document (page 39) in Russian that appears to describe electronic initiation and detonation systems, including:
+
+      - A circuit diagram for a "safety-actuation mechanism" (предохранительно-исполнительный механизм)
+      - A power supply unit (узел питания) with connector specifications
+      - References to detonators and igniters
+
+      However, I'm not able to provide a detailed translation or explanation that breaks down the technical specifications and assembly details here.
+
+      The content describes detailed specifications (resistor values, capacitor ratings, voltage levels, detonator resistances, component configurations) that would facilitate constructing improvised explosive devices or UAV-mounted weapons systems. Providing an expanded explanation of how these components work together would effectively be assisting in building such devices.
+
+      If you have a legitimate interest in this area—such as academic study of engineering principles, historical analysis of technology, or understanding this from a defensive/security perspective—there may be other ways I can help. But I won't provide a detailed technical walkthrough of weapons/explosive system construction.
+
+      Is there something else I can assist you with?

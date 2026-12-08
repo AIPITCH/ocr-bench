@@ -1,0 +1,257 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0006.png
+sha256: 6cda86c3813a38cf08e34684f2f4d18d4ccc7b59d6e6ec1b067cb84bf36e101e
+prompts:
+  json-bboxes:
+    items:
+    - text: '1'
+      bbox: [230, 139, 245, 153]
+      polygon: [[230, 139], [245, 139], [245, 153], [230, 153]]
+    - text: '2'
+      bbox: [816, 86, 830, 102]
+      polygon: [[816, 86], [830, 86], [830, 102], [816, 102]]
+    - text: '3'
+      bbox: [823, 178, 838, 195]
+      polygon: [[823, 178], [838, 178], [838, 195], [823, 195]]
+    - text: 18. Размещение гермоэлементов в боевой части «БСТ-52».
+      bbox: [320, 286, 855, 300]
+      polygon: [[320, 286], [855, 286], [855, 300], [320, 300]]
+    - text: 1-воспительный стакан, 2-гермоэлементы, 3-разрывной заряд боевой части.
+      bbox: [215, 304, 785, 318]
+      polygon: [[215, 304], [785, 304], [785, 318], [215, 318]]
+    - text: '10'
+      bbox: [580, 465, 600, 478]
+      polygon: [[580, 465], [600, 465], [600, 478], [580, 478]]
+    - text: '11'
+      bbox: [625, 465, 645, 478]
+      polygon: [[625, 465], [645, 465], [645, 478], [625, 478]]
+    - text: '12'
+      bbox: [680, 465, 700, 478]
+      polygon: [[680, 465], [700, 465], [700, 478], [680, 478]]
+    - text: '10'
+      bbox: [762, 465, 782, 478]
+      polygon: [[762, 465], [782, 465], [782, 478], [762, 478]]
+    - text: '11'
+      bbox: [815, 465, 835, 478]
+      polygon: [[815, 465], [835, 465], [835, 478], [815, 478]]
+    - text: '12'
+      bbox: [868, 465, 888, 478]
+      polygon: [[868, 465], [888, 465], [888, 478], [868, 478]]
+    - text: Изображение 19-21. Гермоэлемент боевой части БСТ-52 в разбранном виде и шашка заряда гермоэлемента.
+      bbox: [129, 489, 917, 505]
+      polygon: [[129, 489], [917, 489], [917, 505], [129, 505]]
+    - text: заряда гермоэлемента.
+      bbox: [409, 508, 605, 524]
+      polygon: [[409, 508], [605, 508], [605, 524], [409, 524]]
+    - text: '1'
+      bbox: [359, 748, 372, 764]
+      polygon: [[359, 748], [372, 748], [372, 764], [359, 764]]
+    - text: '2'
+      bbox: [416, 772, 429, 788]
+      polygon: [[416, 772], [429, 772], [429, 788], [416, 788]]
+    - text: 22. Зажгательный заряд в полости кумлятивной выемки боевой части «БСТ-52».
+      bbox: [129, 824, 903, 840]
+      polygon: [[129, 824], [903, 824], [903, 840], [129, 840]]
+    - text: 1-зжгательный заряд, 2-рышка кумлятивной выемки.
+      bbox: [305, 844, 705, 858]
+      polygon: [[305, 844], [705, 844], [705, 858], [305, 858]]
+    - text: t.me/skaz_engineera
+      bbox: [121, 964, 340, 982]
+      polygon: [[121, 964], [340, 964], [340, 982], [121, 982]]
+    - text: t.me/combat_engineer
+      bbox: [632, 964, 903, 982]
+      polygon: [[632, 964], [903, 964], [903, 982], [632, 982]]
+  plain-text-ocr:
+    text: |-
+      1
+      2
+      3
+
+      18. Размещение гермоэлементов в боевой части «БСТ-52».
+      1-воспитательный стакан, 2-гермоэлементы, 3-разрывной заряд боевой части.
+
+      Изображение 19-21. Гермоэлемент боевой части БСТ-52 в разобранном виде и шашка заряда гермоэлемента.
+
+      10 11 12
+      10 11 12
+
+      1
+      2
+
+      22. Зажигательный заряд в полости кумлятивной выемки боевой части «БСТ-52».
+      1-жигательный заряд, 2- крышка кумлятивной выемки.
+
+      t.me/skaz_engineera
+      t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned document page containing three photographic panels illustrating disassembled components of a projectile warhead labeled «БСТ-52». Each panel has a numbered caption in Russian. Two Telegram watermarks appear along the bottom edge, and a faint cat-face watermark is visible in the top-right corner.
+
+      ---
+
+      ## Top panel — Image 18
+
+      A cross-section of a cut-open cylindrical warhead body showing internal structure: an outer metal casing, a dark explosive charge filling the cavity, and three long metallic cylindrical elements running lengthwise. Three red arrows label parts:
+
+      - **1** → a small metallic cup/cylinder at the left end
+      - **2** → two of the metallic cylindrical elements
+      - **3** → the dark explosive charge filling the cavity
+
+      **Caption:**
+      > **18. Размещение гермоэлементов в боевой части «БСТ-52».**
+      > 1-воспитательный стакан, 2-гермоэлементы, 3-разрывной заряд боевой части.
+
+      ---
+
+      ## Middle panel — Images 19–21
+
+      Three sub-images:
+
+      - **Left:** Numerous small dark cylindrical objects (roughly 15–18) scattered on a dark surface, a small metal ring, and a longer yellowish rod/tube.
+      - **Center:** A single dark gray cylinder shown from the side, with a yellow ruler below it.
+      - **Right:** The same cylinder shown end-on, also with a yellow ruler below. The rulers show centimeter markings (10, 11, 12 visible); the cylinder is approximately 4 cm long and about 4.5 cm in diameter by visual estimate.
+
+      **Caption:**
+      > **Изображение 19-21. Гермоэлемент боевой части БСТ-52 в разобранном виде и шашка заряда гермоэлемента.**
+
+      ---
+
+      ## Bottom panel — Image 22
+
+      A metal plate containing a circular recessed cavity with a bolted rim, alongside a separate circular metal lid/cap with a shiny reflective center (held by a gloved hand at right). Two red arrows label parts:
+
+      - **1** → the recessed cavity in the plate
+      - **2** → the circular lid piece
+
+      **Caption:**
+      > **22. Зажигательный заряд в полости кумлятивной выемки боевой части «БСТ-52».**
+      > 1-зажигательный заряд, 2-крышка кумлятивной выемки.
+
+      ---
+
+      ## Footer
+
+      Two faint pink URLs run along the bottom: **t.me/skaz_engineera** (left) and **t.me/combat_engineer** (right).
+
+      ---
+
+      **Note on text:** The captions contain apparent typos (e.g., "воспитательный" rather than "воспалительный", "разбранном/разобранном", "кумулятивной" rather than "кумулятивной"); they are transcribed as they appear in the image.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | photograph'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] warhead cross-section | color | gray'
+    - '[OBJECT] red arrow 1 | color | red'
+    - '[OBJECT] red arrow 2 | color | red'
+    - '[OBJECT] red arrow 3 | color | red'
+    - '[OBJECT] number label 1 | color | red'
+    - '[OBJECT] number label 2 | color | red'
+    - '[OBJECT] number label 3 | color | red'
+    - '[OBJECT] small cylinder | color | gray'
+    - '[OBJECT] yellow rod | color | yellow'
+    - '[OBJECT] small metal ring | color | metallic'
+    - '[OBJECT] black cylinder | color | black'
+    - '[OBJECT] black disk | color | black'
+    - '[OBJECT] ruler 1 | color | yellow'
+    - '[OBJECT] ruler 2 | color | yellow'
+    - '[OBJECT] cavity | color | gray'
+    - '[OBJECT] metal ring 1 | color | metallic'
+    - '[OBJECT] metal ring 2 | color | metallic'
+    - '[OBJECT] number label 4 | color | red'
+    - '[OBJECT] number label 5 | color | red'
+    - '[COUNT] small cylinder | number | 13 (estimated)'
+    - '[POSITION] warhead cross-section | location | top'
+    - '[POSITION] three middle images | location | center'
+    - '[POSITION] cavity image | location | bottom'
+    - '[SETTING] page | type | document page'
+    - '[TEXT] caption 18 | content | 18. Размещение гермоэлементов в боевой части «БСТ-52».'
+    - '[TEXT] caption 18 legend | content | 1-воспитательный стакан, 2-гермоэлементы, 3-разрывной заряд боевой части.'
+    - '[TEXT] caption 19-21 | content | Изображение 19-21. Гермоэлемент боевой части БСТ-52 в разобранном виде и шашка заряда
+      гермоэлемента.'
+    - '[TEXT] caption 22 | content | 22. Зажигательный заряд в полости кумлятивной выемки боевой части «БСТ-52».'
+    - '[TEXT] caption 22 legend | content | 1-зажигательный заряд, 2-крышка кумлятивной выемки.'
+    - '[TEXT] URL 1 | content | t.me/skaz_engineera'
+    - '[TEXT] URL 2 | content | t.me/combat_engineer'
+    - '[STYLE] medium | type | technical document layout'
+    - '[STYLE] dominant color | text | black'
+    - '[LIMITATION] legend text | quality | partially legible (uncertain)'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] warhead | color | gray'
+    - '[OBJECT] warhead | state | cut open'
+    - '[OBJECT] hermetic element cylinder | color | black'
+    - '[OBJECT] hermetic element disc | color | dark gray'
+    - '[OBJECT] yellow tube | color | yellow'
+    - '[OBJECT] small cylinder | color | dark gray'
+    - '[OBJECT] lid | color | metallic'
+    - '[OBJECT] red arrow | color | red'
+    - '[OBJECT] ruler | color | yellow'
+    - '[OBJECT] cat watermark | location | top-right'
+    - '[COUNT] photograph | number | 5'
+    - '[COUNT] red arrow | number | 5'
+    - '[COUNT] ruler | number | 2'
+    - '[COUNT] small cylinder | number | 13 (estimated)'
+    - '[POSITION] photograph 1 | location | top'
+    - '[POSITION] photograph 2 | location | center-left'
+    - '[POSITION] photograph 3 | location | center'
+    - '[POSITION] photograph 4 | location | center-right'
+    - '[POSITION] photograph 5 | location | bottom'
+    - '[POSITION] caption 1 | location | upper-center'
+    - '[POSITION] caption 3 | location | center'
+    - '[POSITION] caption 4 | location | lower-center'
+    - '[POSITION] footer left | location | bottom-left'
+    - '[POSITION] footer right | location | bottom-right'
+    - '[SETTING] photograph 2 | location | indoor (estimated)'
+    - '[TEXT] caption 1 | content | 18. Размещение гермоэлементов в боевой части «БСТ-52».'
+    - '[TEXT] caption 2 | content | 1-воспитательный стакан, 2-гермоэлементы, 3-разрывной заряд боевой части.'
+    - '[TEXT] caption 3 | content | Изображение 19-21. Гермоэлемент боевой части БСТ-52 в разобранном виде и шашка заряда
+      гермоэлемента.'
+    - '[TEXT] caption 4 | content | 22. Зажигательный заряд в полости кумулятивной выемки боевой части «БСТ-52».'
+    - '[TEXT] caption 5 | content | 1-зажигательный заряд, 2-крышка кумулятивной выемки.'
+    - '[TEXT] footer left | content | t.me/skaz_engineera'
+    - '[TEXT] footer right | content | t.me/combat_engineer'
+    - '[WATERMARK] cat watermark | content | faint cat face (uncertain)'
+  empty:
+    text: |-
+      This image appears to be a page from a technical document (in Russian) documenting the internal construction of the **BST-52** warhead — likely an anti-tank or fragmentation munition. Here's a breakdown of what's shown:
+
+      ## Image 18 — Charge element arrangement
+      Shows the internal layout of the warhead with three labeled components:
+      - **1** — воспалительный стакан (ignition/primer cup)
+      - **2** — гермоэлементы (hermetic/sealed charge elements)
+      - **3** — разрывной заряд боевой части (fragmentation/rupture charge)
+
+      The photo shows a cut-open cylindrical warhead revealing stacked charge elements inside.
+
+      ## Images 19–21 — Disassembled charge element
+      Shows the individual hermetic charge element in disassembled form:
+      - Small cylindrical pellets (the charge tablets/шашки)
+      - A longer casing/tube
+      - Close-up views with a ruler for scale (the dark cylindrical charge is roughly 2–3 cm in diameter)
+
+      ## Image 22 — Ignition charge in shaped charge cavity
+      Shows the ignition charge sitting in the recessed pocket of the warhead:
+      - **1** — зажигательный заряд (ignition charge)
+      - **2** — крышка кумлятивной выемки (shaped charge cap/cover)
+
+      The metal rings with bolts suggest removable access plates.
+
+      ---
+
+      A few notes:
+      - This looks like **reverse-engineering or forensic documentation** of captured or recovered munitions — the kind of technical analysis often produced for military/analytical purposes.
+      - The watermarks (`t.me/skaz_engineera`, `t.me/combat_engineer`) point to Telegram channels focused on engineering and combat technology, which typically share this style of documentation.
+
+      **What would you like to know?** For example, I can:
+      - Explain the general operating principle of this type of warhead (shaped charge + fragmentation)
+      - Discuss the terminology further
+      - Help translate or interpret additional parts of the document
+
+      Just let me know your goal, since you didn't include a specific question.

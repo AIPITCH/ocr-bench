@@ -1,0 +1,334 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: 74eafc90167cd37e0b0ce74103518c8fdfa0fc5c23080cf40d56aa367fd88fa6.pdf-0008.png
+sha256: c79967a51e421f0106bfd4c863ad1e32b2a9753644276b28ec18302c0f9f7efe
+prompts:
+  json-bboxes:
+    items:
+    - text: 6. Додаємо Орієнтири.
+      bbox: [108, 99, 378, 112]
+      polygon: [[108, 99], [378, 99], [378, 112], [108, 112]]
+    - text: В меню Арта/Бойовой Порядок/Орієнтири додаємо відом чи взято з карт об'єки для
+      bbox: [108, 121, 940, 133]
+      polygon: [[108, 121], [940, 121], [940, 133], [108, 133]]
+    - text: орієтування під час польоту. Це мають бути об'єки, що добре видно з висости польоту FPV
+      bbox: [108, 135, 965, 147]
+      polygon: [[108, 135], [965, 135], [965, 147], [108, 147]]
+    - text: 50-200 метрів. Треба врахувати, що при різних напрямках польоту об'єки можуть бути
+      bbox: [108, 150, 965, 162]
+      polygon: [[108, 150], [965, 150], [965, 162], [108, 162]]
+    - text: невидимими за іншими об'єками, наприклад такими можуть бути лісові дороги.
+      bbox: [108, 165, 778, 177]
+      polygon: [[108, 165], [778, 165], [778, 177], [108, 177]]
+    - text: Назви і положення Орієхів треба узгодити і вивчиall всему екіпажу FPV щоб легко
+      bbox: [108, 180, 918, 192]
+      polygon: [[108, 180], [918, 180], [918, 192], [108, 192]]
+    - text: і швидко розуміти про місцевість йде мова під час польоту.
+      bbox: [108, 194, 658, 206]
+      polygon: [[108, 194], [658, 194], [658, 206], [108, 206]]
+    - text: '[WATERMARK] BEREGINI'
+      bbox: [150, 300, 720, 850]
+      polygon: [[150, 300], [720, 340], [700, 850], [170, 810]]
+    - text: Сцена 2
+      bbox: [340, 228, 385, 238]
+      polygon: [[340, 228], [385, 228], [385, 238], [340, 238]]
+    - text: Орієнтири
+      bbox: [700, 252, 755, 264]
+      polygon: [[700, 252], [755, 252], [755, 264], [700, 264]]
+    - text: Дамба
+      bbox: [790, 278, 830, 290]
+      polygon: [[790, 278], [830, 278], [830, 290], [790, 290]]
+    - text: 'Створено: 04.07.2024 23:12:07'
+      bbox: [700, 312, 830, 322]
+      polygon: [[700, 312], [830, 312], [830, 322], [700, 322]]
+    - text: Координати
+      bbox: [700, 330, 775, 342]
+      polygon: [[700, 330], [775, 330], [775, 342], [700, 342]]
+    - text: 'X: 56-93281'
+      bbox: [700, 352, 760, 362]
+      polygon: [[700, 352], [760, 352], [760, 362], [700, 362]]
+    - text: 'Y: 56-68701'
+      bbox: [700, 366, 760, 376]
+      polygon: [[700, 366], [760, 366], [760, 376], [700, 376]]
+    - text: 'h: 146 м'
+      bbox: [700, 380, 745, 390]
+      polygon: [[700, 380], [745, 380], [745, 390], [700, 390]]
+    - text: '6-68701 h: 146'
+      bbox: [330, 374, 410, 384]
+      polygon: [[330, 374], [410, 374], [410, 384], [330, 384]]
+    - text: КСП 1
+      bbox: [350, 305, 385, 315]
+      polygon: [[350, 305], [385, 305], [385, 315], [350, 315]]
+    - text: Бронетехніка цц_БТ_2
+      bbox: [360, 612, 445, 624]
+      polygon: [[360, 612], [445, 612], [445, 624], [360, 624]]
+    - text: Бронетехніка цц_БТ_1
+      bbox: [455, 628, 540, 640]
+      polygon: [[455, 628], [540, 628], [540, 640], [455, 640]]
+    - text: Бронетехніка цц_БТ_3
+      bbox: [555, 612, 640, 624]
+      polygon: [[555, 612], [640, 612], [640, 624], [555, 624]]
+    - text: Край н.п. Пн
+      bbox: [465, 678, 530, 690]
+      polygon: [[465, 678], [530, 678], [530, 690], [465, 690]]
+    - text: Край н.п. Захід
+      bbox: [370, 738, 440, 750]
+      polygon: [[370, 738], [440, 738], [440, 750], [370, 750]]
+    - text: 'х: 56-96015 у: 56-68944 h: 162'
+      bbox: [110, 555, 350, 568]
+      polygon: [[110, 555], [350, 555], [350, 568], [110, 568]]
+    - text: Сцена 2
+      bbox: [300, 420, 345, 430]
+      polygon: [[300, 420], [345, 420], [345, 430], [300, 430]]
+    - text: ФУНКЦІЇ КАРТО ТОПО
+      bbox: [108, 230, 220, 240]
+      polygon: [[108, 230], [220, 230], [220, 240], [108, 240]]
+    - text: Бойовий порядок
+      bbox: [112, 252, 195, 264]
+      polygon: [[112, 252], [195, 252], [195, 264], [112, 264]]
+    - text: цц_БТ_1
+      bbox: [120, 360, 170, 370]
+      polygon: [[120, 360], [170, 360], [170, 370], [120, 370]]
+    - text: цц_БТ_2
+      bbox: [120, 375, 170, 385]
+      polygon: [[120, 375], [170, 375], [170, 385], [120, 385]]
+    - text: цц_БТ_3
+      bbox: [120, 390, 170, 400]
+      polygon: [[120, 390], [170, 390], [170, 400], [120, 400]]
+    - text: Орієнтири
+      bbox: [112, 405, 175, 415]
+      polygon: [[112, 405], [175, 405], [175, 415], [112, 415]]
+    - text: Пересилання
+      bbox: [700, 398, 780, 410]
+      polygon: [[700, 398], [780, 398], [780, 410], [700, 410]]
+    - text: Дамба
+      bbox: [700, 425, 740, 437]
+      polygon: [[700, 425], [740, 425], [740, 437], [700, 437]]
+    - text: Край н.п. Захід
+      bbox: [700, 452, 780, 462]
+      polygon: [[700, 452], [780, 452], [780, 462], [700, 462]]
+    - text: Край н.п. Пн
+      bbox: [700, 468, 770, 478]
+      polygon: [[700, 468], [770, 468], [770, 478], [700, 478]]
+  plain-text-ocr:
+    text: |-
+      б. Додамо Орієгри.
+
+      В меню Арта/Бойовий Порядок/Орієгро додаємо відом чи взяти з карт об'єки для орієтування під час польоту. Це мають бути об'єки, що добре видно з висости польоту FPV 50-200 метрів. Треба врахувати, що при різни напрямках польоту об'єки можуть бути невидимими за іншими об'єками, наприклад такими можуть бути лісові дороги.
+
+      Назви і положення Орієгро треба узгодити і вичити всому екіпажу FPV щоб легко і швидко розуміти про місцевість йде мова під час польоту.
+
+      WATERMARK B
+      WATERMARK BEREGENI
+
+      [Image 1 - left menu]
+      ФУНКЦІЇ КАРТА ТОПО
+      Бойовий порядок
+      Вогневі позиції +
+      КСП +
+      КСП 1
+      Цілі
+      цц_БТ_1
+      цц_БТ_2
+      цц_БТ_3
+      Орієгро +
+
+      [Image 2 - center map]
+      Сцена 2
+      WATERMARK BEREGENI
+      ФУНКЦІЇ КАРТА ТОПО
+      Орієгро
+      Змін. позн.
+      Назва орієгро: Дамба
+      Колір: Жовтий / Олівець
+      Створено: 04.07.2024 23:12:07
+      Координати
+      X: 56-93281
+      Y: 56-68701
+      h: 146 м
+      Фото (відсутні) +
+      Пересилання
+      КСП 1
+      6-68701 h: 146
+      500 м
+
+      [Image 3 - bottom map]
+      Сцена 2
+      ФУНКЦІЇ КАРТА ТОПО
+      Бойовий порядок
+      Вогневі позиції +
+      КСП +
+      КСП 1
+      Цілі
+      Орієгро +
+      Дамба
+      КПП
+      Крај н.п. Захід
+      Крај н.п. Пн
+      Бронтехніка цц_БТ_2
+      Бронтехніка цц_БТ_1
+      Бронтехніка цц_БТ_3
+      КПП
+      Крај н.п. Пн
+      Крај н.п. Захід
+      Дамба
+      x: 56-96015 y: 56-68944 h: 162
+      1 км
+      WATERMARK BEREGENI
+      WATERMARK BEREGENI
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned or exported instructional document (page 6) in Ukrainian, detailing how to add "landmarks" (Орієдри) to a mapping/navigation application used for FPV drone operations. The page combines explanatory text with three screenshots of the app interface, connected by red arrows to show a workflow. A faint diagonal "BEREGINI" watermark is repeated across the entire page.
+
+      ## Header and Instructions
+
+      A shield-and-yellow-line logo sits at the top. The heading reads:
+
+      **"6. Додаємо Орієдри."** (6. We add Landmarks.)
+
+      The body text:
+
+      > "В меню Арта/Бойовий Порядок/Орієдри додаємо відом чи взят з карт об'єкти для орієнтування під час польоту. Це мають бути об'єкти, що добре видно з висоти польоту FPV 50-200 метрів. Треба врахувати, що при різних напрямках польоту об'єти можуть бути невидимими за іншими об'єктами, наприклад такими можуть бути лісові дороги."
+
+      > "Нави і положення Орієдрів треба узгодити і вивчити всему экипажу FPV щоб легко і швидко розуміти про яку місцевість йде мова під час польоту."
+
+      (The text explains that known or map-derived objects should be added for orientation during FPV flights at 50–200 m altitude, and that all crew members should learn the names and positions of landmarks.)
+
+      ## Interface Screenshots
+
+      **Left screenshot** — the app's left-hand menu with tabs at the top: ФУНКЦІЇ, КАРТА, ТОПО (plus a camera icon). A red box highlights **"Бойовий порядок"** (Battle order). Below are collapsible sections: Вогневі позиції, КСП (with "КСП 1"), Цілі (listing цц_БТ_1, цц_БТ_2, цц_БТ_3), and **Орієдри**, with a red plus-sign box on its "+" button. A red arrow leads from this to the middle screenshot.
+
+      **Middle screenshot** — a topographic map view. On the right is the **Орієдри** panel showing a landmark being created:
+      - **Нава орієдру:** Дамба (Dam)
+      - **Колір:** Жовтий (yellow)
+      - **Створено:** 04.07.2024 23:12:07
+      - **Координати:** X: 56-93281, Y: 56-68701, h: 146 м
+      - **Фото (відсутні)**, **Пересилання**
+
+      The map shows a yellow circular marker with the label "Дамба."
+
+      **Bottom screenshot** — a wider map view displaying several marked features: a large reddish-brown polygon area, red diamond markers labeled "Бронетехніка цц_БТ_1/2/3," and yellow labels for "Край н.п. Пн," "Край н.п. Захід," "Дамба," "КПП." The right panel lists the landmarks: Дамба, КПП, Край н.п. Захід, Край н.п. Пн. Coordinates at the bottom: **x: 56-96015 y: 56-68944 h: 162 КСП 1.**
+
+      ## Additional Notes
+
+      The text contains some apparent typos/misspellings (e.g., "Орієдри" instead of "Орієдри," "всему экипажу," "Нави") which are reproduced as written. The content is clearly operational/military in nature (battle order, firing positions, targets, armored equipment).
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | mixed'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] document | background color | white'
+    - '[OBJECT] logo | position | top-center'
+    - '[OBJECT] screenshot 1 | size | small'
+    - '[OBJECT] screenshot 2 | size | medium'
+    - '[OBJECT] screenshot 3 | size | large'
+    - '[COUNT] screenshot | number | 3'
+    - '[COUNT] red box | number | 4'
+    - '[POSITION] screenshot 1 | location | top-left'
+    - '[POSITION] screenshot 2 | location | top-right'
+    - '[POSITION] screenshot 3 | location | bottom-center'
+    - '[POSITION] screenshot 2 | relative position | right of screenshot 1'
+    - '[POSITION] screenshot 3 | relative position | below screenshot 1'
+    - '[POSITION] screenshot 3 | relative position | below screenshot 2'
+    - '[SETTING] document | type | instructional document'
+    - '[TEXT] heading | content | 6. Додаємо Орієнтири.'
+    - '[TEXT] paragraph | content | "В меню Арта/Бойовий Порядок/Орієнтири додаємо відом чи взят з карт об''єки для орітування
+      під час польоту" [unclear]'
+    - '[TEXT] paragraph | content | Нази і положення Орієтирів треба узгодити і вивчити всьому екіпажу FPV щоб легко і швидко
+      розуміти про яку місцевість йде під час польоту.'
+    - '[TEXT] menu bar | content | ФУНКЦІЇ КАРТО'
+    - '[TEXT] menu item | content | Бойовий порядок'
+    - '[TEXT] menu item | content | Вогневі позиції'
+    - '[TEXT] menu item | content | КСП'
+    - '[TEXT] menu item | content | КСП 1'
+    - '[TEXT] menu item | content | Цілі'
+    - '[TEXT] menu item | content | цц_БТ_1'
+    - '[TEXT] menu item | content | цц_БТ_2'
+    - '[TEXT] menu item | content | цц_БТ_3'
+    - '[TEXT] menu item | content | Орієтири'
+    - '[TEXT] screenshot 2 title | content | Орієтир'
+    - '[TEXT] screenshot 2 field | content | Нава орієтира'
+    - '[TEXT] screenshot 2 value | content | Дамба'
+    - '[TEXT] screenshot 2 color label | content | Жовтий'
+    - '[TEXT] screenshot 2 color label | content | Олівець'
+    - '[TEXT] screenshot 2 creation | content | Створено: 04.07.2024 23:12:07'
+    - '[TEXT] screenshot 2 coordinate header | content | Координати'
+    - '[DATA] screenshot 2 | X | 56-93281'
+    - '[DATA] screenshot 2 | Y | 56-68701'
+    - '[DATA] screenshot 2 | h | 146 м'
+    - '[DATA] screenshot 2 | height | 146 м'
+    - '[TEXT] screenshot 3 | content | Сцена 2'
+    - '[DATA] screenshot 3 | x | 56-96015'
+    - '[DATA] screenshot 3 | y | 56-68944'
+    - '[DATA] screenshot 3 | h | 162'
+    - '[WATERMARK] watermark | content | BEREGINA'
+    - '[POSITION] watermark | relative position | diagonal across page'
+    - '[LIMITATION] text | top paragraph | partially obscured by watermark [unclear]'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | screenshot'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] logo | size | small'
+    - '[OBJECT] interface 1 | size | medium'
+    - '[OBJECT] interface 2 | size | medium'
+    - '[OBJECT] interface 3 | size | large'
+    - '[COUNT] interface | number | 3'
+    - '[COUNT] logo | number | 1'
+    - '[POSITION] logo | location | top-center'
+    - '[POSITION] interface 1 | location | center-left'
+    - '[POSITION] interface 2 | location | center-right'
+    - '[POSITION] interface 3 | location | bottom'
+    - '[TEXT] heading | content | 6. Додаємо Оріедри.'
+    - '[TEXT] heading | location | top-left'
+    - '[TEXT] paragraph 1 | content | В меню Арта/Бойовий Порядок/Оріедри додаємо відом чи взя з карт обьєкти для оріетуванно
+      під уас польоту. Це мають бути обьєкти, що видно з висости польоту FPV 50-200 метрів. Треба врахувати, що при розних
+      напрямах польоту обьєти можуть бути невидимисть за іншими обьєктами, напрклад такими можуть бути лісові дороги.'
+    - '[TEXT] paragraph 1 | location | top-left'
+    - '[TEXT] paragraph 2 | content | Край нап. Захід — край нап. Пн.'
+    - '[TEXT] interface 1 | content | Цілі'
+    - '[TEXT] interface 1 | content | кц_БТ_1'
+    - '[TEXT] interface 2 | content | Координати'
+    - '[TEXT] interface 2 | content | Строеное: 04.07.2024 23:12:07'
+    - '[TEXT] interface 2 | content | Х: 56-93281'
+    - '[TEXT] interface 2 | content | У: 56-68701'
+    - '[TEXT] interface 2 | content | h: 146 м'
+    - '[TEXT] map 1 | content | КСП 1'
+    - '[TEXT] map 1 | content | 56-68701 h: 146'
+    - '[TEXT] interface 3 | content | Край нап. Захід'
+    - '[TEXT] interface 3 | content | Край нап. Пн'
+    - '[TEXT] map 2 | content | Край нап. Захід'
+    - '[TEXT] map 2 | content | Бронатехника цц_БТ_1'
+    - '[TEXT] map 2 | content | x: 56-96015 y: 56-68944 h: 162'
+    - '[WATERMARK] watermark 1 | content | BEREGIN'
+  empty:
+    text: |-
+      Це сторінка інструкції (розділ 6) українською мовою, присвячена роботі з картографічною програмою **«Арта»** для FPV-пілотів. Ось що тут показано:
+
+      ## Зміст розділу «6. Додаємо Орієнтири»
+
+      **Основна ідея:** у меню *Арта / Бойовий порядок / Орієнтири* додаються відомі об'єкти для орієнтування в просторі під час польоту.
+
+      **Ключові вимоги:**
+      - Об'єкти мають **добре видно з висоти польоту FPV 50–200 м**
+      - Враховувати, що при різних напрямках польоту об'єкти можуть **ховатися за іншими** (наприклад, лісові дороги)
+      - Назви й координати орієтирів треба **узгодити і вивчити всьому екіпажу**, щоб швидко розуміти, про яку місцевість йде мова
+
+      ## Що показано на скріншотах
+
+      1. **Ліве меню** — розділ «Бойовий порядок» із підпунктами: *Вогневі позиції, КСП, Цілі, Орієнтири* (зі знаком «+» для додавання).
+
+      2. **Панель редагування** — приклад створення орієнтира **«Дамба»** (жовтого кольору) з координатами (X: 56-93281, Y: 56-68701, h: 146 м) і датою створення.
+
+      3. **Карта** — приклад маркування на місцевості (КПП, край населених пунктів, бронетехніка тощо).
+
+      ---
+
+      **Що вас цікавить?** Я можу:
+      - перекласти текст повністю українською/англійською,
+      - пояснити принцип роботи програми «Арта»,
+      - допомогти з іншими розділами цієї інструкції.
+
+      Хочете, щоб я розповів детальніше про якийсь конкретний елемент?

@@ -1,0 +1,272 @@
+"""Evaluation engine: run reports + ground truth + metrics -> comparison data."""
+
+from __future__ import annotations
+
+import datetime
+import math
+import statistics
+import sys
+from collections import Counter, defaultdict
+from dataclasses import dataclass, field
+from typing import Any
+
+from . import __version__
+from .formats import Parsed, get_format
+from .groundtruth import GroundTruth, check_against_report
+from .metrics import Metric, Pair
+from .report import RunReport
+from .textutil import Normalization
+
+
+@dataclass
+class Settings:
+    normalization: Normalization = field(default_factory=Normalization)
+    failures: str = "empty"          # "empty": error/timeout scored as an empty answer; "skip": left out
+    include_drafts: bool = False      # score against references marked draft: true
+    ignore_hash: bool = False         # keep ground truth whose image sha256 differs from the run
+    models: list[str] | None = None   # filters (None = all)
+    prompts: list[str] | None = None
+    files: list[str] | None = None
+    preview_chars: int = 160
+
+
+@dataclass
+class Sample:
+    run_id: str
+    model: str
+    file: str
+    prompt: str
+    iteration: int
+    status: str
+    format: str
+    format_ok: bool | None
+    notes: list[str]
+    candidate_text: str | None          # None when the run failed
+    references: list[str]
+    reference_origins: list[str]
+    image_time_spent: float | None
+    gt_via: str | None = None
+    parsed_candidate: Parsed | None = None          # structured data for non text-only metrics
+    parsed_references: list[Parsed] = field(default_factory=list)
+    scores: dict[str, dict[str, float]] = field(default_factory=dict)
+    best_reference: dict[str, int] = field(default_factory=dict)
+
+    @property
+    def key(self):
+        return (self.model, self.prompt, self.file)
+
+
+def _log(msg: str) -> None:
+    sys.stderr.write(msg + "\n")
+
+
+def build_samples(reports: list[RunReport], gt: GroundTruth, settings: Settings) -> tuple[list[Sample], dict, list[str]]:
+    norm = settings.normalization
+    samples: list[Sample] = []
+    counts = Counter({k: 0 for k in ("results", "evaluated", "no_ground_truth", "draft_only", "hash_mismatch",
+                                     "failed", "failed_skipped", "no_prompt")})
+    warnings: list[str] = []
+    drafts: set[tuple[str, str]] = set()      # (image, prompt) whose references are all draft: true
+    for report in reports:
+        w, bad_files = check_against_report(gt, report)
+        warnings += w
+        if settings.ignore_hash:
+            bad_files = set()
+        for r in report.results:
+            if settings.models and r.model not in settings.models:
+                continue
+            if settings.prompts and r.prompt not in settings.prompts:
+                continue
+            if settings.files and r.file not in settings.files:
+                continue
+            counts["results"] += 1
+            if r.prompt is None:
+                counts["no_prompt"] += 1
+                continue
+            entry = gt.entry(r.file, r.prompt, report.prompts)
+            if entry is None:
+                counts["no_ground_truth"] += 1
+                continue
+            if r.file in bad_files:
+                counts["hash_mismatch"] += 1
+                continue
+            refs = [ref for ref in entry.references if settings.include_drafts or not ref.draft]
+            if not refs:
+                counts["draft_only"] += 1
+                drafts.add((r.file, r.prompt))
+                continue
+            fmt_name = gt.format_for(r.prompt, report.prompts)
+            fmt = get_format(fmt_name)
+            parsed = None
+            if r.status == "ok":
+                parsed = fmt.parse_response(r.response)
+                cand, fok, notes = norm(parsed.text), parsed.format_ok, list(parsed.notes)
+            else:
+                cand, fok = None, None
+                notes = [r.status + (": " + r.error_message if r.error_message else "")]
+                counts["failed"] += 1
+                if settings.failures == "skip":
+                    counts["failed_skipped"] += 1
+                    continue
+            counts["evaluated"] += 1
+            samples.append(Sample(
+                run_id=r.run_id, model=r.model, file=r.file, prompt=r.prompt, iteration=r.iteration,
+                status=r.status, format=fmt_name, format_ok=fok, notes=notes, candidate_text=cand,
+                references=[norm(ref.parsed.text) for ref in refs],
+                reference_origins=[ref.origin for ref in refs],
+                image_time_spent=r.image_time_spent, gt_via=entry.via,
+                parsed_candidate=parsed, parsed_references=[ref.parsed for ref in refs],
+            ))
+    if drafts:
+        warnings.append("{} result(s) not evaluated: the ground truth of {} image/prompt entr(y/ies) is still "
+                        "marked 'draft: true' (review it, then remove the markers with 'validate-gt "
+                        "--accept-drafts', or use --include-drafts): {}".format(
+                            counts["draft_only"], len(drafts), ", ".join("{} ({})".format(f, p) for f, p in sorted(drafts))))
+    return samples, dict(counts), warnings
+
+
+def run_metric(metric: Metric, samples: list[Sample]) -> None:
+    """Score every sample with one metric (failed runs are scored as empty answers)."""
+    pairs: list[Pair] = []
+    index: list[tuple[int, int]] = []           # (sample idx, reference idx) per pair
+    unique: dict[tuple[str, str], int] = {}
+    for si, s in enumerate(samples):
+        if not metric.applies_to(s.format):
+            continue
+        cand = s.candidate_text if s.candidate_text is not None else ""
+        for ri, ref in enumerate(s.references):
+            key = (cand, ref)
+            if metric.text_only and key in unique:
+                index.append((si, unique[key]))
+                continue
+            unique[key] = len(pairs)
+            pairs.append(Pair(candidate=s.parsed_candidate or Parsed("", format=s.format, format_ok=False),
+                              reference=s.parsed_references[ri],
+                              candidate_text=cand, reference_text=ref,
+                              meta={"model": s.model, "file": s.file, "prompt": s.prompt, "format": s.format,
+                                    "iteration": s.iteration, "run_id": s.run_id}))
+            index.append((si, unique[key]))
+    if not pairs:
+        return
+    _log("  {}: {} pair(s) to score ({} distinct)".format(metric.name, len(index), len(pairs)))
+    values = metric.score(pairs)
+    per_sample: dict[int, list[tuple[int, dict]]] = defaultdict(list)
+    counters = Counter()
+    for si, pi in index:
+        ri = counters[si]
+        counters[si] += 1
+        per_sample[si].append((ri, values[pi]))
+    for si, lst in per_sample.items():
+        pick = max if metric.higher_is_better else min
+        ri, best = pick(lst, key=lambda t: t[1][metric.primary])
+        samples[si].scores[metric.name] = best
+        samples[si].best_reference[metric.name] = ri
+
+
+def _stats(xs: list[float]) -> dict[str, float | int]:
+    xs = [x for x in xs if x is not None and not math.isnan(x)]
+    if not xs:
+        return {"n": 0}
+    return {"mean": statistics.fmean(xs), "std": statistics.pstdev(xs) if len(xs) > 1 else 0.0,
+            "min": min(xs), "max": max(xs), "n": len(xs)}
+
+
+def aggregate(samples: list[Sample], metrics: list[Metric], gt: GroundTruth, reports: list[RunReport],
+              settings: Settings) -> tuple[list[dict], list[dict]]:
+    # 1. per (model, prompt, file): average over iterations
+    groups: dict[tuple, list[Sample]] = defaultdict(list)
+    for s in samples:
+        groups[s.key].append(s)
+    per_file = []
+    for (model, prompt, file), ss in sorted(groups.items()):
+        scores = {}
+        for m in metrics:
+            vals = {v: _stats([s.scores[m.name][v] for s in ss if m.name in s.scores and v in s.scores[m.name]])
+                    for v in m.values}
+            if any(st.get("n") for st in vals.values()):
+                scores[m.name] = vals
+        per_file.append({"model": model, "prompt": prompt, "file": file, "format": ss[0].format,
+                         "iterations": len(ss), "status": dict(Counter(s.status for s in ss)),
+                         "format_ok": sum(1 for s in ss if s.format_ok) , "scores": scores})
+
+    # 2. per (prompt, model): average over files of the per-file means
+    gt_files_by_prompt: dict[str, set] = defaultdict(set)
+    for (f, p) in gt.raw_entries:
+        if any(f in r.files for r in reports) and (not settings.files or f in settings.files):
+            gt_files_by_prompt[p].add(f)
+    by_pm: dict[tuple, list[dict]] = defaultdict(list)
+    for row in per_file:
+        by_pm[(row["prompt"], row["model"])].append(row)
+    summary = []
+    for (prompt, model), rows in sorted(by_pm.items()):
+        ss = [s for s in samples if s.prompt == prompt and s.model == model]
+        ok = [s for s in ss if s.status == "ok"]
+        scores = {}
+        for m in metrics:
+            vals = {v: _stats([r["scores"][m.name][v]["mean"] for r in rows
+                               if m.name in r["scores"] and r["scores"][m.name][v].get("n")])
+                    for v in m.values}
+            if any(st.get("n") for st in vals.values()):
+                scores[m.name] = vals
+        times = [s.image_time_spent for s in ss if s.image_time_spent is not None]
+        expected = len(gt_files_by_prompt.get(prompt, ())) or len(rows)
+        summary.append({
+            "prompt": prompt, "model": model, "format": rows[0]["format"],
+            "files": len(rows), "files_with_ground_truth": expected,
+            "samples": len(ss),
+            "ok_rate": len(ok) / len(ss) if ss else None,
+            "format_ok_rate": (sum(1 for s in ok if s.format_ok) / len(ok)) if ok else None,
+            "status": dict(Counter(s.status for s in ss)),
+            "mean_image_time_spent": statistics.fmean(times) if times else None,
+            "scores": scores,
+        })
+    # ranks inside each prompt, per metric primary value
+    for m in metrics:
+        for prompt in {r["prompt"] for r in summary}:
+            rows = [r for r in summary if r["prompt"] == prompt and m.name in r["scores"]
+                    and r["scores"][m.name][m.primary].get("n")]
+            rows.sort(key=lambda r: r["scores"][m.name][m.primary]["mean"], reverse=m.higher_is_better)
+            for rank, r in enumerate(rows, 1):
+                r.setdefault("rank", {})[m.name] = rank
+    return summary, per_file
+
+
+def evaluate(reports: list[RunReport], gt: GroundTruth, metrics: list[Metric], settings: Settings) -> dict[str, Any]:
+    samples, counts, warnings = build_samples(reports, gt, settings)
+    warnings = list(gt.warnings) + warnings
+    _log("{} sample(s) to evaluate ({} result(s) in run report(s))".format(len(samples), counts.get("results", 0)))
+    for m in metrics:
+        try:
+            run_metric(m, samples)
+        finally:
+            warnings += m.warnings
+            info = m.info()
+            m.teardown()
+            m._info_cache = info  # type: ignore[attr-defined]
+    summary, per_file = aggregate(samples, metrics, gt, reports, settings)
+    return {
+        "tool": {"name": "ocr-eval", "version": __version__},
+        "generated_at": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
+        "inputs": {
+            "run_reports": [{"path": str(r.path), "run_id": r.run_id, "sha256": r.sha256,
+                             "models": list(r.models), "prompts": list(r.prompts),
+                             "files": len(r.files)} for r in reports],
+            "ground_truth": {"sources": [str(p) for p in gt.sources], "sha256": gt.sha256,
+                             "images": len(gt.images), "entries": len(gt.raw_entries)},
+        },
+        "settings": {"normalization": settings.normalization.as_dict(), "failures": settings.failures,
+                     "include_drafts": settings.include_drafts, "ignore_hash": settings.ignore_hash,
+                     "filters": {"models": settings.models, "prompts": settings.prompts, "files": settings.files}},
+        "metrics": [getattr(m, "_info_cache", m.info()) for m in metrics],
+        "counts": counts,
+        "warnings": sorted(set(warnings)),
+        "summary": summary,
+        "per_file": per_file,
+        "samples": [{
+            "run_id": s.run_id, "model": s.model, "file": s.file, "prompt": s.prompt, "iteration": s.iteration,
+            "status": s.status, "format": s.format, "format_ok": s.format_ok, "notes": s.notes,
+            "ground_truth_via": s.gt_via, "references": s.reference_origins,
+            "best_reference": s.best_reference, "scores": s.scores, "image_time_spent": s.image_time_spent,
+            "candidate_preview": None if s.candidate_text is None else s.candidate_text[:settings.preview_chars],
+        } for s in samples],
+    }

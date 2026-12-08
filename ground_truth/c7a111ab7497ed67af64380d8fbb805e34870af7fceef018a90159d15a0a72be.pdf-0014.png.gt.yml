@@ -1,0 +1,245 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0014.png
+sha256: cb2548cce56c83eb8bd242bfd1451f928aadd75bee5bd679bac5f87f3104f9d6
+prompts:
+  json-bboxes:
+    items:
+    - text: '15'
+      bbox: [479, 50, 507, 68]
+      polygon: [[479, 50], [507, 50], [507, 68], [479, 68]]
+    - text: '278'
+      bbox: [771, 150, 786, 186]
+      polygon: [[771, 150], [786, 150], [786, 186], [771, 186]]
+    - text: Изображение 47-49. Однократной осколочно-термобарическая боевая часть
+      bbox: [189, 540, 865, 562]
+      polygon: [[189, 540], [865, 540], [865, 562], [189, 562]]
+    - text: повышенной мощности.
+      bbox: [455, 564, 565, 585]
+      polygon: [[455, 564], [565, 564], [565, 585], [455, 585]]
+    - text: 1-прилив с готовыми поражающими элементами, 2- крышка стакана основного
+      bbox: [208, 594, 843, 613]
+      polygon: [[208, 594], [843, 594], [843, 613], [208, 613]]
+    - text: детонатора, 3-крышки гермоэлементов, 4-крышка заливной горловины.
+      bbox: [189, 614, 798, 633]
+      polygon: [[189, 614], [798, 614], [798, 633], [189, 633]]
+    - text: Корпус боевой части изготовлен из стали, имеет цилиндрическую форму.
+      bbox: [189, 647, 943, 668]
+      polygon: [[189, 647], [943, 647], [943, 668], [189, 668]]
+    - text: Диаметр корпуса 270 мм, высота – 680 мм. В центре верхнего основания корпуса
+      bbox: [109, 669, 943, 690]
+      polygon: [[109, 669], [943, 669], [943, 690], [109, 690]]
+    - text: вварен стакан детонатора с внутренней резьбой, в центре нижнего основания
+      bbox: [109, 691, 943, 712]
+      polygon: [[109, 691], [943, 691], [943, 712], [109, 712]]
+    - text: вварена заливная горловина, которая закрывается винтовой крышкой. Стакан
+      bbox: [109, 713, 943, 734]
+      polygon: [[109, 713], [943, 713], [943, 734], [109, 734]]
+    - text: основного детонатора закрывается винткой крышкой, в центре которой
+      bbox: [109, 735, 943, 756]
+      polygon: [[109, 735], [943, 735], [943, 756], [109, 756]]
+    - text: размещается дополнительный детонатор и предохранительно-исполнительный
+      bbox: [109, 757, 943, 778]
+      polygon: [[109, 757], [943, 757], [943, 778], [109, 778]]
+    - text: механизм взываетеля. Дополнительный детонатор и предохранительно-
+      bbox: [109, 779, 943, 800]
+      polygon: [[109, 779], [943, 779], [943, 800], [109, 800]]
+    - text: исполнительный механизм фиксируется гайкой, которая вкручивается в крышку
+      bbox: [109, 801, 943, 822]
+      polygon: [[109, 801], [943, 801], [943, 822], [109, 822]]
+    - text: основного детонатора. В верхнее основание корпуса боевой части вварено 3
+      bbox: [109, 823, 943, 844]
+      polygon: [[109, 823], [943, 823], [943, 844], [109, 844]]
+    - text: одинаковых по конструкции гермоэлеента.
+      bbox: [109, 845, 565, 866]
+      polygon: [[109, 845], [565, 845], [565, 866], [109, 866]]
+    - text: Основной детонатор (см. изображение 50) – заряд окфол массой 5 кг
+      bbox: [189, 867, 943, 888]
+      polygon: [[189, 867], [943, 867], [943, 888], [189, 888]]
+    - text: сопоставлен с двух отдельных цилиндрических шашек (одна шашка массой 2 кг,
+      bbox: [109, 889, 943, 910]
+      polygon: [[109, 889], [943, 889], [943, 910], [109, 910]]
+    - text: вторая – 3 кг). Шашка массой 3 кг имеет зажигательное гнездо под
+      bbox: [109, 911, 943, 932]
+      polygon: [[109, 911], [943, 911], [943, 932], [109, 932]]
+    - text: дополнительный детонатор взываетеля в центре торцевой части.
+      bbox: [109, 933, 768, 954]
+      polygon: [[109, 933], [768, 933], [768, 954], [109, 954]]
+    - text: '[WATERMARK] t.me/skaz_engineera'
+      bbox: [117, 961, 337, 984]
+      polygon: [[117, 961], [337, 961], [337, 984], [117, 984]]
+    - text: '[WATERMARK] t.me/combat_engineer'
+      bbox: [661, 961, 881, 984]
+      polygon: [[661, 961], [881, 961], [881, 984], [661, 984]]
+  plain-text-ocr:
+    text: |-
+      15
+
+      Изображение 47-49. Однот тактная осколочно-термобарическая боевая часть повышенной мощности.
+      1-прилив с готовыми поражающими элементами, 2- крышка стакана основного детонатора, 3-крыки гермоэлемента, 4-крыка заливной горловины.
+
+      Корпус боевой части изготовлен из стали, имеет цилиндрическую форму. Диаметр корпуса 270 мм, высота – 680 мм. В центре верхнего основания корпуса вварен стакан детонатора с внутренней резьбой, в центре нижнего основания вварена заливная горловина, которая закрывается винтовой крышкой. Стакан основного детонатора закрывается винтовой крышкой, в центре которой размещается дополнительный детонатор и предохранительно-исполнительный механизмы взрывателя. Дополнительный детонатор и предохранительно-исполнительный механизм фиксируется гайкой, которая вкручивается в крышку основного детонатора. В верхнее основание корпуса боевой части вварено 3 одинаковых по конструкции гермоэлемента.
+
+      Основной детонатор (см. изображение 50) – заряд окфola массой 5 кг сопоставлен с двух отдельных цилиндрических шашек (одна шашка массой 2 кг, вторая – 3 кг). Шашка массой 3 кг имеет зажигательное гнездо под дополнительный детонатор взрывателя в центре торцевой части.
+
+      [WATERMARK] t.me/skaz_engineera
+      [WATERMARK] t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned page (page 15) of a Russian-language technical document describing a weapon component. It contains three photographs of a cylindrical metal warhead with red arrows and numbered callouts, a caption, and two explanatory paragraphs. The content is a description of the physical construction of the device.
+
+      ## Layout
+
+      - **Top center:** page number "15".
+      - **Upper photograph (Image 47):** the full cylindrical body lying horizontally on a speckled surface, with a scale bar below it.
+      - **Lower-left photograph (Image 48):** a circular end view of the cylinder showing a central cup and three surrounding caps.
+      - **Lower-right photograph (Image 49):** a circular end view showing a central opening.
+      - **Caption** beneath the three images, followed by two body paragraphs.
+      - **Footer:** two Telegram URLs in light red text.
+
+      ## Photographs
+
+      The warhead body is painted a faded light blue-grey steel. It is a cylinder with a vertical seam dividing it into two sections and a rectangular bracket plate on top. A number "278" is stamped on the right end. Each photo has a black-and-white checkered scale bar at the bottom.
+
+      Red arrows mark numbered features:
+      - **1** — the right end of the cylinder (Image 47).
+      - **2** — a central cup on the circular face (Image 48).
+      - **3** — three smaller circular caps arranged around the central cup (Image 48).
+      - **4** — a central opening/rim on the circular face (Image 49).
+
+      ## Caption (transcribed)
+
+      **Изображение 47-49. Однотактная осколочно-термобарическая боевая частица повышенной мощности.**
+
+      1-прилив с готовыми поражающими элементами, 2-крышка стакана основного детонатора, 3-крышки гермоэлементов, 4-крышка заливной горловины.
+
+      ## Body text (transcribed)
+
+      "Корпус боевой части изготовлен из стали, имеет цилиндрическую форму. Диаметр корпуса 270 мм, высота – 680 мм. В центре верхнего основания корпуса вварен стакан детонатора с внутренней резьбой, в центре нижнего основания вварена заливная горловина, которая закрывается винтовой крышкой. Стакан основного детонатора закрывается винтовой крышкой, в которой располагается дополнительный детонатор и предохранительно-исполнительный механизм взрывателя. Дополнительный детонатор и предохранительно-исполнительный механизм фиксируется гайкой, которая вкручивается в крышку основного детонатора. В верхнее основание боевой части вварено 3 одинаковых по конструкции гермоэлемента.
+
+      Основной детонатор (см. изображение 50) – заряд окфола массой 5 кг сопоставлен с двух отдельных цилиндрических шашек (одна шашка массой 2 кг, вторая – 3 кг). Шашка массой 3 кг имеет зажигательное гнездо под дополнительный детонатор взрывателя в центре торцевой части."
+
+      ## Footer
+
+      `t.me/skaz_engineera` (left) and `t.me/combat_engineer` (right), both in light red.
+
+      ---
+
+      Note: The text appears to contain a couple of minor OCR/printing artifacts in the original (e.g., "в которой" rather than "в центре которой"), but I have transcribed it as it appears on the page.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] warhead 1 | shape | cylinder'
+    - '[OBJECT] warhead 1 | color | pale blue'
+    - '[OBJECT] warhead 1 | state | worn'
+    - '[OBJECT] arrow 1 | color | red'
+    - '[OBJECT] arrow 2 | color | red'
+    - '[OBJECT] arrow 3 | color | red'
+    - '[OBJECT] arrow 4 | color | red'
+    - '[OBJECT] scale bar 1 | pattern | checkered'
+    - '[OBJECT] scale bar 2 | pattern | checkered'
+    - '[OBJECT] scale bar 3 | pattern | checkered'
+    - '[OBJECT] detonator 1 | color | red'
+    - '[COUNT] photograph | number | 3'
+    - '[COUNT] arrow | number | 4'
+    - '[COUNT] scale bar | number | 3'
+    - '[POSITION] photograph 1 | location | top'
+    - '[POSITION] photograph 2 | location | bottom-left'
+    - '[POSITION] photograph 3 | location | bottom-right'
+    - '[POSITION] photograph 2 | relative position | below photograph 1'
+    - '[POSITION] photograph 3 | relative position | below photograph 1'
+    - '[POSITION] photograph 3 | relative position | right of photograph 2'
+    - '[SETTING] photograph 1 | background | dark textured surface'
+    - '[SETTING] photograph 2 | background | dark textured surface'
+    - '[SETTING] photograph 3 | background | dark textured surface'
+    - '[SETTING] page | background | white paper'
+    - '[TEXT] page number | content | 15'
+    - '[TEXT] caption | content | Изображение 47-49. Однотактая осколочно-термобарическая боевая частиц повышенной мощности.'
+    - '[TEXT] sub caption | content | 1-прилив с готовыми поражающими элементами, 2- крышка стакана основного детонатора,
+      3-крышки гермоэлементов, 4-крыка заливной горловины.'
+    - '[TEXT] paragraph 1 | content | Корпус боевой части изготовлен из стали, имеет цилиндрическую форму. Diameter корпуса
+      270 мм, высота – 680 мм.'
+    - '[TEXT] paragraph 2 | content | Основной детонатор (см. изображение 50) – заряд октола массой 5 кг сопоставлен с двух
+      отдельных цилиндрических шашек ( одна шашка массой 2 кг, вторая – 3 кг).'
+    - '[WATERMARK] footer left | content | t.me/skaz_engineera'
+    - '[WATERMARK] footer right | content | t.me/combat_engineer'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] warhead 1 | color | blue-gray'
+    - '[OBJECT] arrow 1 | color | red'
+    - '[OBJECT] arrow 2 | color | red'
+    - '[OBJECT] arrow 3 | color | red'
+    - '[OBJECT] arrow 4 | color | red'
+    - '[OBJECT] scale bar 1 | color | black and white'
+    - '[OBJECT] scale bar 2 | color | black and white'
+    - '[OBJECT] scale bar 3 | color | black and white'
+    - '[COUNT] warhead | number | 1'
+    - '[COUNT] arrow | number | 4'
+    - '[COUNT] scale bar | number | 3'
+    - '[COUNT] sub-image | number | 3'
+    - '[POSITION] warhead 1 | location | top'
+    - '[POSITION] arrow 1 | location | right of warhead 1'
+    - '[POSITION] arrow 2 | location | bottom-left sub-image'
+    - '[POSITION] arrow 3 | location | bottom-left sub-image'
+    - '[POSITION] arrow 4 | location | bottom-right sub-image'
+    - '[POSITION] scale bar 1 | location | below warhead 1'
+    - '[POSITION] scale bar 2 | location | below circular view 1'
+    - '[POSITION] scale bar 3 | location | below circular view 2'
+    - '[TEXT] page number | content | 15'
+    - '[TEXT] caption | content | Изображение 47-49. Однотактнаосколочно-термобарическая боевая части повышенной мощности.'
+    - '[TEXT] legend | content | 1-прилив с готовыми поражающими элементами, 2-крышка стакана основного детонатора, 3-крышки
+      гермоэлементов, 4-крышка заливной горловины.'
+    - '[TEXT] paragraph 1 | content | Корпус боевой части изготовлен из стали, имеет цилиндрическую форму. Diameter корпуса
+      270 мм, высота – 680 мм. В центре верхнего основания корпуса вварен стакан детонатора с внутренней резьбой, в центре
+      нижнего основания вварена заливная горловина, которая закрывается винтовой крышкой. Стакан основного детонатора закрывается
+      винтовой крышкой, в которой располагается дополнительный детонатор и предохранительно-исполнительный механизм взывателя.
+      Дополнительный детонатор и предохранительно-исполнительный механизм фиксируется гайкой, которая вкручивается в крышку
+      основного детонатора. В верхное основание боевой части вварено 3 одинаковых по конструкции гермоэлеента.'
+    - '[TEXT] paragraph 2 | content | Основной детонатор (см. изображение 50) – заряд окфола массой 5 кг сопоставлен с двух
+      отдельных цилиндрических шашек (одна шашка массой 2 кг, вторая – 3 кг). Шашка массой 3 кг имеет зажигательное гнездо
+      под дополнительный детонатор взывателя в центре торцевой части.'
+    - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark 2 | content | t.me/combate_engineer'
+  empty:
+    text: |-
+      I can see this is page 15 from a technical/forensic document in Russian about an explosive device. Let me describe what's shown:
+
+      ## Image Content
+
+      **The document shows a "однотактная осколочно-термобарическая боевая часть повышенной мощности"** — a single-action fragmentation-thermobaric warhead of increased power.
+
+      **Three photographs display:**
+      - **Top:** The cylindrical steel body lying horizontally (with a scale marker for reference)
+      - **Bottom-left:** One end showing the detonator assembly with several circular components
+      - **Bottom-right:** Another view of an end with a central opening
+
+      **Numbered components (from the legend):**
+      1. **Прилив с готовыми поражающими элементами** — protrusion with ready-made fragmenting/destructive elements
+      2. **Крышка стакана основного детонатора** — lid of the main detonator cup
+      3. **Крышки гермоэлементов** — lids of the hermetic seals
+      4. **Крыка заливной горловины** — filling neck lid
+
+      ## Technical Description (translated)
+
+      The warhead body is **steel, cylindrical**, with:
+      - **Diameter:** 270 mm
+      - **Height:** 680 mm
+      - **Top center:** Detonator cup with internal thread
+      - **Bottom center:** Filling neck closed with a screw lid
+      - **Main detonator:** Closed with a screw lid containing an additional detonator and safety-actuating mechanism, secured by a nut
+      - **Three identical hermetic elements** welded to the top base
+
+      The **main detonator** uses an **OKFOL charge of 5 kg**, paired with two separate cylindrical charges (2 kg and 3 kg). The 3 kg charge has an ignition pocket for the detonator.
+
+      ---
+
+      The watermarks at the bottom (t.me/skaz_engineera, t.me/combat_engineer) suggest this comes from a Telegram channel documenting explosive ordnance examination, likely for forensic or conflict documentation purposes.
+
+      Is there something specific you'd like to know about this document?

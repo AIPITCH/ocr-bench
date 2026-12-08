@@ -1,0 +1,288 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: 74eafc90167cd37e0b0ce74103518c8fdfa0fc5c23080cf40d56aa367fd88fa6.pdf-0005.png
+sha256: 3ff972964742df9eb362a241594f0f47e7de77888cb95c5dac6ba3e49f5e5c3d
+prompts:
+  json-bboxes:
+    items:
+    - text: 4. Аналізуємо радіо-горизонт до цілі.
+      bbox: [105, 105, 598, 127]
+      polygon: [105, 105, 598, 105, 598, 127, 105, 127]
+    - text: В лівому верхньому куті основного інтерфейсу Кропиви є кнопка ЦИКУЛЬ, яка активує
+      bbox: [100, 165, 900, 185]
+      polygon: [100, 165, 900, 165, 900, 185, 100, 185]
+    - text: інструмент замеру дистанції, азимуту, перепад висот від початкової точки під курсором, до
+      bbox: [100, 188, 900, 208]
+      polygon: [100, 188, 900, 188, 900, 208, 100, 208]
+    - text: кінцевої точки, куди ми перемістили курсор.
+      bbox: [100, 210, 470, 228]
+      polygon: [100, 210, 470, 210, 470, 228, 100, 228]
+    - text: ЦИКУЛЬ
+      bbox: [100, 238, 190, 255]
+      polygon: [100, 238, 190, 238, 190, 255, 100, 255]
+    - text: Зріз Висот
+      bbox: [220, 238, 320, 255]
+      polygon: [220, 238, 320, 238, 320, 255, 220, 255]
+    - text: заміри Циркула для
+      bbox: [345, 238, 525, 255]
+      polygon: [345, 238, 525, 238, 525, 255, 345, 255]
+    - text: поточної позиції курсора
+      bbox: [345, 257, 560, 274]
+      polygon: [345, 257, 560, 257, 560, 274, 345, 274]
+    - text: Лінійка Циркуля
+      bbox: [625, 238, 810, 255]
+      polygon: [625, 238, 810, 238, 810, 255, 625, 255]
+    - text: Сцена 2
+      bbox: [228, 285, 290, 300]
+      polygon: [228, 285, 290, 285, 290, 300, 228, 300]
+    - text: ФУНКЦІЇ КАРТА ТОПО
+      bbox: [685, 285, 850, 300]
+      polygon: [685, 285, 850, 285, 850, 300, 685, 300]
+    - text: 'Магн. азимут: 18°36''10" (04-22 тис.)'
+      bbox: [155, 320, 375, 335]
+      polygon: [155, 320, 375, 320, 375, 335, 155, 335]
+    - text: 'Дальність: 6758 м'
+      bbox: [155, 337, 290, 350]
+      polygon: [155, 337, 290, 337, 290, 350, 155, 350]
+    - text: 'Δ висот: 5 м'
+      bbox: [155, 352, 255, 365]
+      polygon: [155, 352, 255, 352, 255, 365, 155, 365]
+    - text: 'Кут місця: 00-01 тис.'
+      bbox: [155, 367, 290, 380]
+      polygon: [155, 367, 290, 367, 290, 380, 155, 380]
+    - text: 'Δ: tПн 6110, -> Сx 2888'
+      bbox: [155, 382, 305, 395]
+      polygon: [155, 382, 305, 382, 305, 395, 155, 395]
+    - text: '13.5'
+      bbox: [135, 372, 165, 392]
+      polygon: [135, 372, 165, 372, 165, 392, 135, 392]
+    - text: 'x: 56-98736 y: 56-70608 h: 165'
+      bbox: [100, 578, 310, 593]
+      polygon: [100, 578, 310, 578, 310, 593, 100, 593]
+    - text: Бронетехника
+      bbox: [440, 320, 510, 333]
+      polygon: [440, 320, 510, 320, 510, 333, 440, 333]
+    - text: Бронетехника
+      bbox: [680, 320, 750, 333]
+      polygon: [680, 320, 750, 320, 750, 333, 680, 333]
+    - text: Краï м.п. Пн
+      bbox: [520, 385, 585, 398]
+      polygon: [520, 385, 585, 385, 585, 398, 520, 398]
+    - text: Краï м.п. Захід
+      bbox: [410, 445, 485, 458]
+      polygon: [410, 445, 485, 445, 485, 458, 410, 458]
+    - text: При активації ЦИКУЛЯ, поряд з'являється кнопка «Зріз висот». Цей інструмент дає
+      bbox: [100, 598, 900, 618]
+      polygon: [100, 598, 900, 598, 900, 618, 100, 618]
+    - text: уявлення про перепад висот на прямій лінії між обраними Циркулом крапками на карті.
+      bbox: [100, 622, 900, 640]
+      polygon: [100, 622, 900, 622, 900, 640, 100, 640]
+    - text: Це дає змогу проаналізувати також те, як видно ворогу нашу позицію, які нерівності ми
+      bbox: [100, 645, 900, 663]
+      polygon: [100, 645, 900, 645, 900, 663, 100, 663]
+    - text: можемо використовувати для маскування від ворочої радіо-розвідки.
+      bbox: [100, 668, 680, 686]
+      polygon: [100, 668, 680, 668, 680, 686, 100, 686]
+    - text: Початкова точка вимірювання Циркулом на зріз висот завжди знаходиться зліва,
+      bbox: [100, 698, 900, 718]
+      polygon: [100, 698, 900, 698, 900, 718, 100, 718]
+    - text: синього кольору. Кінцева крапка – справа, червона. Жовтою лінією позначено, що ми
+      bbox: [100, 722, 900, 740]
+      polygon: [100, 722, 900, 722, 900, 740, 100, 740]
+    - text: бачимо з початкової точки, але з НУЛЬОВИХ висот. Видимість для іншої висоти можна
+      bbox: [100, 745, 900, 763]
+      polygon: [100, 745, 900, 745, 900, 763, 100, 763]
+    - text: перевити через інструмент в меню ФУНКЦІЇ/Пряма видимость або в меню
+      bbox: [100, 768, 900, 786]
+      polygon: [100, 768, 900, 768, 900, 786, 100, 786]
+    - text: Арта/Розвідка/Зона видимості.
+      bbox: [100, 790, 340, 808]
+      polygon: [100, 790, 340, 790, 340, 808, 100, 808]
+    - text: Додаткова функція «Розрахунок прямої видимості» підказує скільки треба підняти
+      bbox: [100, 822, 900, 842]
+      polygon: [100, 822, 900, 822, 900, 842, 100, 842]
+    - text: нашу антену, щоб мати пряма видимость до цілі. Майте на увазі, що покищо не враховується
+      bbox: [100, 846, 900, 864]
+      polygon: [100, 846, 900, 846, 900, 864, 100, 864]
+    - text: округлість планети і можливі нові/сезонні зміни високої рослинності, тому до вимірів цих
+      bbox: [100, 868, 900, 886]
+      polygon: [100, 868, 900, 868, 900, 886, 100, 886]
+    - text: інструментів треба додавати похибку в залежності від дистанції.
+      bbox: [100, 890, 660, 908]
+      polygon: [100, 890, 660, 890, 660, 908, 100, 908]
+  plain-text-ocr:
+    text: |-
+      4. Аналізуємо радіо-горизонт до цілі.
+
+      В лівому верхньому куті основного інтерфейсу Кропиви є кнопка ЦИРУЛЬ, яка активує інструмент замеру дистанції, азимуту, перепад висот від початкової точки під курсором, до кінцевої точки, куди ми перемістили курсор.
+
+      ЦИРУЛЬ Зріз Висот заміри Циркула для поточної позиції курсора Лінійка Циркуля
+
+      Сцена 2
+      ФУНКЦІЯ КАРТА ТОПО
+
+      Бронетехника
+      цл_БТ_2
+      6,758 км / 18°36'10"
+      Бронетехника
+      цл_БТ_1
+      Бронетехника
+      цл_БТ_3
+
+      Магн. азимут: 18°36'10" (04-22 тис.)
+      Дальність: 6758 м
+      Δ висот: 5 м
+      Кут місця: 00-01 тис.
+      Δ: tПн 6110, - Сх 2888
+
+      13,5
+
+      Край и.п. Пн
+      Край и.п. Зах д
+      X
+      T F
+      1 KM
+
+      x: 56-98736 y: 56-70608 h: 165
+
+      При активації ЦИРУЛЯ, поряд з'являється кнопка «Зріз висот». Цей інструмент дає уявлення про перепад висот на прямій лінії між обраними Циркулом крапками на карті. Це дає змогу проаналізувати також то, як видно ворогу нашу позицію, які нерівності ми можемо використовувати для маскування від ворожо радіо-розвідки.
+
+      Початкова точка вимірювання Циркулом на зрізі висот завжди знаходиться зліва, синього кольору. Кінцева крапка – справа, червона. Жовтою лінією позначено, що ми бачимо з початкової точки, але з НУЛЬОВОї висоти. Видимість для іншої висоти можна перевірити через інструмент в меню ФУНКЦІІ/Пряма видимість або в меню Арта/Розвідка/Зона видимості.
+
+      Додаткова функція «Розрахунок прямої видимості» підказує скільки треба підняти нашу антену, щоб мати прямую видимість до цілі. Майте на увазі, що поки що не враховується округлість планети і можливі нові/сезонні зміни високої рослинності, тому до вимірів цих інструментів треба додавати похибку в залежності от дистанції.
+
+      [WATERMARK] REGINABEREGBINA [WATERMARK] REGINABEREGBINA [WATERMARK] REGINABEREGBINA [WATERMARK] REGINABEREGBINA [WATERMARK] REGINABEREGBINA [WATERMARK] REGINABEREGBINA [WATERMARK] REGINABEREGBINA [WATERMARK] REGINABEREGBINA [WATERMARK] REGINABEREGBINA [WATERMARK] REGINABEREGBINA [WATERMARK] REGINABEREGBINA [WATERMARK] REGINABEREGBINA [WATERMARK] REGINABEREGBINA [WATERMARK] REGINABEREGBINA [WATERMARK] REGINABEREGBINA
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a page from a technical/user guide written in Ukrainian, overlaid with a repeating diagonal watermark reading "REGIMENT BEREHIN." The page is section 4, titled "Аналізуємо радіо-горизонт до цілі" (We analyze the radio horizon to the target). It explains how to use a "ЦИРКУЛЬ" (Circumference/Compass) measurement tool and a "Зріз Висот" (Elevation Cut) tool within a mapping interface, accompanied by a labeled screenshot of that software.
+
+      ## Heading and introductory text
+
+      **4. Аналізуємо радіо-горизонт до цілі.**
+
+      "В лівому верхньому куті основного інтерфейсу Кропивы є кнопка ЦИРКУЛЬ, яка активує інструмент замеру дистанції, азимуту, перепаду висот від початкової точки під курсором, до кінцевої точки, куди ми перемістили курсор."
+
+      ## Labeled screenshot
+
+      The central image is a screenshot of a topographic map interface. Colored arrows and text label specific elements:
+
+      - **ЦИРКУЛЬ** (red arrow) — points to a compass/circle icon in the top-left toolbar.
+      - **Зріз Висот** (orange arrow) — points to the adjacent up/down arrow icon.
+      - **заміри Циркуля для поточної позиції курсора** (green) — points to a green-outlined data box.
+      - **Лінійка Циркуля** (purple arrow) — points to a purple measurement line drawn across the map.
+
+      The toolbar header shows buttons including a menu icon, a person icon, "Сцена 2", a chat icon, and on the right: "ФУНКЦІЇ КАРТА ТОПО" plus icons.
+
+      The green data box reads:
+      > Магн. азимут: 18°36'10" (04-22 тис.)
+      > Дальність: 6758 м
+      > Δ висот: 5 м
+      > Кут місця: 00-01 тис.
+      > Δ: tПн 6110, → Сх 2888
+
+      The map shows a light-green terrain with contour lines, grid overlays, a reddish-brown shaded area (labeled "Край н.п. Вагд" and "Край н.п. Пп"), purple and blue measurement lines, and yellow/red markers labeled "Бронетехніка МЛ_БТ_2" and "Бронетехніка МЛ_БТ_3." A coordinate line at the bottom left reads "x: 56-98736 y: 56-70608 h: 165." A scale marker in the bottom right shows "1 км."
+
+      ## Explanatory paragraphs
+
+      "При активації ЦИРКУЛЯ, поряд з'являється кнопка «Зріз висот». Цей інструмент дає уявлення про перепаду висот на прямій лінії між выбраними Циркулем крапками на карті. Це дає змогу проаналізувати також те, як видно ворогу нашу позицію, які нерівності ми можемо використати для маскування від ворогої радіо-розвідки."
+
+      "Початкова точка вимірювання Циркулем на зрізі висот завжди знаходиться зліва, синього кольору. Кінцева крапка – справа, червона. Жовтою лінією позначено, що ми бачимо з початкової точки, але з НУЛЬОВОї висоти. Видимість для іншої висоти можна перевірити через інструмент в меню ФУНКЦІЇ/Пряма видимість або в меню Арта/Розвідка/Зона видимості."
+
+      "Додаткова функція «Розрахунок прямої видимості» підказує скільки треба підняти нашу антену, щоб мати пряму видимість до цілі. Майте на увазі, що покищо не враховується округлість планети і можливі нові/сезонні зміни високої рослинності, тому до вимірів цих інструментів треба додавати похибку в залежності від дистанції."
+
+      ## Notes on quality and content
+
+      The text is fully legible throughout; no [illegible] or [unclear] passages were required. The "REGIMENT BEREHIN" watermark is a repeated semi-transparent overlay and partially obscures some of the map and text. The document appears to be a military/tactical training guide for a mapping application (referencing "Кропива," "Arta," artillery/recon menus).
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | screenshot'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[SETTING] document | type | tutorial page with embedded interface screenshot'
+    - '[OBJECT] interface screenshot | position | center of page'
+    - '[TEXT] heading | content | 4. Аналізуємо радіо-горизонт до цілі.'
+    - '[TEXT] paragraph | content | В лівому верхньому куті основного інтерфейсу Кропиви є кнопка ЦИКУЛЬ, яка активує інструмент
+      заміру дистанції, азимуту, перепад висот від початкової точки под курсором, до кінцевої точки, куди ми перемістили курсор.'
+    - '[TEXT] label | content | ЦИКУЛЬ'
+    - '[TEXT] label | content | Зріз Висот'
+    - '[TEXT] label | content | заміри Циркуля для поточної позиції курсора'
+    - '[TEXT] label | content | Лінійка Циркуля'
+    - '[TEXT] interface button | content | Сцена 2'
+    - '[TEXT] interface menu | content | ФУНКЦІЇ'
+    - '[TEXT] interface menu | content | КАРТА'
+    - '[TEXT] interface menu | content | ТОПО'
+    - '[TEXT] data box | content | Магн. азимут: 18°36''10" (04-22 тис.)'
+    - '[TEXT] data box | content | Дальність: 6758 м'
+    - '[TEXT] data box | content | Δ висот: 5 м'
+    - '[TEXT] data box | content | Кут місця: 00-01 тис.'
+    - '[TEXT] data box | content | Δ: tПн 6110, -> Сx 2888'
+    - '[TEXT] zoom indicator | content | 13.5'
+    - '[TEXT] coordinates | content | x: 56-98736 y: 56-70608 h: 165'
+    - '[TEXT] scale label | content | 1 км'
+    - '[TEXT] map label | content | Бронетехніка'
+    - '[TEXT] map label | content | Край м.п Пн'
+    - '[TEXT] map label | content | Край м.п Захід'
+    - '[TEXT] paragraph | content | При активації ЦИКУЛЯ, поряд з''являється кнопка «Зріз висот». Цей інструмент дає уявлення
+      про перепад висот на прямій лінії між обраними Циркулем крапками на карті. Це дає змогу проаналізувати також те, як
+      видно ворогу нашу позицію, які нерівності ми можемо використовувати для маскування від ворочої радіо-розвідки.'
+    - '[TEXT] paragraph | content | Початкова точка вимірювання Циркулем на зрізі висот завжди знаходиться зліва, синього
+      кольору. Кінцева крапка – справа, червона. Жовтою лінією позначено, що ми бачимо з початкової точки, але з НУЛЬОВОї
+      висоти. Видимість для іншої висоти можна перевірити через інструмент в меню ФУНКЦІЇ/Пряма видимость або в меню Арта/Розвідка/Зона
+      видимості.'
+    - '[TEXT] paragraph | content | Додаткова функція «Розрахунок прямої видимості» підказує скільки треба підняти нашу антену,
+      щобмати пряму видимість до цілі. Майте на увазі, що покищо не враховується округлість планети і можливі нові/сезонні
+      зміни високої рослинності, тому до вимірів цих інструментів треба додавати похибку в залежності от дистанції.'
+    - '[WATERMARK] page | content | RESEKH BEREH'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | screenshot'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] page | color | white'
+    - '[OBJECT] logo | color | black and yellow'
+    - '[OBJECT] screenshot | color | green and black'
+    - '[COUNT] page | number | 1'
+    - '[COUNT] logo | number | 1'
+    - '[COUNT] screenshot | number | 1'
+    - '[POSITION] logo | location | top-center'
+    - '[POSITION] title | location | top-center'
+    - '[POSITION] screenshot | location | center'
+    - '[POSITION] text block | location | below screenshot'
+    - '[POSITION] watermark | location | covers entire image'
+    - '[TEXT] title | content | 4. Аоамізфєнп садіпгпсизпону дп чімі.'
+    - '[TEXT] label 1 | content | ЧИСЛФМЭ'
+    - '[TEXT] label 2 | content | Зсіз Витпу'
+    - '[TEXT] label 3 | content | заніси Числфма дмё рпупчопй рпзичіі лфстпса'
+    - '[TEXT] label 4 | content | Міоійла Числфма'
+    - '[TEXT] button | content | Тчеоа 2'
+    - '[TEXT] menu | content | ХФОЛЧІІ ЛАСУА УПРП'
+    - '[DATA] distance | value | Дамэоісуэ: 6758 м'
+    - '[DATA] coordinates | value | x: 56-98736 y: 56-70608 h: 165'
+    - '[DATA] scale | value | 1 км'
+    - '[TEXT] paragraph 1 | content | В мівпнф весцоэф лфуі поптонп іоуесхйф Лспивиу лопрла ЧИСЛФМЭ, ёла алфуе іоусфнеоу назесуа
+      дисуачіи, азмуту, прерад витпу впонэ вднпопопй лку рстпса, до цинцовой лкутки, куди ми реремісуми лфстпса.'
+    - '[WATERMARK] watermark 1 | content | REGIONALNII BE REG'
+    - '[LIMITATION] image | obstruction | watermark covers content'
+  empty:
+    text: |-
+      It looks like you've shared a page from a user manual or documentation for an application called «Кропива» (Krovyva). The page is in Ukrainian and covers **Section 4: Analyzing the radio horizon to the target** (Аналізуємо радіо-горизонт до цілі).
+
+      Here's a brief overview of what the document describes:
+
+      - **ЦИКУЛЬ (Circus/Circumference)** — a tool in the top-left corner that measures distance, azimuth, and elevation differences between a starting point (under the cursor) and a target point.
+      - **Зріз Висот (Elevation Cut)** — appears when ЦИКУЛЬ is activated; shows the elevation profile along a line between two points, useful for understanding cover/masking from enemy radio intelligence.
+      - **Visibility tools** — in the ФУНКЦІЇ (Functions) menu, for checking line-of-sight and calculating how much you'd need to raise an antenna for direct visibility to a target.
+
+      The document also notes a caveat that calculations don't yet account for Earth's curvature or seasonal vegetation changes, so errors should be added based on distance.
+
+      ---
+
+      I'm not sure what you'd like me to do — would you like me to:
+      - **Translate** the text into another language (e.g., English)?
+      - **Explain** any of the tools or concepts in more detail?
+      - **Summarize** the page?
+      - Something else?
+
+      Just let me know!

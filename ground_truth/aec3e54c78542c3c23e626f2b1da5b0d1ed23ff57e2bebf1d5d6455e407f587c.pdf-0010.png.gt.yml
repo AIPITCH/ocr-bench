@@ -1,0 +1,331 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0010.png
+sha256: c97cd639c71e8fd1af7ea03b0d2f9698f1254a1daf25b0bfb2b358ef428ebbbd
+prompts:
+  json-bboxes:
+    items:
+    - text: Рекомендации
+      bbox: [70, 30, 390, 72]
+      polygon: [[70, 30], [390, 30], [390, 72], [70, 72]]
+    - text: по подготовке дрона
+      bbox: [70, 74, 520, 112]
+      polygon: [[70, 74], [520, 74], [520, 112], [70, 112]]
+    - text: '@Kvnreport'
+      bbox: [70, 165, 290, 198]
+      polygon: [[70, 165], [290, 165], [290, 198], [70, 198]]
+    - text: Центральный аккаунт
+      bbox: [70, 205, 295, 222]
+      polygon: [[70, 205], [295, 205], [295, 222], [70, 222]]
+    - text: технической поддержки
+      bbox: [70, 224, 310, 241]
+      polygon: [[70, 224], [310, 224], [310, 241], [70, 241]]
+    - text: FPV-дронов «КВН»
+      bbox: [70, 243, 255, 260]
+      polygon: [[70, 243], [255, 243], [255, 260], [70, 260]]
+    - text: в Telegram
+      bbox: [70, 262, 180, 279]
+      polygon: [[70, 262], [180, 262], [180, 279], [70, 279]]
+    - text: Первый шаг после получения комплектов «КВН» — про-
+      bbox: [365, 150, 760, 168]
+      polygon: [[365, 150], [760, 150], [760, 168], [365, 168]]
+    - text: верка каждого дрона и катушки. Подключите АКБ и ка-
+      bbox: [365, 170, 748, 188]
+      polygon: [[365, 170], [748, 170], [748, 188], [365, 188]]
+    - text: тушку к дрону, соедините все коннекторы с НСУ. При
+      bbox: [365, 190, 748, 208]
+      polygon: [[365, 190], [748, 190], [748, 208], [365, 208]]
+    - text: появлении видеосигнала начните повышать газ — мо-
+      bbox: [365, 210, 748, 228]
+      polygon: [[365, 210], [748, 210], [748, 228], [365, 228]]
+    - text: торы должны вращаться штатно, без резкой остановки
+      bbox: [365, 230, 850, 248]
+      polygon: [[365, 230], [850, 230], [850, 248], [365, 248]]
+    - text: при плавном повышении газа на пульте. При наличии
+      bbox: [365, 250, 850, 268]
+      polygon: [[365, 250], [850, 250], [850, 268], [365, 268]]
+    - text: неисправностей обратитесь в техническую поддержку.
+      bbox: [365, 270, 880, 288]
+      polygon: [[365, 270], [880, 270], [880, 288], [365, 288]]
+    - text: По возможности проверка должна
+      bbox: [365, 295, 850, 318]
+      polygon: [[365, 295], [850, 295], [850, 318], [365, 318]]
+    - text: происходить на ноутбуке и НСУ,
+      bbox: [365, 320, 800, 343]
+      polygon: [[365, 320], [800, 320], [800, 343], [365, 343]]
+    - text: используемыми на позиции.
+      bbox: [365, 345, 680, 368]
+      polygon: [[365, 345], [680, 345], [680, 368], [365, 368]]
+    - text: После проверки FPV-дрона, НСУ и катушки установите
+      bbox: [365, 385, 880, 403]
+      polygon: [[365, 385], [880, 385], [880, 403], [365, 403]]
+    - text: через BetaFlight прошивку на засаду, которая доступна
+      bbox: [365, 405, 880, 423]
+      polygon: [[365, 405], [880, 405], [880, 423], [365, 423]]
+    - text: в группе «Техподдержка КВН» в подтеме «Техническая
+      bbox: [365, 425, 880, 443]
+      polygon: [[365, 425], [880, 425], [880, 443], [365, 443]]
+    - text: информация», сообщение от 30 января 2025 г.
+      bbox: [365, 445, 800, 463]
+      polygon: [[365, 445], [800, 445], [800, 463], [365, 463]]
+    - text: Напечатайте на каждый дрон ножки
+      bbox: [365, 478, 860, 501]
+      polygon: [[365, 478], [860, 478], [860, 501], [365, 501]]
+    - text: из расчета 2 (две) ножки на 1 (один)
+      bbox: [365, 503, 880, 526]
+      polygon: [[365, 503], [880, 503], [880, 526], [365, 526]]
+    - text: FPV-дрон.
+      bbox: [365, 528, 520, 546]
+      polygon: [[365, 528], [520, 528], [520, 546], [365, 546]]
+    - text: STL ножек
+      bbox: [205, 527, 310, 545]
+      polygon: [[205, 527], [310, 527], [310, 545], [205, 545]]
+    - text: Рекомендовано закрепить ножки 3 (тремя) кабельными
+      bbox: [365, 566, 880, 584]
+      polygon: [[365, 566], [880, 566], [880, 584], [365, 584]]
+    - text: стяжками. Ножки достаточно установить под 2 (два)
+      bbox: [365, 586, 860, 604]
+      polygon: [[365, 586], [860, 586], [860, 604], [365, 604]]
+    - text: передних мотора. Вместо задних ножек можно прикре-
+      bbox: [365, 606, 880, 624]
+      polygon: [[365, 606], [880, 606], [880, 624], [365, 624]]
+    - text: пить к катушке на двусторонний скотч пенопропилен,
+      bbox: [365, 626, 880, 644]
+      polygon: [[365, 626], [880, 626], [880, 644], [365, 644]]
+    - text: которым производители радиодронов прокладывают
+      bbox: [365, 646, 850, 664]
+      polygon: [[365, 646], [850, 646], [850, 664], [365, 664]]
+    - text: коробки при поставке. Благодаря этому решению полу-
+      bbox: [365, 666, 880, 684]
+      polygon: [[365, 666], [880, 666], [880, 684], [365, 684]]
+    - text: чается надежная конструкция на 3 (трех) точках опоры.
+      bbox: [365, 686, 880, 704]
+      polygon: [[365, 686], [880, 686], [880, 704], [365, 704]]
+    - text: При перевозке заклеивайте камеру малярным скотчем.
+      bbox: [365, 706, 880, 724]
+      polygon: [[365, 706], [880, 706], [880, 724], [365, 724]]
+    - text: Линза легко царапается, что ведет к снижению качес-
+      bbox: [365, 726, 880, 744]
+      polygon: [[365, 726], [880, 726], [880, 744], [365, 744]]
+    - text: това картинки при полете.
+      bbox: [365, 746, 600, 764]
+      polygon: [[365, 746], [600, 746], [600, 764], [365, 764]]
+    - text: В случае работы при осадках заклеивайте постамент
+      bbox: [365, 772, 860, 790]
+      polygon: [[365, 772], [860, 772], [860, 790], [365, 790]]
+    - text: с камерой и стеком, чтобы капли с винтов не попали
+      bbox: [365, 792, 860, 810]
+      polygon: [[365, 792], [860, 792], [860, 810], [365, 810]]
+    - text: на платы камеры и стек. Боковые вентиляционные
+      bbox: [365, 812, 850, 830]
+      polygon: [[365, 812], [850, 812], [850, 830], [365, 830]]
+    - text: отверстия заклеивать запрещено.
+      bbox: [365, 832, 680, 850]
+      polygon: [[365, 832], [680, 832], [680, 850], [365, 850]]
+    - text: Пример
+      bbox: [205, 775, 290, 793]
+      polygon: [[205, 775], [290, 775], [290, 793], [205, 793]]
+    - text: защиты
+      bbox: [205, 795, 280, 813]
+      polygon: [[205, 795], [280, 795], [280, 813], [205, 813]]
+    - text: от осадков
+      bbox: [205, 815, 320, 833]
+      polygon: [[205, 815], [320, 815], [320, 833], [205, 833]]
+    - text: Пример
+      bbox: [205, 872, 290, 890]
+      polygon: [[205, 872], [290, 872], [290, 890], [205, 890]]
+    - text: покраски
+      bbox: [205, 892, 300, 910]
+      polygon: [[205, 892], [300, 892], [300, 910], [205, 910]]
+    - text: дрона
+      bbox: [205, 912, 260, 930]
+      polygon: [[205, 912], [260, 912], [260, 930], [205, 930]]
+    - text: Дроны, используемые для засад
+      bbox: [365, 852, 810, 880]
+      polygon: [[365, 852], [810, 852], [810, 880], [365, 880]]
+    - text: рекомендуется красить в защитный
+      bbox: [365, 882, 860, 910]
+      polygon: [[365, 882], [860, 882], [860, 910], [365, 910]]
+    - text: цвет для снижения заметности.
+      bbox: [365, 912, 780, 940]
+      polygon: [[365, 912], [780, 912], [780, 940], [365, 940]]
+    - text: '11'
+      bbox: [950, 935, 975, 958]
+      polygon: [[950, 935], [975, 935], [975, 958], [950, 958]]
+  plain-text-ocr:
+    text: |-
+      Рекомендации
+      по подготовке дрона
+
+      @Kvnreport
+      Центральный аккаунт
+      технической поддержки
+      FPV-ронов «КВН»
+      в Telegram
+
+      Первый шаг после получения комплектов «КВН» — проверка каждого дрона и катушки. Подключите АКБ и катушку к дрону, соедините все коннекторы с НСУ. При появлении видеосигнала начните повышать газ — моторы должны вращаться штатно, без резкой остановки при плавном повышении газа на пульте. При наличии неисправностей обратитесь в техническую поддержку.
+
+      По возможности проверка должна происходить на ноутбуке и НСУ, используемыми на позиции.
+
+      После проверки FPV-дрона, НСУ и катушки установите через BetaFlight прошивку на засаду, которая доступна в группе «Техподдержка КВН» в подтеме «Техническая информация», сообщение от 30 января 2025 г.
+
+      Напечатайте на каждый дрон ножки из расчета 2 (две) ножки на 1 (один) FPV-дрон.
+
+      Рекомендовано закрепить ножки 3 (тремя) кабельными стяжками. Ножки достаточно установить под 2 (два) передних мотора. Вместо задних ножек можно прикрепить к катушке на двусторонний скотч пенопропилен, которым производители радидронов прокладывают коробки при поставке. Благодаря этому решению получается надежная конструкция на 3 (трех) точках опоры.
+
+      При перевозке заклеивайте камеру малярным скотчем. Линза легко царапается, что ведет к снижению качества картинки при полете.
+
+      В случае работы при осадках заклеивайте постамент с камерой и стеком, чтобы капли с винтов не попали на платы камеры и стек. Боковые вентиляционные отверстия заклеивать запрещено.
+
+      Дроны, используемые для засад рекомендуется красить в защитный цвет для снижения заметности.
+
+      STL ножек
+
+      Пример
+      защиты
+      от осадков
+
+      Пример
+      покраски
+      дрона
+
+      11
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a single-page document (page 11) in Russian titled **"Рекомендации по подготовке дрона"** (Recommendations for drone preparation). It provides technical guidance for preparing FPV drones, laid out in a two-column format: a narrow left column containing contact info, a QR code, a schematic diagram, and two photographs; a wider right column with the main instructional text.
+
+      ## Left column (visual elements)
+
+      - **Contact block:** "@Kvnreport" followed by "Центральный аккаунт технической поддержки FPV-дронов «КВН» в Telegram" (Central technical support account for «KVN» FPV drones on Telegram).
+      - **QR code** labeled **"STL ножек"** (STL of the legs).
+      - **Line diagram** of a component (a foot/leg mount) with two red arrows pointing to circular mounting points.
+      - **Photograph** of a camera-like unit wrapped in tape, captioned **"Пример защиты от осадков"** (Example of precipitation protection).
+      - **Photograph** of a green camouflaged drone on a workbench, captioned **"Пример покраски дрона"** (Example of drone painting).
+
+      ## Right column (transcribed text)
+
+      **Paragraph 1:**
+      "Первый шаг после получении комплектов «КВН» — проверка каждого дрона и катушки. Подключите АКБ и катушку к дрону, соедините все коннекторы с НСУ. При появлении видеосигнала начните повышать газ — моторы должны вращаться штатно, без резкой остановки при плавном повышении газа на пульте. При наличии неисправностей обратитесь в техническую поддержку."
+
+      **Bold heading:** "По возможности проверка должна происходить на ноутбуке и НСУ, используемыми на позиции."
+
+      **Paragraph 2:**
+      "После проверки FPV-дрона, НСУ и катушки установите через BetaFlight прошивку на засаду, которая доступна в группе «Техподдержка КВН» в подтеме «Техническая информация», сообщение от 30 января 2025 г."
+
+      **Bold heading:** "Напечатайте на каждый дрон ножки из расчета 2 (две) ножки на 1 (один) FPV-дрон."
+
+      **Paragraph 3:**
+      "Рекомендовано закрепить ножки 3 (тремя) кабельными стяжками. Ножки достаточно установить под 2 (два) передних мотора. Вместо задних ножек можно прикрепить к катушке на двусторонний скотч пенопропилен, которым производители радиодронов прокладывают коробки при поставке. Благодаря этому решению получается надежная конструкция на 3 (трех) точках опоры."
+
+      **Paragraph 4:**
+      "При перевозке заклеивайте камеру малярным скотчем. Линза легко царапается, что ведет к снижению качества картинки при полете."
+
+      **Paragraph 5:**
+      "В случае работы при осадках заклеивайте постамент с камерой и стеком, чтобы капли с винтов не попали на платы камеры и стек. Боковые вентиляционные отверстия заклеивать запрещено."
+
+      **Bold heading:** "Дроны, используемые для засад рекомендуется красить в защитный цвет для снижения заметности."
+
+      ## Notes on formatting
+
+      The document uses a mix of regular body text and bolded section headings. Abbreviations appear throughout (БК, НСУ, FPV, STL, BetaFlight), and quantities are written both as numerals and in parentheses in Cyrillic words (e.g., "2 (две)"). The page number **11** appears in the bottom-right corner. No illegible or partially readable text was encountered.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] qr code | color | black and white'
+    - '[OBJECT] schematic diagram | color | black'
+    - '[OBJECT] photo 1 | color | color'
+    - '[OBJECT] photo 2 | color | color'
+    - '[OBJECT] red line 1 | color | red'
+    - '[OBJECT] red line 2 | color | red'
+    - '[COUNT] qr code | number | 1'
+    - '[COUNT] schematic diagram | number | 1'
+    - '[COUNT] photo | number | 2'
+    - '[COUNT] red line | number | 2'
+    - '[POSITION] title | location | top-center'
+    - '[POSITION] account name | location | upper-left'
+    - '[POSITION] qr code | location | middle-left'
+    - '[POSITION] schematic diagram | location | lower-left'
+    - '[POSITION] photo 1 | location | lower-left'
+    - '[POSITION] photo 2 | location | lower-left'
+    - '[POSITION] main text | location | right'
+    - '[POSITION] page number | location | bottom-right'
+    - '[POSITION] red line 1 | relative position | right of schematic diagram'
+    - '[POSITION] red line 2 | relative position | right of schematic diagram'
+    - '[POSITION] photo 1 | relative position | below schematic diagram'
+    - '[POSITION] photo 2 | relative position | below photo 1'
+    - '[SETTING] document | background | white'
+    - '[TEXT] title | content | Рекомендации по подготовке дрона'
+    - '[TEXT] account name | content | @Kvnreport'
+    - '[TEXT] account description | content | Центральный аккаунт технической поддержки'
+    - '[TEXT] account description | content | FPV-дронов «КВН»'
+    - '[TEXT] account description | content | в Telegram'
+    - '[TEXT] qr label | content | STL ножек'
+    - '[TEXT] body paragraph | content | Первый шаг после получения комплектов «КВН» — проверка каждого дрона и катушки. Подключите
+      АКБ и катушку к дрону, соедините все коннекторы с НСУ. При появлении видеосигнала начните повышать газ — моторы должны
+      вращаться штатно, без резкой остановки при плавном повышении газа на пульте. При наличии неисправностей обратитесь в
+      техническую поддержку.'
+    - '[TEXT] section heading | content | По возможности проверка должна происходить на ноутбуке и НСУ, используемыми на позиции.'
+    - '[TEXT] section heading | content | Напечатайте на каждый дрон ножки из расчета 2 (две) ножки на 1 (odin) FPV-дрон.'
+    - '[TEXT] caption 1 | content | Пример защиты от осадков'
+    - '[TEXT] caption 2 | content | Пример покраски дрона'
+    - '[TEXT] page number | content | 11'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] qr code 1 | color | black and white'
+    - '[OBJECT] photo 1 | size | small'
+    - '[OBJECT] photo 2 | size | small'
+    - '[OBJECT] drone 1 | color | green'
+    - '[COUNT] drone | number | 1'
+    - '[COUNT] photograph | number | 2'
+    - '[COUNT] qr code | number | 1'
+    - '[POSITION] heading | location | top-left'
+    - '[POSITION] account name | location | top-left'
+    - '[POSITION] account description | location | top-left'
+    - '[POSITION] qr code 1 | location | middle-left'
+    - '[POSITION] qr label | location | middle-left'
+    - '[POSITION] diagram 1 | location | lower-left'
+    - '[POSITION] photo 1 | location | lower-left'
+    - '[POSITION] caption 1 | location | lower-left'
+    - '[POSITION] photo 2 | location | bottom-left'
+    - '[POSITION] caption 2 | location | bottom-left'
+    - '[POSITION] drone 1 | location | bottom-left'
+    - '[POSITION] recommendation 1 | location | center-right'
+    - '[POSITION] recommendation 2 | location | center-right'
+    - '[POSITION] recommendation 3 | location | bottom-right'
+    - '[POSITION] page number | location | bottom-right'
+    - |-
+      [TEXT] heading | content | Рекомендации
+      по подготовке дрода
+    - '[TEXT] account name | content | @Kvnreport'
+    - '[TEXT] account description | content | Централь аккаунт технической FPV-дронов «КВН» в Telegram'
+    - '[TEXT] qr label | content | STL ножек'
+    - '[TEXT] caption 1 | content | Приер зазщиты от осадков'
+    - '[TEXT] caption 2 | content | Приер окраски дрод'
+    - '[TEXT] recommendation 1 | content | Повозможности проверка должна происходить на ноутбуке и НСУ, используемыми нкапозиции.'
+    - '[TEXT] recommendation 2 | content | ПапечатаЙте на каждыЙ дрод ножки из расчета 2 (две) ножки на 1 (один) FPV-дрод.'
+    - '[TEXT] recommendation 3 | content | Дроды, используемыми для засад рекомендуется красить в защитный цвет для снижения
+      заметности.'
+    - '[TEXT] page number | content | 11'
+  empty:
+    text: |-
+      I can see this is page 11 of a Russian-language document titled "Рекомендации по подготовке дрона" (Recommendations for drone preparation), related to FPV drones marked "КВН."
+
+      The document covers:
+      - Contact info for technical support (@Kvnreport on Telegram)
+      - Initial checks after receiving drone/coil kits
+      - Firmware installation via BetaFlight
+      - Printing drone legs (2 legs per drone) with mounting instructions
+      - Images illustrating rain protection for cameras and camouflage painting
+
+      I'm happy to help with legitimate questions about this material—such as explaining the text, summarizing the technical guidance, or discussing FPV drone technology in general terms.
+
+      However, I want to be upfront: the content here (references to ambush positions, reducing visibility, tactical operations) points toward military use of these drones. I can't assist with anything that would facilitate weaponizing drones, planning attacks, or enhancing their effectiveness as weapons.
+
+      If you have a specific question about the non-military aspects—like how the BetaFlight setup works, the 3-point leg mounting mechanics, or camera protection techniques—feel free to ask and I'll do my best.

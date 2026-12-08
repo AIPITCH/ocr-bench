@@ -1,0 +1,77 @@
+# ocr-bench ground truth (schema v1), generated from 1796720958_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0005.png
+sha256: 848c4c023738bc0687c5e315819c0299bba178663f3074b995c6618f2183c560
+prompts:
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] photograph 1 | content | cylindrical charge'
+    - '[OBJECT] photograph 2 | content | circular charge end'
+    - '[OBJECT] photograph 3 | content | circular charge end'
+    - '[OBJECT] cylinder | color | light blue-green'
+    - '[OBJECT] charge end 1 | color | light blue-green'
+    - '[OBJECT] charge end 2 | color | light blue-green'
+    - '[OBJECT] arrow 1 | color | red'
+    - '[OBJECT] arrow 2 | color | red'
+    - '[OBJECT] arrow 3 | color | red'
+    - '[OBJECT] arrow 4 | color | red'
+    - '[OBJECT] ruler 1 | state | visible below photograph 1'
+    - '[OBJECT] ruler 2 | state | visible below photograph 2'
+    - '[OBJECT] ruler 3 | state | visible below photograph 3'
+    - '[OBJECT] number 1 | state | red label on charge end 1'
+    - '[OBJECT] number 2 | state | red label on charge end 1'
+    - '[OBJECT] number 3 | state | red label on charge end 1'
+    - '[OBJECT] number 4 | state | red label on charge end 2'
+    - '[COUNT] photograph | number | 3'
+    - '[COUNT] arrow | number | 4'
+    - '[COUNT] ruler | number | 3'
+    - '[POSITION] page number 6 | location | top-center'
+    - '[POSITION] photograph 1 | location | center-top'
+    - '[POSITION] photograph 2 | location | center-bottom-left'
+    - '[POSITION] photograph 3 | location | center-bottom-right'
+    - '[POSITION] arrow 1 | relative position | points to center of charge end 1'
+    - '[POSITION] arrow 2 | relative position | points to rim of charge end 1'
+    - '[POSITION] arrow 3 | relative position | points to bottom of charge end 1'
+    - '[POSITION] arrow 4 | relative position | points to center of charge end 2'
+    - '[SETTING] environment | location type | indoor document scan'
+    - '[TEXT] page number | content | 6'
+    - '[TEXT] paragraph | content | Фугасное действие обеспечивается свойствами основного заряда боевой части, зажигательное
+      свойствами зарядов гермоэлементов и свойствами зажигательного заряда в кумулятивной выемке боевой части.'
+    - '[TEXT] caption | content | Изображение 15-17. Боевая часть "БСТ-52".'
+    - '[TEXT] caption detail | content | 1-восполнительный стакан (закрытый прокладкой), 2, 3-заливные горловины, 4-крышка
+      кумулятивной выемки.'
+    - '[TEXT] measurement line | content | Диаметр боевой части – 300 мм, длина – 394 мм.'
+    - '[TEXT] charge description | content | Основной заряд – пластизольное бризантное взрывчатое вещество, в состав которого
+      входит октоген, перхлорат бария, порошок алюминия, этиленгликольдинитрат (предположительно компонент вещества ЛД-70).
+      Масса разрывного заряда 35,4кг.'
+    - '[TEXT] detonator description | content | Детонатор – цилиндрическая шашка гексоэгн массой 165 г.'
+    - '[TEXT] гермоэлемент description | content | Гермоэлемент (см. изображение 19) – изделие, состоящее из заряда и цилиндрического
+      корпуса с крышками, одна из которых имеет шток с резьбой для вкручивания в резьбовое отверстие в крышке боевой части.'
+    - '[TEXT] charge composition | content | Заряд одного гермоэлемента состоит из одиннадцати одинаковых по размерам и массе
+      цилиндрических шашек зажигательного заряда (см. Изображение 20, 21). Вес шашки – 50 г.'
+    - '[TEXT] total mass | content | Общая масса заряда 8 гермоэлементов составляет 4,4 кг.'
+    - '[DATA] diameter | value | 300 мм'
+    - '[DATA] length | value | 394 мм'
+    - '[DATA] explosive charge mass | value | 35,4 кг'
+    - '[DATA] detonator mass | value | 165 г'
+    - '[DATA] pellet mass | value | 50 г'
+    - '[DATA] total гермоэлемент charge mass | value | 4,4 кг'
+    - '[DATA] pellet count | value | 11'
+    - '[DATA] гермоэлемент count | value | 8'
+    - '[TEXT] cylinder marking | content | БСТ-52'
+    - '[TEXT] cylinder marking | content | ДУ.ММ0'
+    - '[TEXT] cylinder marking | content | 1-УВ-24'
+    - '[TEXT] cylinder marking | content | 320'
+    - '[TEXT] cylinder marking | content | 11,3кг'
+    - '[TEXT] cylinder marking | content | ПВ-1-24'
+    - '[TEXT] cylinder marking | content | 236'
+    - '[TEXT] cylinder marking | content | 21,2кг'
+    - '[TEXT] charge end marking | content | ЗАГЛУШЕННЫЕ'
+    - '[UI] watermark | content | t.me/skaz_engineera'
+    - '[UI] watermark | content | t.me/combat_engineer'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'

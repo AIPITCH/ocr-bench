@@ -1,0 +1,285 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0008.png
+sha256: 2d98986605457dbbc1ed5dbb544fa3e4cbb956e352b25a404158c0bc21d0b913
+prompts:
+  json-bboxes:
+    items:
+    - text: '9'
+      bbox: [489, 47, 506, 63]
+      polygon: [489, 47, 506, 47, 506, 63, 489, 63]
+    - text: Корпус изготовлен из алюминия, имеет форму цилиндра диаметром 300 мм,
+      bbox: [182, 66, 935, 82]
+      polygon: [182, 66, 935, 66, 935, 82, 182, 82]
+    - text: длиной – 390 мм. В верхней основе корпуса расположен стакан с детонатором,
+      bbox: [110, 86, 935, 102]
+      polygon: [110, 86, 935, 86, 935, 102, 110, 102]
+    - text: расположенный в центре, и 2 стакана с шестью гермоэлементами ГЭ30М (по 3 в
+      bbox: [110, 106, 935, 122]
+      polygon: [110, 106, 935, 106, 935, 122, 110, 122]
+    - text: каждом стакане), закрытые винтовыми крышками. На боковой поверхности
+      bbox: [110, 126, 935, 142]
+      polygon: [110, 126, 935, 126, 935, 142, 110, 142]
+    - text: ' корпуса приклеены 2 полосы с готовыми поражающими элементами. В центре'
+      bbox: [182, 146, 935, 162]
+      polygon: [182, 146, 935, 146, 935, 162, 182, 162]
+    - text: нижнего основания корпуса расположена заливная горловина, закрытая крышкой,
+      bbox: [110, 166, 935, 182]
+      polygon: [110, 166, 935, 166, 935, 182, 110, 182]
+    - text: которая прикручена к корпусу винтами.
+      bbox: [110, 186, 540, 202]
+      polygon: [110, 186, 540, 186, 540, 202, 110, 202]
+    - text: Разрывной заряд – пластизольное бризантное взрывчатое вещество, в состав
+      bbox: [182, 208, 935, 224]
+      polygon: [182, 208, 935, 208, 935, 224, 182, 224]
+    - text: которого входит порошок алюминия, этиленгликольдинитрат (предположительно
+      bbox: [110, 228, 935, 244]
+      polygon: [110, 228, 935, 228, 935, 244, 110, 244]
+    - text: компонент вещества ЛД-70) и метилйодид.
+      bbox: [110, 248, 575, 264]
+      polygon: [110, 248, 575, 248, 575, 264, 110, 264]
+    - text: Детонатор – 1 шашка гексгена массой 60 г и 2 шашки окфола по 140 г
+      bbox: [182, 266, 935, 282]
+      polygon: [182, 266, 935, 266, 935, 282, 182, 282]
+    - text: каждая. Заряд детонатора снаряжен в зажигательный стакан диаметром 33 мм.
+      bbox: [110, 286, 900, 302]
+      polygon: [110, 286, 900, 286, 900, 302, 110, 302]
+    - text: Гермоэлемент ГЭ30М (см. Изображение 26-28) – изделие, предназначенное
+      bbox: [182, 306, 935, 322]
+      polygon: [182, 306, 935, 306, 935, 322, 182, 322]
+    - text: для усиления воспламеняющего действия взрыва боевой части, состоящее из
+      bbox: [110, 326, 935, 342]
+      polygon: [110, 326, 935, 326, 935, 342, 110, 342]
+    - text: ' корпуса с крышкой и зажигательного заряда. Корпус представляет собой'
+      bbox: [182, 346, 935, 362]
+      polygon: [182, 346, 935, 346, 935, 362, 182, 362]
+    - text: алюминиевый стакан диаметром 30 мм, высотой 29,7 мм. Крышка закреплена в
+      bbox: [110, 366, 935, 382]
+      polygon: [110, 366, 935, 366, 935, 382, 110, 382]
+    - text: ' корпусе сплошным кольцевым обжимом края корпуса на боковой поверхности'
+      bbox: [110, 386, 935, 402]
+      polygon: [110, 386, 935, 386, 935, 402, 110, 402]
+    - text: крышки. На крышке нанесена маркировка (см. 27). Зажигательный заряд состоит
+      bbox: [110, 406, 935, 422]
+      polygon: [110, 406, 935, 406, 935, 422, 110, 422]
+    - text: из двух частей, которые размещены в 2 слоя в корпусе гермоэлемента и отделены
+      bbox: [110, 426, 935, 442]
+      polygon: [110, 426, 935, 426, 935, 442, 110, 442]
+    - text: ' друг от друга полимерной прокладкой. Первая часть заряда расположена'
+      bbox: [182, 446, 935, 462]
+      polygon: [182, 446, 935, 446, 935, 462, 182, 462]
+    - text: непосредственно под крышкой гермоэлемента, занимает примерно 90% объема
+      bbox: [110, 466, 935, 482]
+      polygon: [110, 466, 935, 466, 935, 482, 110, 482]
+    - text: полости гермоэлемента и представляет собой порошок черного цвета, в состав
+      bbox: [110, 486, 935, 502]
+      polygon: [110, 486, 935, 486, 935, 502, 110, 502]
+    - text: 'которого входит: перхлат бария, титан, цирконий, железо. Вторая часть заряда'
+      bbox: [110, 506, 935, 522]
+      polygon: [110, 506, 935, 506, 935, 522, 110, 522]
+    - text: расположена на дно корпуса гермоэлемента и представляет собой порошок серого
+      bbox: [110, 526, 935, 542]
+      polygon: [110, 526, 935, 526, 935, 542, 110, 542]
+    - text: 'цвета, в состав которого входит: перхлат бария, титан, алюминий, железо.'
+      bbox: [110, 546, 920, 562]
+      polygon: [110, 546, 920, 546, 920, 562, 110, 562]
+    - text: Гермоэлементы также ГЭ30М применяются в боевых частях ракет Х-101
+      bbox: [110, 566, 852, 582]
+      polygon: [110, 566, 852, 566, 852, 582, 110, 582]
+    - text: ГЭ30М
+      bbox: [468, 650, 575, 675]
+      polygon: [468, 650, 575, 650, 575, 675, 468, 675]
+    - text: '58723'
+      bbox: [462, 680, 582, 705]
+      polygon: [462, 680, 582, 680, 582, 705, 462, 705]
+    - text: Изображение 26-28. Гермоэлемент ГЭ30М.
+      bbox: [327, 790, 720, 805]
+      polygon: [327, 790, 720, 790, 720, 805, 327, 805]
+    - text: Готовый поражающий элемент – шарик диаметром 5 мм, массой – 1 г. из
+      bbox: [182, 812, 935, 828]
+      polygon: [182, 812, 935, 812, 935, 828, 182, 828]
+    - text: сплава вольфрама и железа (см. Изображение 29). дуги, равной примерно
+      bbox: [110, 832, 935, 848]
+      polygon: [110, 832, 935, 832, 935, 848, 110, 848]
+    - text: половине длины круга основания боевой части. Один слой готовых поражающих
+      bbox: [110, 852, 935, 868]
+      polygon: [110, 852, 935, 852, 935, 868, 110, 868]
+    - text: элементов залит элаичным герметиком в полосу шириной 69 мм, длиной 450 мм.
+      bbox: [110, 872, 935, 888]
+      polygon: [110, 872, 935, 872, 935, 888, 110, 888]
+    - text: Одна полоса с готовыми поражающими элементами занимает на боковой
+      bbox: [110, 892, 935, 908]
+      polygon: [110, 892, 935, 892, 935, 908, 110, 908]
+    - text: поверхности корпуса длину дуги, которая равна примерно половине длины
+      bbox: [110, 912, 935, 928]
+      polygon: [110, 912, 935, 912, 935, 928, 110, 928]
+    - text: окружности основы боевой части. Одна полоса с готовыми поражающими
+      bbox: [110, 932, 935, 948]
+      polygon: [110, 932, 935, 932, 935, 948, 110, 948]
+    - text: элементами расположена на боковой поверхности боевой части у нижнего
+      bbox: [110, 952, 935, 968]
+      polygon: [110, 952, 935, 952, 935, 968, 110, 968]
+    - text: основания, вторая полоса – у верхнего основания. Характер расположения полос
+      bbox: [110, 972, 935, 988]
+      polygon: [110, 972, 935, 972, 935, 988, 110, 988]
+    - text: '[WATERMARK] t.me/skaz_engineer'
+      polygon: [128, 985, 395, 985, 395, 1000, 128, 1000]
+    - text: '[WATERMARK] t.me/combat_engineer'
+      polygon: [650, 985, 900, 985, 900, 1000, 650, 1000]
+  plain-text-ocr:
+    text: |-
+      9
+
+      Корпус изготовлен из алюминия, имеет форму цилиндра диаметром 300 мм, длиной – 390 мм. В верхней основе корпуса расположен стакан с детонатором, расположенный в центре, и 2 стакана с шестью гермоэлементами ГЭ30М (по 3 в каждом стакане), закрытые винтовыми крышками. На боковой поверхности корпуса приклеены 2 полосы с готовыми поражающими элементами. В центре нижнего корпуса расположена заливная горловина, закрытая крышкой, которая прикручена к корпусу винтами.
+
+      Разрывной заряд – пластизольное бризантное взрывное вещество, в состав которого входит порошок алюминия, этиленгликольдинитрат (предположительно компонент вещества ЛД-70) и метилйодид.
+
+      Детонатор – 1 шашка гексогена массой 60 г и 2 шашки окфола по 140 г каждая. Заряд детонатора снаряжен в зажигательный стакан диаметром 33 мм.
+
+      Гермоэлемент ГЭ30М (см. Изображение 26-28) – изделие, предназначенное для усиления воспламеняющего действия взрыва боевой части, состоящее из корпуса с крышкой и зажигательного заряда. Корпус представляет собой алюминиевый стакан диаметром 30 мм, высотой 29,7 мм. Крышка закреплена в корпусе сплошным кольцевым обжимом края корпуса на боковой поверхности крышки. На крышке нанесена маркировка (см. 27). Зажигательный заряд состоит из двух частей, которые размещены в 2 слоя в корпусе гермоэлемента и отделены друг от друга полимерной прокладкой. Первая часть заряда расположена непосредственно под крышкой гермоэлемента, занимает примерно 90% объема полости гермоэлемента и представляет собой порошок черного цвета, в состав которого входит: перхлрат бария, титан, цирконий, железо. Вторая часть заряда расположена на дне корпуса гермоэлемента и представляет собой порошок серого цвета, в состав которого входит: перхлрат бария, титан, алюминий, железо. Гермоэлементы также ГЭ30М применяются в боевых частях ракет Х-101
+
+      ГЭ30М
+      58723
+
+      Изображение 26-28. Гермоэлемент ГЭ30М.
+
+      Готовый поражающий элемент – шарик диаметром 5 мм, массой – 1 г. из сплава вольфрама и железа (см. Изображение 29). дуги, равной примерно половине длины круга основы боевой части. Один слой готовых поражающих элементов залит элаичным герметиком в полосу шириной 69 мм, длиной 450 мм. Одна полоса с готовыми поражающими элементами занимает на боковой поверхности корпуса длину дуги, которая равна примерно половине окружности основы боевой части. Один слой готовых поражающих элементов расположена на боковой поверхности боевой части у нижнего основания, вторая полоса – у верхнего основания. Характер расположения полос
+
+      [WATERMARK] t.me/skaz_engineer
+      [WATERMARK] t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned page (page 9) of a Russian-language technical document describing the construction of a military warhead component. The page contains a body of text interspersed with a row of three photographs illustrating a "Гермоэлемент ГЭ30М" (ГЭ30М hermetic element). A watermark appears at the bottom.
+
+      ## Photographs (center of page)
+
+      Three color photographs are arranged horizontally, each showing the same small, silver-colored metallic cylindrical object placed above a yellow ruler for scale:
+
+      - **Left:** The element shown from the side, appearing as a smooth metal cup/cylinder.
+      - **Middle:** The element viewed from the top, showing embossed markings — "ГЭ30М" on the upper line and "58723" below it.
+      - **Right:** The element viewed from the bottom, showing a plain circular surface.
+
+      Each ruler shows millimeter markings, with the object measuring roughly 30 mm in diameter.
+
+      ## Image caption
+
+      **Изображение 26-28. Гермоэлемент ГЭ30М.**
+
+      ## Document text (transcribed in reading order)
+
+      > 9
+      >
+      > Корпус изготовлен из алюминия, имеет форму цилиндра диаметром 300 мм, длиной – 390 мм. В основе корпуса расположен стакан с детонатором, расположенным в центре, и 2 стакана с шестью гермоэлементами ГЭ30М (по 3 в каждом стакане), закрытые винтовыми крышками. На боковой поверхности корпуса приклеены 2 полосы с готовыми поражающими элементами. В центре нижнего корпуса расположена заливная горловина, закрытая крышкой, которая прикручена к корпусу винтами.
+      >
+      > Разрывной заряд – пластичное бризантное взрывчатое вещество, в состав которого входит粉末 алюминия, этиленгликольдинитрат (предположительно компонент вещества ЛД-70) и метилйодид.
+      >
+      > Детонатор – 1 шашка гексогена массой 60 г и 2 шашки окфола по 140 г каждая. Заряд детонатора снаряжен в зажигательный стакан диаметром 33 мм.
+      >
+      > Гермоэлемент ГЭ30М (см. Изображение 26-28) – изделие, предназначенное для усиления воспламеняющего действия взрыва боевой части, состоящее из корпуса с крышкой и зажигательного заряда. Корпус представляет собой aluminumный стакан диаметром 30 мм, высотой 29,7 мм. Крышка закреплена в корпусе сплошным кольцевым обжимом края корпуса на боковой поверхности крышки. На крышке нанесена маркировка (см. 27). Зажигательный заряд состоит из двух частей, которые размещены в 2 слоя в корпусе гермоэлемента и отделены друг от друга полимерной прокладкой. Первая часть заряда расположена непосредственно под крышкой гермоэлемента, занимает примерно 90% объема полости гермоэлемента и представляет собой порошок черного цвета, в состав которого входит: перхлрат бария, титан, цирконий, железо. Вторая часть заряда расположена на дне корпуса гермоэлемента и представляет собой порошок серого цвета, в состав которого входит: перхлрат бария, титан, алюминий, железо. Гермоэлементы также ГЭ30М применяются в боевых частях ракет X-101
+
+      [After the photographs:]
+
+      > Готовый поражающий элемент – шарик диаметром 5 мм, массой – 1 г. из сплава вольфрама и железа (см. Изображение 29). дуги, равной примерно половине длины круга боевой части. Один слой готовых поражающих элементов залит элаичным герметиком в широкую длиной 450 мм. Одна полоса с готовыми поражающими элементами занимает на боковой поверхности корпуса длину дуги, которая равна примерно половине окружности основы боевой части. Одна полоса с готовыми поражающими элементами расположена на боковой поверхности боевой части у нижнего основания, вторая полоса – у верхнего основания. Характер расположения полос
+
+      ## Watermarks
+
+      Faint pink text watermarks appear at the very bottom of the page: **t.me/skaz_engineer** (left) and **t.me/combat_engineer** (right).
+
+      ---
+
+      **Note on transcription:** A few words in the original appear garbled or contain OCR-like errors in the scan (e.g., "粉末" appears to be an artifact, and phrases like "залит элаичным герметиком в широкую длиной 450 мм" read somewhat incompletely). I have transcribed the text as it appears on the page.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[SETTING] page | location type | document page'
+    - '[OBJECT] photograph 1 | shape | rectangle'
+    - '[OBJECT] photograph 2 | shape | rectangle'
+    - '[OBJECT] photograph 3 | shape | rectangle'
+    - '[OBJECT] cylinder 1 | color | gray'
+    - '[OBJECT] cylinder 2 | color | gray'
+    - '[OBJECT] cylinder 3 | color | gray'
+    - '[OBJECT] ruler 1 | color | yellow'
+    - '[OBJECT] ruler 2 | color | yellow'
+    - '[OBJECT] ruler 3 | color | yellow'
+    - '[COUNT] photograph | number | 3'
+    - '[COUNT] ruler | number | 3'
+    - '[COUNT] cylinder | number | 3'
+    - '[POSITION] photograph 1 | location | lower-left'
+    - '[POSITION] photograph 2 | location | lower-center'
+    - '[POSITION] photograph 3 | location | lower-right'
+    - '[POSITION] photograph 2 | relative position | right of photograph 1'
+    - '[POSITION] photograph 3 | relative position | right of photograph 2'
+    - '[POSITION] ruler 1 | relative position | below photograph 1'
+    - '[POSITION] ruler 2 | relative position | below photograph 2'
+    - '[POSITION] ruler 3 | relative position | below photograph 3'
+    - '[POSITION] photographs | relative position | below the first text paragraph'
+    - '[POSITION] caption | relative position | below the photographs'
+    - '[TEXT] page number | content | 9'
+    - '[TEXT] caption | content | Изображение 26-28. Гермоэлемента ГЭ30М.'
+    - '[TEXT] embossed marking | content | ГЭ30М'
+    - '[TEXT] embossed marking | content | 58723'
+    - '[DATA] ruler 1 | readable value | 4'
+    - '[DATA] ruler 1 | readable value | 5'
+    - '[DATA] ruler 1 | readable value | 6'
+    - '[DATA] ruler 2 | readable value | 4'
+    - '[DATA] ruler 2 | readable value | 5'
+    - '[DATA] ruler 2 | readable value | 6'
+    - '[DATA] ruler 3 | readable value | 4'
+    - '[DATA] ruler 3 | readable value | 5'
+    - '[DATA] ruler 3 | readable value | 6'
+    - '[TEXT] body paragraph | content | Корпус изготовлен из алюминия, имеет форму цилиндра диаметром 300 мм, длиной – 390
+      мм.'
+    - '[TEXT] body paragraph | content | Гермоэлементы также ГЭ30М применяются в боевых частях ракет Х-101'
+    - '[WATERMARK] watermark | content | t.me/skaz_engineer'
+    - '[WATERMARK] watermark | content | t.me/combat_engineer'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] text | color | black'
+    - '[OBJECT] paper | color | white'
+    - '[OBJECT] ruler | color | yellow'
+    - '[OBJECT] cylinder | material | metal'
+    - '[COUNT] photograph | number | 3'
+    - '[COUNT] ruler | number | 3'
+    - '[POSITION] photograph 1 | location | bottom-left'
+    - '[POSITION] photograph 2 | location | bottom-center'
+    - '[POSITION] photograph 3 | location | bottom-right'
+    - '[POSITION] text | location | top'
+    - '[POSITION] watermark 1 | location | bottom-left'
+    - '[POSITION] watermark 2 | location | bottom-right'
+    - '[TEXT] page | content | 9'
+    - '[TEXT] caption | content | Изображение 26-28. Гермоэлемент ГЭ30М.'
+    - '[TEXT] marking 1 | content | ГЭ30М'
+    - '[TEXT] marking 2 | content | 58723'
+    - '[WATERMARK] watermark 1 | content | t.me/skaz_engineer'
+    - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+  empty:
+    text: |-
+      I can see this is page 9 of a Russian-language technical document. Here's what it contains:
+
+      **Overview of the content:**
+
+      The text appears to be a technical description (possibly from an analysis of a missile warhead, given the reference to X-101 missiles) covering:
+
+      1. **The body (корпус)** – An aluminum cylinder, 300mm in diameter and 390mm long, containing detonator cups, hermetic elements (ГЭ30М), and strips of ready-made lethal elements.
+
+      2. **The explosive charge (разрывной заряд)** – A plastic brisant explosive containing aluminum powder, ethylene glycol dinitrate, and methylene iodide.
+
+      3. **The detonator (детонатор)** – Contains hexogen and octol charges.
+
+      4. **The hermetic element (ГЭ30М)** – A device to enhance the igniting effect of the warhead's explosion, with detailed construction specifications and a photo (Images 26-28).
+
+      5. **Ready-made lethal elements (готовые поражающие элементы)** – 5mm diameter balls made of a tungsten-iron alloy, embedded in elastic sealant strips on the body's surface.
+
+      **What would you like me to help with?** For example, I could:
+      - Translate the text into English
+      - Explain the technical concepts in simpler terms
+      - Discuss the source/context of this document
+
+      Just let me know what you're looking for.

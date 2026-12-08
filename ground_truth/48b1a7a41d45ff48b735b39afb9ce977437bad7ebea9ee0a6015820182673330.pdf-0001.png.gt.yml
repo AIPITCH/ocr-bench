@@ -1,0 +1,152 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: 48b1a7a41d45ff48b735b39afb9ce977437bad7ebea9ee0a6015820182673330.pdf-0001.png
+sha256: 567167a121a729858e834c56d9b57d6ed86ab2265ead3e1d1cec9506b28d1a95
+prompts:
+  json-bboxes:
+    items:
+    - text: Вижу БПЛА! Что делать?
+      bbox: [55, 32, 585, 50]
+      polygon: [55, 33, 585, 33, 585, 50, 55, 50]
+    - text: БЕЗ ПАНИКИ!
+      bbox: [55, 130, 640, 215]
+      polygon: [55, 131, 640, 131, 640, 214, 55, 214]
+    - text: Мы хотим, чтобы вы были целы и
+      bbox: [38, 288, 665, 310]
+      polygon: [38, 289, 665, 289, 665, 309, 38, 309]
+    - text: здоровы. Прочтите пару раз и запомните
+      bbox: [38, 318, 825, 340]
+      polygon: [38, 319, 825, 319, 825, 339, 38, 339]
+    - text: эти правила, чтобы не паниковать, если
+      bbox: [38, 348, 795, 370]
+      polygon: [38, 349, 795, 349, 795, 369, 38, 369]
+    - text: такое (не дай Бог) произойдёт.
+      bbox: [38, 378, 625, 400]
+      polygon: [38, 379, 625, 379, 625, 399, 38, 399]
+    - text: m a s h r o o m
+      bbox: [58, 935, 950, 965]
+      polygon: [58, 936, 950, 936, 950, 964, 58, 964]
+  plain-text-ocr:
+    text: |-
+      Вижу БПЛА! Что делать?
+
+      БЕЗ ПАНИКИ!
+
+      Мы хотим, чтобы вы были целы и здоровы. Прочтите пару раз и запомните эти правила, чтобы не паниковать, если такое (недай Бог) произойдёт.
+
+      m a s h r o o m
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a vertically oriented poster/graphic with a blue-and-cream color scheme, written in Russian. It appears to be an informational safety notice about what to do if you spot an unmanned aerial vehicle (drone/BPLA). The design combines text with a photographic image of a frightened woman.
+
+      ## Text Content (Russian, in reading order)
+
+      - **Top line:** "Вижу БПЛА! Что делать?" (roughly: "I see a UAV! What to do?")
+      - **Main heading (large blue letters):** "БЕЗ ПАНИКИ!" ("WITHOUT PANIC!")
+      - **Body paragraph:** "Мы хотим, чтобы вы были целы и здоровы. Прочтите пару раз и запомните эти правила, чтобы не паниковать, если такое (не Бог) произойдёт." ("We want you to be safe and healthy. Read this a couple of times and remember these rules so you don't panic if such a thing (God forbid) happens.")
+      - **Bottom:** "m a s h r o o m" (spaced-out letters)
+
+      ## Visual Elements
+
+      - **Foreground figure:** A young woman with long dark hair, shown in profile, sitting with her knees drawn up. She is clutching a pillow against her mouth and nose in a gesture of fear or anxiety. She wears a dark t-shirt and jeans. The entire figure is tinted blue.
+      - **Background figure:** A faint, ghostly duplicate of the same woman sits behind her, rendered as a translucent white outline, adding to the sense of distress.
+      - **Logo:** In the upper-right corner, a black circle contains a rainbow-colored "M" shape with two small white eyes at its base (a stylized mushroom character), with a blue diagonal stripe extending from it.
+      - **Background:** A textured, off-white surface resembling crumpled paper. Thin horizontal lines separate the header sections.
+
+      ## Style
+
+      The image uses a distressed, paper-like texture and a limited blue monochrome palette for the photography, contrasting with the clean cream background. The tone is reassuring ("WITHOUT PANIC!") despite the anxious imagery, consistent with an educational/public-safety poster.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | artwork'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[SETTING] scene | dominant color | blue and cream'
+    - '[STYLE] graphic | medium | digital poster'
+    - '[STYLE] graphic | dominant color | blue'
+    - '[OBJECT] woman 1 | color | blue'
+    - '[OBJECT] woman 1 | hair | long dark hair'
+    - '[OBJECT] woman 1 | clothing | short-sleeved shirt'
+    - '[OBJECT] woman 1 | clothing | jeans'
+    - '[OBJECT] pillow | color | blue'
+    - '[OBJECT] logo | shape | letter M'
+    - '[OBJECT] logo | color | rainbow'
+    - '[OBJECT] logo | background | black circle'
+    - '[OBJECT] overlay figure | color | light blue'
+    - '[POSITION] woman 1 | location | bottom-left'
+    - '[POSITION] headline | location | top-center'
+    - '[POSITION] logo | location | top-right'
+    - '[POSITION] bottom text | location | bottom-center'
+    - '[POSITION] overlay figure | relative position | behind woman 1'
+    - '[ACTION] woman 1 | pose | sitting'
+    - '[ACTION] woman 1 | pose | holding pillow against face'
+    - '[ACTION] woman 1 | pose | covering nose and mouth with hands'
+    - '[COUNT] woman | number | 1'
+    - '[COUNT] text line | number | 4'
+    - '[TEXT] top text | content | ВИЖУ БПЛА! ЧТО ДЕЛАТЬ?'
+    - '[TEXT] headline | content | БЕЗ ПАНИКИ!'
+    - '[TEXT] body text | content | Мы хотим, чтобы вы были целы и здоровы. Прочтите пару раз и запомните эти правила, чтобы
+      не паниковать, если такое (недай Бог) произойдёт.'
+    - '[TEXT] bottom text | content | mashroom'
+    - '[LIMITATION] image | texture | crumpled paper effect'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | mixed'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] woman 1 | color | blue'
+    - '[OBJECT] woman 1 | size | large'
+    - '[OBJECT] pillow | color | blue'
+    - '[OBJECT] logo | color | rainbow'
+    - '[OBJECT] woman 2 | color | light blue'
+    - '[OBJECT] woman 2 | state | faded'
+    - '[COUNT] woman | number | 2'
+    - '[COUNT] pillow | number | 1'
+    - '[COUNT] logo | number | 1'
+    - '[POSITION] woman 1 | location | bottom-left'
+    - '[POSITION] pillow | location | center'
+    - '[POSITION] logo | location | top-right'
+    - '[POSITION] woman 2 | location | center'
+    - '[POSITION] heading | location | upper-center'
+    - '[POSITION] top text | location | top'
+    - '[POSITION] body text | location | upper-center'
+    - '[POSITION] brand text | location | bottom'
+    - '[ACTION] woman 1 | pose | sitting, holding pillow over mouth'
+    - '[SETTING] scene | location | indoor (uncertain)'
+    - '[TEXT] top line | content | Вижу БППА! Что делать?'
+    - '[TEXT] heading | content | БЕЗ ПАНИКИ!'
+    - '[TEXT] body | content | Мы хотим, тобы оы были целы и здорооы. Прочте пару раз и запомните ети праоила, тобы не паникооать,
+      сили такоо (нерай БОГ) приозоидоё.'
+    - '[TEXT] brand | content | mashroom'
+    - '[STYLE] poster | dominant color | blue'
+    - '[STYLE] background | texture | crumpled paper'
+  empty:
+    text: |-
+      This is a Russian-language safety poster, seemingly produced by a company called **mashroom** (the rainbow-M logo in the corner). Here's what it says and does:
+
+      ## Translation
+
+      **Top line:** "Вижy БПЛА! Что делать?" → *"I see a drone! What to do?"*
+
+      **Big headline:** "БЕЗ ПАНИКИ!" → *"DON'T PANIC!"*
+
+      **Body text:** *"We want you to be safe and healthy. Read this a couple of times and remember these rules so you don't panic if something like this (God forbid) happens."*
+
+      **Bottom:** "mashroom"
+
+      ## What it is
+
+      This is the **intro/covers page** of a safety guide about drones (БПЛА = беспилотный летательный аппарат = UAV/drone). Given the context (Russian-language, drone-safety messaging), it appears designed to reassure people about what to do if they spot a drone overhead.
+
+      ## One thing worth noting
+
+      The poster **promises to list safety rules** ("remember these rules") but the image you shared only contains the **introduction**. The actual rules/instructions would be on a following page or section that isn't shown here.
+
+      Is there something specific you'd like help with? For example:
+      - Do you have the **rest of the poster** and want it translated?
+      - Are you looking to understand the **safety guidance** itself?
+      - Do you need help **recreating or analyzing** this design?
+
+      Just let me know!

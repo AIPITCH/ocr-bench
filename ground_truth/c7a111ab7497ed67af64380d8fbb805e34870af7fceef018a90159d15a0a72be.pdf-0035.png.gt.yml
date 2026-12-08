@@ -1,0 +1,208 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0035.png
+sha256: a9d36fa70ccaf085c01848131970e729dc321671c771694fd47a78bf01022cf8
+prompts:
+  json-bboxes:
+    items:
+    - text: '36'
+      bbox: [463, 48, 494, 65]
+      polygon: [[463, 48], [494, 48], [494, 65], [463, 65]]
+    - text: '2'
+      bbox: [296, 95, 307, 110]
+      polygon: [[296, 95], [307, 95], [307, 110], [296, 110]]
+    - text: '1'
+      bbox: [264, 291, 275, 306]
+      polygon: [[264, 291], [275, 291], [275, 306], [264, 306]]
+    - text: 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+      bbox: [255, 378, 650, 392]
+      polygon: [[255, 378], [650, 378], [650, 392], [255, 392]]
+    - text: Изображение 112. Преобразователь напряжения (объяснение в тексте).
+      bbox: [180, 400, 822, 417]
+      polygon: [[180, 400], [822, 400], [822, 417], [180, 417]]
+    - text: 1-текр для подключения взрывателя; 2-текр для подключения боровой сети БПЛА.
+      bbox: [108, 420, 903, 435]
+      polygon: [[108, 420], [903, 420], [903, 435], [108, 435]]
+    - text: По состоянию на начало марта 2025 г. на нашем театре военных действий не
+      bbox: [127, 447, 951, 463]
+      polygon: [[127, 447], [951, 447], [951, 463], [127, 463]]
+    - text: встречались БПЛА «Герань-2» с взрывателями «УЗ», в которых электрическая цепь
+      bbox: [68, 470, 951, 486]
+      polygon: [[68, 470], [951, 470], [951, 486], [68, 486]]
+    - text: самоliquidation была бы подключена к bor питающей сети БПЛА или какой-
+      bbox: [68, 492, 951, 508]
+      polygon: [[68, 492], [951, 492], [951, 508], [68, 508]]
+    - text: либо отдельной электрической цепи со своим источником питания.
+      bbox: [68, 519, 747, 535]
+      polygon: [[68, 519], [747, 519], [747, 535], [68, 535]]
+    - text: Исходя из приведенных выше особенностей конструкции взрывателя «УЗ»
+      bbox: [127, 542, 951, 558]
+      polygon: [[127, 542], [951, 542], [951, 558], [127, 558]]
+    - text: очевидно, что взрыв взведенного взрывателя возможен в результате удара по площадке
+      bbox: [68, 569, 951, 585]
+      polygon: [[68, 569], [951, 569], [951, 585], [68, 585]]
+    - text: ударного механизма взрывателя, в результат резкого продольного движения (от удар
+      bbox: [68, 596, 951, 612]
+      polygon: [[68, 596], [951, 596], [951, 612], [68, 612]]
+    - text: по боевой части, снаряженным таким подрывателем или ее падения с определенной
+      bbox: [68, 623, 951, 639]
+      polygon: [[68, 623], [951, 623], [951, 639], [68, 639]]
+    - text: высоты) износ механизма самоliquidation. Вырутка взрывателя из зажигательного
+      bbox: [68, 650, 951, 666]
+      polygon: [[68, 650], [951, 650], [951, 666], [68, 666]]
+    - text: стакана БЖД не представляет опасности несанкционированного взрыва при условии
+      bbox: [68, 677, 951, 693]
+      polygon: [[68, 677], [951, 677], [951, 693], [68, 693]]
+    - text: совершения этой операции без резких ударов по взрывателю или по боевой части.
+      bbox: [68, 704, 906, 720]
+      polygon: [[68, 704], [906, 704], [906, 720], [68, 720]]
+    - text: Отделение взрывателя от боевой части допускается только после отключения
+      bbox: [127, 731, 951, 747]
+      polygon: [[127, 731], [951, 731], [951, 747], [127, 747]]
+    - text: взрывателя от боровой сети БПЛА. Отключение взрывателя следует производить
+      bbox: [68, 758, 951, 774]
+      polygon: [[68, 758], [951, 758], [951, 774], [68, 774]]
+    - text: дистанционно, с безопасного расстояния или укрытия путем обрыва кабеля
+      bbox: [68, 785, 951, 801]
+      polygon: [[68, 785], [951, 785], [951, 801], [68, 801]]
+    - text: преобразователя напряжения. Перед осуществлением этой операции, если площадка
+      bbox: [68, 812, 951, 828]
+      polygon: [[68, 812], [951, 812], [951, 828], [68, 828]]
+    - text: ударного механизма взрывателя не обломана, следует зафиксировать ее от
+      bbox: [68, 839, 951, 855]
+      polygon: [[68, 839], [951, 839], [951, 855], [68, 855]]
+    - text: перемещения ( как вариант затяжки пластиковой стяжки под площадкой вокруг
+      bbox: [68, 866, 951, 882]
+      polygon: [[68, 866], [951, 866], [951, 882], [68, 882]]
+    - text: стержня или другим способом).
+      bbox: [68, 893, 384, 909]
+      polygon: [[68, 893], [384, 893], [384, 909], [68, 909]]
+    - text: При работе с взрывателями «УЗ», у которых оборван кабель
+      bbox: [70, 894, 951, 910]
+      polygon: [[70, 894], [951, 894], [951, 910], [70, 910]]
+    - text: электропиротехнического устройства, не допускать контакта оголенных
+      bbox: [68, 921, 951, 937]
+      polygon: [[68, 921], [951, 921], [951, 937], [68, 937]]
+    - text: проводов взрывателя с какими-либо элементами электрической цепи БПЛА,
+      bbox: [68, 948, 951, 964]
+      polygon: [[68, 948], [951, 948], [951, 964], [68, 964]]
+    - text: посторонними электрическими сетями, источниками электрического тока
+      bbox: [68, 967, 878, 981]
+      polygon: [[68, 967], [878, 967], [878, 981], [68, 981]]
+    - text: t.me/skaz_engineera
+      bbox: [116, 985, 340, 997]
+      polygon: [[116, 985], [340, 985], [340, 997], [116, 997]]
+    - text: t.me/combat_engineer
+      bbox: [630, 985, 882, 997]
+      polygon: [[630, 985], [882, 985], [882, 997], [630, 997]]
+  plain-text-ocr:
+    text: |-
+      36
+      Изображение 112. Преобразователь напряжения (объяснение в тексте).
+      1-текует для подключения взрывателя; 2-текует для подключения бортовой сети БПЛА.
+
+      По состоянию на начало марта 2025 г. на нашем театре военных действий не встречались БПЛА «Герань-2» с взрывателями «УЗ», в которых электрическая цепь самоликвидации была бы подключена к бортовой питающей сети БПЛА или какой-либо отдельной электрической цепи со своим источником питания.
+      Исходя из приведенных выше особенностей конструкции взрывателя «УЗ» очевидно, что взрыв взведённого взрывателя возможен в результате удара по площадке ударного механизма взрывателя, в результате резкого продольного движения (от удара по боевой части, снаряжённой таким подрывателем или её падения с определенной высоты) износ механизма самоликвидации. Выкрутка взрывателя из зажигательного стакана БЖД не представляет опасности несанкционированного взрыва при условии совершения этой операции без резких ударов по взрывателю или по боевой части.
+      Отделение взрывателя от боевой части допускается только после отключения взрывателя от бортовой сети БПЛА. Отключение взрывателя следует производить дистанционно, с безопасного расстояния или укрытия путем обрыва кабеля преобразователя напряжения. Перед осуществлением этой операции, если площадка ударного механизма взрывателя не обломана, следует зафиксировать ее от перемещения (как вариант затяжки пластиковой стяжки под площадкой вокруг стержня или другим способом).
+      При работе с взрывателями «УЗ», у которых оборван кабель электропиротехнического устройства, не допускать контакта оголённых проводов взрывателя с какими-либо элементами электрической цепи БПЛА, посторонними электрическими сетями, источниками электрического тока
+
+      t.me/skaz_engineera
+      t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned page (page 36) of a Russian-language technical document. It contains one photograph with a caption and four paragraphs of explanatory text below it, plus two Telegram handles at the bottom. In the top-right corner there is a faint, translucent watermark (appearing to be a stylized cat face). The text concerns the handling and safety procedures for UAV detonators ("УЗ" type) used in "Герань-2" drones.
+
+      ## Photograph (Изображение 112)
+
+      A light-blue background holds an electronic assembly with the following visible elements:
+
+      - **Central unit:** A transparent rectangular housing exposing internal circuitry, including a battery-like component and red/blue wiring. Cables exit from both ends.
+      - **Connector 2** (red arrow, upper left): A black cable terminates in a small, threaded cylindrical metal connector.
+      - **Connector 1** (red arrow, lower left): A black cable with a red tape wrap near its base ends in a green multi-pin connector.
+      - **White component:** A small, opaque white rectangular plastic piece sits at the upper right.
+      - **Ruler:** A centimeter ruler (markings 1–15 visible) lies along the bottom for scale.
+
+      **Caption:**
+      > Изображение 112. Преобразователь напряжения (объяснение в тексте).
+      > 1-шекер для подключения взрывателя; 2-шекер для подключения бортовой сети БПЛА.
+
+      ## Document text (transcribed in reading order)
+
+      > По состоянию на начало марта 2025 г. на нашем театре военных действий не встречались БПЛА «Герань-2» с взрывателями «УЗ», в которых электрическая цепь самоликвидации была бы подключена к борпитанию БПЛА или какой-либо отдельной электрической цепи со своим источником питания.
+      >
+      > Исходя из приведенных выше особенностей конструкции взрывателя «УЗ» очевидно, что взрыв взвденного взрывателя возможен в результате удара по площадке ударного механизма взрывателя, в результате резкого продольного движения (от удара по боевой части, снаряженной таким подрывателем или ее падения с определенной высоты) износ механизма самоликвидации. Выкрутка взрывателя из зажигательного стакана БЖД не представляет опасности несанкционированного взрыва при условии совершения этой операции без резких ударов по взрывателю или по боевой части.
+      >
+      > Отделение взрывателя от боевой части допускается только после отключения взрывателя от бортовой сети БПЛА. Отключение взрывателя следует производить дистанционно, с безопасного расстояния или укрытия путем обрыва кабеля преобразователя напряжения. Перед осуществлением этой операции, если площадка ударного механизма взрывателя не обломана, следует зафиксировать ее от перемещения (как вариант затяжки пластиковой стяжки под площадкой вокруг стержня или другим способом).
+      >
+      > При работе с взрывателями «УЗ», у которых оборван кабель электропиротехнического устройства, не допускать контакта огольных проводов взрывателя с какими-либо элементами электрической цепи БПЛА, посторонними электрическими сетями, источниками электрического тока
+
+      **Footer:** `t.me/skaz_engineera` (left) · `t.me/combate_engineer` (right)
+
+      **Notes on transcription quality:** The text contains apparent OCR/typographical artifacts, e.g., "взвденного" (likely "взведенного"), "огольных" (likely "оголенных"), and "шекер" (likely "штекер"). These are transcribed as they appear on the page rather than corrected.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] photograph 1 | size | central rectangle occupying upper half'
+    - '[OBJECT] connector 1 | color | green'
+    - '[OBJECT] connector 2 | color | black'
+    - '[OBJECT] device 1 | color | transparent'
+    - '[OBJECT] cable 1 | color | black'
+    - '[OBJECT] cable 2 | color | black'
+    - '[OBJECT] zip tie | color | red'
+    - '[OBJECT] ruler | color | white with black markings'
+    - '[OBJECT] clear object 1 | color | transparent'
+    - '[OBJECT] arrow 1 | color | red'
+    - '[OBJECT] arrow 2 | color | red'
+    - '[COUNT] connector | number | 2'
+    - '[COUNT] cable | number | 2'
+    - '[POSITION] connector 2 | location | top of photograph'
+    - '[POSITION] device 1 | location | center of photograph'
+    - '[POSITION] connector 1 | location | bottom of photograph'
+    - '[POSITION] ruler | location | bottom of photograph'
+    - '[POSITION] clear object 1 | location | top-right of photograph'
+    - '[POSITION] arrow 2 | relative position | pointing to connector 2'
+    - '[POSITION] arrow 1 | relative position | pointing to connector 1'
+    - '[SETTING] setting | type | indoor'
+    - '[SETTING] setting | background | plain light blue surface'
+    - '[TEXT] page number | content | 36'
+    - '[TEXT] caption | content | Изображение 112. Преобразователь напряжения (объяснение в тексте).'
+    - '[TEXT] explanation | content | 1-шт для подключения взрывателя; 2-шт для подключения бордовой сети БПЛА.'
+    - '[TEXT] footer left | content | t.me/skaz_engineera'
+    - '[TEXT] footer right | content | t.me/combat_engineer'
+    - '[DATA] ruler | unit | centimeter'
+    - '[DATA] ruler | readable range | 1 to 15'
+    - '[STYLE] style | medium | technical manual page'
+    - '[STYLE] dominant color | color | white'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+  empty:
+    text: |-
+      This appears to be page 36 of a Russian-language safety manual related to explosive ordnance disposal (EOD) or demining, focused on FPV drones (specifically "Geran-2" type) and their detonators ("УЗ" type).
+
+      **What's in the image:**
+
+      - **Image 112** shows a voltage converter (преобразователь напряжения) with two connectors:
+        - **#1**: Plug for connecting the detonator (взрыватель)
+        - **#2**: Plug for connecting the drone's onboard power network
+
+      **The text discusses safety procedures regarding:**
+
+      - The self-destruct circuit design of detonators and how detonation can be triggered by impact, sharp longitudinal movement, or mechanism wear
+      - Safe disconnection procedures—disconnecting only after isolating from the drone's power network, doing so remotely/from a safe distance, or by cutting the voltage converter cable
+      - Fixing the impact mechanism to prevent accidental movement
+      - Precautions when a pyrotechnic device cable is severed (avoiding contact of exposed wires with electrical circuits)
+
+      The footer references Telegram engineering channels (combat_engineer, skaz_engineera), suggesting this is a field guide for military engineers or deminers.
+
+      **How would you like me to help?** I can:
+      - Translate the full text to English
+      - Summarize or explain the safety procedures in more detail
+      - Answer specific questions about the technical content
+      - Clarify any particular section
+
+      Just let me know what you need.

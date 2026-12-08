@@ -1,0 +1,13 @@
+# EmbeddingGemma 2 text embeddings (/v1/embeddings), used by ocr-bench's compare.py.
+models:
+  "embeddinggemma2":
+    name: "EmbeddingGemma 2 (text embeddings)"
+    description: "Text -> 768-d embeddings on /v1/embeddings (compare.py metric embeddinggemma2)"
+    unlisted: true            # only for compare.py: callable by id, hidden from /v1/models and /api/tags (run.py)
+    cmd: |
+      ${hub}/models/embeddinggemma2/.venv/bin/ocrserve
+      --app-dir ${hub}/models/embeddinggemma2 --backend backend:EmbeddingGemmaBackend
+      ${ocrserve_args}
+      --opt model_id=google/embeddinggemma-2 --opt max_seq_length=8192
+    env: ["TOKENIZERS_PARALLELISM=false"]   # GPU when available; add --opt device=cpu to force CPU
+    capabilities: { in: [text], embeddings: true }

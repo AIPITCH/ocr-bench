@@ -1,0 +1,308 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0007.png
+sha256: 54660e0fed01b3d8d6b89341197aa19f1ecc498428b2ac6710fc44a31875561e
+prompts:
+  json-bboxes:
+    items:
+    - text: Правила успешного
+      bbox: [28, 28, 430, 72]
+      polygon: [[28, 28], [430, 28], [430, 72], [28, 72]]
+    - text: полета
+      bbox: [28, 74, 152, 117]
+      polygon: [[28, 74], [152, 74], [152, 117], [28, 117]]
+    - text: Избегайте резкого снижения
+      bbox: [320, 210, 505, 228]
+      polygon: [[320, 210], [505, 210], [505, 228], [320, 228]]
+    - text: и движения назад. Особенно
+      bbox: [320, 229, 505, 247]
+      polygon: [[320, 229], [505, 229], [505, 247], [320, 247]]
+    - text: при посадке для засады или
+      bbox: [320, 248, 505, 266]
+      polygon: [[320, 248], [505, 248], [505, 266], [320, 266]]
+    - text: минирования.
+      bbox: [320, 267, 410, 285]
+      polygon: [[320, 267], [410, 267], [410, 285], [320, 285]]
+    - text: Все движения должны идти
+      bbox: [590, 210, 775, 228]
+      polygon: [[590, 210], [775, 210], [775, 228], [590, 228]]
+    - text: плавно вперед — так волокно
+      bbox: [590, 229, 832, 247]
+      polygon: [[590, 229], [832, 229], [832, 247], [590, 247]]
+    - text: лежит ровно, не перегнется
+      bbox: [590, 248, 800, 266]
+      polygon: [[590, 248], [800, 248], [800, 266], [590, 266]]
+    - text: и не запутается в винтах дрона.
+      bbox: [590, 267, 832, 285]
+      polygon: [[590, 267], [832, 267], [832, 285], [590, 285]]
+    - text: Избегайте
+      bbox: [28, 328, 115, 343]
+      polygon: [[28, 328], [115, 328], [115, 343], [28, 343]]
+    - text: резких
+      bbox: [28, 345, 88, 358]
+      polygon: [[28, 345], [88, 345], [88, 358], [28, 358]]
+    - text: поворотов.
+      bbox: [28, 360, 110, 373]
+      polygon: [[28, 360], [110, 360], [110, 373], [28, 373]]
+    - text: Закладывайте большой радиус
+      bbox: [590, 320, 810, 338]
+      polygon: [[590, 320], [810, 320], [810, 338], [590, 338]]
+    - text: для поворотов, чтобы на изгибе
+      bbox: [590, 340, 832, 358]
+      polygon: [[590, 340], [832, 340], [832, 358], [590, 358]]
+    - text: волокна не был затuhания sig-
+      bbox: [590, 360, 832, 378]
+      polygon: [[590, 360], [832, 360], [832, 378], [590, 378]]
+    - text: нала.
+      bbox: [590, 380, 630, 393]
+      polygon: [[590, 380], [630, 380], [630, 393], [590, 393]]
+    - text: При высоте полета ниже 4 м
+      bbox: [28, 558, 230, 576]
+      polygon: [[28, 558], [230, 558], [230, 576], [28, 576]]
+    - text: воздействие ветра на оптоволо-
+      bbox: [28, 578, 255, 596]
+      polygon: [[28, 578], [255, 578], [255, 596], [28, 596]]
+    - text: кно минимально и с меньшей
+      bbox: [28, 598, 245, 616]
+      polygon: [[28, 598], [245, 598], [245, 616], [28, 616]]
+    - text: вероятностью приведет к зату-
+      bbox: [28, 618, 255, 636]
+      polygon: [[28, 618], [255, 618], [255, 636], [28, 636]]
+    - text: ханию сигнала.
+      bbox: [28, 638, 145, 656]
+      polygon: [[28, 638], [145, 638], [145, 656], [28, 656]]
+    - text: <4 м
+      bbox: [300, 562, 402, 582]
+      polygon: [[300, 562], [402, 562], [402, 582], [300, 582]]
+    - text: При полете
+      bbox: [432, 590, 520, 608]
+      polygon: [[432, 590], [520, 590], [520, 608], [432, 608]]
+    - text: в сильный ве-
+      bbox: [432, 610, 532, 628]
+      polygon: [[432, 610], [532, 610], [532, 628], [432, 628]]
+    - text: тер снижайте
+      bbox: [432, 630, 532, 648]
+      polygon: [[432, 630], [532, 630], [532, 648], [432, 648]]
+    - text: высоту до 1-2 м.
+      bbox: [432, 650, 540, 668]
+      polygon: [[432, 650], [540, 650], [540, 668], [432, 668]]
+    - text: '>4 м'
+      bbox: [730, 548, 810, 570]
+      polygon: [[730, 548], [810, 548], [810, 570], [730, 570]]
+    - text: На высоте
+      bbox: [610, 558, 700, 576]
+      polygon: [[610, 558], [700, 558], [700, 576], [610, 576]]
+    - text: более 4 м
+      bbox: [610, 578, 690, 596]
+      polygon: [[610, 578], [690, 578], [690, 596], [610, 596]]
+    - text: воздействие
+      bbox: [610, 598, 700, 616]
+      polygon: [[610, 598], [700, 598], [700, 616], [610, 616]]
+    - text: ветра может
+      bbox: [610, 618, 700, 636]
+      polygon: [[610, 618], [700, 618], [700, 636], [610, 636]]
+    - text: привести
+      bbox: [610, 638, 680, 656]
+      polygon: [[610, 638], [680, 638], [680, 656], [610, 656]]
+    - text: к затuhанию
+      bbox: [610, 658, 700, 676]
+      polygon: [[610, 658], [700, 658], [700, 676], [610, 676]]
+    - text: сигнала
+      bbox: [610, 678, 680, 696]
+      polygon: [[610, 678], [680, 678], [680, 696], [610, 696]]
+    - text: Во время полёта старайтесь не укладывать
+      bbox: [28, 753, 460, 775]
+      polygon: [[28, 753], [460, 753], [460, 775], [28, 775]]
+    - text: оптоволокно на поверхности, которые могут его
+      bbox: [28, 775, 525, 797]
+      polygon: [[28, 775], [525, 775], [525, 797], [28, 797]]
+    - text: сломать при усилении ветра (деревья, ЛЭП), либо по
+      bbox: [28, 797, 525, 819]
+      polygon: [[28, 797], [525, 797], [525, 819], [28, 819]]
+    - text: которым может передвигаться транспорт и животные
+      bbox: [28, 819, 525, 841]
+      polygon: [[28, 819], [525, 819], [525, 841], [28, 841]]
+    - text: (дороги, пастбища, населенные пункты).
+      bbox: [28, 841, 390, 863]
+      polygon: [[28, 841], [390, 841], [390, 863], [28, 863]]
+    - text: '8'
+      bbox: [25, 950, 40, 985]
+      polygon: [[25, 950], [40, 950], [40, 985], [25, 985]]
+  plain-text-ocr:
+    text: |-
+      Правила успешного
+      полета
+
+      Избегайте резкого снижения
+      и движения назад. Особенно
+      при посадке для засады или
+      минирования.
+
+      Все движения должны идти
+      плавно вперед — так волокно
+      ляжет ровно, не перегнется
+      и не запутается в винтах дрона.
+
+      Избегайте
+      резких
+      поворотов.
+
+      Закладывайте большой радиус
+      для поворотов, чтобы на изгибе
+      волокна не было затухания сигна-
+      нала.
+
+      При высоте полета ниже 4 м
+      воздействие ветра на оптоволокно минимально и с меньшей
+      вероятностью приведет к затуханию сигнала.
+
+      <4 м
+
+      При полете
+      в сильный ветер снижайте
+      высоту до 1-2 м.
+
+      >4 м
+
+      На высоте
+      более 4 м
+      воздействие
+      ветра может
+      привести
+      к затуханию
+      сигнала
+
+      Во время полёта старайтесь не укладывать
+      оптоволокно на поверхности, которые могут его
+      сломать при усилении ветра (деревья, ЛЭП), либо по
+      которым может передвигаться транспорт и животные
+      (дороги, пастбища, населенные пункты).
+
+      8
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a page (page 8) from a Russian-language manual, formatted as an infographic titled **"Правила успешного полёта"** ("Rules of successful flight"). It presents guidelines for flying a drone that lays down fiber-optic cable, using paired illustrations of a **red "avoid" drone** and a **green "correct" drone** to contrast bad and good techniques.
+
+      ## Layout and content
+
+      **Top row — descent and forward movement**
+      - *Red drone* (with a red arrow pointing down and a red "impact" starburst): **"Избегайте резкого снижения и движения назад. Особенно при посадке для засады или минирования."**
+      - *Green drone* (with a green arrow pointing down): **"Все движения должны идти плавно вперед — так волокно лежит ровно, не перегнется и не запутается в винтах дрона."**
+
+      **Second row — turns (top-down view)**
+      - *Red drone* (with a tight red curved arrow and impact starburst): **"Избегайте резких поворотов."**
+      - *Green drone* (with a wide green curved arrow): **"Закладывайте большой радиус для поворотов, чтобы на изгиде волокна не было затухания сигнала."**
+
+      **Third row — altitude and wind**
+      - *Green drone* (front view, with a vertical double-headed arrow labeled **"<4 м"** and a wind symbol): **"При высоте полета ниже 4 м воздействие ветра на оптовокно минимально и с меньшей вероятностью приведет к затуханию сигнала."**
+      - Center note (with wind symbol): **"При полете в сильный ветер снижайте высоту до 1-2 м."**
+      - *Red drone* (front view, with a vertical arrow and **">4 м"** plus an impact starburst): **"На высоте более 4 м воздействие ветра может привести к затуханию сигнала"**
+
+      **Bottom paragraph**
+      A red text block reads: **"Во время полёта старайтесь не укладывать оптовокно на поверхности, которые могут его сломать при усилении ветра (деревья, ЛЭП), либо по которым может двигаться транспорт и животные (дороги, пастбища, населенные пункты)."**
+
+      Below this is a horizontal row of red pictograms representing hazards: waves (water), an animal (cow), an electricity pylon, a flame, trees, a 4×4 vehicle, and finally a drone with a red impact starburst showing cable damage.
+
+      ## Notes
+      - The word "оптовокно" appears as printed in the two text blocks (likely a typo for "оптоволокно"); transcribed exactly as shown.
+      - The color coding is consistent throughout: red indicates actions to avoid, green indicates recommended actions.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | infographic'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] drone 1 | color | red'
+    - '[OBJECT] drone 1 | orientation | side view'
+    - '[OBJECT] drone 2 | color | green'
+    - '[OBJECT] drone 2 | orientation | side view'
+    - '[OBJECT] drone 3 | color | red'
+    - '[OBJECT] drone 3 | orientation | top view'
+    - '[OBJECT] drone 4 | color | green'
+    - '[OBJECT] drone 4 | orientation | top view'
+    - '[OBJECT] drone 5 | color | green'
+    - '[OBJECT] drone 5 | feature | deployed spool underneath'
+    - '[OBJECT] drone 6 | color | red'
+    - '[OBJECT] drone 6 | feature | deployed spool underneath'
+    - '[OBJECT] drone 7 | color | red'
+    - '[OBJECT] drone 7 | feature | deployed spool underneath'
+    - '[OBJECT] water icon | color | red'
+    - '[OBJECT] cow icon | color | red'
+    - '[OBJECT] power tower icon | color | red'
+    - '[OBJECT] fire icon | color | red'
+    - '[OBJECT] tree icon | color | red'
+    - '[OBJECT] car icon | color | red'
+    - '[OBJECT] down arrow 1 | color | red'
+    - '[OBJECT] down arrow 2 | color | green'
+    - '[OBJECT] curved arrow 1 | color | red'
+    - '[OBJECT] curved arrow 2 | color | green'
+    - '[OBJECT] wind symbol | color | red'
+    - '[OBJECT] vertical arrow pair 1 | color | green'
+    - '[OBJECT] vertical arrow pair 2 | color | red'
+    - '[COUNT] drone | number | 7'
+    - '[COUNT] icon | number | 6'
+    - '[POSITION] title | location | top-left'
+    - '[POSITION] drone 1 | location | top-center'
+    - '[POSITION] drone 2 | location | top-right'
+    - '[POSITION] drone 3 | location | middle-left'
+    - '[POSITION] drone 4 | location | middle-right'
+    - '[POSITION] drone 5 | location | center-left'
+    - '[POSITION] drone 6 | location | center-right'
+    - '[POSITION] drone 7 | location | bottom-right'
+    - '[POSITION] icons | location | bottom-left'
+    - '[POSITION] page number | location | bottom-left corner'
+    - '[POSITION] down arrow 1 | relative position | above drone 1'
+    - '[POSITION] wind symbol | relative position | right of drone 5'
+    - '[POSITION] bottom paragraph | relative position | above icons'
+    - '[POSITION] icons | relative position | left of drone 7'
+    - '[SETTING] image | background | white'
+    - '[SETTING] image | time of day | not applicable'
+    - '[TEXT] title | content | Правила успешного полёта'
+    - '[TEXT] rule 1 | content | Избегайте резкого снижения и движения назад. Особенно при посадке для засады или минирования.'
+    - '[TEXT] rule 2 | content | Все движения должны идти плавно вперед — так волокно ложит ровно, не перегнется и не запутается
+      в винтах дрона.'
+    - '[TEXT] rule 3 | content | Избегайте резких поворотов.'
+    - '[TEXT] rule 4 | content | Закладывайте большой радиус для поворотов, чтобы на изгиве волокна не было затухания сигнала.'
+    - '[TEXT] rule 5 | content | При высоте полёта ниже 4 м воздействие ветра на оптоволокно минимально и с меньшей вероятностью
+      приведет к затханию сигнала.'
+    - '[TEXT] rule 6 | content | При полёте в сильный ветер снижайте высоту до 1-2 м.'
+    - '[TEXT] rule 7 | content | На высоте более 4 м воздействие ветра может привести к затханию сигнала'
+    - '[TEXT] rule 8 | content | Во время полёта старайтесь не укладывать оптоволокно на поверхности, которые могут его сломать
+      при усилении ветра (деревья, ЛЭП), либо по которым может двигаться транспорт и животные (дороги, пастбища, населенные
+      пункты).'
+    - '[DATA] height marker 1 | content | <4 м'
+    - '[DATA] height marker 2 | content | >4 м'
+    - '[DATA] height marker 3 | content | 1-2 м'
+    - '[DATA] page number | content | 8'
+    - '[STYLE] infographic | medium | flat digital illustration'
+    - '[STYLE] infographic | dominant colors | red, green, black on white'
+    - '[STYLE] infographic | color coding | red indicates avoidance, green indicates recommended'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+  empty:
+    text: |-
+      This is an infographic (page 8 of what looks like a manual) titled **«Правила успешного полета»** ("Rules for a successful flight"). It gives guidelines for operating a drone that deploys/lay down a reel of optical fiber as it flies — essentially a flying fiber-optic layrier for temporary communications.
+
+      The red drones show **wrong** techniques, green drones show **correct** ones. Here's a translation of the key points:
+
+      **Top row — movement direction**
+      - 🔴 Avoid sharp descent and backward movement — especially during landing for an ambush or "mining" (laying the line).
+      - 🟢 All movements should go smoothly **forward**, so the fiber lies flat, doesn't kink, and doesn't get tangled in the propellers.
+
+      **Middle row — turns**
+      - 🔴 Avoid sharp turns.
+      - 🟢 Use a wide turning radius so the fiber doesn't bend sharply and lose signal (attenuation).
+
+      **Height & wind**
+      - 🟢 Below 4 m altitude, wind impact on the fiber is minimal → less signal attenuation.
+      - 🔴 Above 4 m, wind can cause signal attenuation.
+      - 💨 In strong wind, fly at just 1–2 m altitude.
+
+      **Ground hazards (bottom)**
+      During flight, don't lay the fiber on surfaces that could damage it — either from wind (trees, power lines / ЛЭП) or from traffic and animals (roads, pastures, populated areas). The icons show: water, cattle, a power pylon, fire, trees, a vehicle, and the drone.
+
+      ---
+
+      Is there something specific you'd like help with — for example, a full translation into another language, an explanation of how this kind of drone works, or something about the design of the page?

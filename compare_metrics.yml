@@ -1,0 +1,35 @@
+# Metric selection and options for ./compare.py evaluate -c compare_metrics.yml
+# Metrics run in the order given here (the first one is used for rankings).
+# Every option can also be overridden on the command line: -s bertscore.idf=true
+
+metrics:
+  embeddinggemma2:            # computed by ocr_hub's embeddinggemma2 module (must be running)
+    hub_url: http://127.0.0.1:8080   # model id / device / dtype / max_seq_length: see
+    model: embeddinggemma2           # ocr_hub/llama-swap/models.d/embeddinggemma2.yaml
+    prompt_name: STS          # "task: sentence similarity | query: " (symmetric similarity)
+    truncate_dim: null        # 512 / 256 / 128 for faster, slightly less precise embeddings
+    batch_size: 8
+  bertscore:                  # computed by ocr_hub's bertscore module (must be running)
+    hub_url: http://127.0.0.1:8080   # model_type / num_layers / device / dtype: see
+    model: bertscore                 # ocr_hub/llama-swap/models.d/bertscore.yaml
+    idf: false
+    rescale_with_baseline: false    # needs lang (en, fr, de, ...): spreads scores over [0, 1]
+    lang: null
+    long_text: window               # window = whole page via sliding windows, truncate = bert_score
+    window_overlap: 128
+    batch_size: 16
+  spice:                      # computed by ocr_hub's spice module (must be running)
+    hub_url: http://127.0.0.1:8080   # spaCy model: see
+    model: spice                     # ocr_hub/llama-swap/models.d/spice.yaml
+    synsets: true                    # false = exact lemmas only (SPICE -noSynsets)
+    subset: all                      # object / attribute / relation / color / count / size
+  # cer: {}                         # with --plugin ocr_eval/plugins/cer_metric.py
+
+# Applied to model answers and references before every metric.
+normalization:
+  unicode: NFC
+  strip: true
+  strip_code_fences: true
+  collapse_whitespace: false
+  collapse_newlines: false
+  lowercase: false

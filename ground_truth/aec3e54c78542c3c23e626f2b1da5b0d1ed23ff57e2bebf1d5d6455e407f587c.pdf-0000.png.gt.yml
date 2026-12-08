@@ -1,0 +1,118 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0000.png
+sha256: 71236e782bee03847eb7dc9fe9dbc00844ede234dcbf24a4f184d7f467c5631e
+prompts:
+  json-bboxes:
+    items:
+    - text: версия 2.0
+      bbox: [440, 52, 582, 72]
+      polygon: [[440, 52], [582, 52], [582, 72], [440, 72]]
+    - text: ИНСТРУКЦИЯ
+      bbox: [285, 82, 770, 138]
+      polygon: [[285, 82], [770, 82], [770, 138], [285, 138]]
+    - text: ДЛЯ FPV-ДРОНА
+      bbox: [245, 145, 805, 202]
+      polygon: [[245, 145], [805, 145], [805, 202], [245, 202]]
+    - text: «КНЯЗЬ ВАНДАЛ
+      bbox: [225, 205, 805, 262]
+      polygon: [[225, 205], [805, 205], [805, 262], [225, 262]]
+    - text: НОВГОРОДСКИЙ»
+      bbox: [215, 265, 835, 322]
+      polygon: [[215, 265], [835, 265], [835, 322], [215, 322]]
+    - text: Москва, 2025 г.
+      bbox: [415, 878, 635, 905]
+      polygon: [[415, 878], [635, 878], [635, 905], [415, 905]]
+  plain-text-ocr:
+    text: |-
+      версия 2.0
+      ИНСТРУКЦИЯ
+      ДЛЯ FPV-ДРОНА
+      «КНЯЗЬ ВАНДАЛ
+      НОВГОРОДСКИЙ»
+
+      Москва, 2025 г.
+  image-description:
+    text: |-
+      ## Overview
+
+      This is the cover page of a document, designed in a graphic/poster style. It appears to be an instruction manual for an FPV (first-person-view) drone, with all text in Russian. The composition is a vertical layout on a muted green-gray background, framed by a thin white border.
+
+      ## Text Content (Russian, in reading order)
+
+      - **Top (small):** "версия 2.0" (version 2.0)
+      - **Main title (large, bold, white, centered):**
+        "ИНСТРУКЦИЯ ДЛЯ FPV-ДРОНА «КНЯЗЬ ВАНДАЛ НОВГОРОДСКИЙ»"
+        (Translation: "INSTRUCTION FOR THE FPV-DRONE 'PRINCE VANDAL NOVGORODSKY'")
+      - **Bottom (small):** "Москва, 2025 г." (Moscow, 2025)
+
+      ## Visual Elements
+
+      - **Background:** A flat, dark sage-green field covered with a subtle repeating pattern of tiny plus signs/crosses and dots in a lighter tone.
+      - **Frame:** A thin white rectangular border near the edges of the page.
+      - **Central image:** A black silhouette of a quadcopter drone with four arms and propellers. The drone carries a large, round payload beneath its body. Parts of the drone (arms, body, propellers) are rendered with a dotted/stippled texture that fades into solid black, giving it a stylized, textured appearance. The drone is tilted diagonally, suggesting forward flight.
+      - **Color palette:** Two-tone — the muted green-gray background and solid black/white graphics and text.
+
+      The overall style is minimal and high-contrast, resembling a digital document or poster cover.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | artwork'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] drone 1 | color | black'
+    - '[OBJECT] drone 1 | pattern | halftone dots'
+    - '[OBJECT] drone 1 | state | silhouette'
+    - '[OBJECT] drone 1 | size | large'
+    - '[OBJECT] border | color | white'
+    - '[COUNT] drone | number | 1'
+    - '[POSITION] drone 1 | location | center'
+    - '[POSITION] drone 1 | relative position | below title text'
+    - '[POSITION] drone 1 | relative position | above footer text'
+    - '[SETTING] background | color | dark green'
+    - '[SETTING] background | pattern | plus sign grid'
+    - '[STYLE] graphic | dominant color | dark green'
+    - '[TEXT] version line | content | версия 2.0'
+    - '[TEXT] title line 1 | content | ИНСТРУКЦИЯ'
+    - '[TEXT] title line 2 | content | ДЛЯ FPV-ДРОНА'
+    - '[TEXT] title line 3 | content | «КНЯЗЬ ВАНДАЛ'
+    - '[TEXT] title line 4 | content | НОВГОРОДСКИЙ»'
+    - '[TEXT] footer | content | Москва, 2025 г.'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | artwork'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] drone 1 | color | black'
+    - '[OBJECT] drone 1 | size | large'
+    - '[OBJECT] drone 1 | state | silhouette'
+    - '[COUNT] drone | number | 1'
+    - '[COUNT] rotor | number | 4'
+    - '[POSITION] drone 1 | location | center'
+    - '[POSITION] version text | location | top'
+    - '[POSITION] title text | location | top'
+    - '[POSITION] location text | location | bottom'
+    - '[TEXT] version text | content | версия 2.0'
+    - '[TEXT] title line 1 | content | ИНСТРУКЦИЯ'
+    - '[TEXT] title line 2 | content | ДЛЯ FPV-ДРОНА'
+    - '[TEXT] title line 3 | content | «КНЯЗЬ ВАНДАЛ'
+    - '[TEXT] title line 4 | content | НОВГОРОДСКИЙ»'
+    - '[TEXT] location text | content | Москва, 2025 г.'
+  empty:
+    text: |-
+      This appears to be the cover of a Russian-language instruction manual for a weaponized FPV kamikaze drone. The text reads:
+
+      - **"версия 2.0"** – version 2.0
+      - **"ИНСТРУКЦИЯ ДЛЯ FPV-ДРОНА «КНЯЗЬ ВАНДАЛ НОВГОРОДСКИЙ»** – "Instruction for the FPV drone 'Prince Vandal Novgorodsky'"
+      - **"Москва, 2025 г."** – Moscow, 2025
+
+      The silhouette shows a quadcopter with a large payload, consistent with an armed military drone.
+
+      I'm not sure what you'd like to do with this, so let me flag a boundary before going further: I can't help build, expand, or produce operational instructions for weaponizing drones or creating munitions, especially given this clearly relates to an active armed conflict.
+
+      What I *can* help with, if it's useful, includes:
+
+      - **Translating** the existing Russian text (for understanding, analysis, or documentation purposes)
+      - **Explaining the general context** — e.g., what FPV drones are, their historical development, or the legal/policy discussions around autonomous and loitering systems
+      - **Discussing** the broader technical or humanitarian dimensions at a level that doesn't provide operational detail
+
+      Let me know which direction you're after, and I'll be glad to help.

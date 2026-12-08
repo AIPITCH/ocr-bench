@@ -1,0 +1,669 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: 2723305af6c24a378cbee7d425502046eeb2c0fea947ce6dc44c.png
+sha256: e108106672522723305af6c24a378cbee7d425502046eeb2c0fea947ce6dc44c
+prompts:
+  json-bboxes:
+    items:
+    - text: ''
+      bbox: [0, 0, 999, 999]
+  plain-text-ocr:
+    text: |-
+      FRONT-PAGE  C Ollie Swap — Anonymous Tor-only swap for BTC, BCH, DASH, LTC, XMR — no accounts, own liquidity, PGP-verified operator identity.
+
+      [ HEADLINE SPONSORS · 5/5 SLOTS FILLED ]
+
+      Paid placement, editorial firewall.
+      How it works →
+
+      Xeovo VPN  A  •  HEADLINE
+      Silence censorship. Protect your privacy and bypass restrictions with Xeovo VPN. No email required.
+
+      Trocador  A
+      • HEADLINE
+      Long-running no-KYC aggregator. XMR-friendly, Tor mirror, broad coin support.
+
+      Cake Wallet  A
+      • HEADLINE
+      Mobile + desktop multi-coin wallet (XMR, BTC, LTC, ETH) with in-app swap + CakePay.
+
+      El Capo  A
+      • HEADLINE
+      Monero-first private exchange - no KYC, no logs - no records after 30 days. Tor-native with published onion mi
+
+      CCE.Cash  B
+      • HEADLINE
+      Non-custodial cross-chain swap router with refund-on-refusal AML policy and multi-destination split swaps. No
+
+      [ BROWSE · 17 CATEGORIES · 308 ENTRIES ]
+
+      All categories.
+
+      • NO-KYC · A-grade 136 | audited | accepts cash | XMR-native | tor mirror 88 | no-JS | open-source | lightning
+
+      Exchanges  64 entries
+      No-KYC swap services and aggregators. Crypto-to-crypto, no ID, no signup.
+      /exchanges →
+
+      Marketplaces  2 entries
+      P2P marketplaces where XMR is a first-class payment rail — goods, services, classifieds.
+      /marketplaces →
+
+      Wallets  32 entries
+      Self-custodial wallets across XMR, BTC, Lightning, multi-chain.
+      /wallets →
+
+      VPNs  13 entries
+      No-logs VPNs that accept crypto. Independent audits weighted heavily.
+      /vpns →
+
+      Mixers / CoinJoin  7 entries
+      On-chain privacy tooling — CoinJoin coordinators, atomic-swaps bridges.
+      /mixers →
+
+      Cards  16 entries
+      Prepaid & virtual debit cards funded with crypto. EU + US + global.
+      /cards →
+
+      Email · Domains  10 entries
+      Anonymous email + DNS + masked-alias providers. PGP friendly.
+      /email →
+
+      SIM · eSIM  10 entries
+      Mobile data without identity attached. eSIM and physical SIM.
+      /sims →
+
+      Hosting  16 entries
+      VPS, dedicated, and Tor-friendly hosts that accept crypto for invoices.
+      /hosting →
+
+      Search  9 entries
+      Search engines that don't profile, log queries, or sell behavioral data.
+      /search-engines →
+
+      AI · LLMs  12 entries
+      LLMs without surveillance — local, TEE-hosted, crypto-paid proxies.
+      /ai →
+
+      Tools  59 entries
+      Browsers, password managers, hardware. The adjacent kit.
+      /tools →
+
+      Forums · Community  9 entries
+      Tor-friendly discussion venues and Monero community rooms.
+      /forums →
+
+      Educational  19 entries
+      Books, podcasts, courses, newsletters — Monero-first canon.
+      /educational →
+
+      Nodes  21 entries
+      Operator-published Monero remote nodes for light wallets.
+      /nodes →
+
+      Wagering  4 entries
+      No-KYC crypto wagering — casinos (RNG) + peer prediction markets.
+      /wagering →
+
+      Media  5 entries
+      Independent Monero-focused podcasts, newsletters, and media properties. Facts, not fluff.
+      /media →
+
+      xmr.club  categories ▾ browse picks guides who methodology incidents  ⌘K search | EN · 中文 · ES · RU | sponsor →
+
+      xmr.club
+      Independent directory of no-KYC Monero services. Manual testing, public rubric, editorial firewall.
+
+      ONION MIRROR
+      http://xmrclubumbbi7y3numnwvdxvh6rrpuvidsilmj2ntd5wbyqyixskaad.onion
+
+      BROWSE
+      cards
+      wallets
+      vpns
+      mixers
+      email
+      sims
+      exchanges
+      tools
+
+      MORE
+      educational
+      hosting
+      search
+      al
+      forums
+      nodes
+      wagering
+      tags
+      tree
+
+      LISTS
+      picks
+      incidents
+      shamelist
+      freshness
+      tenure
+      onion mirrors
+      onion-audit
+      status
+      audit log
+      new
+      now
+      trends
+      content gaps
+      archive
+
+      READ
+      about
+      guides
+      #OPSEC52
+      methodology
+      transparency
+      glossary
+      colophon
+      history
+      heroes
+      peers
+      stack
+
+      DO
+      ask
+      search
+      sponsor
+      submit
+      donate
+      contact
+      press
+      random
+      compare
+
+      DATA / SOCIAL
+      @xmr_club
+      telegram
+      channel
+      sitemap.xml
+      atom
+      json feed
+      data.json
+      llms.txt
+      api/v1/home
+
+      CC-BY-4.0 · content + grades · code MIT · no trackers · no cookies · no JS required
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a full-page screenshot of the **xmr.club** website — a minimalist directory of "no-KYC" (no Know Your Customer verification) services built around the Monero (XMR) cryptocurrency. The site uses a cream/beige background with dark text and a clean, grid-based layout. It functions as an editorial directory with categorized links and paid sponsor placements.
+
+      ## Header & Sponsor Block
+
+      At the very top, a banner advertises a sponsor: **"Ollie Swap — Anonymous Tor-only swap for BTC, BCH, DASH, LTC, XMR — no accounts, own liquidity, PGP-verified operator identity."**
+
+      Below it, a section titled **"Paid placement, editorial firewall."** (with a "How it works →" link) advertises **"HEADLINE SPONSORS · 5/5 SLOTS FILLED."** Five sponsor boxes appear side by side, each with a grade badge and a "HEADLINE" tag:
+
+      - **Xeovo VPN** (A) — "Silence censorship. Protect your privacy and bypass restrictions with Xeovo VPN. No email required."
+      - **Trocador** (A) — "Long-running no-KYC aggregator. XMR-friendly, Tor mirror, broad coin support."
+      - **Cake Wallet** (A) — "Mobile + desktop multi-coin wallet (XMR, BTC, LTC, ETH) with in-app swap + CakePay."
+      - **El Capo** (A) — "Monero-first private exchange · no KYC, no logs · no records after 30 days. Tor-native with published onion mi[rror]" (text is truncated)
+      - **CCE.Cash** (B) — "Non-custodial cross-chain swap router with refund-on-refusal AML policy and multi-destination split swaps. No" (truncated)
+
+      ## Categories Grid
+
+      A subheader reads **"[ BROWSE · 17 CATEGORIES · 308 ENTRIES ]"** followed by **"All categories."**
+
+      Filter tag buttons run across the top: **NO-KYC · A-grade 136** (highlighted orange, indicating it's active), then audited, accepts cash, XMR-native, tor mirror 88, no-JS, open-source, lightning.
+
+      A 4-column grid lists categories, each with an icon, entry count, description, and a link:
+
+      | Category | Entries | Description (abridged) |
+      |---|---|---|
+      | **Exchanges** | 64 | No-KYC swap services and aggregators. |
+      | **Marketplaces** | 2 | P2P marketplaces where XMR is a first-class payment rail. |
+      | **Wallets** | 32 | Self-custodial wallets across XMR, BTC, Lightning, multi-chain. |
+      | **VPNs** | 13 | No logs VPNs that accept crypto. |
+      | **Mixers / CoinJoin** | 7 | On-chain privacy tooling — CoinJoin coordinators, atomic-swap bridges. |
+      | **Cards** | 16 | Prepaid & virtual debit cards funded with crypto. |
+      | **Email · Domains** | 10 | Anonymous email + DNS + masked-alias providers. |
+      | **SIM · eSIM** | 10 | Mobile data without identity attached. |
+      | **Hosting** | 16 | VPS, dedicated, and Tor-friendly hosts that accept crypto. |
+      | **Search** | 9 | Search engines that don't profile, log queries, or sell behavioral data. |
+      | **AI · LLMs** | 12 | LLMs without surveillance — local, TEE-hosted, crypto-paid proxies. |
+      | **Tools** | 59 | Browsers, password managers, hardware. |
+      | **Forums · Community** | 9 | Tor-friendly discussion venues and Monero community rooms. |
+      | **Educational** | 19 | Books, podcasts, courses, newsletters — Monero-first canon. |
+      | **Nodes** | 21 | Operator-published Monero remote nodes for light wallets. |
+      | **Wagering** | 4 | No-KYC crypto wagering — casinos (RNG) + peer prediction markets. |
+      | **Media** | 5 | Independent Monero-focused podcasts, newsletters, and media properties. |
+
+      ## Navigation & Footer
+
+      A mid-page nav bar shows the **xmr.club** logo with links: categories, browse, picks, guides, who, methodology, incidents; plus a search box, language options (EN, 中文, ES, RU), and a "sponsor" button.
+
+      The main footer repeats the **xmr.club** logo with the tagline: **"Independent directory of no-KYC Monero services. Manual testing, public rubric, editorial firewall."** To the right, a box labeled **"ONION MIRROR"** displays the Tor address: `http://xmrclubumbmbi7y3nummnwxdvvh6rrpuvidsilmj2ntd5wbyqyixskaad.onion`.
+
+      Five columns of footer links follow (BROWSE, MORE, LISTS, READ, DO, DATA / SOCIAL), listing items such as cards, wallets, vpns, picks, incidents, #OPSEC52, methodology, ask, search, sponsor, @xmrclub, telegram, sitemap.xml, and api/v1/home.
+
+      The very bottom line reads: **"CC-BY-4.0 · content + grades · code MIT · no trackers · no cookies · no JS required."**
+
+      ## Note on content
+
+      The site is an index of privacy-focused, cryptocurrency (Monero) services, many of which are accessed via the Tor network (as indicated by the onion mirror link). No human subjects, physical scenes, or documents beyond the web interface are depicted.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | screenshot'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[SETTING] webpage | location type | website directory'
+    - '[TEXT] top banner | content | FRONT-PAGE'
+    - '[TEXT] top banner | content | Ollie Swap — Anonymous Tor-only swap for BTC, BCH, DASH, LTC, XMR — no accounts, own
+      liquidity, PGP-verified operator identity.'
+    - '[TEXT] sponsors line | content | [ HEADLINE SPONSORS · 5/5 SLOTS FILLED ]'
+    - '[TEXT] section heading | content | Paid placement, editorial firewall.'
+    - '[TEXT] link | content | How it works →'
+    - '[POSITION] how it works link | location | top-right'
+    - '[TEXT] sponsor 1 | content | Xeovo VPN'
+    - '[TEXT] sponsor 1 | grade | A'
+    - '[TEXT] sponsor 1 | badge | HEADLINE'
+    - '[TEXT] sponsor 1 | description | Silence censorship. Protect your privacy and bypass restrictions with Xeovo VPN. No
+      email required.'
+    - '[TEXT] sponsor 2 | content | Trocador'
+    - '[TEXT] sponsor 2 | grade | A'
+    - '[TEXT] sponsor 2 | badge | HEADLINE'
+    - '[TEXT] sponsor 2 | description | Long-running no-KYC aggregator. XMR-friendly, Tor mirror, broad coin support.'
+    - '[TEXT] sponsor 3 | content | Cake Wallet'
+    - '[TEXT] sponsor 3 | grade | A'
+    - '[TEXT] sponsor 3 | badge | HEADLINE'
+    - '[TEXT] sponsor 3 | description | Mobile + desktop multi-coin wallet (XMR, BTC, LTC, ETH) with in-app swap + CakePay.'
+    - '[TEXT] sponsor 4 | content | El Capo'
+    - '[TEXT] sponsor 4 | grade | A'
+    - '[TEXT] sponsor 4 | badge | HEADLINE'
+    - '[TEXT] sponsor 4 | description | Monero-first private exchange - no KYC, no logs - no records after 30 days. Tor-native
+      with published onion mi'
+    - '[TEXT] sponsor 5 | content | CCE.Cash'
+    - '[TEXT] sponsor 5 | grade | B'
+    - '[TEXT] sponsor 5 | badge | HEADLINE'
+    - '[TEXT] sponsor 5 | description | Noncustodial cross-chain swap router with refund-on-refusal AML policy and multi-destination
+      split swaps. No'
+    - '[TEXT] browse header | content | [ BROWSE · 17 CATEGORIES · 308 ENTRIES ]'
+    - '[TEXT] section heading | content | All categories.'
+    - '[UI] filter | content | NO-KYC · A-grade 136'
+    - '[UI] filter | content | audited'
+    - '[UI] filter | content | accepts cash'
+    - '[UI] filter | content | XMR-native'
+    - '[UI] filter | content | tor mirror 88'
+    - '[UI] filter | content | no-JS'
+    - '[UI] filter | content | open-source'
+    - '[UI] filter | content | lightning'
+    - '[TEXT] category | name | Exchanges'
+    - '[DATA] exchanges | entries | 64'
+    - '[TEXT] exchanges | description | No-KYC swap services and aggregators. Crypto-to-crypto, no ID, no signup.'
+    - '[TEXT] category | name | Marketplaces'
+    - '[DATA] marketplaces | entries | 2'
+    - '[TEXT] marketplaces | description | P2P marketplaces where XMR is a first-class payment rail — goods, services, classifieds.'
+    - '[TEXT] category | name | Wallets'
+    - '[DATA] wallets | entries | 32'
+    - '[TEXT] wallets | description | Self-custodial wallets across XMR, BTC, Lightning, multi-chain.'
+    - '[TEXT] category | name | VPNs'
+    - '[DATA] vpns | entries | 13'
+    - '[TEXT] vpns | description | No-logs VPNs that accept crypto. Independent audits weighted heavily.'
+    - '[TEXT] category | name | Mixers / CoinJoin'
+    - '[DATA] mixers coinjoin | entries | 7'
+    - '[TEXT] mixers coinjoin | description | On-chain privacy tooling — CoinJoin coordinators, atomic-swaps bridges.'
+    - '[TEXT] category | name | Cards'
+    - '[DATA] cards | entries | 16'
+    - '[TEXT] cards | description | Prepaid & virtual debit cards funded with crypto. EU + US + global.'
+    - '[TEXT] category | name | Email · Domains'
+    - '[DATA] email domains | entries | 10'
+    - '[TEXT] email domains | description | Anonymous email + DNS + masked-alias providers. PGP friendly.'
+    - '[TEXT] category | name | SIM · eSIM'
+    - '[DATA] sim esim | entries | 10'
+    - '[TEXT] sim esim | description | Mobile data without identity attached. eSIM and physical SIM.'
+    - '[TEXT] category | name | Hosting'
+    - '[DATA] hosting | entries | 16'
+    - '[TEXT] hosting | description | VPS, dedicated, and Tor-friendly hosts that accept crypto for invoices.'
+    - '[TEXT] category | name | Search'
+    - '[DATA] search | entries | 9'
+    - '[TEXT] search | description | Search engines that don''t profile, log queries, or sell behavioral data.'
+    - '[TEXT] category | name | AI · LLMs'
+    - '[DATA] ai llms | entries | 12'
+    - '[TEXT] ai llms | description | LLMs without surveillance — local, TEE-hosted, crypto-paid proxies.'
+    - '[TEXT] category | name | Tools'
+    - '[DATA] tools | entries | 59'
+    - '[TEXT] tools | description | Browsers, password managers, hardware. The adjacent kit.'
+    - '[TEXT] category | name | Forums · Community'
+    - '[DATA] forums community | entries | 9'
+    - '[TEXT] forums community | description | Tor-friendly discussion venues and Monero community rooms.'
+    - '[TEXT] category | name | Educational'
+    - '[DATA] educational | entries | 19'
+    - '[TEXT] educational | description | Books, podcasts, courses, newsletters — Monero-first canon.'
+    - '[TEXT] category | name | Nodes'
+    - '[DATA] nodes | entries | 21'
+    - '[TEXT] nodes | description | Operator-published Monero remote nodes for light wallets.'
+    - '[TEXT] category | name | Wagering'
+    - '[DATA] wagering | entries | 4'
+    - '[TEXT] wagering | description | No-KYC crypto wagering — casinos (RNG) + peer prediction markets.'
+    - '[TEXT] category | name | Media'
+    - '[DATA] media | entries | 5'
+    - '[TEXT] media | description | Independent Monero-focused podcasts, newsletters, and media properties. Facts, not fluff.'
+    - '[COUNT] category | number | 17'
+    - '[TEXT] site name | content | xmr.club'
+    - '[TEXT] nav link | content | categories'
+    - '[TEXT] nav link | content | browse'
+    - '[TEXT] nav link | content | picks'
+    - '[TEXT] nav link | content | guides'
+    - '[TEXT] nav link | content | who'
+    - '[TEXT] nav link | content | methodology'
+    - '[TEXT] nav link | content | incidents'
+    - '[UI] search button | content | K search'
+    - '[UI] language selector | content | EN'
+    - '[UI] language option | content | 中文'
+    - '[UI] language option | content | ES'
+    - '[UI] language option | content | RU'
+    - '[UI] sponsor button | content | sponsor →'
+    - '[TEXT] site name | content | xmr.club'
+    - '[TEXT] tagline | content | Independent directory of no-KYC Monero services. Manual testing, public rubric, editorial
+      firewall.'
+    - '[TEXT] onion mirror | content | ONION MIRROR'
+    - '[TEXT] onion mirror | content | http://xmrclubumbbi7y3nummnwxdvvh6rrpuvidslmj2ntd5wbyqyixskaad.onion'
+    - '[TEXT] footer column | heading | BROWSE'
+    - '[TEXT] footer link | content | cards'
+    - '[TEXT] footer link | content | wallets'
+    - '[TEXT] footer link | content | vpns'
+    - '[TEXT] footer link | content | mixers'
+    - '[TEXT] footer link | content | email'
+    - '[TEXT] footer link | content | sims'
+    - '[TEXT] footer link | content | exchanges'
+    - '[TEXT] footer link | content | tools'
+    - '[TEXT] footer column | heading | MORE'
+    - '[TEXT] footer link | content | educational'
+    - '[TEXT] footer link | content | hosting'
+    - '[TEXT] footer link | content | search'
+    - '[TEXT] footer link | content | forums'
+    - '[TEXT] footer link | content | nodes'
+    - '[TEXT] footer link | content | wagering'
+    - '[TEXT] footer link | content | tags'
+    - '[TEXT] footer link | content | tree'
+    - '[TEXT] footer column | heading | LISTS'
+    - '[TEXT] footer link | content | picks'
+    - '[TEXT] footer link | content | incidents'
+    - '[TEXT] footer link | content | shamelist'
+    - '[TEXT] footer link | content | freshness'
+    - '[TEXT] footer link | content | tenure'
+    - '[TEXT] footer link | content | onion mirrors'
+    - '[TEXT] footer link | content | onion-audit'
+    - '[TEXT] footer link | content | status'
+    - '[TEXT] footer link | content | audit log'
+    - '[TEXT] footer link | content | new'
+    - '[TEXT] footer link | content | now'
+    - '[TEXT] footer link | content | trends'
+    - '[TEXT] footer link | content | content gaps'
+    - '[TEXT] footer link | content | archive'
+    - '[TEXT] footer column | heading | READ'
+    - '[TEXT] footer link | content | about'
+    - '[TEXT] footer link | content | guides'
+    - '[TEXT] footer link | content | #OPSEC52'
+    - '[TEXT] footer link | content | methodology'
+    - '[TEXT] footer link | content | transparency'
+    - '[TEXT] footer link | content | glossary'
+    - '[TEXT] footer link | content | colophon'
+    - '[TEXT] footer link | content | history'
+    - '[TEXT] footer link | content | heroes'
+    - '[TEXT] footer link | content | peers'
+    - '[TEXT] footer link | content | stack'
+    - '[TEXT] footer column | heading | DO'
+    - '[TEXT] footer link | content | ask'
+    - '[TEXT] footer link | content | search'
+    - '[TEXT] footer link | content | sponsor'
+    - '[TEXT] footer link | content | submit'
+    - '[TEXT] footer link | content | donate'
+    - '[TEXT] footer link | content | contact'
+    - '[TEXT] footer link | content | press'
+    - '[TEXT] footer link | content | random'
+    - '[TEXT] footer link | content | compare'
+    - '[TEXT] footer column | heading | DATA / SOCIAL'
+    - '[TEXT] footer link | content | @xmrclub'
+    - '[TEXT] footer link | content | telegram'
+    - '[TEXT] footer link | content | channel'
+    - '[TEXT] footer link | content | sitemap.xml'
+    - '[TEXT] footer link | content | atom'
+    - '[TEXT] footer link | content | json feed'
+    - '[TEXT] footer link | content | data.json'
+    - '[TEXT] footer link | content | llms.txt'
+    - '[TEXT] footer link | content | api/v1/home'
+    - '[TEXT] footer | content | CC-BY-4.0 · content + grades · code MIT · no trackers · no cookies · no JS required'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | screenshot'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] page | color | cream'
+    - '[COUNT] category | number | 17'
+    - '[COUNT] headline sponsor | number | 5'
+    - '[COUNT] entry | number | 308'
+    - '[POSITION] front-page button | location | top-left'
+    - '[POSITION] Ollie Swap banner | location | top'
+    - '[POSITION] sponsors | location | upper-middle'
+    - '[POSITION] categories | location | center'
+    - '[POSITION] navigation bar | location | middle'
+    - '[POSITION] footer | location | bottom'
+    - '[TEXT] front-page button | content | FRONT-PAGE'
+    - '[TEXT] Ollie Swap banner | content | Ollie Swap — Anonymous Tor-only swap for BTC, BCH, DASH, LTC, XMR — no accounts,
+      own liquidity, PGP-verified operator identity.'
+    - '[TEXT] headline sponsors | content | [ HEADLINE SPONSORS · 5/5 SLOTS FILLED ]'
+    - '[TEXT] paid placement header | content | Paid placement, editorial firewall.'
+    - '[TEXT] how it works | content | How it works →'
+    - '[TEXT] Xeovo VPN | content | Silence censorship. Protect your privacy and bypass restrictions with Xeovo VPN. No email
+      required.'
+    - '[TEXT] Trocador | content | Long-running no-KYC aggregator. XMR-friendly, Tor mirror, broad coin support.'
+    - '[TEXT] Cake Wallet | content | Mobile + desktop multi-coin wallet (XMR, BTC, LTC, ETH) with in-app swap + CakePay.'
+    - '[TEXT] El Capo | content | Monero-first private exchange - no KYC, no logs - no records after 30 days. Tor-native with
+      published onion mi'
+    - '[TEXT] CCE.Cash | content | Non-custodial cross-chain swap router with refund-on-refusal AML policy and multi-destination
+      split swaps. No'
+    - '[TEXT] browse | content | [ BROWSE · 17 CATEGORIES · 308 ENTRIES ]'
+    - '[TEXT] all categories | content | All categories.'
+    - '[TEXT] filter NO-KYC | content | NO-KYC · A-grade 136'
+    - '[TEXT] filter audited | content | audited'
+    - '[TEXT] filter accepts cash | content | accepts cash'
+    - '[TEXT] filter XMR-native | content | XMR-native'
+    - '[TEXT] filter tor mirror | content | tor mirror 88'
+    - '[TEXT] filter no-JS | content | no-JS'
+    - '[TEXT] filter open-source | content | open-source'
+    - '[TEXT] filter lightning | content | lightning'
+    - |-
+      [TEXT] Exchanges | content | Exchanges
+      No-KYC swap services and aggregators.
+      Crypto-to-crypto, no ID, no signup.
+      /exchanges →
+    - |-
+      [TEXT] Marketplaces | content | Marketplaces
+      P2P marketplaces where XMR is a first-class payment rail — goods, services, classifieds.
+      /marketplaces →
+    - |-
+      [TEXT] Wallets | content | Wallets
+      Self-custodial wallets across XMR, BTC, Lightning, multi-chain.
+      /wallets →
+    - |-
+      [TEXT] VPNs | content | VPNs
+      No-logs VPNs that accept crypto.
+      Independent audits weighted heavily.
+      /vpns →
+    - |-
+      [TEXT] Mixers / CoinJoin | content | Mixers / CoinJoin
+      On-chain privacy tooling — CoinJoin coordinators, atomic-swaps bridges.
+      /mixers →
+    - |-
+      [TEXT] Cards | content | Cards
+      Prepaid & virtual debit cards funded with crypto. EU + US + global.
+      /cards →
+    - |-
+      [TEXT] Email · Domains | content | Email · Domains
+      Anonymous email + DNS + masked-alias providers. PGP friendly.
+      /email →
+    - |-
+      [TEXT] SIM · eSIM | content | SIM · eSIM
+      Mobile data without identity attached. eSIM and physical SIM.
+      /sims →
+    - |-
+      [TEXT] Hosting | content | Hosting
+      VPS, dedicated, and Tor-friendly hosts that accept crypto for invoices.
+      /hosting →
+    - |-
+      [TEXT] Search | content | Search
+      Search engines that don't profile, log queries, or sell behavioral data.
+      /search-engines →
+    - |-
+      [TEXT] AI · LLMs | content | AI · LLMs
+      LLMs without surveillance — local, TEE-hosted, crypto-paid proxies.
+      /ai →
+    - |-
+      [TEXT] Tools | content | Tools
+      Browsers, password managers, hardware. The adjacent kit.
+      /tools →
+    - |-
+      [TEXT] Forums · Community | content | Forums · Community
+      Tor-friendly discussion venues and Monero community rooms.
+      /forums →
+    - |-
+      [TEXT] Educational | content | Educational
+      Books, podcasts, courses, newsletters — Monero-first canon.
+      /educational →
+    - |-
+      [TEXT] Nodes | content | Nodes
+      Operator-published Monero remote nodes for light wallets.
+      /nodes →
+    - |-
+      [TEXT] Wagering | content | Wagering
+      No-KYC crypto wagering — casinos (RNG) + peer prediction markets.
+      /wagering →
+    - |-
+      [TEXT] Media | content | Media
+      Independent Monero-focused podcasts, newsletters, and media properties. Facts, not fluff.
+      /media →
+    - '[TEXT] xmr.club nav | content | xmr.club categories browse picks guides who methodology incidents'
+    - '[TEXT] search button | content | ⌘K search'
+    - '[TEXT] language selector | content | EN · 中文 · ES · RU'
+    - '[TEXT] sponsor button | content | sponsor →'
+    - '[TEXT] xmr.club footer logo | content | xmr.club'
+    - '[TEXT] footer description | content | Independent directory of no-KYC Monero services. Manual testing, public rubric,
+      editorial firewall.'
+    - |-
+      [TEXT] onion mirror box | content | ONION MIRROR
+      http://xmrclubummbi7y3numnwxdvxh6rrpuvidsimlj2ntd5wbyqyixskaad.onion
+    - |-
+      [TEXT] browse links | content | BROWSE
+      cards
+      wallets
+      vpns
+      mixers
+      email
+      sims
+      exchanges
+      tools
+    - |-
+      [TEXT] more links | content | MORE
+      educational
+      hosting
+      search
+      ai
+      forums
+      wagering
+      tags
+      tree
+    - |-
+      [TEXT] lists links | content | LISTS
+      picks
+      incidents
+      shamelist
+      freshness
+      tenure
+      onion mirrors
+      onion-audit
+      status
+      audit log
+      new
+      now
+      trends
+      content gaps
+      archive
+    - |-
+      [TEXT] read links | content | READ
+      about
+      guides
+      #OPSEC52
+      methodology
+      transparency
+      glossary
+      colophon
+      history
+      heroes
+      peers
+      stack
+    - |-
+      [TEXT] do links | content | DO
+      ask
+      search
+      sponsor
+      submit
+      donate
+      contact
+      press
+      random
+      compare
+    - |-
+      [TEXT] data / social links | content | DATA / SOCIAL
+      @xmr_club
+      telegram
+      channel
+      sitemap.xml
+      atom
+      json feed
+      data.json
+      llms.txt
+      api/v1/home
+    - '[TEXT] license | content | CC-BY-4.0 · content + grades · code MIT · no trackers · no cookies · no JS required'
+    - '[UI] search field | state | visible'
+    - '[UI] sponsor button | state | visible'
+    - '[DATA] Exchanges | entries | 64'
+    - '[DATA] Marketplaces | entries | 2'
+    - '[DATA] Wallets | entries | 32'
+    - '[DATA] VPNs | entries | 13'
+    - '[DATA] Mixers / CoinJoin | entries | 7'
+    - '[DATA] Cards | entries | 16'
+    - '[DATA] Email · Domains | entries | 10'
+    - '[DATA] SIM · eSIM | entries | 10'
+    - '[DATA] Hosting | entries | 16'
+    - '[DATA] Search | entries | 9'
+    - '[DATA] AI · LLMs | entries | 12'
+    - '[DATA] Tools | entries | 59'
+    - '[DATA] Forums · Community | entries | 9'
+    - '[DATA] Educational | entries | 19'
+    - '[DATA] Nodes | entries | 21'
+    - '[DATA] Wagering | entries | 4'
+    - '[DATA] Media | entries | 5'
+  empty:
+    text: |-
+      This is xmr.club — an independent directory of no-KYC Monero services. I've looked through it, and it's a really well-considered design. Here are the things that stand out to me:
+
+      **What works well**
+
+      - **The "editorial firewall" is the design's core promise, and it's made visible.** The headline-sponsors section is explicitly labeled "Paid placement, editorial firewall" with "5/5 slots filled" in monospace. That honesty is the whole product here — for a directory, trust is the feature. Making the money flow visible rather than hiding it is smart.
+
+      - **Consistent information hierarchy.** The monospace captions (`/exchanges →`, `64 entries`, grade badges) against the serif/regular category names create a clear distinction between *metadata* and *content*. That monospace-as-metadata convention gives it the "terminal / research log" feel, which fits the audience perfectly.
+
+      - **The grading system does real work.** Green "A" / orange "B" badges plus per-category counts (e.g. "A-grade 136") let users scan trust levels fast. The filter chips above the grid (NO-KYC, audited, XMR-native, tor mirror 88, no-JS) turn that grading into an actionable interface.
+
+      - **Restraint in the palette.** The warm parchment background, rust/orange accent, and thin hairline rules avoid the usual crypto-design tropes (gradients, neon, dark "hacker" themes). It reads as a quiet reference library rather than a marketplace.
+
+      - **The footer is genuinely useful** — the onion mirror box, the "CC-BY-4.0 · no trackers · no cookies · no JS required" line. That last line is a trust signal that's hard to fake and reinforces the whole directory's thesis.
+
+      **One observation / question:** the tension between "no JS required" as a value and the density of interactivity (filter chips, dropdowns, search) is worth keeping an eye on — but the design handles it fine by looking usable even when static.
+
+      What did you want to do with this? A few possibilities I can help with:
+      - **Feedback / critique** on the design (I'm happy to dig harder on specific parts)
+      - **Reproducing it** in HTML/CSS
+      - **Analysis** of the information architecture or content model
+      - Something else entirely
+
+      Let me know and I'll go deeper where it matters.

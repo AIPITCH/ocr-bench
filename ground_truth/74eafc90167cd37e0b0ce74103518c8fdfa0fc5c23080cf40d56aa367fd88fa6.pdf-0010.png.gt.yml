@@ -1,0 +1,321 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: 74eafc90167cd37e0b0ce74103518c8fdfa0fc5c23080cf40d56aa367fd88fa6.pdf-0010.png
+sha256: a3283ba8bb7847aaa98fa4abe63355dee8741e71c1e5df5054b08c13c49544d8
+prompts:
+  json-bboxes:
+    items:
+    - text: Іншим способом можна аналізувати своє radio-маскування використовуючи
+      bbox: [125, 128, 962, 149]
+      polygon: [125, 128, 962, 128, 962, 149, 125, 149]
+    - text: ФУНКЦІІ/Пряма Видимість або Арта/Розвідка/Зона Видимості на місцах базування
+      bbox: [74, 155, 909, 176]
+      polygon: [74, 155, 909, 155, 909, 176, 74, 176]
+    - text: противника. Для цього встановлюємо курсор Кропивы на відомі пункти розвідки ворога,
+      bbox: [74, 182, 962, 203]
+      polygon: [74, 182, 962, 182, 962, 203, 74, 203]
+    - text: або на висоті біля ворога, скориставшись ФУНКЦІІ/Карта Висот. Далі створюємо нову
+      bbox: [74, 209, 962, 230]
+      polygon: [74, 209, 962, 209, 962, 230, 74, 230]
+    - text: Зона Видимості в крапці. Берем до уваги, що ворог може теж користуватися наземними
+      bbox: [74, 236, 962, 257]
+      polygon: [74, 236, 962, 236, 962, 257, 74, 257]
+    - text: щоглами, тож виставляємо висоту спостерідача наприклад 10м і відповідний radius, щоб
+      bbox: [74, 263, 962, 284]
+      polygon: [74, 263, 962, 263, 962, 284, 74, 284]
+    - text: покривав наші власні позиції. Обираємо колір і в томуж випадаючому списко кольорів –
+      bbox: [74, 290, 962, 311]
+      polygon: [74, 290, 962, 290, 962, 311, 74, 311]
+    - text: Прозорість, щоб полегшити себе аналіз карти. Тепер нам видно, що зворожої позиції дуже
+      bbox: [74, 317, 962, 338]
+      polygon: [74, 317, 962, 317, 962, 338, 74, 338]
+    - text: погано видно місцевість від орієтира Дамба до населеного пункту, тож ми можемо
+      bbox: [74, 344, 962, 365]
+      polygon: [74, 344, 962, 344, 962, 365, 74, 365]
+    - text: використовувати ця низину для відльоту від себе і повернення бомберів.
+      bbox: [74, 371, 773, 392]
+      polygon: [74, 371, 773, 371, 773, 392, 74, 392]
+    - text: Інструмент Зона Видимості краще ніж Функциї/Пряма Видимість тим, що має
+      bbox: [125, 398, 962, 419]
+      polygon: [125, 398, 962, 398, 962, 419, 125, 419]
+    - text: закріплену позицію, не перемальовується при зміщені курсора, можна налаштувати
+      bbox: [74, 425, 962, 446]
+      polygon: [74, 425, 962, 425, 962, 446, 74, 446]
+    - text: окремий колір і прозорість.
+      bbox: [74, 452, 323, 473]
+      polygon: [74, 452, 323, 452, 323, 473, 74, 473]
+    - text: Сцена 2
+      bbox: [178, 483, 237, 498]
+      polygon: [178, 483, 237, 483, 237, 498, 178, 498]
+    - text: ФУНКЦІІ КАРТА ТОПО
+      bbox: [645, 483, 835, 498]
+      polygon: [645, 483, 835, 483, 835, 498, 645, 498]
+    - text: Зона видимості
+      bbox: [711, 505, 806, 518]
+      polygon: [711, 505, 806, 505, 806, 518, 711, 518]
+    - text: Назва Зона видимості 1
+      bbox: [695, 527, 897, 540]
+      polygon: [695, 527, 897, 527, 897, 540, 695, 540]
+    - text: Колір Чорний
+      bbox: [695, 549, 848, 562]
+      polygon: [695, 549, 848, 549, 848, 562, 695, 562]
+    - text: Прозорість 10%
+      bbox: [695, 571, 830, 584]
+      polygon: [695, 571, 830, 571, 830, 584, 695, 584]
+    - text: Висота спостерідача 10.0
+      bbox: [695, 593, 835, 606]
+      polygon: [695, 593, 835, 593, 835, 606, 695, 606]
+    - text: М
+      bbox: [695, 615, 705, 628]
+      polygon: [695, 615, 705, 615, 705, 628, 695, 628]
+    - text: Радіус спостережень 8000,0
+      bbox: [695, 637, 848, 650]
+      polygon: [695, 637, 848, 637, 848, 650, 695, 650]
+    - text: М
+      bbox: [695, 659, 705, 672]
+      polygon: [695, 659, 705, 659, 705, 672, 695, 672]
+    - text: 'Створено: 06.07.2024 10:54:18'
+      bbox: [695, 681, 857, 694]
+      polygon: [695, 681, 857, 681, 857, 694, 695, 694]
+    - text: Координати
+      bbox: [695, 703, 785, 716]
+      polygon: [695, 703, 785, 703, 785, 716, 695, 716]
+    - text: 'X: 56-98749'
+      bbox: [695, 732, 848, 745]
+      polygon: [695, 732, 848, 732, 848, 745, 695, 745]
+    - text: 'Y: 56-68126'
+      bbox: [695, 754, 848, 767]
+      polygon: [695, 754, 848, 754, 848, 767, 695, 767]
+    - text: 'h: 170 м'
+      bbox: [695, 776, 820, 789]
+      polygon: [695, 776, 820, 776, 820, 789, 695, 789]
+    - text: Пересилання
+      bbox: [695, 811, 782, 824]
+      polygon: [695, 811, 782, 811, 782, 824, 695, 824]
+    - text: 'x: 56-95997 y: 56-69337 h: 168'
+      bbox: [96, 857, 300, 872]
+      polygon: [96, 857, 300, 857, 300, 872, 96, 872]
+    - text: Бронтехініка МЛБР.2
+      bbox: [355, 505, 430, 518]
+      polygon: [355, 505, 430, 505, 430, 518, 355, 518]
+    - text: ДМБР.1
+      bbox: [385, 525, 430, 538]
+      polygon: [385, 525, 430, 525, 430, 538, 385, 538]
+    - text: Бронтехініка МЛБР.3
+      bbox: [510, 505, 585, 518]
+      polygon: [510, 505, 585, 505, 585, 518, 510, 518]
+    - text: край н.п. Захід
+      bbox: [305, 615, 390, 628]
+      polygon: [305, 615, 390, 615, 390, 628, 305, 628]
+    - text: край н.п. Пм
+      bbox: [410, 575, 480, 588]
+      polygon: [410, 575, 480, 575, 480, 588, 410, 588]
+    - text: Дамба
+      bbox: [355, 675, 390, 688]
+      polygon: [355, 675, 390, 675, 390, 688, 355, 688]
+    - text: КПІІ
+      bbox: [280, 705, 310, 718]
+      polygon: [280, 705, 310, 705, 310, 718, 280, 718]
+  plain-text-ocr:
+    text: |-
+      Іншим способом можна аналізувати своє радіо-маскування використовуючи ФУНКЦІЇ/Пряма Видимість або Арта/Розвідка/Зона Видимість на місцах базування противника. Для цього встановлюємо курсор Кропиви на відомі пункти розвідки ворога, або на висоті біля ворога, скориставшись ФУНКЦІЇ/Карта Висот. Далі створюємо нову Зона Видимості вій крапці. Берем до уваги, що ворог може теж користуватися наземними щоглами, тож виставляємо висоту спостерідача наприклад 10м і відповідний радіус, щоб покривав наші власні позиції. Обираємо колір і в томуж випадаючему списко кольорів – Прозорість, щоб полегшити собі аналіз карти. Тепер нам видно, що з ворочої позиції дуже погано видно місцевість від оріентира Дамба до населеного пункту, тож ми можемо використовувати цю низину для відльоту від себе і повернення бомберів.
+
+      Інструмент Зона Видимості краще ніж Функції/Пряма Видимість тим, що має закріплену позицію, не перемальовується при зміщені курсора, можна налаштувати окремий колір і прозорість.
+
+      [WATERMARK] Ukrainian Берег [WATERMARK] Beregyni [WATERMARK]
+
+      Сцена 2
+      ФУНКЦІЇ КАРТО ТОПО
+      Зона видимості
+      Назва Зона видимості 1
+      Колір Чорний
+      Прозорість 10%
+      Висота спостерідача, 10.0 М
+      Радіус спостережень, 8000,0 М
+      Створено: 06.07.2024 10:54:18
+      Координати
+      X: 56-98749
+      Y: 56-68126
+      h: 170 м
+      Пересилання
+
+      Бронетехніка ПЛ.БТ.2
+      Зона видимості 1
+      Бронетехніка ПЛ.БТ.1
+      Бронетехніка ПЛ.БТ.3
+      з/п
+      край н.п. Пм
+      край н.п. Захід
+      Дамба
+      КПГП
+      Т F
+      x: 56-95997 y: 56-69337 h: 168
+      1 км
+      13.3
+
+      [WATERMARK] Beregyni [WATERMARK] Beregyni [WATERMARK] Beregyni [WATERMARK] Beregyni
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a page from a Ukrainian-language document, likely a tutorial or manual, featuring a decorative header, two paragraphs of body text, and an embedded screenshot of a map/tactical mapping tool interface. A faint diagonal watermark reading "BEREGIAN" is repeated across the entire page.
+
+      ## Document Header
+
+      At the top is a thin horizontal emblem: two parallel lines (grey and yellow) with a shield-shaped logo containing a stylized bird/eagle head centered above the text.
+
+      ## Body Text (Ukrainian)
+
+      **Paragraph 1:**
+      "Іншим способом можна аналізувати своє радіо-маскування використовуючи ФУНКЦІЇ/Пряма Видимість або Арта/Розвідка/Зона Видимість на місцах базування противника. Для цього встановлюємо курсор Кропиви на відомі пункти розвідки ворога, або на висоті біля ворога, скориставшись ФУНКЦІЇ/Карта Висот. Далі створюємо нову Зона Видимості вій крапці. Берем до уваги, що ворог може теж користуватися наземними щоглами, тож виставляємо висоту спостередача наприклад 10м і відповідний радіус, щоб покриваш наші власні позиції. Обираємо колір і в томуж випадаючем списку кольорів – Прозорість, щоб полегшити себе аналізу карти. Тепер нам видно, що з вороїї позиції дуже погано місцевість від орієнтира Дамба до населеного пункту, тож ми можемо використати цю низину для відлету від себе і повернення бомберів."
+
+      **Paragraph 2:**
+      "Інструмент Зона Видимості краще ніж Функції/Пряма Видимість тим, що має закріплену позицію, не перемальовується при зміщені курсора, можна налаштувати окремий колір і прозорість."
+
+      *(Note: a few words appear misspelled in the source, e.g. "вій крапці," "покриваш," "вороїї," "аналлізу"; transcribed as shown.)*
+
+      ## Embedded Screenshot
+
+      The screenshot shows a map application (possibly a game or simulation tool).
+
+      **Top toolbar:** icons for menu, "Сцена 2", chat; then search, "ФУНКЦІЇ КАРТА ТОПО", a gun icon, and a three-dot menu.
+
+      **Left toolbar:** a set of drawing/annotation icons (plus, protractor, pin, target, rotate, map, minus) and a box labeled "13.3".
+
+      **Map area:** green terrain with roads and grid lines. Yellow labels include "Бронетехника МЛ.РТ_2", "Зона видимости 1", "Бронетехника МЛ.РТ_1", "Бронетехника МЛ.РТ_3", "край н.п.хід", "край н.п. Пд", "Дамба", "КПП". A brown polygon ("Зона видимости 1") and a large grey arc (the visibility zone) overlay the map.
+
+      **Right-side panel ("Зона видимості"):**
+      - Назва: Зона видимості 1
+      - Колір: Чорний (black swatch)
+      - Прозорість: 10%
+      - Висота спостередача: 10.0 м
+      - Радіус спостережень: 8000.0 м
+      - Створено: 06.07.2024 10:54:18
+      - **Координати** (coordinates): X: 56-98749, Y: 56-68126, h: 170 м
+      - A "Пересилання" button at the bottom
+
+      **Bottom-left corner:** "x: 56-95997 y: 56-69337 h: 168"
+      **Bottom-right:** scale bar labeled "1 км" and a small "TF" mark.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | mixed'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] document | size | large'
+    - '[OBJECT] screenshot | size | medium'
+    - '[OBJECT] page | background | white'
+    - '[SETTING] page | background color | white'
+    - '[TEXT] paragraph | content | Іншим способом можна аналізувати своє радіо-маскування використовуючи ФУНКЦІЇ/Пряма Видимість
+      або Арта/Розвідка/Зона Видимості на місцах базування противника.'
+    - '[TEXT] paragraph | content | Для цього встановлюємо курсор Кропиви на відомі пункти розвідки ворога, або на висоти
+      біля ворога, скориставшись ФУНКЦІЇ/Карта Висот.'
+    - '[TEXT] paragraph | content | Далі створюємо нову Зона Видимості в цей крапці.'
+    - '[TEXT] paragraph | content | Берем до уваги, що ворог може теж користуватися наземними щоглами, тож виставляємо висоту
+      спостеріча наприклад 10м і відповідний радіус, щоб покривав наші власні позиції.'
+    - '[TEXT] paragraph | content | Обираємо колір і в томуж випадаючему списку кольорів – Прозорість, щоб полегшити собі
+      аналіз карти.'
+    - '[TEXT] paragraph | content | Тепер нам видно, що з ворожчої позиції дуже погано видно місцевість від оріентира Дамба
+      до населеного пункту, тож ми можемо використовувати цю низину для відльоту від себе і повернення бомберів.'
+    - '[TEXT] paragraph | content | Інструмент Зона Видимості краще ніж ФУНКЦІЇ/Пряма Видимість тим, що має закрілену позицію,
+      не перемальовується при зміщені курсора, можна налаштувати окремий колір і прозорість.'
+    - '[TEXT] top bar | content | Сцена 2'
+    - '[TEXT] top bar | content | ФУНКЦІЇ КАРТО ТОПО'
+    - '[TEXT] panel | content | Зона видимості'
+    - '[TEXT] panel | content | Назва | Зона видимості 1'
+    - '[TEXT] panel | content | Колір | Чорний'
+    - '[TEXT] panel | content | Прозорість | 10%'
+    - '[TEXT] panel | content | Висота спостеріча | 10.0 М'
+    - '[TEXT] panel | content | Радіус спостережень | 8000,0 М'
+    - '[TEXT] panel | content | Створено: 06.07.2024 10:54:18'
+    - '[TEXT] panel | content | Координати'
+    - '[TEXT] panel | content | X: 56-98749'
+    - '[TEXT] panel | content | Y: 56-68126'
+    - '[TEXT] panel | content | h: 170 м'
+    - '[TEXT] panel | content | Пересилання'
+    - '[TEXT] bottom left | content | x: 56-95997 y: 56-69337 h: 168'
+    - '[TEXT] map label | content | Бронетехніка DdB_T_2'
+    - '[TEXT] map label | content | Зона видимості 1'
+    - '[TEXT] map label | content | Бронетехніка DdB_T_1'
+    - '[TEXT] map label | content | Бронетехніка DdB_T_3'
+    - '[TEXT] map label | content | Край н.п. Захід'
+    - '[TEXT] map label | content | Дамба'
+    - '[TEXT] map label | content | КСП'
+    - '[POSITION] screenshot | location | bottom-center'
+    - '[POSITION] paragraph | location | top'
+    - '[POSITION] panel | location | right of map'
+    - '[POSITION] watermark | location | diagonal across page'
+    - '[DATA] map coordinates | x | 56-95997'
+    - '[DATA] map coordinates | y | 56-69337'
+    - '[DATA] map coordinates | h | 168'
+    - '[WATERMARK] watermark | text | Bereg'
+    - '[LIMITATION] image | resolution | clear text readable'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | document'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] document | color | white'
+    - '[OBJECT] screenshot | color | green and black'
+    - '[COUNT] document | number | 1'
+    - '[COUNT] screenshot | number | 1'
+    - '[POSITION] screenshot | location | center-bottom'
+    - '[POSITION] text | location | upper'
+    - '[TEXT] paragraph 1 | content | Іншим способом можна аналізувати свого радіо-маскування використовуючи ФУНКЦІЇ/Пряма
+      Видимість або Арта/Розвідка/Зона Видимості на місцах базування противника. Для цього встановлюємо курсор Кропиви на
+      відомі пункти розвідки ворога, або на висоті біля ворога, скориставшись ФУНКЦІЇ/Карта Висот. Далі створюємо нову Зона
+      Видимості в крапці. Берем до уваги, що ворог може теж користуватися наземними щоглами, тож виставляємо висоту спостерідача
+      наприклад 10м і відповідний радіус, щоб покрив наші власні позиції. Обираємо колір і в томуж випадаючему списку кольорів
+      – Прозорість, щоб полегшити собі аналіз карти. Тепер нам видно, що з ворожин позиції дуже погано місцевість від орієтира
+      Дамба до населеного пункту, тож ми можемо використовувати цю низину для відльоту від себе і повернення бомберів.'
+    - '[TEXT] paragraph 2 | content | Інструмент Зона Видимості краще ніж Функції/Пряма Видимість тим, що має закрілену позицію,
+      не перемальовується при зміщені курсора, можна налаштувати окремий колір і прозорість.'
+    - '[TEXT] top bar | content | Сцена 2'
+    - '[TEXT] top bar right | content | ФУНКЦІЇ КАРТА ТОПО'
+    - '[TEXT] panel title | content | Зона видимості'
+    - '[TEXT] field назва | content | Назва Зона видимості 1'
+    - '[TEXT] field колір | content | Колір Чорний'
+    - '[TEXT] field прозорість | content | Прозорість 10%'
+    - '[TEXT] field висота | content | Висота спостерідача 10.0 м'
+    - '[TEXT] field радіус | content | Радіус спостережень 8000,0 м'
+    - '[TEXT] field створено | content | Створено: 06.07.2024 10:54:18'
+    - '[TEXT] field координати | content | Координати X: 56-98749 Y: 56-68126 h: 170 м'
+    - '[TEXT] field пересилання | content | Пересилання'
+    - '[TEXT] status bar | content | x: 56-95997 y: 56-69337 h: 168'
+    - '[TEXT] map label Дамба | content | Дамба'
+    - '[TEXT] map label КСП | content | КСП'
+    - '[TEXT] map label Захід | content | край н.п. Захід'
+    - '[TEXT] map label МЛБТ_2 | content | Бронетехніка МЛБТ_2'
+    - '[TEXT] map label МЛБТ_1 | content | Бронетехніка МЛБТ_1'
+    - '[TEXT] map label МЛБТ_3 | content | Бронетехніка МЛБТ_3'
+    - '[UI] menu icon | location | top-left'
+    - '[UI] panel | location | right'
+    - '[WATERMARK] watermark 1 | content | BEREG'
+    - '[WATERMARK] watermark 2 | content | RREGI'
+    - '[LIMITATION] screenshot | resolution | low (estimated)'
+  empty:
+    text: |-
+      This appears to be a tutorial/guide page (in Ukrainian) for **Kropyva** — a Ukrainian military mapping and analysis software — explaining how to use visibility/line-of-sight analysis tools.
+
+      Here's a summary of what the document covers:
+
+      **Main technique described:**
+      - Using **Functions → Direct Visibility** or **Artillery → Reconnaissance → Visibility Zone** at enemy positions to analyze how your own radio emissions might be detected.
+      - Placing the cursor on known enemy recon points (using the Height Map), then creating a **Visibility Zone** there.
+      - Setting an observer height (e.g., 10 m) and an appropriate radius to cover your own positions.
+      - Choosing a transparent color to make analysis clearer.
+      - Identifying lowland areas where visibility from enemy positions is poor, which can be used as cover.
+
+      **Comparison of tools:**
+      The document notes that the **Visibility Zone** tool is preferable to **Direct Visibility** because it has a fixed position (doesn't redraw as you move the cursor) and allows custom color/transparency settings.
+
+      The screenshot shows the tool's interface with settings for name, color (black), transparency (10%), observer height (10 m), scan radius (8,000 m), and coordinates.
+
+      ---
+
+      Since you haven't asked a specific question, could you let me know what you'd like help with? For example:
+      - **Translation** of the text to another language
+      - **Explanation** of any particular concept or step
+      - **Context** about how these tools work
+      - Something else entirely
+
+      Just let me know how I can assist.

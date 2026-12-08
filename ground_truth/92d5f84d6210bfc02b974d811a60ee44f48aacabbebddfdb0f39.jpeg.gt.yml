@@ -1,0 +1,326 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: 92d5f84d6210bfc02b974d811a60ee44f48aacabbebddfdb0f39.jpeg
+sha256: c4d6c843a78692d5f84d6210bfc02b974d811a60ee44f48aacabbebddfdb0f39
+prompts:
+  json-bboxes:
+    items:
+    - text: MegaMedusa] = Engine 6 Started
+      bbox: [55, 0, 378, 15]
+      polygon: [55, 0, 378, 0, 378, 15, 55, 15]
+    - text: Check website https://en.idi.org.il/
+      bbox: [60, 55, 475, 72]
+      polygon: [60, 55, 475, 55, 475, 72, 60, 72]
+    - text: Permanent link | Share
+      bbox: [60, 73, 255, 85]
+      polygon: [60, 73, 255, 73, 255, 85, 60, 85]
+    - text: Tirana ERR_CANCELED
+      bbox: [90, 96, 835, 110]
+      polygon: [90, 96, 835, 96, 835, 110, 90, 110]
+    - text: Sydney MIN 5283.0 AVG 5452.9 503 NON-200 21/60 MAX 5884.0
+      bbox: [95, 150, 840, 172]
+      polygon: [95, 150, 840, 150, 840, 172, 95, 172]
+    - text: Novi Travnik MIN 5083.0 AVG 5134.5 503 NON-200 21/60 MAX 5262.0
+      bbox: [95, 222, 840, 244]
+      polygon: [95, 222, 840, 222, 840, 244, 95, 244]
+    - text: Sofia MIN 5075.0 AVG 5124.5 503 NON-200 21/60 MAX 5246.0
+      bbox: [95, 290, 840, 312]
+      polygon: [95, 290, 840, 290, 840, 312, 95, 312]
+    - text: São Paulo MIN 5210.0 AVG 5337.4 503 NON-200 21/60 MAX 5675.0
+      bbox: [95, 355, 840, 377]
+      polygon: [95, 355, 840, 355, 840, 377, 95, 377]
+    - text: Montreal MIN 5144.0 AVG 5231.0 503 NON-200 21/60 MAX 5446.0
+      bbox: [95, 422, 840, 444]
+      polygon: [95, 422, 840, 422, 840, 444, 95, 444]
+    - text: Bern MIN 5063.0 AVG 5103.1 503 NON-200 21/60 MAX 5202.0
+      bbox: [95, 488, 840, 510]
+      polygon: [95, 488, 840, 488, 840, 510, 95, 510]
+    - text: Zurich MIN 5061.0 AVG 5107.0 503 NON-200 21/60 MAX 5230.0
+      bbox: [95, 555, 840, 577]
+      polygon: [95, 555, 840, 555, 840, 577, 95, 577]
+    - text: Santiago MIN 5239.0 AVG 5410.4 503 OK 0/21 MAX 5727.0
+      bbox: [95, 620, 840, 642]
+      polygon: [95, 620, 840, 620, 840, 642, 95, 642]
+    - text: '[MegaMedusa] = Request timed out'
+      bbox: [30, 728, 395, 744]
+      polygon: [30, 728, 395, 728, 395, 744, 30, 744]
+    - text: '[MegaMedusa] = Request timed out'
+      bbox: [30, 746, 395, 762]
+      polygon: [30, 746, 395, 746, 395, 762, 30, 762]
+    - text: '[MegaMedusa] = Request timed out'
+      bbox: [30, 764, 395, 780]
+      polygon: [30, 764, 395, 764, 395, 780, 30, 780]
+    - text: '[MegaMedusa] = Request timed out'
+      bbox: [30, 782, 395, 798]
+      polygon: [30, 782, 395, 782, 395, 798, 30, 798]
+    - text: '[MegaMedusa] = Request timed out'
+      bbox: [30, 799, 395, 815]
+      polygon: [30, 799, 395, 799, 395, 815, 30, 815]
+    - text: '[MegaMedusa] = Request timed out'
+      bbox: [30, 817, 395, 833]
+      polygon: [30, 817, 395, 817, 395, 833, 30, 833]
+    - text: '[MegaMedusa] = Request timed out'
+      bbox: [30, 835, 395, 851]
+      polygon: [30, 835, 395, 835, 395, 851, 30, 851]
+    - text: '[MegaMedusa] = Request timed out'
+      bbox: [30, 853, 395, 869]
+      polygon: [30, 853, 395, 853, 395, 869, 30, 869]
+    - text: '[MegaMedusa] = Request timed out'
+      bbox: [30, 871, 395, 887]
+      polygon: [30, 871, 395, 871, 395, 887, 30, 887]
+    - text: '[MegaMedusa] = Request timed out'
+      bbox: [30, 889, 395, 905]
+      polygon: [30, 889, 395, 889, 395, 905, 30, 905]
+    - text: '[MegaMedusa] = Request timed out'
+      bbox: [30, 907, 395, 923]
+      polygon: [30, 907, 395, 907, 395, 923, 30, 923]
+    - text: '[MegaMedusa] = Request timed out'
+      bbox: [30, 925, 395, 941]
+      polygon: [30, 925, 395, 925, 395, 941, 30, 941]
+    - text: '[MegaMedusa] = Request timed out'
+      bbox: [30, 943, 395, 959]
+      polygon: [30, 943, 395, 943, 395, 959, 30, 959]
+    - text: '[MegaMedusa] = Request timed out'
+      bbox: [30, 961, 395, 977]
+      polygon: [30, 961, 395, 961, 395, 977, 30, 977]
+    - text: '[MegaMedusa] = Request timed out'
+      bbox: [30, 979, 395, 995]
+      polygon: [30, 979, 395, 979, 395, 995, 30, 995]
+    - text: RIPPPERSEC
+      bbox: [445, 770, 715, 870]
+      polygon: [445, 800, 715, 770, 715, 840, 445, 870]
+  plain-text-ocr:
+    text: ''
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a screenshot combining two overlayers: a dark terminal/console window in the background and a mobile app interface in the foreground. The content depicts a website latency-testing tool reporting HTTP 503 (error) responses for the site https://en.idi.org.il/ across multiple global cities.
+
+      ## Foreground: Mobile App Interface
+
+      A dark-themed panel titled **"Check website https://en.idi.org.il/"** with two links beneath: **"Permanent link"** and **"Share"**. Below is a vertical list of cities, each with a national flag icon, a horizontal bar chart, and latency statistics (MIN/AVG/MAX in milliseconds) plus a status indicator.
+
+      | City (flag) | MIN | AVG | MAX | Status |
+      |---|---|---|---|---|
+      | **Tirana** (Albania) | — | — | — | ERR_CANCELED (red bar) |
+      | **Sydney** (Australia) | 5283.0 | 5452.9 | 5884.0 | 503 NON-200 21/60 |
+      | **Novi Travnik** (Bosnia) | 5083.0 | 5134.4 | 5262.0 | 503 NON-200 21/60 |
+      | **Sofia** (Bulgaria) | 5075.0 | 5124.5 | 5246.0 | 503 NON-200 21/60 |
+      | **São Paulo** (Brazil) | 5210.0 | 5337.4 | 5675.0 | 503 NON-200 21/60 |
+      | **Montreal** (Canada) | 5144.0 | 5231.0 | 5446.0 | 503 NON-200 21/60 |
+      | **Bern** (Switzerland) | 5063.0 | 5103.1 | 5202.0 | 503 NON-200 21/60 |
+      | **Zurich** (Switzerland) | 5061.0 | 5107.0 | 5230.0 | 503 NON-200 21/60 |
+      | **Santiago** (Chile) | 5239.0 | 5410.4 | 5727.0 | 503 OK 0/21 |
+
+      Most bars are amber/yellow; the Tirana bar is red, and the Santiago bar contains a single red segment. Each chart has faint scale tick marks on the right (e.g., values near 6480, 5790, 6250, etc.).
+
+      ## Background: Terminal Window
+
+      The visible terminal text includes:
+      - Top line: **"[MegaMedusa] = Engine 6 Started"**
+      - Repeating red lines at the bottom: **"[MegaMedusa] = Request timed out"** (repeated many times)
+      - Faint columns of text on the left and right margins (partially obscured), containing fragments such as "not standa", "ATWG URL A", and "itute (200"
+      - A logo at the bottom center reading **"RIPPPERSEC"** with a stylized eagle/bird emblem above it
+
+      ## Interpretive note
+
+      The "503 NON-200" labels indicate the site returned HTTP 503 status codes during testing, and the repeated "Request timed out" messages suggest the site was unresponsive during the run. The tool appears to be "MegaMedusa," associated with the RippperSec branding.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | screenshot'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] window 1 | color | dark blue'
+    - '[OBJECT] flag 1 | country | Albania'
+    - '[OBJECT] flag 2 | country | Australia'
+    - '[OBJECT] flag 3 | country | Bosnia'
+    - '[OBJECT] flag 4 | country | Bulgaria'
+    - '[OBJECT] flag 5 | country | Brazil'
+    - '[OBJECT] flag 6 | country | Canada'
+    - '[OBJECT] flag 7 | country | Switzerland'
+    - '[OBJECT] flag 8 | country | Switzerland'
+    - '[OBJECT] flag 9 | country | Chile'
+    - '[OBJECT] bar chart 1 | color | red'
+    - '[OBJECT] bar chart 2 | color | yellow'
+    - '[OBJECT] bar chart 3 | color | yellow'
+    - '[OBJECT] bar chart 4 | color | yellow'
+    - '[OBJECT] bar chart 5 | color | yellow'
+    - '[OBJECT] bar chart 6 | color | yellow'
+    - '[OBJECT] bar chart 7 | color | yellow'
+    - '[OBJECT] bar chart 8 | color | yellow'
+    - '[OBJECT] bar chart 9 | color | yellow with one red segment'
+    - '[OBJECT] logo 1 | color | brown'
+    - '[OBJECT] logo 1 | content | eagle with wings'
+    - '[COUNT] city | number | 9'
+    - '[COUNT] flag | number | 9'
+    - '[COUNT] "Request timed out" line | number | 15 (estimated)'
+    - '[POSITION] window 1 | location | center'
+    - '[POSITION] flag 1 | relative position | left of Tirana'
+    - '[POSITION] flag 2 | relative position | left of Sydney'
+    - '[POSITION] flag 3 | relative position | left of Novi Travnik'
+    - '[POSITION] flag 4 | relative position | left of Sofia'
+    - '[POSITION] flag 5 | relative position | left of São Paulo'
+    - '[POSITION] flag 6 | relative position | left of Montreal'
+    - '[POSITION] flag 7 | relative position | left of Bern'
+    - '[POSITION] flag 8 | relative position | left of Zurich'
+    - '[POSITION] flag 9 | relative position | left of Santiago'
+    - '[POSITION] logo 1 | location | bottom-right'
+    - '[POSITION] terminal text | location | bottom-left'
+    - '[POSITION] Sydney | relative position | below Tirana'
+    - '[POSITION] Novi Travnik | relative position | below Sydney'
+    - '[POSITION] Sofia | relative position | below Novi Travnik'
+    - '[POSITION] São Paulo | relative position | below Sofia'
+    - '[POSITION] Montreal | relative position | below São Paulo'
+    - '[POSITION] Bern | relative position | below Montreal'
+    - '[POSITION] Zurich | relative position | below Bern'
+    - '[POSITION] Santiago | relative position | below Zurich'
+    - '[SETTING] scene | lighting | dark background'
+    - '[SETTING] scene | time of day | nighttime (uncertain)'
+    - '[TEXT] header | content | Check website'
+    - '[TEXT] header | content | https://en.idi.org.il/'
+    - '[TEXT] link | content | Permanent link'
+    - '[TEXT] link | content | Share'
+    - '[TEXT] city label 1 | content | Tirana'
+    - '[TEXT] status | content | ERR_CANCELED'
+    - '[TEXT] city label 2 | content | Sydney'
+    - '[TEXT] city label 3 | content | Novi Travnik'
+    - '[TEXT] city label 4 | content | Sofia'
+    - '[TEXT] city label 5 | content | São Paulo'
+    - '[TEXT] city label 6 | content | Montreal'
+    - '[TEXT] city label 7 | content | Bern'
+    - '[TEXT] city label 8 | content | Zurich'
+    - '[TEXT] city label 9 | content | Santiago'
+    - '[TEXT] terminal line | content | MegaMedusa] = Request timed out'
+    - '[TEXT] logo content | content | RIPPPERSEC'
+    - '[DATA] Sydney | MIN | 5283.0'
+    - '[DATA] Sydney | AVG | 5452.9'
+    - '[DATA] Sydney | MAX | 5884.0'
+    - '[DATA] Sydney | result | 503 NON-200 21/60'
+    - '[DATA] Novi Travnik | MIN | 5083.0'
+    - '[DATA] Novi Travnik | AVG | 5134.4'
+    - '[DATA] Novi Travnik | MAX | 5262.0'
+    - '[DATA] Novi Travnik | result | 503 NON-200 21/60'
+    - '[DATA] Sofia | MIN | 5075.0'
+    - '[DATA] Sofia | AVG | 5124.5'
+    - '[DATA] Sofia | MAX | 5246.0'
+    - '[DATA] Sofia | result | 503 NON-200 21/60'
+    - '[DATA] São Paulo | MIN | 5210.0'
+    - '[DATA] São Paulo | AVG | 5337.4'
+    - '[DATA] São Paulo | MAX | 5675.0'
+    - '[DATA] São Paulo | result | 503 NON-200 21/60'
+    - '[DATA] Montreal | MIN | 5144.0'
+    - '[DATA] Montreal | AVG | 5231.0'
+    - '[DATA] Montreal | MAX | 5446.0'
+    - '[DATA] Montreal | result | 503 NON-200 21/60'
+    - '[DATA] Bern | MIN | 5063.0'
+    - '[DATA] Bern | AVG | 5103.1'
+    - '[DATA] Bern | MAX | 5202.0'
+    - '[DATA] Bern | result | 503 NON-200 21/60'
+    - '[DATA] Zurich | MIN | 5061.0'
+    - '[DATA] Zurich | AVG | 5107.0'
+    - '[DATA] Zurich | MAX | 5230.0'
+    - '[DATA] Zurich | result | 503 NON-200 21/60'
+    - '[DATA] Santiago | MIN | 5239.0'
+    - '[DATA] Santiago | AVG | 5410.4'
+    - '[DATA] Santiago | MAX | 5727.0'
+    - '[DATA] Santiago | result | 503 OK 0/21'
+    - '[UI] link | content | Permanent link'
+    - '[UI] link | content | Share'
+    - '[UI] status | content | ERR_CANCELED'
+    - '[STYLE] image | medium | digital interface'
+    - '[STYLE] image | dominant colors | dark blue and yellow'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | screenshot'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] window 1 | color | dark blue'
+    - '[OBJECT] bar chart | color | orange'
+    - '[OBJECT] logo 1 | color | bronze'
+    - '[COUNT] city | number | 9'
+    - '[COUNT] flag | number | 9'
+    - '[POSITION] window 1 | location | center'
+    - '[POSITION] logo 1 | location | bottom-center'
+    - '[POSITION] text column | location | left'
+    - '[SETTING] environment | location type | computer terminal'
+    - '[TEXT] header | content | Check website https://en.idi.org.il/'
+    - '[TEXT] header | content | Permanent link'
+    - '[TEXT] header | content | Share'
+    - '[TEXT] Tirana | content | Tirana'
+    - '[TEXT] Tirana | content | ERR_CANCELED'
+    - '[TEXT] Sydney | content | Sydney'
+    - '[TEXT] Novi Travnik | content | Novi Travnik'
+    - '[TEXT] Sofia | content | Sofia'
+    - '[TEXT] Sao Paulo | content | São Paulo'
+    - '[TEXT] Montreal | content | Montreal'
+    - '[TEXT] Bern | content | Bern'
+    - '[TEXT] Zurich | content | Zurich'
+    - '[TEXT] Santiago | content | Santiago'
+    - '[TEXT] left column | content | MegaMedusa'
+    - '[TEXT] left column | content | Request timed out'
+    - '[TEXT] logo 1 | content | RIPPERSEC'
+    - '[TEXT] top line | content | [MegaMedusa] = Engine 6 Started'
+    - '[DATA] Tirana | status | ERR_CANCELED'
+    - '[DATA] Sydney | MIN | 5283.0'
+    - '[DATA] Sydney | AVG | 5452.9'
+    - '[DATA] Sydney | MAX | 5884.0'
+    - '[DATA] Sydney | status | 503 NON-200 21/60'
+    - '[DATA] Novi Travnik | MIN | 5083.0'
+    - '[DATA] Novi Travnik | AVG | 5134.4'
+    - '[DATA] Novi Travnik | MAX | 5262.0'
+    - '[DATA] Novi Travnik | status | 503 NON-200 21/60'
+    - '[DATA] Sofia | MIN | 5075.0'
+    - '[DATA] Sofia | AVG | 5124.5'
+    - '[DATA] Sofia | MAX | 5246.0'
+    - '[DATA] Sofia | status | 503 NON-200 21/60'
+    - '[DATA] Sao Paulo | MIN | 5210.0'
+    - '[DATA] Sao Paulo | AVG | 5337.4'
+    - '[DATA] Sao Paulo | MAX | 5675.0'
+    - '[DATA] Sao Paulo | status | 503 NON-200 21/60'
+    - '[DATA] Montreal | MIN | 5144.0'
+    - '[DATA] Montreal | AVG | 5231.0'
+    - '[DATA] Montreal | MAX | 5446.0'
+    - '[DATA] Montreal | status | 503 NON-200 21/60'
+    - '[DATA] Bern | MIN | 5063.0'
+    - '[DATA] Bern | AVG | 5103.1'
+    - '[DATA] Bern | MAX | 5202.0'
+    - '[DATA] Bern | status | 503 NON-200 21/60'
+    - '[DATA] Zurich | MIN | 5061.0'
+    - '[DATA] Zurich | AVG | 5107.0'
+    - '[DATA] Zurich | MAX | 5230.0'
+    - '[DATA] Zurich | status | 503 NON-200 21/60'
+    - '[DATA] Santiago | MIN | 5239.0'
+    - '[DATA] Santiago | AVG | 5410.4'
+    - '[DATA] Santiago | MAX | 5727.0'
+    - '[DATA] Santiago | status | 503 OK 0/21'
+    - '[UI] link | content | Permanent link'
+    - '[UI] button | content | Share'
+    - '[STYLE] interface | color | dark theme'
+  empty:
+    text: |-
+      This image shows what appears to be a **Distributed Denial of Service (DDoS) attack** in progress against an Israeli government/official website (en.idi.org.il).
+
+      ## What's depicted
+
+      **Top panel** – A global availability-checking interface (resembling a monitoring/uptime tool) hitting the target from ~9 worldwide locations. Key signals:
+      - **`503 NON-200 21/60`** appearing across nearly every location — the server is returning HTTP 503 (Service Unavailable) on the majority of requests.
+      - Latency values clustered around **5,000–5,900 ms** — extreme slowness consistent with an overwhelmed server.
+      - **Tirana** shows `ERR_CANCELED`.
+
+      **Bottom panel** – A console running a tool branded **"RIPPPERSEC"** with a **"MegaMedusa" engine** (MegaMedusa is a known open-source DDoS utility), flooded with repeated `Request timed out` errors — indicating the target isn't responding.
+
+      ## My concern
+
+      This looks like an active attack against a **government-affiliated target**. I can't help with conducting, improving, or deploying such attacks against specific systems or organizations — that's illegal in virtually every jurisdiction (e.g., CFAA in the US, Computer Misuse Act in the UK, and equivalent laws elsewhere) and causes real harm.
+
+      ## What I *can* help with
+
+      Depending on your actual situation, I'm glad to assist with legitimate needs:
+
+      - **If you operate/manage that site** — discuss DDoS mitigation (CDN/rate-limiting via Cloudflare, AWS Shield, upstream scrubbing, capacity planning, WAF rules).
+      - **If you're learning security** — explain how DDoS works conceptually, defense architectures, or point you toward legal labs (HackTheBox, TryHackMe, CTFs, your own authorized test environments).
+      - **If you're analyzing a tool** — talk about the mechanics of flood attacks, traffic signatures, or how defenders detect and attribute them.
+      - **If you witnessed an attack** — how to report it to the site operator or relevant authorities.
+
+      What's the context here? I'm happy to go deeper on any of these.

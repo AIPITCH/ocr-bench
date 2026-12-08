@@ -1,0 +1,225 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0000.png
+sha256: 63dd0780a1471f958aec1083e784cb7520a9ad48b0ea92e8e09196caeb195356
+prompts:
+  json-bboxes:
+    items:
+    - text: Боевые части БПЛА типа «Герань-2»
+      bbox: [335, 69, 733, 87]
+      polygon: [[335, 69], [733, 69], [733, 87], [335, 87]]
+    - text: (описание конструкции и рекомендации по обезвреживанию)
+      bbox: [188, 93, 861, 110]
+      polygon: [[188, 93], [861, 93], [861, 110], [188, 110]]
+    - text: Боевая часть БПЛА типа «Герань-2» размещается в передней части его
+      bbox: [151, 129, 948, 147]
+      polygon: [[151, 129], [948, 129], [948, 147], [151, 147]]
+    - text: фюзеляжа (см. рисунок 1). Впереди боевой части на фюзеляж устанавливается
+      bbox: [104, 151, 948, 168]
+      polygon: [[104, 151], [948, 151], [948, 168], [104, 168]]
+    - text: обтекатель оживительной формы. Доступ к взывателю осуществляется через
+      bbox: [104, 174, 948, 191]
+      polygon: [[104, 174], [948, 174], [948, 191], [104, 191]]
+    - text: крышку 2 (в вариантах боевых частей с донным расположением взывателя) или
+      bbox: [104, 197, 948, 214]
+      polygon: [[104, 197], [948, 197], [948, 214], [104, 214]]
+    - text: через крышку обтекателя (в варианте с расположением взывателя в головной
+      bbox: [104, 220, 948, 237]
+      polygon: [[104, 220], [948, 220], [948, 237], [104, 237]]
+    - text: части БЧ. Крышка 2 прикручивается к фюзеляжу винтами со шлицем под
+      bbox: [104, 242, 948, 259]
+      polygon: [[104, 242], [948, 242], [948, 259], [104, 259]]
+    - text: шестигранник 3 мм.
+      bbox: [104, 261, 324, 279]
+      polygon: [[104, 261], [324, 261], [324, 279], [104, 279]]
+    - text: '[WATERMARK] 2'
+      bbox: [611, 285, 628, 307]
+      polygon: [[611, 285], [628, 285], [628, 307], [611, 307]]
+    - text: '[WATERMARK] 3'
+      bbox: [869, 372, 881, 390]
+      polygon: [[869, 372], [881, 372], [881, 390], [869, 390]]
+    - text: НЕ БРАТЬСЯ
+      bbox: [178, 535, 290, 548]
+      polygon: [[178, 535], [290, 535], [290, 548], [178, 548]]
+    - text: НЕ БРАТЬСЯ
+      bbox: [356, 523, 427, 533]
+      polygon: [[356, 523], [427, 523], [427, 533], [356, 533]]
+    - text: НЕ БРАТЬСЯ
+      bbox: [596, 525, 656, 535]
+      polygon: [[596, 525], [656, 525], [656, 535], [596, 535]]
+    - text: НЕ БРАТЬСЯ
+      bbox: [706, 525, 768, 535]
+      polygon: [[706, 525], [768, 525], [768, 535], [706, 535]]
+    - text: Изображение 1. Общий вид БПЛА типа Герань-2.
+      bbox: [347, 586, 793, 603]
+      polygon: [[347, 586], [793, 586], [793, 603], [347, 603]]
+    - text: 1-местo размещения боевой части, 2-крышка, 3-боевая часть.
+      bbox: [280, 606, 833, 622]
+      polygon: [[280, 606], [833, 606], [833, 622], [280, 622]]
+    - text: Изображение 2. Крышка 2 фюзеляжа БПЛА.
+      bbox: [351, 879, 760, 896]
+      polygon: [[351, 879], [760, 879], [760, 896], [351, 896]]
+    - text: Боевая крепится к металлическому шпангоуту (см. 3, 4), который, в
+      bbox: [104, 916, 948, 933]
+      polygon: [[104, 916], [948, 916], [948, 933], [104, 933]]
+    - text: свою очередь, крепится к фюзеляжу БПЛА.
+      bbox: [104, 939, 556, 956]
+      polygon: [[104, 939], [556, 939], [556, 956], [104, 956]]
+    - text: '[WATERMARK] t.me/skaz_engineera'
+      bbox: [104, 967, 345, 985]
+      polygon: [[104, 967], [345, 967], [345, 985], [104, 985]]
+    - text: '[WATERMARK] t.me/combat_engineer'
+      bbox: [651, 967, 892, 985]
+      polygon: [[651, 967], [892, 967], [892, 985], [651, 985]]
+  plain-text-ocr:
+    text: |-
+      Боевые части БПЛА типа «Грань-2»
+      (описание конструкции и рекомендации по обезреживанию)
+
+      Боевая часть БПЛА типа «Грань-2» размещается в передней части его фюзяка (см. рисунок 1). Впереди боевой части на фюзяк устанавливается обтекатель оживительной формы. Доступ к взывателю осуществляется через крышку 2 (в вариантах боевых частей с донным расположением взывателя) или через крышку обтекателя (в варианте с расположением взывателя в головной части БЧ). Крышка 2 прикручивается к фюзяк винтами со шлицем под шестигранник 3 мм.
+
+      [ROW: 1] [ROW: 2] [ROW: 3]
+      Не братьcя
+      Не братьcя
+      Не братьcя
+      Не братьcя
+
+      Изображение 1. Общий вид БПЛА типа Грань-2.
+      1-местo размещения боевой части, 2-крышка, 3-боевая часть.
+
+      РМЗ×
+      Баран×
+      ГМТ+
+      Г2РГ+
+      РГПС+
+      УВСО+
+      АНС+
+
+      Изображение 2. Крышка 2 фюзяка БПЛА.
+
+      Боевая часть крепится к металлическому шпангуту (см. 3, 4), который, в свою очередь, крепится к фюзяку БПЛА.
+
+      [t.me/skaz_engineera] [t.me/combat_engineer]
+  image-description:
+    text: |-
+      ## Overview
+
+      The image is a scanned page of a Russian-language technical document describing the warhead (боевая часть) of a "Geran-2" (Орлан/Герань-2) type UAV, including its construction and deactivation guidance. The page contains body text, two photographs with captions and numbered annotations, and footer URLs.
+
+      ## Header
+
+      **Title (bold, centered):** "Боевые части БПЛА типа «Герань-2»"
+      **Subtitle (bold, centered):** "(описание конструкции и рекомендации по обезвреживанию)"
+
+      ## Body text (first paragraph)
+
+      > Боевая часть БПЛА типа «Герань-2» размещается в передней части его фюзеляжа (см. рисунок 1). Впереди боевой части на фюзеляж устанавливается обтекатель оживительной формы. Доступ к взывателю осуществляется через крышку 2 (в вариантах боевых частей с донным расположением взывателя) или через крышку обтекателя (в варианте с расположением взывателя в головной части БЧ). Крышка 2 прикручивается к фюзеляжу винтами со шлицем под шестигранник 3 мм.
+
+      *(Note: the document consistently spells "detonator" as "взыватель" rather than the standard "взрыватель"; transcribed exactly as written.)*
+
+      ## Изображение 1
+
+      **Caption:** "Изображение 1. Общий вид БПЛА типа Герань-2."
+      **Legend:** "1-местo размещения боевой части, 2-крышка, 3-боевая часть."
+
+      **Image description:** A top-down photograph of a black, delta-wing UAV lying on a dirt/sandy surface. A central fuselage tube runs lengthwise, with broad triangular wings. Near the nose, three red arrows with the numbers 1, 2, and 3 point to specific parts; a small light-grey cylindrical object (resembling a can) sits beside the nose. The phrase "НЕ БРАТЬСЯ" is printed in yellow on several wing panels.
+
+      ## Изображение 2
+
+      **Caption:** "Изображение 2. Крышка 2 фязеляжа БПЛА."
+
+      **Image description:** A close-up of a dark, rectangular metal cover (the fuselage lid) with a welded/spot-welded border. White handwritten markings are present, written at an angle to the camera. The text is partly illegible; the readable/likely-readable portions, from top to bottom, appear to be:
+
+      - "ОМС"
+      - "ДВУ"
+      - "GPRS"
+      - "DCPS"
+      - "6НГД (+)" [unclear]
+      - "гома (+)" [unclear]
+      - "Варанс (+)" [unclear]
+      - "РММ3 x"
+
+      The remaining letters are difficult to verify and are marked [unclear].
+
+      ## Body text (final paragraph)
+
+      > Боевая часть крепится к металлическому шпангоуту (см. 3, 4), который, в свою очередь, крепится к фюзеляжу БПЛА.
+
+      ## Footer
+
+      Two Telegram URLs in light pink text along the bottom margin:
+      - "t.me/skaz_engineera"
+      - "t.me/combat_engineer"
+
+      ## Notes on the page
+      - A faint watermark (part of a cartoon character) is visible in the upper-right corner.
+      - The handwritten labels in Image 2 are on an inclined, reflective surface and are partially illegible, so some transcriptions are approximate.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | document with text and images'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] drone 1 | color | black'
+    - '[OBJECT] cap 1 | color | white'
+    - '[OBJECT] cap 2 | color | black'
+    - '[OBJECT] red arrow 1 | color | red'
+    - '[OBJECT] red arrow 2 | color | red'
+    - '[OBJECT] red arrow 3 | color | red'
+    - '[OBJECT] text label on drone | color | yellow'
+    - '[COUNT] drone | number | 1'
+    - '[COUNT] cap | number | 2'
+    - '[COUNT] red arrow | number | 3'
+    - '[POSITION] image 1 | location | top'
+    - '[POSITION] image 2 | location | bottom'
+    - '[POSITION] drone 1 | location | center'
+    - '[POSITION] cap 1 | relative position | right of drone 1'
+    - '[SETTING] scene | environment | dirt ground'
+    - '[TEXT] title | content | Боевые части БПЛА типа «Герань-2»'
+    - '[TEXT] subtitle | content | (описание конструкции и рекомендации по обезреживанию)'
+    - '[TEXT] body paragraph | content | Боевая часть БПЛА типа «Герань-2» размещается в передней части его фязеляжа (см.
+      рисунок 1). Впереди боевой части на фязеляж устанавливается обтакатель оживительной формы. Доступ к взывателю осуществляется
+      через крышку 2 (в вариантах боевых частей с донным расположением взывателя) или через крышку обтакела (в варианте с
+      расположением взывателя в головной части БЧ). Крышка 2 прикручивается к фязеляжу винтами со шлицем под шестигранник
+      3 мм.'
+    - '[TEXT] caption 1 | content | Изображение 1. Общий вид БПЛА типа Герань-2.'
+    - '[TEXT] caption 1 note | content | 1-местo размещения боевой части, 2-крышка, 3-боевая часть.'
+    - '[TEXT] caption 2 | content | Изображение 2. Крышка 2 фязеляжа БПЛА.'
+    - '[TEXT] drone label | content | НЕ БРАТЬСЯ'
+    - '[TEXT] cap writing | content | [illegible]'
+    - '[TEXT] footer left | content | t.me/skaz_engineera'
+    - '[TEXT] footer right | content | t.me/combat_engineer'
+    - '[LIMITATION] cap writing | readability | illegible handwriting'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+  empty:
+    text: |-
+      # Описаный документ / Document Description
+
+      This is a Russian-language technical document describing the **warhead construction of the "Geran-2" (Грань-2) loitering munition** — the domestically produced version of the Shahed-136 drone. It includes disassembly/disarming recommendations.
+
+      ## Translation of the main text
+
+      **Title:** "Warheads of the 'Geran-2' type UAV (description of construction and recommendations for neutralization)"
+
+      **Body text:**
+
+      > The warhead of the Geran-2 UAV is located in the front part of its fuselage (see figure 1). In front of the warhead, a teardrop-shaped fairing is mounted on the fuselage. Access to the explosive is carried out through cover 2 (in warhead variants with bottom mounting of the detonator) or through the fairing cover (in the variant with the detonator located in the nose of the warhead). Cover 2 is attached to the fuselage with screws with a splined head under a 3 mm hexagon.
+
+      **Image 1 caption:** "General view of the Geran-2 UAV. 1 = warhead location, 2 = cover, 3 = warhead."
+
+      **Image 2:** Shows cover 2 (a metal access plate) with handwritten markings.
+
+      **Bottom text:**
+
+      > The warhead is attached to a metallic frame (see. 3, 4), which in turn is attached to the fuselage of the UAV.
+
+      ## Notes on the handwritten plate (Image 2)
+
+      The plate appears to contain handwritten inventory/inspection notes. The visible text includes what looks like inventory codes and plus signs (+), and the phrase **"Работает"** (Russian: "Working/Operational") and **"РМ3"** — likely a marking indicating the warhead is functional and the type of hex key needed (3 mm).
+
+      ---
+
+      ⚠️ **Safety note:** This document is essentially an EOD (explosive ordnance disposal) reference. Handling, disarming, or disposing of explosive ordnance should only be performed by trained professionals using proper protective equipment. If you encounter an unexploded device, the correct action is to **evacuate the area and contact bomb disposal authorities** — not to attempt disassembly yourself.
+
+      Would you like me to explain any specific technical detail, or translate another portion of the document?

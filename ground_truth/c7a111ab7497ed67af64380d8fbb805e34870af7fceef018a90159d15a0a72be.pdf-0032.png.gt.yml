@@ -1,0 +1,312 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0032.png
+sha256: e7808ab1bb33383b23e9ad2847165a0f180091e94f590860a3ee32f061c39612
+prompts:
+  json-bboxes:
+    items:
+    - text: '33'
+      bbox: [481, 49, 519, 68]
+      polygon: [[481, 49], [519, 49], [519, 68], [481, 68]]
+    - text: через отверстие 9 в боковой стенке чашечки форсом огня от петарды
+      bbox: [116, 79, 944, 96]
+      polygon: [[116, 79], [944, 79], [944, 96], [116, 96]]
+    - text: пиротехнического усилителя электропиротехнического устройства.
+      bbox: [116, 96, 759, 113]
+      polygon: [[116, 96], [759, 96], [759, 113], [116, 113]]
+    - text: Детонирующее устройство (см. изображение 103-106) состоит из корпуса,
+      bbox: [116, 117, 944, 134]
+      polygon: [[116, 117], [944, 117], [944, 134], [116, 134]]
+    - text: детонатора, пиротехнического стопора, движка с капсулем-детонатором,
+      bbox: [116, 135, 944, 152]
+      polygon: [[116, 135], [944, 135], [944, 152], [116, 152]]
+    - text: пружины с двумя колпачками и направляющего штока.
+      bbox: [116, 153, 674, 170]
+      polygon: [[116, 153], [674, 153], [674, 170], [116, 170]]
+    - text: '1'
+      bbox: [211, 283, 222, 298]
+      polygon: [[211, 283], [222, 283], [222, 298], [211, 298]]
+    - text: '2'
+      bbox: [448, 288, 459, 303]
+      polygon: [[448, 288], [459, 288], [459, 303], [448, 303]]
+    - text: '3'
+      bbox: [468, 186, 479, 201]
+      polygon: [[468, 186], [479, 186], [479, 201], [468, 201]]
+    - text: '4'
+      bbox: [680, 183, 691, 198]
+      polygon: [[680, 183], [691, 183], [691, 198], [680, 198]]
+    - text: '5'
+      bbox: [788, 183, 799, 198]
+      polygon: [[788, 183], [799, 183], [799, 198], [788, 198]]
+    - text: '3'
+      bbox: [678, 268, 689, 283]
+      polygon: [[678, 268], [689, 268], [689, 283], [678, 283]]
+    - text: '6'
+      bbox: [800, 283, 811, 298]
+      polygon: [[800, 283], [811, 283], [811, 298], [800, 298]]
+    - text: '8'
+      bbox: [418, 316, 429, 331]
+      polygon: [[418, 316], [429, 316], [429, 331], [418, 331]]
+    - text: '9'
+      bbox: [628, 303, 639, 318]
+      polygon: [[628, 303], [639, 303], [639, 318], [628, 318]]
+    - text: '7'
+      bbox: [438, 403, 449, 418]
+      polygon: [[438, 403], [449, 403], [449, 418], [438, 418]]
+    - text: '10'
+      bbox: [511, 423, 533, 438]
+      polygon: [[511, 423], [533, 423], [533, 438], [511, 438]]
+    - text: '11'
+      bbox: [591, 408, 614, 423]
+      polygon: [[591, 408], [614, 408], [614, 423], [591, 423]]
+    - text: Изображение 103-106. Детонирующее устройство и его элементы.
+      bbox: [240, 431, 840, 449]
+      polygon: [[240, 431], [840, 431], [840, 449], [240, 449]]
+    - text: 1- детонатор, 2-корпус детонарного устройства, 3-заряд пиротехнического стопора,
+      bbox: [131, 452, 929, 468]
+      polygon: [[131, 452], [929, 452], [929, 468], [131, 468]]
+    - text: 4-канал жала, 5-канавка для предохранительной пружины, 6-канал для пружины движка,
+      bbox: [131, 468, 929, 484]
+      polygon: [[131, 468], [929, 468], [929, 484], [131, 484]]
+    - text: 7-движок с капсулем-детонатором, 8-направляющий шток, 9-пружина движка с
+      bbox: [181, 484, 929, 500]
+      polygon: [[181, 484], [929, 484], [929, 500], [181, 500]]
+    - text: колпачками, 10-выступ движка, 11-шток пиротехнического стопора.
+      bbox: [131, 500, 839, 516]
+      polygon: [[131, 500], [839, 500], [839, 516], [131, 516]]
+    - text: В незведенном взрывателе капсуль-детонатор в движке отведен от
+      bbox: [116, 525, 944, 542]
+      polygon: [[116, 525], [944, 525], [944, 542], [116, 542]]
+    - text: детонатора, движок зафиксирован от перемещения в боевое положение жом
+      bbox: [116, 543, 944, 560]
+      polygon: [[116, 543], [944, 543], [944, 560], [116, 560]]
+    - text: ударного механизма, размещаемого в отверстии 1 (см. изображение 107) и штоком
+      bbox: [116, 560, 944, 577]
+      polygon: [[116, 560], [944, 560], [944, 577], [116, 577]]
+    - text: пиротехнического стопора 11 (см. изображение 106) в какой движок упирается
+      bbox: [116, 578, 944, 595]
+      polygon: [[116, 578], [944, 578], [944, 595], [116, 595]]
+    - text: своим выступом. Инициирование заряда пиротехнического стопора производится
+      bbox: [116, 595, 944, 612]
+      polygon: [[116, 595], [944, 595], [944, 612], [116, 612]]
+    - text: форсом огня от петарды пиротехнического усилителя электропиротехнического
+      bbox: [116, 613, 944, 630]
+      polygon: [[116, 613], [944, 613], [944, 630], [116, 630]]
+    - text: устройства.
+      bbox: [116, 630, 235, 647]
+      polygon: [[116, 630], [235, 630], [235, 647], [116, 647]]
+    - text: '2'
+      bbox: [468, 666, 479, 681]
+      polygon: [[468, 666], [479, 666], [479, 681], [468, 681]]
+    - text: '1'
+      bbox: [503, 788, 514, 803]
+      polygon: [[503, 788], [514, 788], [514, 803], [503, 803]]
+    - text: '3'
+      bbox: [698, 788, 709, 803]
+      polygon: [[698, 788], [709, 788], [709, 803], [698, 803]]
+    - text: Изображение 107, 108. Положение движка в корпусе детонирующего устройства
+      bbox: [155, 813, 890, 831]
+      polygon: [[155, 813], [890, 813], [890, 831], [155, 831]]
+    - text: несводимого (слева) и взведенного взрывателя.
+      bbox: [285, 831, 650, 848]
+      polygon: [[285, 831], [650, 831], [650, 848], [285, 848]]
+    - text: 1- отверстие для жала ударного механизма, 2-направляющий шток, 3-капсуль-
+      bbox: [185, 852, 865, 868]
+      polygon: [[185, 852], [865, 852], [865, 868], [185, 868]]
+    - text: детонатор.
+      bbox: [471, 868, 565, 884]
+      polygon: [[471, 868], [565, 868], [565, 884], [471, 884]]
+    - text: '[WATERMARK] t.me/skaz_engineera'
+      bbox: [116, 968, 345, 990]
+      polygon: [[116, 968], [345, 968], [345, 990], [116, 990]]
+    - text: '[WATERMARK] t.me/combat_engineer'
+      bbox: [650, 968, 890, 990]
+      polygon: [[650, 968], [890, 968], [890, 990], [650, 990]]
+  plain-text-ocr:
+    text: |-
+      33
+
+      через отверстие 9 в боковой стенке чашечки форсом огня от петарды пиротехнического усилителя электропиротехнического устройства.
+
+      Детонирующее устройство (см. изображение 103-106) состоит из корпуса, детонатора, пиротехнического стопора, движка с капсулем-детонатором, пружины с двумя колпачками и направляющего штока.
+
+      Изображение 103-106. Детонирующее устройство и его элементы.
+      1- детонатор, 2- корпус детонаторного устройства, 3- заряд пиротехнического стопора, 4- канал жала, 5- канавка для предохранительной пружины, 6- канал для пружины движка, 7- движок с капсулем-детонатором, 8- направляющий шток, 9- пружина движка с колпачками, 10- выступ движка, 11- шток пиротехнического стопора.
+
+      В незведенном взрывателе капсуль-детонатор в движке отведен от детонатора, движок зафиксирован от перемещения в боевое положение жалоом ударного механизма, размещаемого в отверстии 1 (см. изображение 107) и штоком пиротехнического стопора 11 (см. изображение 106) в какой движок упирается своим выступом. Инициирование заряда пиротехнического стопора производится форсом огня от петарды пиротехнического усилителя электропиротехнического устройства.
+
+      Изображение 107, 108. Положение движка в корпусе детонирующего устройства несводимого (слева) и взденного взрывателя.
+      1- отверстие для жала ударного механизма, 2- направляющий шток, 3- капсуль-детонатор.
+
+      [WATERMARK] t.me/skaz_engineera
+      [WATERMARK] t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned page (page 33) of a Russian-language technical document. It combines body text with three groups of photographs illustrating the components and assembly states of a "detonating device" (детонирующее устройство). Each photograph is annotated with red numbered callouts that correspond to captions beneath the images. At the very bottom are two watermark-style URLs.
+
+      ## Transcribed Text (in reading order)
+
+      **Top paragraph:**
+      > через отверстие 9 в боковой стенке чашечки форсом огня от петарды пиротехнического усилителя электропиротехнического устройства.
+      >
+      > Детонирующее устройство (см. изображение 103-106) состоит из корпуса, детонатора, пиротехнического стопора, движка с капсулем-детонатором, пружины с двумя колпачками и направляющего штока.
+
+      **Caption under the top image group:**
+      > Изображение 103-106. Детонирующее устройство и его элементы.
+      > 1- детонатор, 2-корпус детонирующего устройства, 3-заряд пиротехнического стопора, 4-канал жала, 5-канавка для предохранительной пружины, 6-канал для пружины движка, 7-движок с капсулем-детонатором, 8-направляющий шток, 9-пружина движка с колпачками, 10-выступ движка, 11-сток пиротехнического стопора.
+
+      *(Note: the final item reads "сток" in this caption, but is rendered "штоком" later in the text, indicating "шток".)*
+
+      **Middle paragraph:**
+      > В невзведенном взрывателе капсуль-детонатор в движке отведен от детонатора, движок зафиксирован от перемещения в боевое положение жало ударного механизма, размещаемого в отверстии 1 (см. изображение 107) и штоком пиротехнического стопора 11 (см. изображение 106) в какой движок упирается своим выступом. Инициирование заряда пиротехнического стопора производится форсом огня от петарды пиротехнического усилителя электропиротехнического устройства.
+
+      **Caption under the bottom image group:**
+      > Изображение 107, 108. Положение движка в корпусе детонирующего устройства несводимого (слева) и взведенного взрывателя.
+      > 1- отверстие для жала ударного механизма, 2-направляющий шток, 3-капсуль-детонатор.
+
+      **Footer:**
+      > t.me/skaz_engineera   |   t.me/combat_engineer
+
+      ## Description of the Images
+
+      **Top row (Изображение 103–106):** Three photos.
+      - **Left (103):** A horizontal metallic assembly — a smooth rod entering a cylindrical metal body. Red callouts: 1 → rod tip; 2 → cylinder body; 3 → a small yellow point on the cylinder side.
+      - **Center (104):** A circular metal part viewed from above, showing a central cavity containing dark reddish material.
+      - **Right (105):** A flat circular metal plate viewed from above. Red callouts: 4 → a notch at the top; 5 → upper-right area; 3 → a small yellow component on the left; 6 → a slot at the lower right.
+
+      **Middle row (106):** An exploded layout of individual parts arranged left to right — a round disc with a short protruding pin (10 = protrusion), a thin flat rectangular plate (8), a curved semi-circular fragment (7), a compressed coil spring (9), a small solid cylinder (11), and a hollow dark cylindrical body (2).
+
+      **Bottom row (Изображение 107, 108):** Two views of the same circular metal device.
+      - **Left (107):** The device with an open central slot; red callout 1 → a hole near center, 2 → a horizontal bar at the top. Labeled as the unarmed ("несводимого") position.
+      - **Right (108):** The same device, now with a green capsule visible in the center; red callout 3 → the green capsule-detonaor. Labeled as the armed ("взведенного") position.
+
+      **Note on content:** The page appears to be from a technical or reference manual describing the construction and safe/armed operating positions of a pyrotechnic/electro-pyrotechnic detonating mechanism. Descriptions are limited to visible elements only.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[SETTING] page | lighting | evenly lit'
+    - '[COUNT] photo | number | 6'
+    - '[POSITION] page number | location | top-center'
+    - '[POSITION] photo 1 | location | top-left'
+    - '[POSITION] photo 2 | location | top-center'
+    - '[POSITION] photo 3 | location | top-right'
+    - '[POSITION] photo 4 | location | center'
+    - '[POSITION] photo 5 | location | bottom-left'
+    - '[POSITION] photo 6 | location | bottom-right'
+    - '[OBJECT] cylinder 1 | color | silver'
+    - '[OBJECT] cylinder 1 | material | metal'
+    - '[OBJECT] cylinder 1 | shape | cylinder'
+    - '[OBJECT] spring 1 | color | silver'
+    - '[OBJECT] spring 1 | material | metal'
+    - '[OBJECT] spring 1 | shape | coil'
+    - '[OBJECT] charge 1 | color | red'
+    - '[OBJECT] capsule 1 | color | green'
+    - '[OBJECT] cylinder 2 | color | black'
+    - '[OBJECT] cylinder 2 | material | metal'
+    - '[TEXT] page number | content | 33'
+    - '[TEXT] paragraph | content | через отверстие 9 в боковой стенке чашечки форсом огня от петарды пиротехнического усилителя
+      электропиротехнического устройства.'
+    - '[TEXT] paragraph | content | Детонирующее устройство (см. изображение 103-106) состоит из корпуса, детонатора, пиротехнического
+      стопора, движка с капсулем-детонатором, пружины с двумя колпачками и направляющего штока.'
+    - '[TEXT] figure caption | content | Изображение 103-106. Детонирующее устройство и его элементы.'
+    - '[TEXT] legend | content | 1- детонатор, 2- корпус детонирующего устройства, 3- заряд пиротехнического стопора, 4- канал
+      жала, 5- канавка для предохранительной пружины, 6- канал для пружины движка, 7- движок с капсулем-детонатором, 8- направляющий
+      шток, 9- пружина движка с колпачками, 10- выступ движка, 11- шток пиротехнического стопора.'
+    - '[TEXT] paragraph | content | Взведенном взрывателе капсуль-детонатор в движке отведен от детонатора, движок зафиксирован
+      от перемещения в боевое положение жало ударного механизма, размещаемого в отверстии 1 (см. изображение 107) и штоком
+      пиротехнического стопора 11 (см. изображение 106) в какой движок упирается своим выступом. Иницирование заряда пиротехнического
+      стопора производится форсом огня от петарды пиротехнического усилителя электропиротехнического устройства.'
+    - '[TEXT] figure caption | content | Изображение 107, 108. Положение движка в корпусе детонирующего устройства несводимого
+      (слева) и взведенного взрывателя.'
+    - '[TEXT] legend | content | 1- отверстие для жала ударного механизма, 2- направляющий шток, 3- капсуль-детонатор.'
+    - '[TEXT] footer | content | t.me/skaz_engineera'
+    - '[TEXT] footer | content | t.me/combat_engineer'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color mode | color'
+    - '[OBJECT] detonating device | color | silver'
+    - '[OBJECT] spring | color | gray'
+    - '[OBJECT] figure 103 | content | cylindrical metal component'
+    - '[OBJECT] figure 106 | content | disassembled parts'
+    - '[OBJECT] figure 107 | content | circular component'
+    - '[OBJECT] figure 108 | content | circular component with green capsule'
+    - '[COUNT] photograph | number | 6'
+    - '[POSITION] page number | location | top-center'
+    - '[POSITION] paragraph 1 | location | top'
+    - '[POSITION] paragraph 2 | location | top'
+    - '[POSITION] figure 103 | location | top-left'
+    - '[POSITION] figure 105 | location | top-right'
+    - '[POSITION] figure 106 | location | center'
+    - '[POSITION] figure caption 103-106 | location | center'
+    - '[POSITION] paragraph 3 | location | center'
+    - '[POSITION] figure 107 | location | bottom-left'
+    - '[POSITION] figure 108 | location | bottom-right'
+    - '[POSITION] watermark 1 | location | bottom-left'
+    - '[POSITION] watermark 2 | location | bottom-right'
+    - '[TEXT] page number | content | 33'
+    - '[TEXT] paragraph 1 | content | через отверстие 9 в боковой стенке чашечки форсом огня от петарды пиротехнического усилителя
+      электропиротехнического устройства.'
+    - '[TEXT] paragraph 2 | content | Детонирующее устройство (см. изображение 103-106) состоит из корпуса, детонатора, пиротехнического
+      стопора, движка с капсулем-детонатором, пружины с двумя колпачками и направляющего штока.'
+    - '[TEXT] figure caption 103-106 | content | Изображение 103-106. Детонирующее устройство и его элементы.'
+    - '[TEXT] legend 1 | content | 1- детонатор, 2- корпус детонаторного устройства, 3- заряд пиротехнического стопора, 4-
+      канал жала, 5- канавка для предохранительной пружины, 6- канал для пружины движка, 7- движок с капсулем-детонатором,
+      8- направляющий шток, 9- пружина движка с колпачками, 10- выступ движка, 11- шток пиротехнического стопора.'
+    - '[TEXT] paragraph 3 | content | В взведенном взрывателе капсуль-детонатор в движке отведен от детонатора, движок зафиксирован
+      от перемещения в боевое положение жалам ударного механизма, размещаемого в отверстии 1 (см. изображение 107) и штоком
+      пиротехнического стопора 11 (см. изображение 106) в какой движок упирается своим выступом. Иниционирование заряда пиротехнического
+      стопора производится форсом огня от петарды пиротехнического усилителя электропиротехнического устройства.'
+    - '[TEXT] figure caption 107, 108 | content | Изображение 107, 108. Положение движка в корпусе детонирующего устройства
+      несводимого (слева) и взведенного взрывателя.'
+    - '[TEXT] legend 2 | content | 1- отверстие для жала ударного механизма, 2- направляющий шток, 3- капсуль-детонатор.'
+    - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+  empty:
+    text: |-
+      This appears to be page 33 of a Russian-language technical manual describing a **detonating device (детонирующее устройство)** — the firing/initiation mechanism of what looks like an electrically-triggered pyrotechnic explosive device (likely a mine or similar ordnance).
+
+      Here's a translation of the main content:
+
+      ## The detonating device (Images 103–106)
+
+      The text describes the detonating device as consisting of: a **body**, a **detonator**, a **pyrotechnic stopper**, a **slide (движок) with a cap-detonator**, a **spring with two caps**, and a **guiding rod**.
+
+      **Component key:**
+      1. Detonator
+      2. Body of the detonating device
+      3. Charge of the pyrotechnic stopper
+      4. Channel of the latch/jab (жала)
+      5. Groove for the safety spring
+      6. Channel for the slide spring
+      7. Slide with cap-detonator
+      8. Guiding rod
+      9. Spring of slide with caps
+      10. Projection of the slide
+      11. Rod of the pyrotechnic stopper
+
+      ## Operating principle
+
+      In the **unfired (disarmed)** state, the cap-detonator in the slide is pulled away from the detonator. The slide is locked against moving into the "combat" (fired) position by:
+      - the **jab of the impact mechanism**, seated in opening 1 (Image 107), and
+      - the **rod of the pyrotechnic stopper** (11), into which the slide's projection bears.
+
+      Initiation of the pyrotechnic stopper charge is carried out by the propellant flash (форсом огня) from the petard of the pyrotechnic amplifier of the electro-rotechnic device.
+
+      **Images 107, 108** show the slide position in the body of the unfired (left) vs. fired detonator:
+      1. Opening for the impact mechanism's jab
+      2. Guiding rod
+      3. Cap-detonator
+
+      ---
+
+      A few notes:
+      - The document is watermarked with Telegram channels (`t.me/skaz_engineera`, `t.me/combat_engineer`), suggesting it was shared in military-technical interest channels.
+      - It describes the **internal safety/arming sequencing** of an existing manufactured firing mechanism.
+
+      Is there something specific you'd like me to explain — for example, the mechanical sequencing, the terminology, or how the safety interlock works?

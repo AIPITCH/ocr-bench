@@ -1,0 +1,234 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0010.png
+sha256: e7f0074dd2c59102ea899c5cab31bf074ead09dfac640d2bf2cb78cfb624cc28
+prompts:
+  json-bboxes:
+    items:
+    - text: '11'
+      bbox: [497, 48, 523, 68]
+      polygon: [[497, 48], [523, 48], [523, 68], [497, 68]]
+    - text: Корпус и крышки корпуса изготовлены из стали. Длина корпуса – 350 мм,
+      bbox: [110, 74, 950, 92]
+      polygon: [[110, 74], [950, 74], [950, 92], [110, 92]]
+    - text: диаметр (по фланцу донной крышки) – 250 мм. Крышки ввинчиваются в корпус
+      bbox: [110, 96, 948, 114]
+      polygon: [[110, 96], [948, 96], [948, 114], [110, 114]]
+    - text: по резьбе. В главной крышке размещен зажигательный стакан с
+      bbox: [110, 118, 918, 136]
+      polygon: [[110, 118], [918, 118], [918, 136], [110, 136]]
+    - text: детонатором (циндрическая шашка гексогена диаметром 42 мм, высотой 45 мм,
+      bbox: [110, 140, 940, 158]
+      polygon: [[110, 140], [940, 140], [940, 158], [110, 158]]
+    - text: массой 102 г). Донная крышка имеет фланец с отверстиями и резьбовыми
+      bbox: [110, 162, 948, 180]
+      polygon: [[110, 162], [948, 162], [948, 180], [110, 180]]
+    - text: шпильками для крепления к шпангоуту БПЛА. На внутренней поверхности
+      bbox: [110, 184, 925, 202]
+      polygon: [[110, 184], [925, 184], [925, 202], [110, 202]]
+    - text: ' корпуса нанесены насечки заданного разрушения. К началу марта 2025 г.'
+      bbox: [110, 206, 915, 224]
+      polygon: [[110, 206], [915, 206], [915, 224], [110, 224]]
+    - text: 'встречается два варианта нанесения насечек: вариант 1 – только кольцевые'
+      bbox: [110, 228, 930, 246]
+      polygon: [[110, 228], [930, 228], [930, 246], [110, 246]]
+    - text: канавки по всей внутренней поверхности корпуса (см. рисунок 34), вариант 2 –
+      bbox: [110, 250, 938, 268]
+      polygon: [[110, 250], [938, 250], [938, 268], [110, 268]]
+    - text: кольцевые канавки на оживающих частях корпуса, кольцевые и продольные
+      bbox: [110, 272, 948, 290]
+      polygon: [[110, 272], [948, 272], [948, 290], [110, 290]]
+    - text: канавки на цилиндрической части корпуса (см. рисунок 35).
+      bbox: [110, 294, 728, 312]
+      polygon: [[110, 294], [728, 294], [728, 312], [110, 312]]
+    - text: 34. Насечки заданного разрушения на
+      bbox: [188, 526, 530, 544]
+      polygon: [[188, 526], [530, 526], [530, 544], [188, 544]]
+    - text: внутренней поверхности боковой стенки
+      bbox: [158, 548, 545, 566]
+      polygon: [[158, 548], [545, 548], [545, 566], [158, 566]]
+    - text: ' корпусса'
+      bbox: [272, 570, 340, 588]
+      polygon: [[272, 570], [340, 570], [340, 588], [272, 588]]
+    - text: (вариант 1).
+      bbox: [262, 588, 402, 606]
+      polygon: [[262, 588], [402, 588], [402, 606], [262, 606]]
+    - text: 35. Насечки заданного разрушения на внутренней
+      bbox: [645, 526, 890, 544]
+      polygon: [[645, 526], [890, 526], [890, 544], [645, 544]]
+    - text: поверхности боковой стенки
+      bbox: [635, 548, 892, 566]
+      polygon: [[635, 548], [892, 548], [892, 566], [635, 566]]
+    - text: ' корпусса (вариант 2).'
+      bbox: [648, 568, 878, 586]
+      polygon: [[648, 568], [878, 568], [878, 586], [648, 586]]
+    - text: Гермоэлемент (см. 36, 37) состоит из корпуса с крышками и зажигательного
+      bbox: [110, 610, 942, 628]
+      polygon: [[110, 610], [942, 610], [942, 628], [110, 628]]
+    - text: заряда. Масса снаряженного гермоэлемента 182,5 г.
+      bbox: [110, 632, 645, 650]
+      polygon: [[110, 632], [645, 632], [645, 650], [110, 650]]
+    - text: Изображение 36. Гермоэлемент боевой части ОФЗБЧ-50.
+      bbox: [272, 745, 728, 763]
+      polygon: [[272, 745], [728, 745], [728, 763], [272, 763]]
+    - text: Корпус гермоэлемента представляет собой цилиндрическую алюминиевую
+      bbox: [168, 773, 945, 791]
+      polygon: [[168, 773], [945, 773], [945, 791], [168, 791]]
+    - text: трубку диаметром 22 мм, длиной – 270 мм, закрытую алюминиевыми крышками
+      bbox: [110, 795, 948, 813]
+      polygon: [[110, 795], [948, 795], [948, 813], [110, 813]]
+    - text: с двух сторон. Гермоэлемент снабжен зажигательным зарядом массой 137 г (см.
+      bbox: [110, 817, 942, 835]
+      polygon: [[110, 817], [942, 817], [942, 835], [110, 835]]
+    - text: 37). Заряд гермоэлемента – вещество, в состав которого входит перхлорат бария,
+      bbox: [110, 839, 948, 857]
+      polygon: [[110, 839], [948, 839], [948, 857], [110, 857]]
+    - text: титан и цирконий. Гермоэлементы боевых частей ОФЗБЧ-50 снаряжаются
+      bbox: [110, 861, 945, 879]
+      polygon: [[110, 861], [945, 861], [945, 879], [110, 879]]
+    - text: зажигательными веществами «ОП10», «ОП13»,
+      bbox: [110, 883, 592, 901]
+      polygon: [[110, 883], [592, 883], [592, 901], [110, 901]]
+    - text: '"ОП15", «ОП8», «ОП1». Вероятно, применяются и другие зажиганияльных'
+      bbox: [110, 905, 945, 923]
+      polygon: [[110, 905], [945, 905], [945, 923], [110, 923]]
+    - text: веществ для снаряжения гермоэлементов ОФЗБЧ-50.
+      bbox: [110, 927, 655, 945]
+      polygon: [[110, 927], [655, 927], [655, 945], [110, 945]]
+    - text: t.me/skaz_engineera
+      bbox: [110, 968, 342, 990]
+      polygon: [[110, 968], [342, 968], [342, 990], [110, 990]]
+    - text: t.me/combat_engineer
+      bbox: [632, 968, 865, 990]
+      polygon: [[632, 968], [865, 968], [865, 990], [632, 990]]
+  plain-text-ocr:
+    text: |-
+      11
+
+      Корпус и крышки корпуса изготовлены из стали. Длина корпуса – 350 мм, диаметр (по фланцу донной крышки) – 250 мм. Крышки ввинчиваются в корпус по резьбе. В центре главной крышки размещен зажигательный стакан с детонатором (цилиндрическая шашка гексогена диаметром 42 мм, высотой 45 мм, массой 102 г). Донная крышка имеет фланец с отверстиями и резьбовыми шпильками для крепления к шпангоуту БПЛА. На внутренней поверхности корпуса нанесены насечки заданного разрушения. К началу марта 2025 г. встречается два варианта нанесения насечек: вариант 1 – только кольцевые канавки по всей внутренней поверхности корпуса (см. рисунок 34), вариант 2 – кольцевые канавки на оживающих частях корпуса, кольцевые и продольные канавки на цилиндрической части корпуса (см. рисунок 35).
+
+      34. Насечки заданного разрушения на внутренней поверхности боковой стенки корпуса (вариант 1).
+
+      35. Насечки заданного разрушения на внутренней поверхности боковой корпуса корпуса (вариант 2).
+
+      Гермоэлемент (см. 36, 37) состоит из корпуса с крышками и зажигательного заряда. Масса снаряженного гермоэлемента 182,5 г.
+
+      Изображение 36. Гермоэлемент боевой части ОФЗЧ-50.
+
+      Корпус гермоэлемента представляет собой цилиндрическую алюминиевую трубку диаметром 22 мм, длиной – 270 мм, закрытую алюминиевыми крышками с двух сторон. Гермоэлемент снабжен зажигательным зарядом массой 137 г (см. 37). Заряд гермоэлемента – вещество, в состав которого входит перхлорат бария, титан и цирконий. Гермоэлементы боевых частей ОФЗЧ-50 снаряжаются зажигательными веществами «ОП10», «ОП13», "ОП15", "ОП8", "ОП1". Вероятно, применяются и другие варианты зажигательных веществ для снаряжения гермоэлементов ОФЗЧ-50.
+
+      [WATERMARK] t.me/skaz_engineera
+      [WATERMARK] t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned or printed document page (page number "11" at the top), written in Russian, that appears to be a technical analysis of military hardware. Specifically, it describes the construction of a warhead body (designated ОФЗЧ-50) and its components, accompanied by three labeled photographs. Two Telegram watermarks appear at the bottom.
+
+      ## Text (transcribed)
+
+      **Page 11**
+
+      "Корпус и крышки корпуса изготовлены из стали. Длина корпуса – 350 мм, диаметр (по фланцу донной крышки) – 250 мм. Крышки ввинчиваются в корпус по резьбе. В центре главной крышки размещен зажигательный стакан с детонатором (цилиндрическая шашка гексогенном диаметром 42 мм, высотой 45 мм, массой 102 г). Донная крышка имеет фланец с отверстиями и резьбовыми шпилками для крепления к шпангоуту БПЛА. На внутренней поверхности корпуса нанесены насечки заданного разрушения. К началу марта 2025 г. встречается два варианта нанесения насечек: вариант 1 – только кольцевые канавки по всей внутренней поверхности корпуса (см. рисунок 34), вариант 2 – кольцевые канавки на оживающих частях корпуса, кольцевые и продольные канавки на цилиндрической части корпуса (см. рисунок 35)."
+
+      *(Translation summary: Describes a steel body and caps, 350 mm long, 250 mm diameter at the bottom cap flange; threaded caps; an ignition cup with a hexogen detonator charge (42 mm diameter, 45 mm high, 102 g) in the center of the main cap; the bottom cap has a flange with holes and threaded studs for mounting to an UAV rib; internal "controlled destruction" notches; two notch variants as of March 2025.)*
+
+      **Image captions:**
+
+      - **34.** Насечки заданного разрушения на внутренней поверхности боковой стенки корпуса (вариант 1). *(Notches of controlled destruction on the inner surface of the side wall of the body (option 1).)*
+      - **35.** Насечки заданного разрушения на внутренней поверхности боковой стенки корпуса (вариант 2). *(Notches of controlled destruction on the inner surface of the side wall of the body (option 2).)*
+
+      "Гермоэлемент (см. 36, 37) состоит из корпуса с крышками и зажигательного заряда. Масса снаряженного гермоэлемента 182,5 г."
+
+      *(Translation summary: The hermetic/sealing element consists of a body with caps and an ignition charge; the charged element weighs 182.5 g.)*
+
+      - **Изображение 36.** Гермоэлемент боевой части ОФЗЧ-50. *(Image 36. Hermetic element of the warhead ОФЗЧ-50.)*
+
+      "Корпус гермоэлемента представляет собой цилиндрическую алюминиевую трубку диаметром 22 мм, длиной – 270 мм, закрытую алюминиевыми крышками с двух сторон. Гермоэлемент снабжен зажигательным зарядом массой 137 г (см. 37). Заряд гермоэлемента – вещество, в состав которого входит перхлорат бария, титан и цирконий. Гермоэлементы боевых частей ОФЗЧ-50 снаряжаются зажигательными веществами «ОП10», «ОП13», «ОП15», «ОП8», «ОП1». Вероятно, применяются и другие вариантов зажигательных веществ для снаряжения гермоэлементов ОФЗЧ-50."
+
+      *(Translation summary: The hermetic element's body is a 22 mm diameter, 270 mm long aluminum tube closed by aluminum caps on both sides; it carries a 137 g ignition charge of barium perchlorate, titanium, and zirconium; charges of type "ОП10", "ОП13", "ОП15", "ОП8", "ОП1" are used.)*
+
+      **Footer:** t.me/skaz_engineera (left); t.me/combat_engineer (right)
+
+      ## Image details
+
+      - **Figure 34 (left):** A photograph looking into an open, cut-away metal cylinder. A central cylindrical protrusion (the ignition cup/detonator assembly) rises from the top; the inner side walls show visible cuts/notches. The metal is gray/silver with some surface wear.
+      - **Figure 35 (right):** A close-up of a metal interior surface showing a series of concentric circular grooves/rings, with some vertical lines visible.
+      - **Figure 36 (center):** A long, smooth aluminum cylinder lying horizontally, with a yellow measuring tape/ruler placed directly beneath it for scale. The tube has rounded end caps.
+
+      ## Notable context
+
+      The document is a technical description of components (body, ignition charge, hermetic ignition element) of what appears to be a drone-launched warhead (ОФЗЧ-50, a fragmentation-incendiary type), referencing "БПЛА" (unmanned aerial vehicle). It is dated material reference (March 2025).
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[TEXT] page | content | 11'
+    - '[TEXT] paragraph 1 | content | Корпус и крышки корпуса изготовлены из стали. Длина корпуса – 350 мм, диаметр (по фланцу
+      донной крышки) – 250 мм. Крышки ввинчиваются в корпус по резьбе. В центре главной крышки размещен зажигательный стакан
+      с детонатором (цилиндрическая шашка гексогена диаметром 42 мм, высотой 45 мм, массой 102 г). Донная крышка имеет фланец
+      с отверстиями и резьбовыми шпильками для крепления к шпангоуту БПЛА. На внутренней поверхности корпуса нанесены насечки
+      заданного разрушения. К началу марта 2025 г. встречается два варианта нанесения насечек: вариант 1 – только кольцевые
+      канавки по всей внутренней поверхности корпуса (см. рисунок 34), вариант 2 – кольцевые канавки на оживающих частях корпуса,
+      кольцевые и продольные канавки на цилиндрической части корпуса (см. рисунок 35).'
+    - '[TEXT] caption 34 | content | 34. Насечки заданного разрушения на внутренней поверхности боковой корпуса (вариант 1).'
+    - '[TEXT] caption 35 | content | 35. Насечки заданного разрушения на внутренней поверхности боковой корпуса (вариант 2).'
+    - '[TEXT] paragraph 2 | content | Гермоэлемент (см. 36, 37) состоит из корпуса с крышками и зажигательного заряда. Масса
+      снаряженного гермоэлемента 182,5 г.'
+    - '[TEXT] image 36 caption | content | Изображение 36. Гермоэлемент боевой части ОФЗЧ-50.'
+    - '[TEXT] paragraph 3 | content | Корпус гермоэлемента представляет собой цилиндрическую алюминиевую трубку диаметром
+      22 мм, длиной – 270 мм, закрытую алюминиевыми крышками с двух сторон. Гермоэлемент снабжен зажигательным зарядом массой
+      137 г (см. 37). Заряд гермоэлемента – вещество, в состав которого входит перхлорат бария, титан и цирконий. Гермоэлементы
+      боевых частей ОФЗЧ-50 снаряжаются зажигательными веществами «ОП10», «ОП13», "ОП15", "ОП8", "ОП1". Вероятно, применяются
+      и другие зажигания зажигательных веществ для снаряжения гермоэлементов ОФЗЧ-50.'
+    - '[OBJECT] photograph 34 |  | interior of a cylindrical metal body'
+    - '[OBJECT] photograph 35 |  | interior of a cylindrical body'
+    - '[OBJECT] photograph 36 |  | cylindrical metal tube'
+    - '[OBJECT] ruler | color | yellow'
+    - '[POSITION] photograph 34 | location | center-left'
+    - '[POSITION] photograph 35 | location | center-right'
+    - '[POSITION] photograph 36 | location | lower-center'
+    - '[POSITION] ruler | relative position | below the tube in photograph 36'
+    - '[DATA] paragraph 1 | body length | 350 мм'
+    - '[DATA] paragraph 1 | diameter | 250 мм'
+    - '[DATA] paragraph 1 | hexogen charge diameter | 42 мм'
+    - '[DATA] paragraph 1 | hexogen charge height | 45 мм'
+    - '[DATA] paragraph 1 | hexogen charge mass | 102 г'
+    - '[DATA] paragraph 2 | hermetic element mass | 182,5 г'
+    - '[DATA] paragraph 3 | tube diameter | 22 мм'
+    - '[DATA] paragraph 3 | tube length | 270 мм'
+    - '[DATA] paragraph 3 | ignition charge mass | 137 г'
+    - '[DATA] paragraph 3 | ignition substances | «ОП10», «ОП13», "ОП15", "ОП8", "ОП1"'
+    - '[WATERMARK] watermark | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark | content | t.me/combat_engineer'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+  empty:
+    text: |-
+      This is page 11 of a Russian-language technical documentation report (watermarked as from Telegram channels documenting military hardware — likely analyzing debris/components of a kamikaze drone such as a Shahed/Geran-type UAV). Here's what it describes:
+
+      ## Summary of the content
+
+      **Warhead body (main charge)**
+      - Steel body and caps, 350 mm long, 250 mm diameter (at the bottom-cap flange)
+      - Caps screw in by thread
+      - Center of the main cap holds an ignition cup with a detonator: a cylindrical **hexogen (HMX)** charge, 42 mm diameter, 45 mm high, 102 g
+      - The bottom cap has a flange with holes and threaded studs for mounting to the drone's frame rib (шпангоут)
+      - **Controlled-fragmentation scoring** is cut into the inner wall — two variants observed as of early March 2025:
+        - *Variant 1* (Fig. 34): only circumferential grooves over the entire inner surface
+        - *Variant 2* (Fig. 35): circumferential grooves on the ribbed sections plus circumferential and longitudinal grooves on the cylindrical section
+
+      **"Гермоэлемент" (sealing element) — incendiary charge for the ОФБЧ-50 warhead**
+      - Cylindrical aluminum tube, 22 mm diameter, 270 mm long, capped at both ends
+      - Total loaded weight: 182.5 g; incendiary charge itself: 137 g
+      - Charge composition: **barium perchlorate, titanium, and zirconium** (a pyrotechnic/incendiary mix)
+      - Reported charge designations: «ОП10», «ОП13», «ОП15», «ОП8», «ОП1»
+
+      ## What this is
+      This is a forensic/identification guide used to recognize a specific warhead variant (ОФБЧ-50, ~50 kg fragmentation-fuselage type) from recovered components — noting physical dimensions, the HE detonator charge, the fragmentation-scoring pattern, and the incendiary sealing element.
+
+      ---
+
+      Is there something specific you'd like me to do with this — a full line-by-line translation, an explanation of any part, or context about what type of drone/system this belongs to?

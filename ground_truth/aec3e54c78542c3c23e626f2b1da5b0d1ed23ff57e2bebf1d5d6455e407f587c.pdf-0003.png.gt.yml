@@ -1,0 +1,152 @@
+# ocr-bench ground truth (schema v1), generated from 1796720431_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0003.png
+sha256: 018600d1937fb698734e13268233d90697d20369d24ba61b916debd3ecdafbfb
+prompts:
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | diagram'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | grayscale'
+    - '[OBJECT] drone 1 | color | gray'
+    - '[OBJECT] drone 2 | color | gray'
+    - '[OBJECT] drone 3 | color | gray'
+    - '[OBJECT] drone 4 | color | gray'
+    - '[OBJECT] drone 5 | color | gray'
+    - '[OBJECT] drone 1 | shape | boxy frame'
+    - '[OBJECT] drone 2 | shape | pointed nose'
+    - '[OBJECT] drone 3 | shape | pointed nose'
+    - '[OBJECT] drone 4 | shape | pointed nose'
+    - '[OBJECT] drone 5 | shape | pointed nose'
+    - '[OBJECT] drone 1 | state | two views shown'
+    - '[OBJECT] drone 2 | state | two views shown'
+    - '[OBJECT] drone 3 | state | two views shown'
+    - '[OBJECT] drone 4 | state | two views shown'
+    - '[OBJECT] drone 5 | state | two views shown'
+    - '[OBJECT] text block 1 | size | large'
+    - '[OBJECT] text block 2 | size | large'
+    - '[OBJECT] gray box 1 | color | gray'
+    - '[OBJECT] gray box 1 | size | large'
+    - '[COUNT] drone illustration | number | 5'
+    - '[COUNT] text block | number | 17'
+    - '[POSITION] title | location | top-left'
+    - '[POSITION] drone 1 | location | top-left'
+    - '[POSITION] drone 2 | location | top-center'
+    - '[POSITION] drone 3 | location | top-right'
+    - '[POSITION] drone 4 | location | bottom-left'
+    - '[POSITION] drone 5 | location | bottom-center'
+    - '[POSITION] drone 4 | relative position | below drone 1'
+    - '[POSITION] drone 5 | relative position | below drone 2'
+    - '[POSITION] gray box 1 | location | bottom-right'
+    - '[POSITION] gray box 1 | relative position | right of drone 5'
+    - '[POSITION] page number | location | bottom-left'
+    - '[SETTING] image | background | white'
+    - '[TEXT] title | content | Виды и характеристики FPV-дронов «КВН»'
+    - '[TEXT] drone 1 heading | content | 5 дюймов'
+    - '[TEXT] drone 1 subtitle | content | катушка 7 км'
+    - '[TEXT] drone 1 body | content | Штатный аккумулятор LiHV 7500 мАч 6S обеспечивает полет 7 мин. с макс. грузопъемностью
+      1,5 кг. Длина катушки 7 км. Изображение с камеры Full HD 1920×1080.'
+    - '[TEXT] drone 2 heading | content | 10 дюймов'
+    - '[TEXT] drone 2 subtitle | content | катушка 16 км'
+    - '[TEXT] drone 2 body | content | Штатный аккумулятор 2 шт. LiHV 7500 мАч 6S обеспечивает полет 16 мин. с макс. грузопъемностью
+      2 кг. Длина катушки 16 км. Изображение с камеры Full HD 1920×1080.'
+    - '[TEXT] drone 3 heading | content | 10 дюймов'
+    - '[TEXT] drone 3 subtitle | content | катушка 23 км'
+    - '[TEXT] drone 3 body | content | Штатный аккумулятор 3 шт. LiHV 7500 мАч 6S обеспечивает полет 23 мин. с макс. грузопъемностью
+      1,5 кг. Длина катушки 23 км. Изображение с камеры Full HD 1920×1080.'
+    - '[TEXT] drone 4 heading | content | 10 дюймов'
+    - '[TEXT] drone 4 subtitle | content | катушка 16 км тепловизионный'
+    - '[TEXT] drone 4 body | content | Штатный аккумулятор 2 шт. LiHV 7500 мАч 6S обеспечивает полет 16 мин. с макс. грузопъемностью
+      2 кг. Длина катушки 16 км. Изображение с камеры Full HD 1920×1080. Тепловизор 640x512 50 Гц 12 μ.'
+    - '[TEXT] drone 5 heading | content | 10 дюймов'
+    - '[TEXT] drone 5 subtitle | content | катушка 23 км тепловизионный'
+    - '[TEXT] drone 5 body | content | Штатный аккумулятор 3 шт. LiHV 7500 мАч 6S обеспечивает полет 23 мин. с макс. грузопъемностью
+      1,5 кг. Длина катушки 23 км. Изображение с камеры Full HD 1920×1080. Тепловизор 640x512 50 Гц 12 μ.'
+    - '[TEXT] gray box heading | content | 1 комплект дронов «КВН» 10 дюймов'
+    - '[TEXT] gray box line 1 | content | 6 шт. FPV-дрон «КВН» 10''⁺;'
+    - '[TEXT] gray box line 2 | content | 6 шт. катушка для дрона;'
+    - '[TEXT] gray box line 3 | content | 12 АКБ (16 км) / 18 АКБ (23 км);'
+    - '[TEXT] gray box line 4 | content | 12 шт. винт CW 10''⁺;'
+    - '[TEXT] gray box line 5 | content | 12 шт. винт CCW 10''⁺;'
+    - '[TEXT] gray box line 6 | content | 100 шт. стяжка 8×700 мм;'
+    - '[TEXT] gray box line 7 | content | 100 шт. стяжка 3,5×150 мм;'
+    - '[TEXT] gray box line 8 | content | 1 шт. гаечный ключ 8 мм;'
+    - '[TEXT] gray box line 9 | content | 10 шт. запасные гайки М5;'
+    - '[TEXT] gray box line 10 | content | 1 шт. скотч армированный 50 м;'
+    - '[TEXT] gray box line 11 | content | 2 шт. коннектор FC/UCP.'
+    - '[TEXT] page number | content | 4'
+    - '[DATA] drone 1 | battery | LiHV 7500 мАч 6S'
+    - '[DATA] drone 1 | flight time | 7 мин'
+    - '[DATA] drone 1 | max payload | 1,5 кг'
+    - '[DATA] drone 1 | reel length | 7 км'
+    - '[DATA] drone 1 | camera | Full HD 1920×1080'
+    - '[DATA] drone 2 | number of batteries | 2 шт.'
+    - '[DATA] drone 2 | flight time | 16 мин'
+    - '[DATA] drone 2 | max payload | 2 кг'
+    - '[DATA] drone 2 | reel length | 16 км'
+    - '[DATA] drone 3 | number of batteries | 3 шт.'
+    - '[DATA] drone 3 | flight time | 23 мин'
+    - '[DATA] drone 3 | max payload | 1,5 кг'
+    - '[DATA] drone 3 | reel length | 23 км'
+    - '[DATA] drone 4 | number of batteries | 2 шт.'
+    - '[DATA] drone 4 | flight time | 16 мин'
+    - '[DATA] drone 4 | max payload | 2 кг'
+    - '[DATA] drone 4 | thermal camera | 640x512 50 Гц 12 μ'
+    - '[DATA] drone 5 | number of batteries | 3 шт.'
+    - '[DATA] drone 5 | flight time | 23 мин'
+    - '[DATA] drone 5 | max payload | 1,5 кг'
+    - '[DATA] drone 5 | thermal camera | 640x512 50 Гц 12 μ'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | infographic'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] drone 1 | color | gray'
+    - '[OBJECT] drone 2 | color | gray'
+    - '[OBJECT] drone 3 | color | gray'
+    - '[OBJECT] drone 4 | color | gray'
+    - '[OBJECT] drone 5 | color | gray'
+    - '[OBJECT] info box | color | gray'
+    - '[COUNT] drone | number | 5'
+    - '[POSITION] drone 1 | location | top-left'
+    - '[POSITION] drone 2 | location | top-center'
+    - '[POSITION] drone 3 | location | top-right'
+    - '[POSITION] heading | location | top'
+    - '[POSITION] column 1 | location | top-left'
+    - '[POSITION] column 2 | location | top-center'
+    - '[POSITION] column 3 | location | top-right'
+    - '[POSITION] info box | location | right'
+    - '[POSITION] column 4 | location | bottom-left'
+    - '[POSITION] column 5 | location | bottom-center'
+    - '[POSITION] page number | location | bottom-left'
+    - '[TEXT] heading | content | Видюймов и характеристики FPV-дронов “КВНН”'
+    - '[TEXT] column 1 header | content | 5 дюймов катушка 7 км'
+    - '[TEXT] column 1 body | content | Штатный аккумулятор LiHV 7500 мАч 6S обеспечивает полет 7 мин. с макс. грузопъемностю
+      1,5 кг. Длина катушки 7 км. Изображение с камеры Full HD 1920×1080.'
+    - '[TEXT] column 2 header | content | 10 дюймов катушка 16 км'
+    - '[TEXT] column 2 body | content | Штатный аккумулятор 2 шт. LiHV 7500 мАч 6S обеспечивает полет 16 мин. с макс. грузопъемностю
+      2 кг. Длина катушки 16 км. Изображение с камеры Full HD 1920×1080.'
+    - '[TEXT] column 3 header | content | 10 дюймов катушка 23 км'
+    - '[TEXT] column 3 body | content | Штатный аккумулятор 3 шт. LiHV 7500 мАч 6S обеспечивает полет 23 мин. с макс. грузопъемностю
+      1,5 кг. Длина катушки 23 км. Изображение с камеры Full HD 1920×1080.'
+    - '[TEXT] column 4 header | content | 10 дюймов катушка 16 км тепловизионниы'
+    - '[TEXT] column 4 body | content | Штатный аккумулятор 2 шт. LiHV 7500 мАч 6S обеспечивает полет 16 мин. с макс. грузопъемностю
+      2 кг. Длина катушки 16 км. Изображение с камеры Full HD 1920×1080. Тепловизионнор 640х512 50 Гц 12 м.'
+    - '[TEXT] column 5 header | content | 10 дюймов катушка 23 км тепловизионниы'
+    - '[TEXT] column 5 body | content | Штатный аккумулятор 3 шт. LiHV 7500 мАч 6S обеспечивает полет 23 мин. с макс. грузопъемностю
+      1,5 кг. Длина катушки 23 км. Изображение с камеры Full HD 1920×1080. Тепловизионнор 640х512 50 Гц 12 м.'
+    - |-
+      [TEXT] info box | content | 1 комплект дронов “КВНН” 10 дюймов
+      6 шт. FPV-дронов “КВНН” 10';
+      6 шт. катушка для дронов;
+      12 АКБ (16 км) / 18 АКБ (23 км);
+      12 шт. винт CW 10';
+      12 шт. винт CCW 10';
+      100 шт. стяжка 8×700 мм;
+      100 шт. стяжка 3,5×150 мм;
+      1 шт. гаечный ключ 8 мм;
+      10 шт. запасные гайки М5;
+      1 шт. скотч армированный 50 м;
+      2 шт. коннектор FC/UCP.
+    - '[TEXT] page number | content | 4'
+    - '[STYLE] image | dominant colors | gray, black, white'

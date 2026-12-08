@@ -26,6 +26,8 @@ from PIL import Image, ImageDraw
 samples_dir = "samples"
 run_results_dir = "run_results"
 image_extensions = ['.png', '.jpg', '.jpeg', '.pdf']
+text_extensions = ['.txt', '.md']
+input_types = ['image', 'text']
 pdf_zoom_factor = 2.0
 
 ollama_url = "http://localhost:11434"
@@ -33,8 +35,9 @@ ollama_timeout = 240
 ollama_loader_timeout = 120
 
 ocr_hub_url = "http://localhost:11435"
-ocr_hub_loader_timeout = 900  # first start may download weights from the Hub
-ocr_hub_suffix = "@ocr-hub"   # appended to hub model names to tell them apart
+ocr_hub_loader_timeout = 900  # first start may download weights from Hugging Face
+ocr_hub_suffix = "@ocr_hub"   # appended to ocr_hub model names
+hub_text_only = set()         # hub models with text input only (filled by get_ocr_hub_models)
 prompts_file = "prompts.yml"
 
 #### function definitions
@@ -72,6 +75,11 @@ def get_available_models() -> list:
         print("\nNo models available, exiting...")
         sys.exit(1)
 
+    for model in models:
+        # /api/tags has no capabilities, /api/show has them (e.g. ['completion', 'vision'])
+        response = requests.post(ollama_url + "/api/show", json = {"model": model['model']})
+        model['capabilities'] = response.json().get('capabilities', ['completion', 'vision'])
+
     return models
 
 
@@ -80,32 +88,45 @@ def get_ocr_hub_models() -> list:
     try:
         response = requests.get(ocr_hub_url + "/api/tags")
     except requests.ConnectionError as e:
-        print("Can't connect to ocr-hub instance!")
+        print("Can't connect to ocr_hub instance!")
         sys.exit(1)
 
     if response.status_code != 200:
-        print("\nCannot get list of models from ocr-hub, exiting...")
+        print("\nCannot get list of models from ocr_hub, exiting...")
         sys.exit(1)
 
-    models = response.json()['models']
+    # models with the 'comparison' capability (e.g. bertscore) are only for compare.py
+    models = [model for model in response.json()['models'] if 'comparison' not in model.get('capabilities', [])]
     for model in models:
         model['hub_id'] = model['model']
+        if 'vision' not in model.get('capabilities', ['vision']):
+            hub_text_only.add(model['model'])
         model['name'] = model['model'] = model['model'] + ocr_hub_suffix
     return models
 
 
 def is_hub_model(model_name: str) -> bool:
-    return ocr_hub_url is not None and model_name.endswith(ocr_hub_suffix)
+    return model_name.endswith(ocr_hub_suffix)
 
 
 def hub_id(model_name: str) -> str:
     return model_name[:-len(ocr_hub_suffix)]
 
 
+def supports_input(model: dict, input_type: str) -> bool:
+    if input_type == 'image':
+        return 'vision' in model.get('capabilities', ['vision'])
+    if is_hub_model(model['model']):
+        return hub_id(model['model']) in hub_text_only   # other ocr_hub models are OCR (image) only
+    return 'completion' in model.get('capabilities', ['completion'])
+
+
 def hub_chat(model_name: str, prompt: str, image: Path):
-    mime = mimetypes.guess_type(str(image))[0] or "image/png"
-    content = [{"type": "image_url", "image_url": {"url": "data:{};base64,{}".format(
-        mime, base64.b64encode(Path(image).read_bytes()).decode())}}]
+    content = []
+    if image is not None:   # text input: the file content is already in the prompt
+        mime = mimetypes.guess_type(str(image))[0] or "image/png"
+        content = [{"type": "image_url", "image_url": {"url": "data:{};base64,{}".format(
+            mime, base64.b64encode(Path(image).read_bytes()).decode())}}]
     if prompt.strip():
         content.append({"type": "text", "text": prompt})
     response = requests.post(ocr_hub_url + "/v1/chat/completions", timeout = ollama_timeout, json = {
@@ -126,14 +147,14 @@ def list_models(models: list) -> None:
         print("    [" + str(i) + "] " + models[i]['name'])
 
 
-def get_list_of_files(samples_dir: str, image_extensions: list) -> list:
+def get_list_of_files(samples_dir: str, extensions: list) -> list:
     samples_path = Path(samples_dir)
     samples_path = samples_path.expanduser()
     
     files = [
         { 'path': path, 'hash': sha256(path.read_bytes()).hexdigest() }
         for path in samples_path.glob('*')
-        if path.is_file() and path.suffix.lower() in image_extensions
+        if path.is_file() and path.suffix.lower() in extensions
     ]
 
     files = sorted(files, key=lambda file: file['path'].name)
@@ -208,7 +229,7 @@ def unload_models(model_to_keep: str, loader: Client) -> None:
     # use empty string in model_to_keep to unload all models
     if ocr_hub_url:
         # llama-swap unloads all its models at once; load times are measured cold
-        print('Unloading ocr-hub models (if any)')
+        print('Unloading ocr_hub models (if any)')
         requests.get(ocr_hub_url + "/unload")
     ps = loader.ps()
     already_found = False
@@ -251,21 +272,17 @@ def pynvml_init() -> None:
     deviceCount = nvmlDeviceGetCount()
     for i in range(deviceCount):
         handle = nvmlDeviceGetHandleByIndex(i)
-        handle = nvmlDeviceGetHandleByIndex(i)
         info = nvmlDeviceGetMemoryInfo(handle)
         print('\tDevice {} : {} /Total mem: {:.2f}GB /Used mem: {:.2f}GB /Free mem: {:.2f}GB'.format(i, nvmlDeviceGetName(handle), info.total/pow(1024,3), info.used/pow(1024,3), info.free/pow(1024,3)))
     print()
 
-
-args = sys.argv[1:]
-options = "d"
-long_options = ["dry-run"]
 
 parser = argparse.ArgumentParser()
 parser.add_argument("-d", "--dry-run", help = "Dry run, only list files & models", action = "store_true")
 parser.add_argument("-m", "--all-models", help = "Select all models", action = "store_true")
 parser.add_argument("-f", "--all-files", help = "Select all files", action = "store_true")
 parser.add_argument("-p", "--all-prompts", help = "Select all prompts", action = "store_true")
+parser.add_argument("-t", "--input", help = "Input type: image or text (default: asked, image for dry run or -m -f -p)", choices = input_types)
 parser.add_argument("-i", "--iterations", help = "Number of times each model is run (default: 1)", nargs='?', const=1, type=int)
 args = parser.parse_args()
 
@@ -284,20 +301,30 @@ def main() -> int:
     if len(models) < 1:
         print("\nNo models available, exiting...")
         sys.exit(1)
-    files = get_list_of_files(samples_dir, image_extensions)
     prompts = get_prompts(prompts_file)
 
     print("########")
     if ollama_version:
         print("Ollama version: {}".format(ollama_version))
-    print("ocr-hub: {}".format(ocr_hub_url))
+    print("ocr_hub: {}".format(ocr_hub_url))
     pynvml_init()
 
     if args.dry_run:
         print("Dry run mode...\n")
 
+    input_type = args.input
+    if not input_type:
+        input_type = 'image'
+
+    models = [model for model in models if supports_input(model, input_type)]
+    if len(models) < 1:
+        print("\nNo models available for {} input, exiting...".format(input_type))
+        sys.exit(1)
+    files = get_list_of_files(samples_dir, image_extensions if input_type == 'image' else text_extensions)
+
     if (args.all_files and args.all_models and args.all_prompts) or args.dry_run:
         print("########")
+        print("Input: {}".format(input_type))
         print("Available model(s):")
         list_models(models)
 
@@ -341,7 +368,7 @@ def main() -> int:
             sys.exit(1)
 
     if args.dry_run:
-        sys.exit(1)
+        sys.exit(0)
 
     files = convert_pdfs(files, pdf_zoom_factor)
     
@@ -350,6 +377,7 @@ def main() -> int:
         for file in files
     ]
 
+    results["input"] = input_type
     results["models"] = models
     results["prompts"] = prompts
     results["results"] = []
@@ -370,8 +398,11 @@ def main() -> int:
                 image_begin_time = datetime.datetime.now()
                 current_result['start_time'] = image_begin_time.strftime('%Y/%m/%d %H:%M:%S.%f')
                 try:
+                    content, images = prompt['prompt'], [file['path']]
+                    if input_type == 'text':
+                        content, images = prompt['prompt'] + "\n\n" + file['path'].read_text(), []
                     if is_hub_model(model_name):
-                        response = hub_chat(model_name, prompt['prompt'], file['path'])
+                        response = hub_chat(model_name, content, images[0] if images else None)
                         if response.ocr:
                             current_result['ocr_hub_response'] = response.ocr
                     else:
@@ -380,8 +411,8 @@ def main() -> int:
                             messages = [
                                 {
                                     'role': 'user',
-                                    'content': prompt['prompt'],
-                                    'images': [file['path']],
+                                    'content': content,
+                                    'images': images,
                                     'temperature': 0,
                                     'seed': 42
                                 }
@@ -405,7 +436,7 @@ def main() -> int:
                         items = json_response['items']
                         model_response_bboxes = [ item['bbox'] for item in items ]
                     except:
-                        print("Badly formatted JSON response")
+                        print("No valid JSON structure found in response")
                         current_result['model_response'] = response.message.content
 
                 results['results'].append(current_result)

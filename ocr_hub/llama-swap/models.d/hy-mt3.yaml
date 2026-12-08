@@ -1,0 +1,18 @@
+# Hy-MT3 30B-A3B translation model (GGUF), served by llama.cpp itself: no venv, no backend.
+#   https://huggingface.co/tencent/Hy-MT3-30B-A3B-GGUF
+# Needs llama.cpp on PATH:  curl -LsSf https://llama.app/install.sh | sh
+# The first start downloads the weights (Q4_K_M: 19.5 GB; Q8_0: 32.8 GB).
+models:
+  "hy-mt3":
+    name: "Hy-MT3 30B-A3B (translation, llama.cpp)"
+    description: "Text translation between 102 languages; tolerant to OCR errors"
+    macros:
+      llama_serve: "llama serve"            # or "llama-server" (same flags), or an absolute path
+      quant: "Q4_K_M"
+    cmd: |
+      ${llama_serve} -hf tencent/Hy-MT3-30B-A3B-GGUF:${quant}
+      --host 127.0.0.1 --port ${PORT} --alias ${MODEL_ID}
+      --jinja -c 8192 -n 4096
+      --temp 0.7 --top-p 1.0 --top-k 0 --repeat-penalty 1.0
+    ttl: 300
+    capabilities: { in: [text], out: [text] }

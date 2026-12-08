@@ -1,0 +1,470 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0020.png
+sha256: cfa39c8370335f9dd638d715e5180a255eebdaef06637efe6ce8e206928e81df
+prompts:
+  json-bboxes:
+    items:
+    - text: Боевой вылет
+      bbox: [73, 31, 365, 66]
+      polygon: [[73, 31], [365, 31], [365, 66], [73, 66]]
+    - text: на засаду
+      bbox: [73, 69, 272, 106]
+      polygon: [[73, 69], [272, 69], [272, 106], [73, 106]]
+    - text: ACRO
+      bbox: [96, 153, 133, 164]
+      polygon: [[96, 153], [133, 153], [133, 164], [96, 164]]
+    - text: '10:48'
+      bbox: [96, 166, 128, 178]
+      polygon: [[96, 166], [128, 166], [128, 178], [96, 178]]
+    - text: 0 alt m
+      bbox: [96, 180, 148, 192]
+      polygon: [[96, 180], [148, 180], [148, 192], [96, 192]]
+    - text: 21.5 V3.58 V
+      bbox: [306, 153, 394, 164]
+      polygon: [[306, 153], [394, 153], [394, 164], [306, 164]]
+    - text: НАРОДНЫЙ ФРОНТ
+      bbox: [553, 153, 598, 168]
+      polygon: [[553, 153], [598, 153], [598, 168], [553, 168]]
+    - text: Места посадки
+      bbox: [309, 224, 360, 247]
+      polygon: [[309, 224], [360, 224], [360, 247], [309, 247]]
+    - text: 45 %
+      bbox: [506, 277, 537, 290]
+      polygon: [[506, 277], [537, 277], [537, 290], [506, 290]]
+    - text: 8173 mAh
+      bbox: [506, 291, 571, 303]
+      polygon: [[506, 291], [571, 291], [571, 303], [506, 303]]
+    - text: 45.3 A
+      bbox: [506, 305, 550, 317]
+      polygon: [[506, 305], [550, 305], [550, 317], [506, 317]]
+    - text: 'roll : 4.4'
+      bbox: [506, 319, 561, 331]
+      polygon: [[506, 319], [561, 319], [561, 331], [506, 331]]
+    - text: 'pitch: 6.4'
+      bbox: [506, 333, 568, 345]
+      polygon: [[506, 333], [568, 333], [568, 345], [506, 345]]
+    - text: 'SN: 97933774'
+      bbox: [506, 347, 593, 359]
+      polygon: [[506, 347], [593, 347], [593, 359], [506, 359]]
+    - text: link-ok
+      bbox: [96, 301, 150, 313]
+      polygon: [[96, 301], [150, 301], [150, 313], [96, 313]]
+    - text: RX:-0.635
+      bbox: [96, 315, 160, 327]
+      polygon: [[96, 315], [160, 315], [160, 327], [96, 327]]
+    - text: TX:2.185
+      bbox: [96, 329, 158, 341]
+      polygon: [[96, 329], [158, 329], [158, 341], [96, 341]]
+    - text: 'FW: 1.3'
+      bbox: [96, 343, 138, 355]
+      polygon: [[96, 343], [138, 343], [138, 355], [96, 355]]
+    - text: 'FPS: 30'
+      bbox: [323, 349, 375, 361]
+      polygon: [[323, 349], [375, 349], [375, 361], [323, 361]]
+    - text: При выборе места для минной засады самое важное —
+      bbox: [73, 390, 600, 409]
+      polygon: [[73, 390], [600, 390], [600, 409], [73, 409]]
+    - text: выбрать правильную точку для подсадки и подлететь к
+      bbox: [73, 412, 600, 431]
+      polygon: [[73, 412], [600, 412], [600, 431], [73, 431]]
+    - text: ней, уложив оптоволокно с минимальным риском
+      bbox: [73, 434, 565, 453]
+      polygon: [[73, 434], [565, 434], [565, 453], [73, 453]]
+    - text: разрыва из-за передвижения техники по выбранной
+      bbox: [73, 456, 586, 475]
+      polygon: [[73, 456], [586, 456], [586, 475], [73, 475]]
+    - text: дороге.
+      bbox: [73, 478, 131, 497]
+      polygon: [[73, 478], [131, 478], [131, 497], [73, 497]]
+    - text: Во-первых, нужно подлетать, прокладывая оптоволокно
+      bbox: [73, 510, 600, 529]
+      polygon: [[73, 510], [600, 510], [600, 529], [73, 529]]
+    - text: по обочине. Садитесь аккуратно, мягко, движение дро-
+      bbox: [73, 532, 595, 551]
+      polygon: [[73, 532], [595, 532], [595, 551], [73, 551]]
+    - text: на должны идти вперед и вниз. Подобная посадка ис-
+      bbox: [73, 554, 600, 573]
+      polygon: [[73, 554], [600, 554], [600, 573], [73, 573]]
+    - text: ключит наматывание волокна на винты, а также акти-
+      bbox: [73, 576, 600, 595]
+      polygon: [[73, 576], [600, 576], [600, 595], [73, 595]]
+    - text: вацию контактного замыкателя и ранний подрыв.
+      bbox: [73, 598, 540, 617]
+      polygon: [[73, 598], [540, 598], [540, 617], [73, 617]]
+    - text: Во-вторых, садиться на дорогу необходимо по направ-
+      bbox: [73, 619, 600, 638]
+      polygon: [[73, 619], [600, 619], [600, 638], [73, 638]]
+    - text: лению движения техники, чтобы при ее появлении
+      bbox: [73, 641, 555, 660]
+      polygon: [[73, 641], [555, 641], [555, 660], [73, 660]]
+    - text: взлететь и по прямой траектории зайти в капот.
+      bbox: [73, 663, 538, 682]
+      polygon: [[73, 663], [538, 663], [538, 682], [73, 682]]
+    - text: ВКЛ.
+      bbox: [681, 308, 705, 320]
+      polygon: [[681, 308], [705, 308], [705, 320], [681, 320]]
+    - text: ВЫКЛ.
+      bbox: [681, 337, 705, 349]
+      polygon: [[681, 337], [705, 337], [705, 349], [681, 349]]
+    - text: Disarm
+      bbox: [728, 479, 777, 493]
+      polygon: [[728, 479], [777, 479], [777, 493], [728, 493]]
+    - text: Производите дизарм
+      bbox: [657, 600, 859, 619]
+      polygon: [[657, 600], [859, 600], [859, 619], [657, 619]]
+    - text: двигателей после
+      bbox: [657, 622, 836, 641]
+      polygon: [[657, 622], [836, 622], [836, 641], [657, 641]]
+    - text: посадки дрона
+      bbox: [657, 644, 829, 663]
+      polygon: [[657, 644], [829, 644], [829, 663], [657, 663]]
+    - text: Не рекомендовано взле-
+      bbox: [657, 670, 863, 689]
+      polygon: [[657, 670], [863, 670], [863, 689], [657, 689]]
+    - text: тать с позиции под углом
+      bbox: [657, 692, 863, 711]
+      polygon: [[657, 692], [863, 692], [863, 711], [657, 711]]
+    - text: более 45° к цели, напри-
+      bbox: [657, 714, 863, 733]
+      polygon: [[657, 714], [863, 714], [863, 733], [657, 733]]
+    - text: мер, с края обочины или
+      bbox: [657, 736, 863, 755]
+      polygon: [[657, 736], [863, 736], [863, 755], [657, 755]]
+    - text: с поля — высок риск про-
+      bbox: [657, 758, 863, 777]
+      polygon: [[657, 758], [863, 758], [863, 777], [657, 777]]
+    - text: маха из-за некорректно-
+      bbox: [657, 780, 863, 799]
+      polygon: [[657, 780], [863, 780], [863, 799], [657, 799]]
+    - text: го расчета угла атаки или
+      bbox: [657, 802, 863, 821]
+      polygon: [[657, 802], [863, 802], [863, 821], [657, 821]]
+    - text: ухода цели из зоны пора-
+      bbox: [657, 824, 863, 843]
+      polygon: [[657, 824], [863, 824], [863, 843], [657, 843]]
+    - text: жения.
+      bbox: [657, 846, 722, 865]
+      polygon: [[657, 846], [722, 846], [722, 865], [657, 865]]
+    - text: Всегда имейте несколько
+      bbox: [657, 867, 863, 886]
+      polygon: [[657, 867], [863, 867], [863, 886], [657, 886]]
+    - text: готовых к вылету «КВН»
+      bbox: [657, 889, 863, 908]
+      polygon: [[657, 889], [863, 889], [863, 908], [657, 908]]
+    - text: для добивания и объек-
+      bbox: [657, 911, 863, 930]
+      polygon: [[657, 911], [863, 911], [863, 930], [657, 930]]
+    - text: тивного контроля пора-
+      bbox: [657, 933, 863, 952]
+      polygon: [[657, 933], [863, 933], [863, 952], [657, 952]]
+    - text: жения техники.
+      bbox: [657, 955, 802, 974]
+      polygon: [[657, 955], [802, 955], [802, 974], [657, 974]]
+    - text: ACRO
+      bbox: [96, 718, 133, 729]
+      polygon: [[96, 718], [133, 718], [133, 729], [96, 729]]
+    - text: '11:52'
+      bbox: [96, 731, 128, 743]
+      polygon: [[96, 731], [128, 731], [128, 743], [96, 743]]
+    - text: 0 alt m
+      bbox: [96, 745, 148, 757]
+      polygon: [[96, 745], [148, 745], [148, 757], [96, 757]]
+    - text: 21.1 V3.52 V
+      bbox: [306, 718, 394, 729]
+      polygon: [[306, 718], [394, 718], [394, 729], [306, 729]]
+    - text: НАРОДНЫЙ ФРОНТ
+      bbox: [553, 718, 598, 733]
+      polygon: [[553, 718], [598, 718], [598, 733], [553, 733]]
+    - text: Обочина
+      bbox: [184, 790, 238, 802]
+      polygon: [[184, 790], [238, 790], [238, 802], [184, 802]]
+    - text: Места посадки
+      bbox: [312, 790, 362, 813]
+      polygon: [[312, 790], [362, 790], [362, 813], [312, 813]]
+    - text: Пораженная техника
+      bbox: [451, 777, 537, 800]
+      polygon: [[451, 777], [537, 777], [537, 800], [451, 800]]
+    - text: Оптоволокно
+      bbox: [153, 854, 240, 882]
+      polygon: [[153, 882], [161, 874], [241, 852], [233, 860]]
+    - text: Узкий просвет
+      bbox: [293, 857, 348, 880]
+      polygon: [[293, 857], [348, 857], [348, 880], [293, 880]]
+    - text: link-ok
+      bbox: [96, 873, 150, 885]
+      polygon: [[96, 873], [150, 873], [150, 885], [96, 885]]
+    - text: RX:-0.788
+      bbox: [96, 887, 160, 899]
+      polygon: [[96, 887], [160, 887], [160, 899], [96, 899]]
+    - text: TX:2.185
+      bbox: [96, 901, 158, 913]
+      polygon: [[96, 901], [158, 901], [158, 913], [96, 913]]
+    - text: 'FW: 1.3'
+      bbox: [96, 915, 138, 927]
+      polygon: [[96, 915], [138, 915], [138, 927], [96, 927]]
+    - text: 'FPS: 30'
+      bbox: [323, 911, 375, 923]
+      polygon: [[323, 911], [375, 911], [375, 923], [323, 923]]
+    - text: 39 %
+      bbox: [506, 842, 537, 854]
+      polygon: [[506, 842], [537, 842], [537, 854], [506, 854]]
+    - text: 9073 mAh
+      bbox: [506, 856, 571, 868]
+      polygon: [[506, 856], [571, 856], [571, 868], [506, 868]]
+    - text: 56.3 A
+      bbox: [506, 870, 550, 882]
+      polygon: [[506, 870], [550, 870], [550, 882], [506, 882]]
+    - text: 'roll : -2.2'
+      bbox: [506, 884, 561, 896]
+      polygon: [[506, 884], [561, 884], [561, 896], [506, 896]]
+    - text: 'pitch: 1.2'
+      bbox: [506, 898, 558, 910]
+      polygon: [[506, 898], [558, 898], [558, 910], [506, 910]]
+    - text: 'SN: 97933774'
+      bbox: [506, 912, 593, 924]
+      polygon: [[506, 912], [593, 912], [593, 924], [506, 924]]
+    - text: Оптоволокно
+      bbox: [455, 850, 535, 868]
+      polygon: [[455, 868], [463, 860], [537, 840], [529, 848]]
+    - text: '21'
+      bbox: [946, 924, 979, 948]
+      polygon: [[946, 924], [979, 924], [979, 948], [946, 948]]
+  plain-text-ocr:
+    text: |-
+      Боевой вылет
+      на засаду
+
+      ACRO
+      10:48
+      0 alt m
+      21.5 V3.58 V
+      [WATERMARK] НАРОДНЫЙ
+      ФРОНТ
+      Места
+      посадки
+      link-ok
+      RX:-0.635
+      TX:2.185
+      FW: 1.3
+      FPS: 30
+      45 %
+      8173 mAh
+      45.3 A
+      roll : 4.4
+      pitch: 6.4
+      SN: 97933774
+
+      При выборе места для минной засады самое важное — выбрать правильную точку для подсадки и подлететь к ней, уложив оптоволокно с минимальным риском разрыва из-за передвижения техники по выбранной дороге.
+
+      Во-первых, нужно подлетать, прокладывая оптоволокно по обочине. Садитесь аккуратно, мягко, движение дрона должны идти вперед и вниз. Подобная посадка исключит намотывание волокна на винты, а также активацию контактного замыкателя и ранний подрыв.
+
+      Во-вторых, садиться на дорогу необходимо по направлению движения техники, чтобы при ее появлении взлететь и по прямой траектории зайти в капот.
+
+      ВКЛ.
+      Э
+      ВЫКЛ.
+      Disarm
+
+      Производите дизарм двигателей после посадки дрона
+
+      ACRO
+      11:52
+      0 alt m
+      21.1 V3.52 V
+      [WATERMARK] НАРОДНЫЙ
+      ФРОНТ
+      Обочина
+      Места
+      посадки
+      Пораженная
+      техника
+      Узкий
+      просвет
+      оптоволокно
+      оптоволокно
+      link-ok
+      RX:-0.788
+      TX:2.185
+      FW: 1.3
+      FPS: 30
+      39 %
+      9073 mAh
+      56.3 A
+      roll : -2.2
+      pitch: 1.2
+      SN: 97933774
+
+      Не рекомендовано взлетать с позиции под углом более 45° к цели, например, с края обочины или с поля — высок риск промаха из-за некорректного расчета угла атаки или ухода цели изzona поражения.
+
+      Всегда имейте несколько готовых к вылету «КВН» для добивания и объективного поражения контроля поражения техники.
+
+      21
+  image-description:
+    text: |-
+      ## Overview
+
+      This is page 21 of a Russian-language instructional document (manual) describing procedures for a drone-based "combat mission for an ambush" (Боевой вылет на засаду). It combines two drone-camera screenshots with HUD overlays, a line drawing of a radio transmitter, and several paragraphs of explanatory text. The document appears to instruct the operator of a fiber-optic-guided loitering munition.
+
+      ## Title
+
+      At the top of the page: **"Боевой вылет на засаду"** (Combat takeoff for an ambush).
+
+      ## First screenshot (upper left)
+
+      A first-person-view camera feed over a rural road at dawn or dusk, with an on-screen display:
+
+      - **Top bar:** "ACRO", time "10:48", "0 alt m" (left); "21.5 V3.58 V" (center); "НАРОДНЫЙ ФРОНТ" (People's Front, right).
+      - **Annotations:** A green label "Места посадки" (Landing sites) with green arrows and white elliptical markers along the road; a red downward triangle over a white ellipse in the foreground.
+      - **Left data block:** link-ok; RX:−0.635; TX:2.185; FW:1.3.
+      - **Right data block:** 45 %; 8173 mAh; 45.3 A; roll: 4.4; pitch: 6.4; SN: 97933774.
+      - **Bottom center:** FPS: 30.
+
+      ## First text block (middle left)
+
+      Three paragraphs:
+
+      1. On choosing a location for a mine ambush, the most important thing is to select the right point for the approach and fly to it, laying fiber optics with minimal risk of breaking due to machinery moving along the chosen road.
+      2. First, fly along the shoulder laying fiber optics. Land carefully and gently, with the drone moving forward and down. Such a landing prevents the fiber from wrapping on the propellers and avoids activating the contact fuze and an early detonation.
+      3. Second, you must land on the road in the direction of vehicle movement, so that upon its appearance you can take off and enter the hood directly along a straight trajectory.
+
+      ## Transmitter diagram (right)
+
+      A line drawing of a two-channel radio controller with two joysticks, several switches, and a screen displaying "Disarm." A red circle magnifies a three-position switch with positions labeled **ВКЛ.** (ON) and **ВЫКЛ.** (OFF). Caption: **"Производите дизарм двигателей после посадки дрона"** (Disarm the motors after the drone lands). Note: "дизарм" appears as a transliteration of the English "disarm."
+
+      ## Second screenshot (lower left)
+
+      Another FPV feed of the same road, now with trees lining both sides and brighter sunlight. HUD and annotations:
+
+      - **Top bar:** "ACRO", "11:52", "0 alt m" (left); "21.1 V3.52 V" (center); "НАРОДНЫЙ ФРОНТ" (right).
+      - **Green labels:** "Обочина" (Shoulder); "Места посадки" (Landing sites); "Узкий просвет" (Narrow gap); "Пораженная техника" (Hit/destroyed vehicle).
+      - **Green shaded regions:** a band along the shoulder and a highlighted shape on the road labeled as the struck vehicle.
+      - **White curved line** labeled "оптоволокно" (fiber optics) tracing the flight path.
+      - **Left data block:** link-ok; RX:−0.788; TX:2.185; FW:1.3.
+      - **Right data block:** 39 %; 9073 mAh; 56.3 A; roll: −2.2; pitch: 1.2; SN: 97933774.
+      - **Bottom center:** FPS: 30.
+
+      ## Second text block (lower right)
+
+      Two paragraphs:
+
+      1. It is not recommended to take off at an angle greater than 45° to the target, for example from the edge of the shoulder or from a field — high risk of a miss due to incorrect angle-of-attack calculation or the target leaving the engagement zone.
+      2. Always keep several prepared "KVN" («КВН») for takeoff for finishing and objective control of vehicle damage.
+
+      ## Footer
+
+      Page number **21** at the bottom right.
+
+      ---
+
+      *Note: The document instructs the operation of a drone-launched fiber-optic-guided munition intended to engage vehicles. The content is described here as a factual record of the page's contents.*
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] photograph 1 | size | large'
+    - '[OBJECT] photograph 1 | content | drone footage of a road at dusk with on-screen overlays'
+    - '[OBJECT] photograph 2 | size | large'
+    - '[OBJECT] photograph 2 | content | drone footage of a road at dusk with on-screen overlays and green highlights'
+    - '[OBJECT] remote controller diagram | size | medium'
+    - '[OBJECT] remote controller diagram | material | line drawing'
+    - '[OBJECT] remote controller diagram | antenna | extends upward'
+    - '[OBJECT] photograph 1 | color | blue sky with bright horizon'
+    - '[OBJECT] photograph 2 | color | blue sky with bright horizon'
+    - '[OBJECT] green highlight 1 | color | green'
+    - '[OBJECT] green highlight 1 | location | bottom photograph'
+    - '[OBJECT] red triangle | color | red'
+    - '[OBJECT] red triangle | shape | downward pointing'
+    - '[OBJECT] white oval | color | white'
+    - '[COUNT] photograph | number | 2'
+    - '[COUNT] remote controller | number | 1'
+    - '[POSITION] photograph 1 | location | top-left'
+    - '[POSITION] photograph 2 | location | bottom-left'
+    - '[POSITION] remote controller diagram | location | right'
+    - '[POSITION] main text column | location | center-left'
+    - '[POSITION] caption 1 | location | right of photograph 1'
+    - '[POSITION] right text block | location | bottom-right'
+    - '[POSITION] page number | location | bottom-right corner'
+    - '[SETTING] photograph 1 | environment | outdoor'
+    - '[SETTING] photograph 1 | time of day | dusk'
+    - '[SETTING] photograph 1 | lighting | sunset'
+    - '[SETTING] photograph 2 | environment | outdoor'
+    - '[SETTING] photograph 2 | time of day | dusk'
+    - '[SETTING] photograph 2 | lighting | sunset'
+    - '[TEXT] heading | content | Боевой вылет на засаду'
+    - '[TEXT] paragraph | content | При выборе места для минной засады самое важное — выбрать правильную точку для подсадки
+      и подлететь к ней, уложив оптоволокно с минимальным риском разрыва из-за передвижения техники по выбранной дороге.'
+    - '[TEXT] paragraph | content | Во-первых, нужно подлетать, прокладывая оптоволокно по обочине. Садитесь аккуратно, мягко,
+      движение дрона должны вперед и вниз. Подобная посадка исключит наматывание волокна на винты, а также активацию контакного
+      замыкателя и ранний подрыв.'
+    - '[TEXT] paragraph | content | Во-вторых, садиться на дорогу необходимо по направлению движения техники, чтобы при ее
+      появлении взлететь и по прямой траектории зайти в капот.'
+    - '[TEXT] caption | content | Производите дизарм двигателей после посадки дрона'
+    - '[TEXT] paragraph | content | Не рекомендовано взлетать с позиции под углом более 45° к цели, например, с края обочины
+      или с поля — высок риск промаха из-за некорректного расчета угла атаки или ухода из.zone поражения.'
+    - '[TEXT] paragraph | content | Всегда имейте несколько готовых к вылету «КВН» для добивания и объективного контроля поражения
+      техники.'
+    - '[TEXT] page number | content | 21'
+    - '[TEXT] overlay | content | ACRO'
+    - '[TEXT] overlay | content | 10:48'
+    - '[TEXT] overlay | content | 0 alt m'
+    - '[TEXT] overlay | content | 21.5 V3.58 V'
+    - '[TEXT] overlay | content | НАРОДНЫЙ ФРОНТ'
+    - '[TEXT] overlay | content | Места посадки'
+    - '[TEXT] overlay | content | link-ok'
+    - '[TEXT] overlay | content | RX:-0.635'
+    - '[TEXT] overlay | content | TX:2.185'
+    - '[TEXT] overlay | content | FW:1.3'
+    - '[TEXT] overlay | content | FPS: 30'
+    - '[TEXT] overlay | content | 45 %'
+    - '[TEXT] overlay | content | 8173 mAh'
+    - '[TEXT] overlay | content | 45.3 A'
+    - '[TEXT] overlay | content | roll : 4.4'
+    - '[TEXT] overlay | content | pitch: 6.4'
+    - '[TEXT] overlay | content | SN: 97933774'
+    - '[TEXT] overlay | content | 11:52'
+    - '[TEXT] overlay | content | 21.1 V3.52 V'
+    - '[TEXT] overlay | content | Обочина'
+    - '[TEXT] overlay | content | Пораженная техника'
+    - '[TEXT] overlay | content | Узкий просвет'
+    - '[TEXT] overlay | content | оптоволокно'
+    - '[TEXT] overlay | content | RX:-0.788'
+    - '[TEXT] overlay | content | 39 %'
+    - '[TEXT] overlay | content | 9073 mAh'
+    - '[TEXT] overlay | content | 56.3 A'
+    - '[TEXT] overlay | content | roll : -2.2'
+    - '[TEXT] overlay | content | pitch: 1.2'
+    - '[TEXT] switch label | content | ВКЛ.'
+    - '[TEXT] switch label | content | ВЫКЛ.'
+    - '[TEXT] switch label | content | Э'
+    - '[TEXT] button label | content | Disarm'
+    - '[STYLE] document | medium | mixed (photographs, diagram, text)'
+    - '[STYLE] document | dominant colors | white, black, green, blue'
+    - '[LIMITATION] image | text | small overlay text with limited legibility'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+  empty:
+    text: |-
+      I can see this is a page from what appears to be a Russian-language manual about operating fiber-optic-connected FPV drones, specifically for an "ambush" tactic against military vehicles. Here's what the page contains:
+
+      **Title:** "Боевой вылет на засаду" (Combat sortie for an ambush)
+
+      **Left column** — Two FPV camera feeds with telemetry overlays:
+      - The top image shows a road at dawn/dusk with green markers labeled "Места посадки" (landing spots) and telemetry (battery %, voltage, current, roll/pitch, etc.)
+      - The bottom image shows a similar scene with labels like "Обочина" (roadside), "Места посадки" (landing spots), "Пораженная техника" (struck/smoked equipment), "Оптовоканно" (fiber optic cable), and "Узкий просвет" (narrow gap)
+      - Both carry the watermark "НАРОДНЫЙ ФРОНТ" (People's Front)
+
+      **Right side** — A diagram of a radio controller with a switch highlighted, captioned about disarming the engines after landing ("Производите дизарм двигателей после посадки дрона"), plus advice against taking off at angles steeper than 45° and a note about keeping spare drones ready.
+
+      **Body text** describes tactics for laying fiber-optic cable along a roadside with minimal risk of breakage, landing gently so the fiber doesn't wrap around the rotors, and positioning to take off into a direct attack.
+
+      ---
+
+      What would you like me to do with this? For example, I can:
+      - Translate the text to English
+      - Explain the drone/telemetry terminology
+      - Discuss the technology or general principles
+
+      Just let me know what you're looking for.

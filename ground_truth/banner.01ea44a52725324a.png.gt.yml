@@ -1,0 +1,158 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: banner.01ea44a52725324a.png
+sha256: 628ca7400b44ccd2f6cf6895ac82a173dca9eaab9fc082d82a45864ef6088e08
+prompts:
+  json-bboxes:
+    items:
+    - text: BLERLING
+      bbox: [243, 330, 337, 365]
+      polygon: [[243, 330], [337, 330], [337, 365], [243, 365]]
+    - text: Promenade
+      bbox: [377, 375, 424, 393]
+      polygon: [[377, 375], [424, 375], [424, 393], [377, 393]]
+    - text: Opéra
+      bbox: [377, 404, 409, 422]
+      polygon: [[377, 404], [409, 404], [409, 422], [377, 422]]
+    - text: Rapperswil
+      bbox: [385, 441, 422, 454]
+      polygon: [[385, 441], [422, 441], [422, 454], [385, 454]]
+    - text: Forch
+      bbox: [386, 457, 412, 470]
+      polygon: [[386, 457], [412, 457], [412, 470], [386, 470]]
+    - text: Zoo
+      bbox: [385, 473, 401, 486]
+      polygon: [[385, 473], [401, 473], [401, 486], [385, 486]]
+    - text: Uni-Spital
+      bbox: [385, 487, 425, 500]
+      polygon: [[385, 487], [425, 487], [425, 500], [385, 500]]
+    - text: Kunsthaus Zürich
+      bbox: [378, 512, 425, 526]
+      polygon: [[378, 512], [425, 512], [425, 526], [378, 526]]
+    - text: Schauspielhaus
+      bbox: [378, 528, 420, 542]
+      polygon: [[378, 528], [420, 528], [420, 542], [378, 542]]
+  plain-text-ocr:
+    text: |-
+      BERLING
+      Promenade
+      Opéra
+      Rapperswil
+      Forch
+      Zoo
+      Uni-Spital
+      Kunsthaus Zürich
+      Schauspielhaus
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a black-and-white photograph of a European city street, viewed through a large reflective glass window. The image is layered and complex, because the glass simultaneously reflects the street scene outside and reveals faint glimpses of an interior space. Vertical metal mullions divide the window into panels, adding structure to the composition.
+
+      ## The Street Scene (Reflected/Across the Street)
+
+      **Buildings:** In the background, multi-story buildings with classic European façades and rows of windows are visible. One building near the upper left bears the word **"BERLING"** in large capital letters across its top.
+
+      **Street signs** are mounted on a central pole, reading top to bottom:
+      - A sign showing **"P Promenade"** and **"P Opéra"**, each with a left-pointing arrow (the "P" indicating parking).
+      - A sign listing **"Rapperswil / Farch"** (with a left arrow) above **"Zoo / Uni-Spital"** (with a small star symbol).
+      - A lower sign reading **"Kunsthaus Zürich"** and **"Schauspielhaus"** (partly obscured).
+
+      These place names suggest the location is Zurich, Switzerland.
+
+      **Traffic signage:** A square sign displays the standard triangular pedestrian-crossing symbol (a walking figure).
+
+      **Vegetation:** Leafy trees appear between the buildings, catching bright sunlight.
+
+      ## Reflections and Foreground
+
+      - **Pedestrians:** Several figures appear as ghostly, semi-transparent silhouettes. A dark figure walks toward the right in the lower center, and other blurred figures are visible near the bottom.
+      - **Interior hints:** Faint shapes across the middle—including what may be furniture, a curved armrest, and seated forms—suggest the photographer is looking from inside a café or shop outward.
+      - **Railing:** A vertical-barred railing runs along the bottom edge.
+
+      ## Visual Character
+
+      The high-contrast monochrome rendering emphasizes bright highlights on the sunlit buildings and trees against darker shadowed areas. The overlapping reflections create a sense of depth and motion, with some details deliberately obscured or doubled by the glass.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | photograph'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | grayscale'
+    - '[OBJECT] window | material | glass'
+    - '[OBJECT] building | visible in reflection | yes'
+    - '[OBJECT] sign | visible in reflection | yes'
+    - '[OBJECT] person 1 | visible in reflection | yes'
+    - '[OBJECT] person 2 | visible in reflection | yes'
+    - '[OBJECT] person 3 | visible in reflection | yes'
+    - '[OBJECT] person 4 | visible in reflection | yes'
+    - '[OBJECT] railing | material | metal'
+    - '[OBJECT] tree | visible in reflection | yes'
+    - '[OBJECT] traffic sign | visible in reflection | yes'
+    - '[COUNT] person | number | 4'
+    - '[POSITION] person 1 | location | bottom-left'
+    - '[POSITION] person 2 | location | center-bottom'
+    - '[POSITION] person 3 | location | right-center'
+    - '[POSITION] person 4 | location | far-right'
+    - '[SETTING] scene | location type | urban street'
+    - '[SETTING] scene | time of day | daytime'
+    - '[TEXT] building sign | content | BERLING'
+    - '[TEXT] directional sign | content | Promenade'
+    - '[TEXT] directional sign | content | Opéra'
+    - '[TEXT] directional sign | content | Rapperswil'
+    - '[TEXT] directional sign | content | Forch'
+    - '[TEXT] directional sign | content | Zoo'
+    - '[TEXT] directional sign | content | Uni-Spital'
+    - '[TEXT] directional sign | content | Kunsthaus Zürich'
+    - '[TEXT] directional sign | content | Schauspielehaus'
+    - '[OBJECT] pedestrian crossing sign | shape | square'
+    - '[OBJECT] pedestrian crossing sign | content | walking figure icon'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | grayscale'
+    - '[OBJECT] glass | color | transparent'
+    - '[OBJECT] building | color | light gray'
+    - '[OBJECT] street sign | color | light'
+    - '[OBJECT] pedestrian crossing sign | color | light'
+    - '[OBJECT] person 1 | color | dark'
+    - '[OBJECT] person 2 | color | dark'
+    - '[OBJECT] person 3 | color | light'
+    - '[COUNT] person | number | 3 (estimated)'
+    - '[POSITION] building | location | upper-left'
+    - '[POSITION] street sign | location | center'
+    - '[POSITION] pedestrian crossing sign | location | center-right'
+    - '[POSITION] person 1 | location | bottom-left'
+    - '[POSITION] person 2 | location | bottom-center'
+    - '[POSITION] person 3 | location | right'
+    - '[TEXT] building sign | content | BIERLING'
+    - '[TEXT] street sign 1 | content | Promenade'
+    - '[TEXT] street sign 2 | content | Opéra'
+    - '[TEXT] street sign 3 | content | Rapperswil Forch Zoo Uni-Spital'
+    - '[TEXT] street sign 4 | content | Kunsthaus Zürich Schauspielhaus (estimated)'
+    - '[LIMITATION] image | reflection | multiple overlapping reflections visible'
+  empty:
+    text: |-
+      This is a striking black and white photograph that captures a layered urban scene, likely taken through a glass window or from inside a tram or bus.
+
+      **What you can see:**
+
+      **Street signs** point to various Swiss locations, confirming this is likely Zürich:
+      - "Promenade" and "Opéra" (with parking symbols)
+      - "Rapperswil," "Forch," "Zoo," "Uni-Spital" (with the distinctive Zürich cross symbol)
+      - "Kunsthaus," "Kirche," "Schauspielhaus"
+
+      **Architecture:** European-style buildings with multi-story windows and pitched roofs fill the background. One building displays a sign reading "BLERLING."
+
+      **Reflections:** The glass creates a complex double-image effect, blending:
+      - The street scene outside
+      - The interior of what appears to be a tram or bus (visible railings and structural elements)
+      - Silhouettes of people, some reflected and some possibly outside
+
+      **Other details:** A pedestrian crossing sign (triangle with a walking figure) and leafy trees are visible among the reflections.
+
+      **Overall impression:**
+
+      The black and white treatment gives the image a documentary, somewhat timeless quality. The interplay between reflection and reality—where the interior and exterior seem to merge—is the defining artistic feature. It creates a sense of looking at a city through a membrane, where multiple layers of space coexist in a single frame.
+
+      Is there something specific about this photo you'd like to know more about? I'm happy to discuss the photography technique, the location, or anything else you're curious about.

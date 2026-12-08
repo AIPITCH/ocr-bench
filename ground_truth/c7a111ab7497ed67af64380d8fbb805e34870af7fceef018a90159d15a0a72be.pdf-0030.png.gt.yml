@@ -1,0 +1,358 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0030.png
+sha256: ef50eef7eead8778db03db2db9c0b0311cce789286a73c403375bdef51862faf
+prompts:
+  json-bboxes:
+    items:
+    - text: '31'
+      bbox: [500, 48, 530, 65]
+      polygon: [[500, 48], [530, 48], [530, 65], [500, 65]]
+    - text: с осевым каналом, на котором размещается стержень, на внешнем конце которого
+      bbox: [112, 82, 962, 100]
+      polygon: [[112, 82], [962, 82], [962, 100], [112, 100]]
+    - text: закреплена круглая площадка. В боковой части корпуса расположено сигнальное
+      bbox: [112, 104, 962, 122]
+      polygon: [[112, 104], [962, 104], [962, 122], [112, 122]]
+    - text: устройство, предназначенное для контроля состояния взрывателя и механический
+      bbox: [112, 124, 962, 142]
+      polygon: [[112, 124], [962, 124], [962, 142], [112, 142]]
+    - text: предохранитель в виде втулки с чекой, извлекаемой при подготовке боеприпаса с
+      bbox: [112, 144, 962, 162]
+      polygon: [[112, 144], [962, 144], [962, 162], [112, 162]]
+    - text: взрывателем к применению. Сигнальное устройство состоит из втулки,
+      bbox: [112, 164, 870, 182]
+      polygon: [[112, 164], [870, 164], [870, 182], [112, 182]]
+    - text: сигнального штока и фольковой膜браны. В невзведенном подрывателе
+      bbox: [112, 184, 956, 202]
+      polygon: [[112, 184], [956, 184], [956, 202], [112, 202]]
+    - text: сигнальный шток закрыт фольковой膜браной. При взведении взрывателя
+      bbox: [112, 204, 956, 222]
+      polygon: [[112, 204], [956, 204], [956, 222], [112, 222]]
+    - text: давление газов от сгорания петарды усилителя электопиротехнического
+      bbox: [112, 224, 956, 242]
+      polygon: [[112, 224], [956, 224], [956, 242], [112, 242]]
+    - text: устройства дального взвода выталкивает шток сигнального устройства наружу,
+      bbox: [112, 244, 956, 262]
+      polygon: [[112, 244], [956, 244], [956, 262], [112, 262]]
+    - text: шток разрывает膜брану, сигналируя таким образом, что взведенный
+      bbox: [112, 264, 956, 282]
+      polygon: [[112, 264], [956, 264], [956, 282], [112, 282]]
+    - text: Детонатор.
+      bbox: [112, 284, 245, 302]
+      polygon: [[112, 284], [245, 284], [245, 302], [112, 302]]
+    - text: Электопиротехническое устройстворасположен в верхней части корпуса
+      bbox: [148, 306, 956, 324]
+      polygon: [[148, 306], [956, 306], [956, 324], [148, 324]]
+    - text: взрывателя, состоит из корпуса с крышкой и каркасом, электической цепи
+      bbox: [112, 326, 956, 344]
+      polygon: [[112, 326], [956, 326], [956, 344], [112, 344]]
+    - text: дального взвода, электической цепи самоликвидации, замедлителя,
+      bbox: [112, 346, 956, 364]
+      polygon: [[112, 346], [956, 346], [956, 364], [112, 364]]
+    - text: самоликвидатора.
+      bbox: [112, 366, 290, 384]
+      polygon: [[112, 366], [290, 366], [290, 384], [112, 384]]
+    - text: Электрические цепи имеют электрические фильтры и подключаются к
+      bbox: [112, 386, 956, 404]
+      polygon: [[112, 386], [956, 386], [956, 404], [112, 404]]
+    - text: бор питающей сети БПЛА через выводные провода (2 отдельных провода от
+      bbox: [112, 406, 956, 424]
+      polygon: [[112, 406], [956, 406], [956, 424], [112, 424]]
+    - text: электрической цепи дального взвода, 2 отдельных проводов – от электической
+      bbox: [112, 426, 956, 444]
+      polygon: [[112, 426], [956, 426], [956, 444], [112, 444]]
+    - text: цепи самоликвидации). Выводные провода электических цепей собраны в кабель
+      bbox: [112, 446, 956, 464]
+      polygon: [[112, 446], [956, 446], [956, 464], [112, 464]]
+    - text: с металлическим экраном и подсоединены к четырехконтактному штекеру,
+      bbox: [112, 466, 956, 484]
+      polygon: [[112, 466], [956, 466], [956, 484], [112, 484]]
+    - text: предназначенному для подключения к бор питания сети БПЛА.
+      bbox: [112, 486, 912, 504]
+      polygon: [[112, 486], [912, 486], [912, 504], [112, 504]]
+    - text: Электоподжиг электической цепи дального взвода предназначен для
+      bbox: [112, 506, 956, 524]
+      polygon: [[112, 506], [956, 506], [956, 524], [112, 524]]
+    - text: иницирования заряда пиротехнического замедлителя, электоподжиг
+      bbox: [112, 526, 956, 544]
+      polygon: [[112, 526], [956, 526], [956, 544], [112, 544]]
+    - text: электрической цепи самоликвидации предназначен для иницирования
+      bbox: [112, 546, 956, 564]
+      polygon: [[112, 546], [956, 546], [956, 564], [112, 564]]
+    - text: вышибного заряда во втулке самоликвидатора.
+      bbox: [112, 566, 576, 584]
+      polygon: [[112, 566], [576, 566], [576, 584], [112, 584]]
+    - text: '1'
+      bbox: [135, 614, 150, 631]
+      polygon: [[135, 614], [150, 614], [150, 631], [135, 631]]
+    - text: '9'
+      bbox: [125, 671, 140, 688]
+      polygon: [[125, 671], [140, 671], [140, 688], [125, 688]]
+    - text: '2'
+      bbox: [285, 656, 300, 673]
+      polygon: [[285, 656], [300, 656], [300, 673], [285, 673]]
+    - text: '3'
+      bbox: [355, 666, 368, 683]
+      polygon: [[355, 666], [368, 666], [368, 683], [355, 683]]
+    - text: '4'
+      bbox: [438, 649, 452, 666]
+      polygon: [[438, 649], [452, 649], [452, 666], [438, 666]]
+    - text: '5'
+      bbox: [595, 616, 608, 633]
+      polygon: [[595, 616], [608, 616], [608, 633], [595, 633]]
+    - text: '9'
+      bbox: [505, 696, 520, 713]
+      polygon: [[505, 696], [520, 696], [520, 713], [505, 713]]
+    - text: '7'
+      bbox: [870, 616, 882, 633]
+      polygon: [[870, 616], [882, 616], [882, 633], [870, 633]]
+    - text: '6'
+      bbox: [725, 716, 738, 733]
+      polygon: [[725, 716], [738, 716], [738, 733], [725, 733]]
+    - text: '8'
+      bbox: [850, 711, 863, 728]
+      polygon: [[850, 711], [863, 711], [863, 728], [850, 728]]
+    - text: Изображение 96-98. Электопиротехническое устройство
+      bbox: [278, 742, 795, 760]
+      polygon: [[278, 742], [795, 742], [795, 760], [278, 760]]
+    - text: (вид сбоку, со стороны крышки корпуса и со стороны каркаса).
+      bbox: [315, 762, 760, 778]
+      polygon: [[315, 762], [760, 762], [760, 778], [315, 778]]
+    - text: 1- корпус, 2-каркас, 3-кабель, 4-штекер, 5-канал для чашечки со штоком ударного
+      bbox: [150, 780, 925, 796]
+      polygon: [[150, 780], [925, 780], [925, 796], [150, 796]]
+    - text: механизма, 6-тулка самоликвидатора, 7-тулка петарды пиротехнического усилителя, 8-
+      bbox: [125, 798, 945, 814]
+      polygon: [[125, 798], [945, 798], [945, 814], [125, 814]]
+    - text: шайба каркаса.
+      bbox: [460, 816, 610, 830]
+      polygon: [[460, 816], [610, 816], [610, 830], [460, 830]]
+    - text: Замедлитель состоит из втулки с замедляющим пиротехническим зарядом,
+      bbox: [150, 838, 950, 856]
+      polygon: [[150, 838], [950, 838], [950, 856], [150, 856]]
+    - text: которая вкручивается в гнездо корпуса электопиротехнического устройства, и
+      bbox: [112, 858, 950, 876]
+      polygon: [[112, 858], [950, 858], [950, 876], [112, 876]]
+    - text: тулки с петардой пиротехнического усилителя. Заряд в замедлительной втулке
+      bbox: [112, 878, 950, 896]
+      polygon: [[112, 878], [950, 878], [950, 896], [112, 896]]
+    - text: инициируется электоподжигателем электической цепи дального взведения
+      bbox: [112, 898, 950, 916]
+      polygon: [[112, 898], [950, 898], [950, 916], [112, 916]]
+    - text: через затрачное отверстие в корпусе электопиротехнического устройства (см.
+      bbox: [112, 918, 955, 936]
+      polygon: [[112, 918], [955, 918], [955, 936], [112, 936]]
+    - text: Изображение 99). После сгорания замедлителя его форс огонь зажигает
+      bbox: [112, 938, 825, 956]
+      polygon: [[112, 938], [825, 938], [825, 956], [112, 956]]
+    - text: '[WATERMARK] t.me/skaz_engineera'
+      bbox: [112, 968, 355, 988]
+      polygon: [[112, 968], [355, 968], [355, 988], [112, 988]]
+    - text: '[WATERMARK] t.me/combate_engineer'
+      bbox: [625, 968, 888, 988]
+      polygon: [[625, 968], [888, 968], [888, 988], [625, 988]]
+  plain-text-ocr:
+    text: |-
+      31
+
+      с осевым каналом, на котором размещается стержень, на внешнем конце которого
+      закреплена круглая площадка. В боковой части корпуса расположено сигнальное
+      устройство, предназначенное для контроля состояния взрывателя и механический
+      предохранитель в виде втулки с чекой, извлекаемой при подготовке боеприпаса с
+      взрывателем к применению. Сигнальное устройство состоит из втулки,
+      сигнального штока и фольговой мембраны. В невзведенном подрывателе
+      сигнальный шок закрыт фольговой мембраной. При взведении взрывателя
+      давление газов от сгорания петарды усилителя электропиротехнического
+      устройства дальнего взвода выталкивает шок сигнального устройства наружу,
+      шок разрывает мембрану, сигнализируя таким образом, что взведенный
+      Детонатор.
+
+      Электропиротехническое устройстворасположен в верхней части корпуса
+      взвателя, состоит из корпуса с крышкой и каркасом, электрической цепи
+      дального взвода, электрической цепи самоликвидации, замедлителя,
+      самоликвидатора.
+
+      Электрические цепи имеют электрические фильтры и подключаются к
+      бортовой питающей сети БПЛА через выводные провода (2 отдельных провода от
+      электрической цепи дального взвода, 2 отдельных провода – от электрической
+      цепи самоликвидации). Выводные провода электрических цепей собраны в кабель
+      с металлическим экраном и подсоединены к четырехконтактному штекеру,
+      предназначенному для подключения к бортовой питающей сети БПЛА. Электроподжиг
+      электрической цепи дального взвода предназначен для
+      инициирования заряда пиротехнического замедлителя, электроподжиг
+      электрической цепи самоликвидации предназначен для инициирования
+      вышибного заряда во втулке самоликвидатора.
+
+      Изображение 96-98. Электропиротехническое устройство
+      (вид сбоку, со стороны крышки корпуса и со стороны каркаса).
+      1-корпус, 2-каркас, 3-кабель, 4-штер, 5-канал для чашечки со шток ударного
+      механизма, 6-тулка самоликвидатора, 7-тулка петарды пиротехнического усилителя, 8-
+      шайба каркаса.
+
+      Замедлитель состоит из втулки с замедляющим пиротехническим зарядом,
+      которая вкручивается в гнездо корпуса электропиротехнического устройства, и
+      втулки с петардой пиротехнического усилителя. Заряд в замеднительной втулке
+      инициируется электроподжигателем электриической цепи дального взведения
+      через затравочное отверстие в корпусе электропиротехнического устройства (см.
+      Изображение 99). После сгорания замедлителя его форс огня зажигает
+
+      t.me/skaz_engineera
+      t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned page (page 31) from a Russian-language technical document, most likely a military engineering or ordnance manual. It discusses an **electropyrotechnic device** (электропиротехническое устройство) used in a detonator system, including its signal device, electric circuits, and delay charge. The page contains several paragraphs of body text, three labeled photographs arranged in a horizontal row, a caption, and a final paragraph. Two Telegram URLs appear in light red at the very bottom.
+
+      ## The photographs
+
+      Three color photos are placed side by side, each annotated with red numbered arrows pointing to components:
+
+      - **Left photo:** A cylindrical brass-colored component (the device body) with a braided metal shielded cable extending from it to a gold-colored plug at the end. Arrows labeled **1**, **2**, **3**, **4**, and **9** indicate the cap/body, body, cable, plug, and cable entry point.
+      - **Middle photo:** A frontal/circular view of the device's end showing a central hole surrounded by several small screws/bolts. Arrows **5** (central channel) and **9** (a screw) are labeled.
+      - **Right photo:** A darker interior view of a chamber with concentric structure. Arrows **6**, **7**, and **8** point to different internal features.
+
+      ## Caption
+
+      > **Изображение 96-98. Электропиротехническое устройство (вид сбоку, со стороны крышки корпуса и со стороны каркаса).**
+      > 1-корпус, 2-каркас, 3-кабель, 4-штекер, 5-канал для чашечки со штоком ударного механизма, 6-тулка самolikvidatora, 7-тулка петарды пиротехнического усилителя, 8-шайба каркаса.
+
+      *(The caption translates roughly: "Figures 96-98. Electropyrotechnic device (side view, from the cover side of the body and from the frame side). 1—body, 2—frame, 3—cable, 4—plug, 5—channel for the cup with the shock-mechanism plunger, 6—self-destruction sleeve, 7—charge/petard of the pyrotechnic amplifier sleeve, 8—frame washer.)*
+
+      ## Transcription of the body text (Russian, as shown)
+
+      Page 31:
+
+      > с осевым каналом, на котором размещается стержень, на внешнем котором [unclear] крепится круглая площадка. В боковой части корпуса расположено сигнальное устройство, предназначенное для контроля состояния взрывателя и механический предохранитель в виде втулки с чекой, извлекаемой при подготовке боеприпаса с взрывателем к применению. Сигнальное устройство состоит из втулки, сигнального штока и фольговой мембраны. В невзведенном подрывателе сигнальный шок закрыт фольговой мембраной. При взведении взрывателя давление газов от сгорания петарды усилителя электропиротехнического устройства дального взвода выталкивает шок сигнального устройства наружу, шок разрывает мембрану, сигнализируя таким образом, что взведенный Детонатор.
+
+      *(italicized paragraph)*
+      > Электропиротехническое устройство расположено в верхней части корпуса взрывателя, состоит из корпуса с крышкой и каркасом, электрической цепей дального взвода, электрической цепи самоликвидации, замедлителя, самolikvidatora.
+
+      > Электрические цепи имеют электрические фильтры и подключаются к бортовой питающей сети БПЛА через выводные провода (2 отдельных провода от электриической цепи дального взвода, 2 отдельных провода — от электриической цепи самolikvidации). Выводные провода электрических цепей собраны в кабель с металлическим экраном и подсоединены к четырехконтактному штекеру, предназначенному для подключения к бортовой питающей сети БПЛА. Электроподжиг электрической цепей дального взвода предназначен для инициирования заряда пиротехнического замедлителя, электроподжиг электрической цепи самolikvidации предназначен для инициирования вышибного заряда во втулке самolikvidатора.
+
+      > Замедлитель состоит из втулки с замедляющим пиротехническим зарядом, которая вручивается в гнездо корпуса электропиротехнического устройства, и втулки с петардой пиротехнического усилителя. Заряд в замедлительной втулке инизируется электроподжигателем электриической цепей дального взвода через Затровочное отверстие в корпусе электропиротехнического устройства (см. Изображение 99). После сгорания замедлителя его форс огня зажигает
+
+      **Footer:** `t.me/skaz_engineera` (left) and `t.me/combate_engineer` (right), in light red text.
+
+      ## Notes
+      - Some words in the original appear with minor typographical/OCR artifacts (e.g., "невзведенном" rendered without space, "самolikvidатора" for "самolikvidации"); I transcribed them as they appear.
+      - The text is cut off mid-sentence at the bottom ("...его форс огня зажигает"), consistent with this being a partial scan of page 31.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] page | material | paper'
+    - '[OBJECT] photograph 1 | content | electro-pyrotechnic device side view'
+    - '[OBJECT] photograph 2 | content | electro-pyrotechnic device top view'
+    - '[OBJECT] photograph 3 | content | electro-pyrotechnic device inside view'
+    - '[OBJECT] cable | color | gray'
+    - '[OBJECT] connector | color | gold'
+    - '[OBJECT] red arrows | color | red'
+    - '[OBJECT] red numbers | color | red'
+    - '[OBJECT] photo frames | color | black'
+    - '[OBJECT] page number | location | top center'
+    - '[OBJECT] caption | location | below photograph 1, 2, 3'
+    - '[OBJECT] watermark 1 | location | bottom-left'
+    - '[OBJECT] watermark 2 | location | bottom-right'
+    - '[COUNT] photograph | number | 3'
+    - '[COUNT] red number | number | 9'
+    - '[COUNT] red arrow | number | 10'
+    - '[POSITION] photograph 1 | location | middle-left'
+    - '[POSITION] photograph 2 | location | middle-center'
+    - '[POSITION] photograph 3 | location | middle-right'
+    - '[POSITION] caption | relative position | below photograph 1, 2, 3'
+    - '[POSITION] watermark 1 | relative position | left of watermark 2'
+    - '[SETTING] document | location type | indoor'
+    - '[TEXT] page number | content | 31'
+    - '[TEXT] caption | content | Изображение 96-98. Электропиротехническое устройство'
+    - '[TEXT] caption sub-line | content | (вид сбоку, со стороны крышки корпуса и со стороны каркаса).'
+    - '[TEXT] watermark 1 | content | t.me/skaz_engineera'
+    - '[TEXT] watermark 2 | content | t.me/combat_engineer'
+    - '[DATA] part 1 | name | корпус'
+    - '[DATA] part 2 | name | каркас'
+    - '[DATA] part 3 | name | кабель'
+    - '[DATA] part 4 | name | штекер'
+    - '[DATA] part 5 | name | канал для чашечки со ствоком ударного механизма'
+    - '[DATA] part 6 | name | втулка самоликвидатора'
+    - '[DATA] part 7 | name | втулка петарды пиротехнического усилителя'
+    - '[DATA] part 8 | name | шайба каркаса'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] diagram 1 | color | brass'
+    - '[OBJECT] diagram 2 | color | silver'
+    - '[OBJECT] diagram 3 | color | black'
+    - '[OBJECT] number label 1 | color | red'
+    - '[OBJECT] number label 2 | color | red'
+    - '[OBJECT] number label 3 | color | red'
+    - '[OBJECT] number label 4 | color | red'
+    - '[OBJECT] number label 5 | color | red'
+    - '[OBJECT] number label 6 | color | red'
+    - '[OBJECT] number label 7 | color | red'
+    - '[OBJECT] number label 8 | color | red'
+    - '[OBJECT] number label 9 | color | red'
+    - '[COUNT] diagram | number | 3'
+    - '[COUNT] number label | number | 9'
+    - '[POSITION] diagram 1 | location | bottom-left'
+    - '[POSITION] diagram 2 | location | bottom-center'
+    - '[POSITION] diagram 3 | location | bottom-right'
+    - '[POSITION] page number | location | top-center'
+    - '[POSITION] caption | location | below the three diagrams'
+    - '[POSITION] number label 1 | location | within diagram 1'
+    - '[POSITION] number label 2 | location | within diagram 1'
+    - '[POSITION] number label 3 | location | within diagram 1'
+    - '[POSITION] number label 4 | location | within diagram 1'
+    - '[POSITION] number label 5 | location | within diagram 2'
+    - '[POSITION] number label 6 | location | within diagram 3'
+    - '[POSITION] number label 7 | location | within diagram 3'
+    - '[POSITION] number label 8 | location | within diagram 3'
+    - '[POSITION] number label 9 | location | within diagram 1'
+    - '[TEXT] page number | content | 31'
+    - '[TEXT] body text | content | с осевым котором, размещаетя стержен, на внашнем конце конорго закреплена кругулая площадка.'
+    - |-
+      [TEXT] caption | content | Из ображение 96-98. Елэктрропиротехнихесое устоиво
+      (вид со боку, со стороны крышки корпуса и со стороны каркаса).
+      1-корпас, 2-каркас, 3-кабель, 4-текер, 5-канал для чашекии со штиком ударного
+      механизма, 6-тулка самоликвидатор, 7-тулка петарды пиротехнихесостера, 8-
+      шайба каркаса.
+    - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+  empty:
+    text: |-
+      It looks like you've shared page 31 of a Russian technical document describing an **electro-pyrotechnic device** (a component of a detonator/fuze system, likely for a UAV — БПЛА). There's no specific question, so let me give you an overview and translation of what's on the page.
+
+      ## What the page describes
+
+      The text explains the construction and operating principle of a detonator assembly with several key features:
+
+      **1. Signal device (сигнальное устройство)**
+      - Located in the side of the housing, it monitors whether the detonator is armed.
+      - Contains a sleeve, a signal rod, and a foil membrane.
+      - When detonated/armed, gas pressure from the burning booster pushes the rod out, which breaks the membrane — a visible signal that the detonator is now armed.
+      - There's also a mechanical safety pin (чека) that's removed during preparation.
+
+      **2. Electro-pyrotechnic device (электропиротехническое устройство)**
+      - Located in the upper part of the detonator housing.
+      - Contains three main circuits: **far-arming** (дальный взвод), **self-destruct** (самоликвидация), and a **delay element** (замедлитель).
+      - Connected to the drone's power supply via a screened 4-contact cable/plug.
+
+      **3. The images (96–98)** show the device from three views, labeled:
+      1 – housing, 2 – frame, 3 – cable, 4 – plug, 5 – channel for the impact-mechanism cup, 6 – self-destruct sleeve, 7 – booster sleeve, 8 – frame washer.
+
+      **4. Delay element (замедлитель)**
+      - A screw-in pyrotechnic delay charge that is ignited electrically, then its flame ignites the next stage.
+
+      ## Context
+
+      This appears to be from a technical manual or analysis of an explosive fuze with a **self-destruct mechanism** — a feature used on munitions so they can't be recovered unexploded. The description is at a high level (operating principles rather than detailed manufacturing instructions).
+
+      ---
+
+      Would you like me to:
+      - Provide a **full verbatim translation** of the entire page?
+      - Explain any specific technical concept in more detail?
+      - Help with something else related to this document?

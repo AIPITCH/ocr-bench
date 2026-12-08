@@ -1,0 +1,264 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0037.png
+sha256: f5f99c25f0fbd9707f426f9268080bc9cc6999c6dd22a04cc363acab98cca7a3
+prompts:
+  json-bboxes:
+    items:
+    - text: '38'
+      bbox: [479, 47, 497, 61]
+      polygon: [[479, 47], [497, 47], [497, 61], [479, 61]]
+    - text: Детонатор состоит из предохранительно-исполнительного механизма НУ-17,
+      bbox: [124, 78, 946, 94]
+      polygon: [[124, 78], [946, 78], [946, 94], [124, 94]]
+    - text: узла питания и дополнительного детонатора.
+      bbox: [65, 99, 534, 115]
+      polygon: [[65, 99], [534, 99], [534, 115], [65, 115]]
+    - text: Предупредительно-исполнительный механизмом установлен в полость
+      bbox: [124, 119, 946, 135]
+      polygon: [[124, 119], [946, 119], [946, 135], [124, 135]]
+    - text: крышки 1 основного детонатора боевой части и закрепленный гайкой 2.Под
+      bbox: [65, 140, 946, 156]
+      polygon: [[65, 140], [946, 140], [946, 156], [65, 156]]
+    - text: предупредительно-исполнительным механизмом установлен дополнительный
+      bbox: [124, 161, 946, 177]
+      polygon: [[124, 161], [946, 161], [946, 177], [124, 177]]
+    - text: детонатор. Предупредительно-исполнительный механизмом подключен к кабеля узла
+      bbox: [65, 182, 946, 198]
+      polygon: [[65, 182], [946, 182], [946, 198], [65, 198]]
+    - text: питание четырехпроводным кабелем 4. Кабель 5 узла питания – трехпроводный,
+      bbox: [124, 203, 946, 219]
+      polygon: [[124, 203], [946, 203], [946, 219], [124, 219]]
+    - text: обеспечивает питание предохранительно-исполнительного механизма через контакты
+      bbox: [65, 224, 946, 240]
+      polygon: [[65, 224], [946, 224], [946, 240], [65, 240]]
+    - text: 1, 2, 3 (согласно нумерации на крыске НУ-17 и схеме, приведенной на изображении
+      bbox: [65, 245, 946, 261]
+      polygon: [[65, 245], [946, 245], [946, 261], [65, 261]]
+    - text: 119. Контакт 4 предохранительно-исполнительного механизма к узла питания не
+      bbox: [124, 266, 946, 282]
+      polygon: [[124, 266], [946, 266], [946, 282], [124, 282]]
+    - text: подключен.
+      bbox: [65, 287, 185, 303]
+      polygon: [[65, 287], [185, 287], [185, 303], [65, 303]]
+    - text: Предохранительно-исполнительный механизмом НУ-17 (см. Изображение 114-116)
+      bbox: [124, 312, 946, 328]
+      polygon: [[124, 312], [946, 312], [946, 328], [124, 328]]
+    - text: состоит из корпуса, электропиротехнических механизмах дальнего взвода, датчика
+      bbox: [65, 333, 946, 349]
+      polygon: [[65, 333], [946, 333], [946, 349], [65, 349]]
+    - text: удар, конденсатора, двух резисторов, движка, подспружиненного механического
+      bbox: [124, 354, 946, 370]
+      polygon: [[124, 354], [946, 354], [946, 370], [124, 370]]
+    - text: стопора, электродетонатора, соединительных проводов и контактной колодки. Вид
+      bbox: [65, 375, 946, 391]
+      polygon: [[65, 375], [946, 375], [946, 391], [65, 391]]
+    - text: элементы предупрежительно-исполнительного механизмом приведён на изображениях
+      bbox: [124, 396, 946, 412]
+      polygon: [[124, 396], [946, 396], [946, 412], [124, 412]]
+    - text: 117, 118. Электронная схема предупрежительно-исполнительного механизмом
+      bbox: [65, 417, 946, 433]
+      polygon: [[65, 417], [946, 417], [946, 433], [65, 433]]
+    - text: приведена на изображении 119.
+      bbox: [65, 438, 372, 454]
+      polygon: [[65, 438], [372, 438], [372, 454], [65, 454]]
+    - text: НУ-17
+      bbox: [188, 481, 262, 497]
+      polygon: [[188, 481], [262, 481], [262, 497], [188, 497]]
+    - text: 4-24-19
+      bbox: [174, 503, 277, 519]
+      polygon: [[174, 503], [277, 503], [277, 519], [174, 519]]
+    - text: Изображение 114-116. Предохранительно-исполнительный механизмом НУ-17.
+      bbox: [203, 605, 892, 621]
+      polygon: [[203, 605], [892, 605], [892, 621], [203, 621]]
+    - text: 117, 118. Элементы предупрежительно-исполнительного механизмом НУ-17.
+      bbox: [170, 920, 835, 936]
+      polygon: [[170, 920], [835, 920], [835, 936], [170, 936]]
+    - text: 1-движок, 2-электросжигатель, 3-контакты выключателя дальнего взвода, 4-шток
+      bbox: [113, 941, 853, 957]
+      polygon: [[113, 941], [853, 941], [853, 957], [113, 957]]
+    - text: пиротехнического стопора, 5-датчик удара, 6, 7-резисторы, 8-электродетонатор,
+      bbox: [92, 960, 854, 976]
+      polygon: [[92, 960], [854, 960], [854, 976], [92, 976]]
+    - text: 9-пиротехнический стопор, 10-конденсатор.
+      bbox: [289, 979, 656, 995]
+      polygon: [[289, 979], [656, 979], [656, 995], [289, 995]]
+    - text: t.me/skaz_engineera
+      bbox: [122, 988, 347, 999]
+      polygon: [[122, 988], [347, 988], [347, 999], [122, 999]]
+    - text: t.me/combat_engineer
+      bbox: [652, 988, 905, 999]
+      polygon: [[652, 988], [905, 988], [905, 999], [652, 999]]
+  plain-text-ocr:
+    text: |-
+      38
+
+      Детонатор состоит из предохранительно-исполнительного механизма НУ-17,
+      узла питания и дополнительного детонатора.
+
+      Предупредительно-исполнительный механизм НУ-17 установлен в полость
+      крышки 1 основного детонатора боевой части и закрепленный гайкой 2. Под
+      предупредительно-исполнительным механизмом установлен дополнительный
+      детонатор. Предупредительно-исполнительный механизм подключен к кабеля узла
+      питание четырехпроводным кабелем 4. Кабель 5 узла питания – трехпроводный,
+      обеспечивает питание предохранительно-исполнительного механизма через контакты
+      1, 2, 3 (согласно нумерации на крышке НУ-17 и схеме, приведенной на изображении
+      119). Контакт 4 предохранительно-исполнительного механизма к уз питания не
+      подключен.
+
+      Предохранительно-исполнительный механизм НУ-17 (см. Изображение 114-116)
+      состоя из корпуса, электропиротхнического механизма дального взвода, датчика
+      удара, конденсатора, двух резисторов, движка, подспружиненного механического
+      стора, электродетонатора, соединительных проводов и контактной колодки. Вид
+      элементов предупрежительно-исполнительного механизма приведён на изображениях
+      117, 118. Электронная схемы предупрежительно-исполнительного механизма
+      приведена на изображении 119.
+
+      НУ-17
+      4-24-19
+
+      Изображение 114-116. Предохранительно-исполнительный механизм НУ-17.
+
+      117, 118. Элементы предупрежительно-исполнительного механизма НУ-17.
+      1-движок, 2-электросжигатель, 3-контакты выключателя дального взвода, 4-шток
+      пиротхнического стора, 5-датчик удара, 6, 7-резисторы, 8-электродетонатор,
+      9-пиротхнический стора, 10-конденсатор.
+
+      [WATERMARK] t.me/skaz_engineera
+      [WATERMARK] t.me/combate_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scan of page 38 of a Russian-language technical document describing the construction of a detonator and its safety-execution mechanism (model НУ-17). The page combines body text, three photographs of the assembled component (with a ruler for scale), and two detailed photographs of the internal assembly with red numbered callouts.
+
+      ## Text
+
+      **Page header:** 38
+
+      **First paragraph:**
+      > Детонатор состоит из предохранительно-исполнительного механизма НУ-17, узла питания и дополнительного детонатора.
+
+      **Second paragraph:**
+      > Предупредительно-исполнительный механизм НУ-17 установлен в полость крышки 1 основного детонатора боевой части и закрепленный гайкой 2. Под предупреждительно-исполнительным механизмом установлен дополнительный детонатор. Предупредительно-исполнительный механизм подключен к кабеля узла питание четырехпроводным кабелем 4. Кабель 5 узла питания – трехпроводный, обеспечивает питание предохранительно-исполнительного механизма через контакты 1, 2, 3 (согласно нумерации на крыке НУ-17 и схеме, приведенной на изображении 119). Контакт 4 предохранительно-исполнительного механизма к узлу питания не подключен.
+
+      **Third paragraph:**
+      > Предохранительно-исполнительный механизм НУ-17 (см. Изображение 114-116) состоит из корпуса, электропиротехнического механизма дальнего взвода, датчика удара, конденсатора, двух резисторов, движка, пружинного механического стопора, электродетонатора, соединительных проводов и контактной колодки. Вид элементов предупреждительно-исполнительного механизма приведен на изображениях 117, 118. Электронная схемы предупреждительно-исполнительного механизма приведена на изображении 119.
+
+      ## Images
+
+      **Изображение 114-116. Предохранительно-исполнительный механизм НУ-17.**
+      Three photos of a small, round, metallic cylindrical component:
+      - **Left (114):** Top view; the surface is engraved with "НУ-17" and "4-24-19." A yellow ruler lies below.
+      - **Middle (115):** A view showing concentric machined rings on the metal face, ruler below.
+      - **Right (116):** Side view showing the cylinder with a reddish-pink ring around its middle; a yellow ruler below indicates a diameter of roughly 4–5 cm.
+
+      **117, 118. Элементы предупреждительно-исполнительного механизма НУ-17.**
+      Two photographs of the opened mechanism's internal components on a pale translucent housing, annotated with red numbers:
+      - **117 (left):** Labels 1, 2, 3 (two points), 4, 5, 6, 7.
+      - **118 (right):** Labels 2, 5, 8, 9, and 10 (shown as "1" and "0").
+
+      **Legend:**
+      > 1-движок, 2-электросжигатель, 3-контакты выключателя дальнего взвода, 4-сток пиротехнического стопора, 5-датчик удара, 6, 7-резисторы, 8-электродетонатор, 9-пиротехнический стопор, 10-конденсатор.
+
+      ## Other elements
+
+      - Faint pink watermarks along the bottom margin read **t.me/skaz_engineera** and **t.me/combat_engineer**.
+      - A few apparent typos are present in the original text (e.g., "к кабеля узла питание," "на крыке"), transcribed as shown.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] page 1 | color | white'
+    - '[OBJECT] component 1 | color | metallic gray'
+    - '[OBJECT] component 2 | color | metallic gray'
+    - '[OBJECT] component 3 | color | metallic gray'
+    - '[OBJECT] ruler 1 | color | yellow'
+    - '[OBJECT] ruler 2 | color | yellow'
+    - '[OBJECT] ruler 3 | color | yellow'
+    - '[OBJECT] band | color | pink'
+    - '[OBJECT] component 3 | feature | pink band'
+    - '[OBJECT] callout 1 | color | red'
+    - '[OBJECT] callout 2 | color | red'
+    - '[OBJECT] text 38 | color | black'
+    - '[COUNT] ruler | number | 3'
+    - '[COUNT] component | number | 3'
+    - '[COUNT] image | number | 5'
+    - '[COUNT] url | number | 2'
+    - '[POSITION] text 38 | location | top-center'
+    - '[POSITION] component 1 | location | upper-center-left'
+    - '[POSITION] component 2 | location | upper-center'
+    - '[POSITION] component 3 | location | upper-center-right'
+    - '[POSITION] caption 1 | location | below top images'
+    - '[POSITION] image 117 | location | bottom-left'
+    - '[POSITION] image 118 | location | bottom-right'
+    - '[POSITION] legend | location | below bottom images'
+    - '[POSITION] url 1 | location | bottom-left'
+    - '[POSITION] url 2 | location | bottom-right'
+    - '[POSITION] component 3 | relative position | right of component 2'
+    - '[TEXT] page number | content | 38'
+    - '[TEXT] first body line | content | Детонатор состоит из предохранительно-исполнительного механизма НУ-17, узла питания
+      и дополнительного детонатора.'
+    - '[TEXT] component marking | content | НУ-17'
+    - '[TEXT] component marking | content | 4-24-19'
+    - '[TEXT] caption 1 | content | Изображение 114-116. Предохранительно-исполнительный механизм НУ-17.'
+    - '[TEXT] caption 2 | content | 117, 118. Элементы предупредительно-исполнительного механизма НУ-17.'
+    - '[TEXT] legend | content | 1-движок, 2-электросжигатель, 3-контакты выключателя дальнего взвода, 4-сток пиротехнического
+      стопора, 5-датчик удара, 6, 7-резисторы, 8-электродетонатор, 9-пиротехнический стопор, 10-конденсатор.'
+    - '[TEXT] url 1 | content | t.me/skaz_engineera'
+    - '[TEXT] url 2 | content | t.me/combat_engineer'
+    - '[DATA] callout 117 | value | 1'
+    - '[DATA] callout 117 | value | 2'
+    - '[DATA] callout 117 | value | 3'
+    - '[DATA] callout 117 | value | 4'
+    - '[DATA] callout 117 | value | 5'
+    - '[DATA] callout 117 | value | 6'
+    - '[DATA] callout 117 | value | 7'
+    - '[DATA] callout 118 | value | 2'
+    - '[DATA] callout 118 | value | 5'
+    - '[DATA] callout 118 | value | 8'
+    - '[DATA] callout 118 | value | 9'
+    - '[DATA] callout 118 | value | 10'
+    - '[STYLE] dominant color | dominant colors | white and black'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+  empty:
+    text: |-
+      It looks like you've shared a page (p. 38) from a Russian technical manual describing the **НУ-17 safety-execution mechanism (предохранительно-исполнительный механизм)** used in a detonator assembly. There's no specific question, so here's a summary of what the page covers:
+
+      ## Main content
+
+      **Structure of the detonator:**
+      - The detonator consists of three parts: the НУ-17 safety-execution mechanism, the power unit (узел питания), and an additional detonator.
+
+      **Installation & wiring:**
+      - The НУ-17 mechanism sits in the cavity of cover **1** of the main warhead detonator, secured by nut **2**, with the additional detonator mounted beneath it.
+      - It connects to the power unit via a **four-wire cable (4)**.
+      - The power unit's **cable 5** is a three-wire cable that supplies power through contacts **1, 2, 3** (per the numbering on the НУ-17 cover). Contact **4** is not connected.
+
+      **Components of the НУ-17 mechanism:**
+      Body, electric pyrotechnic far-arming mechanism, impact sensor, capacitor, two resistors, slider (движок), spring-loaded mechanical stop, electric detonator, connecting wires, and contact block.
+
+      ## Image labels (Figs. 117–118)
+
+      | # | Component | # | Component |
+      |---|-----------|---|-----------|
+      | 1 | slider (движок) | 6, 7 | resistors (резисторы) |
+      | 2 | electric igniter (электросжигатель) | 8 | electric detonator (электродетонатор) |
+      | 3 | far-arming switch contacts | 9 | pyrotechnic stop (пиротехнический стопор) |
+      | 4 | pyrotechnic stop rod (шток) | 10 | capacitor (конденсатор) |
+      | 5 | impact sensor (датчик удара) | | |
+
+      The photos at top show the finished НУ-17 unit from several angles with a ruler for scale (marked "НУ-17 / 4-24-19").
+
+      ---
+
+      **What would you like to do with this?** I can help you:
+      - Translate the full text to English
+      - Explain any specific component or how the mechanism works
+      - Clarify the numbering or wiring scheme
+      - Translate the watermark/credits (t.me/skaz_engineer, t.me/combat_engineer)
+
+      Just let me know.

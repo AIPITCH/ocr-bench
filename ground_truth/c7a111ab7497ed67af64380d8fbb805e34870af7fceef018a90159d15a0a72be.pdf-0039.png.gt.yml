@@ -1,0 +1,60 @@
+# ocr-bench ground truth (schema v1), generated from 1796720431_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0039.png
+sha256: 4c4fc3663fb07e0bf9b727df4d0e73c5951a74255fd671c9e96c8fadbdf70edd
+prompts:
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color mode | color'
+    - '[SETTING] page | background | white'
+    - '[OBJECT] ruler 1 | color | yellow'
+    - '[OBJECT] ruler 2 | color | yellow'
+    - '[OBJECT] ruler 3 | color | yellow'
+    - '[OBJECT] detonator 1 | shape | cylinder'
+    - '[OBJECT] detonator 1 | color | gray-green'
+    - '[OBJECT] detonator 1 | top detail | purple ring'
+    - '[OBJECT] detonator 2 | shape | disc'
+    - '[OBJECT] detonator 2 | color | gray-green'
+    - '[OBJECT] detonator 2 | edge marking | 4-24-19'
+    - '[OBJECT] detonator 2 | center detail | pink dot'
+    - '[OBJECT] component 1 | color | off-white'
+    - '[OBJECT] component 1 | state | assembled'
+    - '[OBJECT] component 2 | color | off-white'
+    - '[OBJECT] component 2 | internal detail | metal parts'
+    - '[OBJECT] red label | value | 1'
+    - '[POSITION] detonator 1 | location | upper-left'
+    - '[POSITION] detonator 2 | location | upper-right'
+    - '[POSITION] detonator 1 | relative position | left of detonator 2'
+    - '[POSITION] component 1 | location | lower-left'
+    - '[POSITION] component 2 | location | lower-right'
+    - '[POSITION] component 1 | relative position | left of component 2'
+    - '[POSITION] red label | relative position | on component 2'
+    - '[POSITION] ruler 1 | relative position | below detonator 1'
+    - '[POSITION] ruler 2 | relative position | below detonator 2'
+    - '[POSITION] ruler 3 | relative position | below component 1 and component 2'
+    - '[COUNT] detonator | number | 2'
+    - '[COUNT] ruler | number | 3'
+    - '[COUNT] photograph | number | 3'
+    - '[TEXT] page number | location | top-center | "40"'
+    - '[TEXT] top paragraph | location | top-center | "инициирующего импульса его электродетонатора и инициирования основного
+      детонатора боевой части."'
+    - '[TEXT] caption 121-122 | location | center | "Изображение 121, 122. Дополнительный детонатор."'
+    - '[TEXT] section heading | location | center | "Принцип действия взрывателя"'
+    - '[TEXT] body paragraph | location | center | "При включении бортового аккумулятора в питающую сеть (переключением тумблера
+      на пульте БПЛА) на разъъем 1 узла питания поступает электрический ток. Во время полета БПЛА на необходимом участке траектории
+      через узел взведения на контакты 2 и 3 предохранительно-исполнительного механизма поступает электрический ток, приводящий
+      к срабатыванию электроподжигателя пиротехнического механизма дального взведения. 9. После выгорания заряда пиротехнического
+      стопора его шток под действием пружины утапливается в полость корпуса и освобождает двигатель. Двигатель, под действием
+      пружины, перемещается в соответствующее крайнее положение и становится своим отверстием напротив электродетонатора,
+      при этом размыкается выключатель дального взвода (контакты электродетонатора, которые были до этого укорочены двигателем,
+      размыкаются). Двигатель фиксируется в крайнем положении механическим подружиненным стопором (см. 123). Вид элементов
+      взведенного предупредительно-исполнительного механизма приведена на изображении 123."'
+    - '[TEXT] caption 123 | location | lower-center | "123. Положение элементов несводимого (слева) и взведения предупредительно-исполнительного
+      механизма.1-стор."'
+    - '[TEXT] bottom-left reference | location | bottom-left | "t.me/skaz_engineera"'
+    - '[TEXT] bottom-right reference | location | bottom-right | "t.me/combat_engineer"'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'

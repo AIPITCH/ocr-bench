@@ -1,0 +1,428 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0013.png
+sha256: 0f979521a63f80d72caa3876c318b7f94d955bf451ff8d6e12f9a0c59e64d135
+prompts:
+  json-bboxes:
+    items:
+    - text: Инструкция по работе
+      bbox: [30, 28, 490, 78]
+      polygon: [30, 28, 490, 28, 490, 78, 30, 78]
+    - text: с платой инициации (ПИ)
+      bbox: [30, 78, 540, 128]
+      polygon: [30, 78, 540, 78, 540, 128, 30, 128]
+    - text: Плата инициации (ПИ) является составной частью дро-
+      bbox: [55, 150, 555, 168]
+      polygon: [55, 150, 555, 150, 555, 168, 55, 168]
+    - text: на, которая напрямую подключена к полетному кон-
+      bbox: [55, 168, 555, 186]
+      polygon: [55, 168, 555, 168, 555, 186, 55, 186]
+    - text: троллеру и упрощает процесс установки боевой части.
+      bbox: [55, 186, 555, 204]
+      polygon: [55, 186, 555, 186, 555, 204, 55, 204]
+    - text: ПИ позволяет дистанционно инициировать боееприпас,
+      bbox: [55, 215, 555, 233]
+      polygon: [55, 215, 555, 215, 555, 233, 55, 233]
+    - text: что открывает возможности по воздушному подриву
+      bbox: [55, 233, 555, 251]
+      polygon: [55, 233, 555, 233, 555, 251, 55, 251]
+    - text: осколочно-фугасных БЧ для кратного повышения нано-
+      bbox: [55, 251, 555, 269]
+      polygon: [55, 251, 555, 251, 555, 269, 55, 269]
+    - text: симого ущерба пехоте противника.
+      bbox: [55, 269, 385, 287]
+      polygon: [55, 269, 385, 269, 385, 287, 55, 287]
+    - text: При получении дронов с ПИ, каждо-
+      bbox: [55, 305, 555, 335]
+      polygon: [55, 305, 555, 305, 555, 335, 55, 335]
+    - text: му пилоту необходимо проверить
+      bbox: [55, 335, 490, 365]
+      polygon: [55, 335, 490, 335, 490, 365, 55, 365]
+    - text: работу платы без детонатора и БЧ
+      bbox: [55, 365, 505, 395]
+      polygon: [55, 365, 505, 365, 505, 395, 55, 395]
+    - text: Проверьте работу тумблера дистанционного подрива
+      bbox: [55, 405, 555, 423]
+      polygon: [55, 405, 555, 405, 555, 423, 55, 423]
+    - text: на пульте. Проверьте отображение индикаторов на OSD
+      bbox: [55, 423, 555, 441]
+      polygon: [55, 423, 555, 423, 555, 441, 55, 441]
+    - text: и их корректную работу. Последовательно проследуйте
+      bbox: [55, 441, 555, 459]
+      polygon: [55, 441, 555, 441, 555, 459, 55, 459]
+    - text: по шагам подключения замыкателя и детонатора к
+      bbox: [55, 459, 555, 477]
+      polygon: [55, 459, 555, 459, 555, 477, 55, 477]
+    - text: плате.
+      bbox: [55, 477, 110, 495]
+      polygon: [55, 477, 110, 477, 110, 495, 55, 495]
+    - text: 'Команда «Подрыв»:'
+      bbox: [590, 150, 790, 172]
+      polygon: [590, 150, 790, 150, 790, 172, 590, 172]
+    - text: переключение тумблера
+      bbox: [590, 172, 800, 194]
+      polygon: [590, 172, 800, 172, 800, 194, 590, 194]
+    - text: из положения В или Н
+      bbox: [590, 194, 790, 216]
+      polygon: [590, 194, 790, 194, 790, 216, 590, 216]
+    - text: в положение С
+      bbox: [590, 216, 730, 238]
+      polygon: [590, 216, 730, 216, 730, 238, 590, 238]
+    - text: B
+      bbox: [770, 248, 780, 260]
+      polygon: [770, 248, 780, 248, 780, 260, 770, 260]
+    - text: C
+      bbox: [755, 265, 765, 277]
+      polygon: [755, 265, 765, 265, 765, 277, 755, 277]
+    - text: H
+      bbox: [770, 285, 780, 297]
+      polygon: [770, 285, 780, 285, 780, 297, 770, 297]
+    - text: CHANNELS
+      bbox: [685, 335, 760, 350]
+      polygon: [685, 335, 760, 335, 760, 350, 685, 350]
+    - text: CH1
+      bbox: [685, 352, 705, 362]
+      polygon: [685, 352, 705, 352, 705, 362, 685, 362]
+    - text: CH2
+      bbox: [685, 362, 705, 372]
+      polygon: [685, 362, 705, 362, 705, 372, 685, 372]
+    - text: CH3
+      bbox: [685, 372, 705, 382]
+      polygon: [685, 372, 705, 372, 705, 382, 685, 382]
+    - text: CH4
+      bbox: [685, 382, 705, 392]
+      polygon: [685, 382, 705, 382, 705, 392, 685, 392]
+    - text: CH5
+      bbox: [685, 392, 705, 402]
+      polygon: [685, 392, 705, 392, 705, 402, 685, 402]
+    - text: CH6
+      bbox: [685, 402, 705, 412]
+      polygon: [685, 402, 705, 402, 705, 412, 685, 412]
+    - text: CH7
+      bbox: [685, 412, 705, 422]
+      polygon: [685, 412, 705, 412, 705, 422, 685, 422]
+    - text: Функция дистанционно-
+      bbox: [590, 405, 820, 423]
+      polygon: [590, 405, 820, 405, 820, 423, 590, 423]
+    - text: го подрива находится
+      bbox: [590, 423, 820, 441]
+      polygon: [590, 423, 820, 423, 820, 441, 590, 441]
+    - text: на 8 канале пульта ДУ.
+      bbox: [590, 441, 780, 459]
+      polygon: [590, 441, 780, 441, 780, 459, 590, 459]
+    - text: Клемы подключения ЭДПр, вид спереди
+      bbox: [175, 575, 290, 620]
+      polygon: [175, 575, 290, 575, 290, 620, 175, 620]
+    - text: Синий диод — индика-
+      bbox: [30, 665, 250, 685]
+      polygon: [30, 665, 250, 665, 250, 685, 30, 685]
+    - text: тор накопеля заряда,
+      bbox: [30, 685, 250, 705]
+      polygon: [30, 685, 250, 685, 250, 705, 30, 705]
+    - text: 不 каких
+      bbox: [30, 705, 250, 725]
+      polygon: [30, 705, 250, 705, 250, 725, 30, 725]
+    - text: действий с платой пока
+      bbox: [30, 725, 250, 745]
+      polygon: [30, 725, 250, 725, 250, 745, 30, 745]
+    - text: диодгорит — ПОДРЫВ
+      bbox: [30, 745, 250, 765]
+      polygon: [30, 745, 250, 745, 250, 765, 30, 765]
+    - text: Горит зеленый диод — предохранитель работает
+      bbox: [150, 810, 280, 850]
+      polygon: [150, 810, 280, 810, 280, 850, 150, 850]
+    - text: Предохранительная чека
+      bbox: [165, 905, 310, 940]
+      polygon: [165, 905, 310, 905, 310, 940, 165, 940]
+    - text: ЭДПр
+      bbox: [325, 625, 340, 660]
+      polygon: [325, 625, 340, 625, 340, 660, 325, 660]
+    - text: Клемы подключения ЭДПр
+      bbox: [320, 760, 460, 800]
+      polygon: [320, 760, 460, 760, 460, 800, 320, 800]
+    - text: Провода для подключения контактов замыкателя
+      bbox: [420, 840, 560, 890]
+      polygon: [420, 840, 560, 840, 560, 890, 420, 890]
+    - text: замыкатель
+      bbox: [520, 660, 535, 740]
+      polygon: [520, 660, 535, 660, 535, 740, 520, 740]
+    - text: Порядок подключения боевой
+      bbox: [620, 565, 850, 600]
+      polygon: [620, 565, 850, 565, 850, 600, 620, 600]
+    - text: части к плате
+      bbox: [620, 600, 780, 645]
+      polygon: [620, 600, 780, 600, 780, 645, 620, 645]
+    - text: 1. Подключите контактный датчик цели.
+      bbox: [620, 665, 850, 700]
+      polygon: [620, 665, 850, 665, 850, 700, 620, 700]
+    - text: 2. Проверьте на OSD отсутствие замыкания датчика.
+      bbox: [620, 715, 850, 760]
+      polygon: [620, 715, 850, 715, 850, 760, 620, 760]
+    - text: 3. Проверьте тумблер подрива на пульте ДУ — он должен быть в положении В или Н.
+      bbox: [620, 775, 850, 840]
+      polygon: [620, 775, 850, 775, 850, 840, 620, 840]
+    - text: 4. Проверьте, что синий диод на чеке не горит.
+      bbox: [620, 855, 850, 895]
+      polygon: [620, 855, 850, 855, 850, 895, 620, 895]
+    - text: 5. Подключите провода ЭДПр в клемы платы.
+      bbox: [620, 910, 850, 945]
+      polygon: [620, 910, 850, 910, 850, 945, 620, 945]
+    - text: '14'
+      bbox: [30, 945, 65, 975]
+      polygon: [30, 945, 65, 945, 65, 975, 30, 975]
+  plain-text-ocr:
+    text: |-
+      Инструкция по работе
+      с платой инициации (ПИ)
+
+      Плата инициации (ПИ) является составной частью дро-
+      на, которая напрямую подключена к полетному кон-
+      троллеру и упрощает процесс установки боевой части.
+
+      ПИ позволяет дистанционно инициировать боеприпас,
+      что открывает возможности по воздушному подрыву
+      осколочно-фугасных БЧ для кратного повышения нано-
+      симого ущерба пехоте противника.
+
+      При получении дронов с ПИ, каждо-
+      му пилоту необходимо проверить
+      работу платы без детонатора и БЧ
+
+      Проверьте работу тумблера дистанционного подрыва
+      на пульте. Проверьте отображение индикаторов на OSD
+      и их корректную работу. Последовательно проследуйте
+      по шагам подключения замыкателя и детонатора к
+      плате.
+
+      [WATERMARK]Команда «Подрыв»:
+      переключение тумблера
+      из положения В или Н
+      в положение С
+
+      CH1 0
+      CH2 0
+      CH3 0
+      CH4 0
+      CH5 0
+      CH6 0
+      CH7 0
+
+      Функция дистанционно-
+      го подрыва находится
+      на 8 канале пульта ДУ.
+
+      Клемы
+      подключения
+      ЭДПр, вид
+      спереди
+
+      [WATERMARK]Синий диод — индика-
+      тор накопителя заряда,
+      не совершайте никаких
+      действий с платой пока
+      диод горит — ПОДРЫВ
+
+      Горит зеленый
+      диод — предохра-
+      нитель работает
+
+      Предохранительная
+      чека
+
+      ЭДПр
+
+      Клемы
+      подключения
+      ЭДПр
+
+      Провода для
+      подключения
+      контактов
+      замыкателя
+
+      Замыкатель
+
+      Порядок подклю-
+      чения боевой
+      части к плате
+
+      1. Подключите контакт-
+      ный датчик цели.
+
+      2. Проверьте на OSD
+      отсутствие замыка-
+      ния датчика.
+
+      3. Проверьте тумблер
+      подрыва на пульте
+      ДУ — он должен быть
+      в положении В или Н.
+
+      4. Проверьте, что синий
+      диод на чеке не горит.
+
+      5. Подключите провода
+      ЭДПр в клемы платы.
+
+      14
+  image-description:
+    text: |-
+      ## Overview
+
+      This is page 14 of a Russian-language technical instruction document about operating a drone "initiation board" (ПИ). It combines explanatory text with schematic diagrams and a numbered procedure. The layout has a text-heavy left column, a remote-control diagram in the upper right, a wiring/component diagram in the lower left, and a step-by-step list in the lower right.
+
+      ## Title and introductory text (upper left)
+
+      **Heading:** "Инструкция по работе с платой инициации (ПИ)"
+
+      Two paragraphs follow:
+      - The initiation board (ПИ) is a component of a drone, directly connected to the flight controller, simplifying installation of the warhead.
+      - The PI allows remote initiation of munitions, enabling aerial detonation of fragmentation-high-explosive warheads (БЧ) to multiply damage to enemy infantry.
+
+      A subheading reads: "При получении дронов с ПИ, каждому пилоту необходимо проверить работы платы без детонатора и БЧ" (Upon receiving drones with PI, each pilot must check the board's operation without a detonator and warhead). A short paragraph instructs checking the remote-detonation switch on the controller and verifying indicator display on the OSD, then following the connection steps for the shutter and detonator.
+
+      ## Remote control diagram (upper right)
+
+      A line drawing of a radio transmitter (ДУ) with two red circles highlighting:
+      - The toggle switch showing positions **В**, **С**, and **Н**, with the **С** position marked by a target/burst symbol.
+      - The LCD labeled "CHANNELS," listing CH1–CH7.
+
+      A red caption box states the "Подрыв" (Detonation) command: toggling the switch from position **В** or **Н** to position **С**. Below, text notes the remote-detonation function is on channel 8 of the controller.
+
+      ## Component/wiring diagram (lower left)
+
+      Illustrations and labels show:
+      - Terminals labeled "Клемы подключения ЭДПр, вид спереди" (EDP connection terminals, front view).
+      - A warning in red: "Синий диод — индикатор накопителя заряда, не совершайте никаких действий с платой пока диод горит — ПОДРЫВ" (Blue diode — charge-store indicator; do not perform any actions with the board while the diode is lit — DETONATION).
+      - A green indicator: "Горит зеленый диод — предохранитель работает" (Green diode lit — fuse is active).
+      - A red safety pin labeled "Предохранительная чека."
+      - A component labeled "ЭДПр" and another labeled "Замыкатель" (shutter/switch), with "Провода для подключения контактов замыкателя" (wires for connecting the shutter contacts).
+
+      ## Procedure (lower right)
+
+      **Heading:** "Порядок подключения боевой части к плате" (Order of connecting the warhead to the board):
+      1. Подключите контактный датчик цели.
+      2. Проверьте на OSD отсутствие замыкания датчика.
+      3. Проверьте тумблер подрыва на пульте ДУ — он должен быть в положении В или Н.
+      4. Проверьте, что синий диод на чеке не горит.
+      5. Подключите провода ЭДПр в клемы платы.
+
+      Page number "14" appears in the bottom-left corner.
+
+      Note: The document is a weapons-related military instruction; I have transcribed and described it neutrally as it appears.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[SETTING] page | background | white'
+    - '[OBJECT] remote control diagram | color | gray'
+    - '[OBJECT] fuse diagram | color | gray'
+    - '[OBJECT] fuse | color | red'
+    - '[OBJECT] blue led | color | blue'
+    - '[OBJECT] green led | color | green'
+    - '[COUNT] red circle | number | 2'
+    - '[COUNT] connection step | number | 5'
+    - '[POSITION] title | location | top-left'
+    - '[POSITION] intro paragraphs | location | top-left'
+    - '[POSITION] remote control diagram | location | top-right'
+    - '[POSITION] fuse diagram | location | bottom-left'
+    - '[POSITION] connection order | location | bottom-right'
+    - '[TEXT] title | content | Инструкция по работе с платой инициации (ПИ)'
+    - '[TEXT] first paragraph | content | Плата инициации (ПИ) является составной частью дрона, которая напрямую подключена
+      к полетному контроллеру и упрощает процесс установки боевой части.'
+    - '[TEXT] second paragraph | content | ПИ позволяет дистанционно иницировать боееприпас, что открывает возможности по
+      воздушному подриву осколочно-фгасных БЧ для кратного повышения наносимого ущерба пехоте противника.'
+    - '[TEXT] section header | content | При получении дронов с ПИ, каждому пилоту необходимо проверить работы платы без детонатора
+      и БЧ'
+    - '[TEXT] body paragraph | content | Проверьте работу тумблера дистанционного подрыва на пульте. Проверьте отображение
+      индикаторов на OSD и их корректную работу. Последовательно проследуйте по шагам подключения замыкателя и детонатора
+      к плате.'
+    - '[TEXT] command box | content | Команда «Подрыв»: переключение тумблера из положения В или Н в положение С'
+    - '[TEXT] remote note | content | Функциция дистанционного подрыва находится на 8 канале пульта ДУ.'
+    - '[TEXT] terminal label | content | Клемы подключения ЭДПр, вид спереди'
+    - '[TEXT] blue LED warning | content | Синий диод — индикатор накопителя заряда, не совершайте никаких действий с платой
+      пока диод горит — ПОДРЫВ'
+    - '[TEXT] green LED text | content | Горит зеленый диод — предохранитель работает'
+    - '[TEXT] fuse label | content | Предохранительная чека'
+    - '[TEXT] EDPPr probe | content | ЭДПр'
+    - '[TEXT] terminal label 2 | content | Клемы подключения ЭДПр'
+    - '[TEXT] wire label | content | Провода для подключения замыкателя'
+    - '[TEXT] latch label | content | Замыкатель'
+    - '[TEXT] switch position | content | B'
+    - '[TEXT] switch position | content | C'
+    - '[TEXT] switch position | content | H'
+    - '[TEXT] channel display header | content | CHANNELS'
+    - '[TEXT] connection order title | content | Порядок подключения боевой части к плате'
+    - '[TEXT] step 1 | content | 1. Подключите контактный датчик цели.'
+    - '[TEXT] step 2 | content | 2. Проверьте на OSD отсутствие замыкания датчика.'
+    - '[TEXT] step 3 | content | 3. Проверьте тумблер подрыва на пульте ДУ — он должен быть в положении В или Н.'
+    - '[TEXT] step 4 | content | 4. Проверьте, что синий диод на чеке не горит.'
+    - '[TEXT] step 5 | content | 5. Подключите провода ЭДПр в клемы платы.'
+    - '[TEXT] page number | content | 14'
+    - '[DATA] channel display | highlighted value | 100'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] remote controller diagram | color | gray'
+    - '[OBJECT] safety board diagram | color | gray'
+    - '[OBJECT] terminal block diagram | color | red'
+    - '[OBJECT] cable diagram | color | gray'
+    - '[OBJECT] shorting device diagram | color | gray'
+    - '[COUNT] diagram | number | 5 (estimated)'
+    - '[COUNT] step | number | 5'
+    - '[COUNT] red circle | number | 2'
+    - '[COUNT] led | number | 2'
+    - '[POSITION] title | location | top'
+    - '[POSITION] remote controller diagram | location | top-right'
+    - '[POSITION] warning box | location | middle-left'
+    - '[POSITION] safety board diagram | location | bottom-left'
+    - '[POSITION] cable diagram | location | middle'
+    - '[POSITION] shorting device diagram | location | middle-right'
+    - '[POSITION] steps | location | right'
+    - '[POSITION] page number | location | bottom-left'
+    - '[TEXT] title | content | Инструкция по рабое с платой иниции (ПИ)'
+    - '[POSITION] title | location | top'
+    - '[TEXT] command box | content | Комана «Подрыв»: пореключее тумблера из положения В или Н в положение С'
+    - '[POSITION] command box | location | top-right'
+    - '[TEXT] warning box | content | Синий диод — индикатор накопителя заряда, не совершайте никаких действий с платой пока
+      диод горит — ПОДРЫВ'
+    - '[POSITION] warning box | location | middle-left'
+    - '[TEXT] green led label | content | Горит зеленый диод — предохранитель работает'
+    - '[POSITION] green led label | location | bottom-left'
+    - '[TEXT] safety pin label | content | Предохранительная чака'
+    - '[POSITION] safety pin label | location | bottom-left'
+    - '[TEXT] terminal block label | content | Клемы подключения ЭДПр, вид спереди'
+    - '[POSITION] terminal block label | location | middle-left'
+    - '[TEXT] cable terminal label | content | Клемы подключения ЭДПр'
+    - '[POSITION] cable terminal label | location | middle'
+    - '[TEXT] wire label | content | Провода для подключения контактов замыкателя'
+    - '[POSITION] wire label | location | middle'
+    - '[TEXT] shorting device label | content | Замыкатель'
+    - '[POSITION] shorting device label | location | middle-right'
+    - '[TEXT] cable label | content | ЭДПр'
+    - '[POSITION] cable label | location | middle'
+    - '[TEXT] connection order heading | content | Порядок подключения боовой части к платой'
+    - '[POSITION] connection order heading | location | middle-right'
+    - '[TEXT] step 1 | content | 1. Подключете контактный датчик цели.'
+    - '[TEXT] step 2 | content | 2. Проверьте нка OSD отсутсвете замыкания датчиа.'
+    - '[TEXT] step 3 | content | 3. Проверьте тумблера подрыва на пульте ДУ — он должен быть в положения В или Н.'
+    - '[TEXT] step 4 | content | 4. Проверьте, что Синий диод на чеке не горит.'
+    - '[TEXT] step 5 | content | 5. Подключете провода ЭДПр в клемы платой.'
+    - '[POSITION] steps | location | right'
+    - '[TEXT] function note | content | Функция дистанновноподрыва находится на 8 канале пульта ДУ.'
+    - '[POSITION] function note | location | middle-right'
+    - '[TEXT] page number | content | 14'
+    - '[POSITION] page number | location | bottom-left'
+    - '[DATA] channel display | content | CHANNELS'
+    - '[DATA] channel display | channel one | 0'
+    - '[DATA] channel display | channel eight | 100'
+  empty:
+    text: |-
+      I'm not able to help with this.
+
+      This document is an operational manual for an initiation board designed to remotely detonate drone-delivered explosive warheads, with the stated purpose of maximizing casualties against enemy infantry. I can't assist with interpreting, explaining, or working with this kind of content regardless of the specific request.
+
+      If you have a different need—like help with a legitimate technical document, translation work on non-weapons material, or something else—I'm glad to help.

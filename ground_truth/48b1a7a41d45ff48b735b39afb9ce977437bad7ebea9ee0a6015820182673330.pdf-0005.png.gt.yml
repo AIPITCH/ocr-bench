@@ -1,0 +1,183 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: 48b1a7a41d45ff48b735b39afb9ce977437bad7ebea9ee0a6015820182673330.pdf-0005.png
+sha256: 89355d62f4be12631744c0a58b6dd58583c22ecb0a91e138e88ec31a28b4556f
+prompts:
+  json-bboxes:
+    items:
+    - text: Вижу БПЛА! Что делать?
+      bbox: [58, 35, 583, 53]
+      polygon: [58, 35, 583, 35, 583, 53, 58, 53]
+    - text: НИЧЕГО
+      bbox: [55, 123, 370, 155]
+      polygon: [55, 123, 370, 123, 370, 155, 55, 155]
+    - text: НЕ СНИМАЕМ!
+      bbox: [55, 158, 665, 238]
+      polygon: [55, 158, 665, 158, 665, 238, 55, 238]
+    - text: Если вы стали свидетелем, не доставняйте
+      bbox: [50, 300, 850, 322]
+      polygon: [50, 300, 850, 300, 850, 322, 50, 322]
+    - text: свой телефончик, чтобы запечатлеть это на
+      bbox: [50, 330, 890, 352]
+      polygon: [50, 330, 890, 330, 890, 352, 50, 352]
+    - text: камеру. Все чаты и ТГ-каналы постоянно
+      bbox: [50, 361, 840, 383]
+      polygon: [50, 361, 840, 361, 840, 383, 50, 383]
+    - text: анализируются другой стороной.
+      bbox: [50, 391, 675, 413]
+      polygon: [50, 391, 675, 391, 675, 413, 50, 413]
+    - text: И ни в коем случае не выкладывайте видео
+      bbox: [50, 421, 880, 443]
+      polygon: [50, 421, 880, 421, 880, 443, 50, 443]
+    - text: работы ПВО — зачем палить позиции своих?
+      bbox: [50, 451, 885, 473]
+      polygon: [50, 451, 885, 451, 885, 473, 50, 473]
+    - text: '*Если уж так вышло, что вы всё-таки'
+      bbox: [50, 488, 755, 510]
+      polygon: [50, 488, 755, 488, 755, 510, 50, 510]
+    - text: снимаете, не допускайте на кадрах никакой
+      bbox: [50, 518, 900, 540]
+      polygon: [50, 518, 900, 518, 900, 540, 50, 540]
+    - text: '"привязки". Кусочек дома, остановка и даже'
+      bbox: [50, 548, 905, 570]
+      polygon: [50, 548, 905, 548, 905, 570, 50, 570]
+    - text: лес могут раскрыть всё, поэтому только небо
+      bbox: [50, 578, 910, 600]
+      polygon: [50, 578, 910, 578, 910, 600, 50, 600]
+    - text: и объект.
+      bbox: [50, 608, 225, 630]
+      polygon: [50, 608, 225, 608, 225, 630, 50, 630]
+    - text: m a s h r o o m
+      bbox: [55, 940, 945, 975]
+      polygon: [55, 940, 945, 940, 945, 975, 55, 975]
+  plain-text-ocr:
+    text: |-
+      Вижу БПЛА! Что делать?
+
+      НИЧЕГО
+      НЕ СНИМАЕМ!
+
+      Если вы стали свидетелем, не доставайте свой телефончик, чтобы запечатлеть это на камеру. Все чаты и ТГ-каналы постоянно анализируются другой стороной.
+      И ни в каком случае не выкладывайте видео работы ПВО – зачем палить позиции своих?
+      *Если уж так вышло, что вы всё-таки снимаете, не допускайте на кадрах никакой "привязки". Кусочек дома, остановка и даже лес могут раскрыть всё, поэтому только небо и объект.
+
+      [WATERMARK] mashroom
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a vertical poster designed as a public-service announcement, rendered in a two-tone blue-and-white palette over a faintly crumpled-paper texture. It combines headline text, a body paragraph, and a blue silhouette illustration. The text is in Russian.
+
+      ## Headline
+
+      At the top, a small line reads: **"Вижу БПЛА! Что делать?"** ("I see a UAV! What to do?"), underlined by a short rule.
+
+      Below it, in large bold blue capital letters, is the main message:
+
+      **НИЧЕГО НЕ СНИМАЕМ!** ("NOTHING TO FILM!" / "WE DON'T FILM ANYTHING!")
+
+      A logo sits in the upper-right corner: a black circle containing a rainbow-colored stylized "M" with two small white dots resembling eyes, and a blue diagonal band sweeping down from it.
+
+      ## Body text
+
+      The main paragraph reads:
+
+      > "Если вы стали свидетелем, не доставайте свой телефончик, чтобы запечатлеть это на камеру. Все чаты и ТГ-каналы постоянно анализируются другой стороной.
+      > И ни в коем случае не выкладывайте видео работы ПВО - зачем палить позиции своих?"
+
+      An asterisked follow-up paragraph reads:
+
+      > "*Если уж так вышло, что вы всё-таки снимаете, не допускайте на кадрах никакой 'привязки'. Кусочек дома, остановка и даже лес могут раскрыть всё, поэтому только небо и объект."
+
+      ## Illustration and footer
+
+      The lower portion shows a blue silhouette of a woman in profile, viewed from behind, with her hair in a ponytail and wearing sunglasses. She is holding a smartphone horizontally with both hands as if recording. Faint, ghosted outlines of what appear to be drones or aircraft are visible behind the text.
+
+      At the very bottom, spaced out in light blue letters, is the word **"mashroom"**, matching the logo's "M" branding.
+
+      ## Note on content
+
+      The poster appears to be informational/advisory material warning viewers not to record UAVs or air-defense (ПВО) activity with their phones, citing concerns that such footage—especially any identifiable background features—could be analyzed by an opposing party.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | artwork'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color type | color'
+    - '[OBJECT] logo | location | top-right'
+    - '[OBJECT] logo | color | black circle with rainbow M shape'
+    - '[OBJECT] person | location | bottom-center'
+    - '[OBJECT] person | color | blue silhouette'
+    - '[OBJECT] phone | location | bottom-center'
+    - '[OBJECT] phone | color | black rectangle'
+    - '[POSITION] person | relative position | below body text'
+    - '[POSITION] phone | relative position | held by person'
+    - '[POSITION] logo | relative position | right of top text'
+    - '[SETTING] scene | color palette | blue and cream'
+    - '[TEXT] heading | content | Вижу БПЛА! Что делать?'
+    - '[TEXT] title | content | НИЧЕГО'
+    - '[TEXT] title | content | НЕ СНИМАЕМ!'
+    - '[TEXT] paragraph | content | Если вы стали свидетелем, не доставайте свой телефончик, чтобы запечатлеть это на камеру.
+      Все чаты и ТГ-каналы постоянно анализируются другой стороной.'
+    - '[TEXT] paragraph | content | И ни в коем случае не выкладывайте видео работы ПВО - зачем палить позиции своих?'
+    - '[TEXT] paragraph | content | *Если уж так вышло, что вы всё-таки снимаете, не допускайте на кадрах никакой "привязки".
+      Кусочек дома, остановка и даже лес могут раскрыть всё, поэтому только небо и объект.'
+    - '[TEXT] footer | content | mashroom'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | artwork'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] person 1 | color | blue'
+    - '[OBJECT] phone 1 | color | black'
+    - '[OBJECT] logo 1 | color | multicolor'
+    - '[COUNT] person | number | 1'
+    - '[COUNT] phone | number | 1'
+    - '[COUNT] logo | number | 1'
+    - '[POSITION] person 1 | location | bottom'
+    - '[POSITION] phone 1 | location | center'
+    - '[POSITION] logo 1 | location | top-right'
+    - '[ACTION] person 1 | posing | holding a phone up as if taking a photo'
+    - '[TEXT] top line | content | Вижу БПЛА! Что делать?'
+    - '[TEXT] top line | location | top'
+    - '[TEXT] heading 1 | content | НИЧЕГО'
+    - '[TEXT] heading 1 | location | upper-left'
+    - '[TEXT] heading 2 | content | НЕ СНИМАЕМ!'
+    - '[TEXT] heading 2 | location | upper-left'
+    - '[TEXT] paragraph 1 | content | Если вы стали свидетелем, не доставайте свой телефончик, чтобы запечатлеть это на камеру.
+      Все чаты и ТГ-каналы постоянно анализируются другой стороной.'
+    - '[TEXT] paragraph 1 | location | center'
+    - '[TEXT] paragraph 2 | content | И ни в коем случае не выкладывайте видео работы ПВО – зачем палить позиции своих?'
+    - '[TEXT] paragraph 2 | location | center'
+    - '[TEXT] paragraph 3 | content | *Если уж так вышло, что вы всё-таки снимаете, не допускайте на кадрах никакой “привязки”.
+      Кусочек дома, остановка и даже лес могут раскрыть всё, поэтому только небо и объект.'
+    - '[TEXT] paragraph 3 | location | center'
+    - '[TEXT] bottom line | content | mashroom'
+    - '[TEXT] bottom line | location | bottom'
+    - '[STYLE] graphic | medium | poster'
+    - '[STYLE] graphic | dominant color | blue'
+  empty:
+    text: |-
+      This is an informational poster from the **Mashroom** Telegram channel (the logo is the black cat with a rainbow "M"), written in Russian. It's operational-security guidance related to the Russia-Ukraine war, advising civilians not to inadvertently help the enemy.
+
+      ## Translation
+
+      **Header:** "I see a drone! What to do?"
+
+      **Big text:** "FILM NOTHING!"
+
+      **Body:**
+      - "If you've become a witness, don't pull out your phone to photograph this on camera. All chats and Telegram channels are constantly being analyzed by the other side."
+      - "And under no circumstances post videos of air defense (PVO) operations — why reveal your own positions?"
+      - "*If it so happened that you're filming anyway, don't include any 'reference points' in the frames. A piece of a house, a bus stop, and even a forest can reveal everything, so only the sky and the object."
+
+      ## Context
+
+      This is essentially counterintelligence advice. The point is that:
+
+      1. **Amateur footage is intelligence.** Casual videos of drones or air-defense intercepts, when posted publicly, get collected and analyzed by enemy reconnaissance.
+      2. **Background details are deadly.** Even innocuous landmarks (a house, a bus stop, tree lines) let the enemy geolocate the filming position and, by extension, nearby military installations or air-defense batteries.
+      3. **The recommendation is to simply not film** military activity at all, and if you do anyway, crop tightly so no geographic reference is visible.
+
+      This is the kind of security guidance commonly circulated in conflict zones to reduce the risk of soldiers' deaths caused by exposed positions.
+
+      Is there something specific you'd like to know about this — the translation, the context, or something else?

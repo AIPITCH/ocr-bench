@@ -1,0 +1,407 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: 74eafc90167cd37e0b0ce74103518c8fdfa0fc5c23080cf40d56aa367fd88fa6.pdf-0007.png
+sha256: 8edfaba670f3377959db690df0561834eff3a9e43b4d5efc9f93c3d68784a194
+prompts:
+  json-bboxes:
+    items:
+    - text: 5. Додаємо зону заборони польотів (No Fly Zone, NFZ).
+      bbox: [123, 125, 798, 158]
+      polygon: [[123, 125], [798, 125], [798, 158], [123, 158]]
+    - text: Позначемо населені пункти на шляху до Цілей через меню ФУНКЦІІ/Тактика
+      bbox: [123, 168, 893, 190]
+      polygon: [[123, 168], [893, 168], [893, 190], [123, 190]]
+    - text: тактичими об'єктами Загальні/ЧОТИРИКУТНИК. Цей об'єкт можна перетворити на
+      bbox: [123, 193, 893, 215]
+      polygon: [[123, 193], [893, 193], [893, 215], [123, 215]]
+    - text: багатокутник довільної формы додавши додаткові крапки в режимі «Редагувати на карті».
+      bbox: [123, 216, 893, 238]
+      polygon: [[123, 216], [893, 216], [893, 238], [123, 238]]
+    - text: Для цього треба торкнутися потрібної сторони чотириугоника і в меню справа з'являться
+      bbox: [123, 241, 893, 263]
+      polygon: [[123, 241], [893, 241], [893, 263], [123, 263]]
+    - text: потрібні кнопки. По закінченню редагування треба обов'язково зберегти зміни тактичного
+      bbox: [123, 266, 893, 288]
+      polygon: [[123, 266], [893, 266], [893, 288], [123, 288]]
+    - text: об'єкта натиснувши іконку «Дискета» в правому верхньому кутку.
+      bbox: [123, 291, 680, 313]
+      polygon: [[123, 291], [680, 291], [680, 313], [123, 313]]
+    - text: ФУНКЦІІ
+      bbox: [108, 326, 152, 338]
+      polygon: [[108, 326], [152, 326], [152, 338], [108, 338]]
+    - text: КАРТА
+      bbox: [158, 326, 195, 338]
+      polygon: [[158, 326], [195, 326], [195, 338], [158, 338]]
+    - text: ТОПО
+      bbox: [200, 326, 232, 338]
+      polygon: [[200, 326], [232, 326], [232, 338], [200, 338]]
+    - text: Тактика
+      bbox: [110, 345, 152, 357]
+      polygon: [[110, 345], [152, 345], [152, 357], [110, 357]]
+    - text: Об'єкт
+      bbox: [160, 363, 195, 373]
+      polygon: [[160, 363], [195, 363], [195, 373], [160, 373]]
+    - text: Конструктор позначок
+      bbox: [160, 380, 268, 390]
+      polygon: [[160, 380], [268, 380], [268, 390], [160, 390]]
+    - text: Конструктор сіток
+      bbox: [160, 396, 240, 406]
+      polygon: [[160, 396], [240, 396], [240, 406], [160, 406]]
+    - text: Проста сітка
+      bbox: [160, 412, 225, 422]
+      polygon: [[160, 412], [225, 412], [225, 422], [160, 422]]
+    - text: Категорія
+      bbox: [160, 428, 210, 438]
+      polygon: [[160, 428], [210, 428], [210, 438], [160, 438]]
+    - text: Імпорт з файла
+      bbox: [160, 444, 230, 454]
+      polygon: [[160, 444], [230, 444], [230, 454], [160, 454]]
+    - text: Імпорт всіх об'єктів ієрархії
+      bbox: [160, 460, 285, 470]
+      polygon: [[160, 460], [285, 460], [285, 470], [160, 470]]
+    - text: ФУНКЦІІ
+      bbox: [352, 326, 396, 338]
+      polygon: [[352, 326], [396, 326], [396, 338], [352, 338]]
+    - text: КАРТА
+      bbox: [402, 326, 439, 338]
+      polygon: [[402, 326], [439, 326], [439, 338], [402, 338]]
+    - text: ТОПО
+      bbox: [444, 326, 476, 338]
+      polygon: [[444, 326], [476, 326], [476, 338], [444, 338]]
+    - text: Об'єкти
+      bbox: [354, 345, 400, 357]
+      polygon: [[354, 345], [400, 345], [400, 357], [354, 357]]
+    - text: Конструктор позначок
+      bbox: [365, 375, 465, 385]
+      polygon: [[365, 375], [465, 375], [465, 385], [365, 385]]
+    - text: Останні об'єкти
+      bbox: [352, 396, 435, 406]
+      polygon: [[352, 396], [435, 396], [435, 406], [352, 406]]
+    - text: Загальні
+      bbox: [352, 450, 400, 460]
+      polygon: [[352, 450], [400, 450], [400, 460], [352, 460]]
+    - text: Текст
+      bbox: [362, 475, 390, 485]
+      polygon: [[362, 475], [390, 475], [390, 485], [362, 485]]
+    - text: ФУНКЦІІ
+      bbox: [616, 326, 660, 338]
+      polygon: [[616, 326], [660, 326], [660, 338], [616, 338]]
+    - text: КАРТА
+      bbox: [666, 326, 703, 338]
+      polygon: [[666, 326], [703, 326], [703, 338], [666, 338]]
+    - text: ТОПО
+      bbox: [708, 326, 740, 338]
+      polygon: [[708, 326], [740, 326], [740, 338], [708, 338]]
+    - text: Редагування
+      bbox: [618, 345, 690, 357]
+      polygon: [[618, 345], [690, 345], [690, 357], [618, 357]]
+    - text: Назва
+      bbox: [616, 365, 650, 375]
+      polygon: [[616, 365], [650, 365], [650, 375], [616, 375]]
+    - text: No Fly Zone
+      bbox: [658, 365, 725, 375]
+      polygon: [[658, 365], [725, 365], [725, 375], [658, 375]]
+    - text: Векторний об'єкт
+      bbox: [616, 385, 710, 395]
+      polygon: [[616, 385], [710, 385], [710, 395], [616, 395]]
+    - text: Редактор на карті
+      bbox: [616, 400, 710, 410]
+      polygon: [[616, 400], [710, 400], [710, 410], [616, 410]]
+    - text: Розмір (м)
+      bbox: [616, 420, 665, 430]
+      polygon: [[616, 420], [665, 420], [665, 430], [616, 430]]
+    - text: '841'
+      bbox: [670, 420, 690, 430]
+      polygon: [[670, 420], [690, 420], [690, 430], [670, 430]]
+    - text: '753'
+      bbox: [700, 420, 720, 430]
+      polygon: [[700, 420], [720, 420], [720, 430], [700, 430]]
+    - text: Колір лінії
+      bbox: [616, 440, 675, 450]
+      polygon: [[616, 440], [675, 440], [675, 450], [616, 450]]
+    - text: Помаранчевий
+      bbox: [700, 440, 770, 450]
+      polygon: [[700, 440], [770, 440], [770, 450], [700, 450]]
+    - text: Товщина
+      bbox: [616, 460, 660, 470]
+      polygon: [[616, 460], [660, 460], [660, 470], [616, 470]]
+    - text: '3'
+      bbox: [670, 460, 680, 470]
+      polygon: [[670, 460], [680, 460], [680, 470], [670, 470]]
+    - text: Заливка
+      bbox: [616, 480, 660, 490]
+      polygon: [[616, 480], [660, 480], [660, 490], [616, 490]]
+    - text: Помаранчевий
+      bbox: [700, 480, 770, 490]
+      polygon: [[700, 480], [770, 480], [770, 490], [700, 490]]
+    - text: Стиль лінії
+      bbox: [616, 500, 680, 510]
+      polygon: [[616, 500], [680, 500], [680, 510], [616, 510]]
+    - text: Сцена 2
+      bbox: [215, 590, 265, 602]
+      polygon: [[215, 590], [265, 590], [265, 602], [215, 602]]
+    - text: ФУНКЦІІ
+      bbox: [630, 590, 674, 602]
+      polygon: [[630, 590], [674, 590], [674, 602], [630, 602]]
+    - text: КАРТА
+      bbox: [680, 590, 717, 602]
+      polygon: [[680, 590], [717, 590], [717, 602], [680, 602]]
+    - text: ТОПО
+      bbox: [722, 590, 754, 602]
+      polygon: [[722, 590], [754, 590], [754, 602], [722, 602]]
+    - text: Редагування
+      bbox: [632, 610, 704, 622]
+      polygon: [[632, 610], [704, 610], [704, 622], [632, 622]]
+    - text: Назва
+      bbox: [630, 630, 664, 640]
+      polygon: [[630, 630], [664, 630], [664, 640], [630, 640]]
+    - text: No Fly Zone
+      bbox: [672, 630, 739, 640]
+      polygon: [[672, 630], [739, 630], [739, 640], [672, 640]]
+    - text: Векторний об'єкт
+      bbox: [630, 650, 724, 660]
+      polygon: [[630, 650], [724, 650], [724, 660], [630, 660]]
+    - text: Редактор на карті
+      bbox: [630, 665, 724, 675]
+      polygon: [[630, 665], [724, 665], [724, 675], [630, 675]]
+    - text: Розмір (м)
+      bbox: [630, 685, 679, 695]
+      polygon: [[630, 685], [679, 685], [679, 695], [630, 695]]
+    - text: '3751'
+      bbox: [684, 685, 710, 695]
+      polygon: [[684, 685], [710, 685], [710, 695], [684, 695]]
+    - text: '3161'
+      bbox: [720, 685, 746, 695]
+      polygon: [[720, 685], [746, 685], [746, 695], [720, 695]]
+    - text: Колір лінії
+      bbox: [630, 705, 689, 715]
+      polygon: [[630, 705], [689, 705], [689, 715], [630, 715]]
+    - text: Коричневий
+      bbox: [720, 705, 775, 715]
+      polygon: [[720, 705], [775, 705], [775, 715], [720, 715]]
+    - text: Товщина
+      bbox: [630, 725, 674, 735]
+      polygon: [[630, 725], [674, 725], [674, 735], [630, 735]]
+    - text: '3'
+      bbox: [684, 725, 694, 735]
+      polygon: [[684, 725], [694, 725], [694, 735], [684, 735]]
+    - text: Заливка
+      bbox: [630, 745, 674, 755]
+      polygon: [[630, 745], [674, 745], [674, 755], [630, 755]]
+    - text: Коричневий
+      bbox: [720, 745, 775, 755]
+      polygon: [[720, 745], [775, 745], [775, 755], [720, 755]]
+    - text: Стиль лінії
+      bbox: [630, 765, 700, 775]
+      polygon: [[630, 765], [700, 765], [700, 775], [630, 775]]
+    - text: 'x: 56-94570 y: 56-68512 h: 147'
+      bbox: [95, 865, 330, 880]
+      polygon: [[95, 865], [330, 865], [330, 880], [95, 880]]
+    - text: КОП 1
+      bbox: [295, 830, 325, 840]
+      polygon: [[295, 830], [325, 830], [325, 840], [295, 840]]
+    - text: Вільхова
+      bbox: [120, 725, 155, 735]
+      polygon: [[120, 725], [155, 725], [155, 735], [120, 735]]
+  plain-text-ocr:
+    text: |-
+      5. Додаємо зону заборони польотів (No Fly Zone, NFZ).
+
+      Позначаємо населені пункти на шляху до Цілей через меню ФУНКЦІЇ/Тактика тактиними об'єктами Загальні/ЧИТИРИКУТНИК. Цей об'єкт можна перетворити на багатокутник довільної formy додавши додаткові точки в режимі «Редагувати на карті». Для цього треба торкнутися потрібної сторони чотирикутника і в меню справа з'являться потрібні кнопки. По закінченню редагування треба обов'язково зберегти зміни тактичного об'єкта натиснувши іконку «Дискета» в правому верхньому кутку.
+
+      [WATERMARK] ФУНКЦІЇ КАРТА ТОПО
+      Тактика
+      Об'єкт
+      Конструктор позначок
+      Конструктор сіток
+      Проста сітка
+      Категорія
+      Імпорт з файла
+      Імпорт всіх об'єктів ієрарії
+      ТF
+      1 км
+
+      [WATERMARK] ФУНКЦІЇ КАРТА ТОПО
+      Об'єкти
+      Конструктор позначок
+      Останні об'єкти
+      Загальні
+      Текст
+      ТF
+      1 км
+      КОП 1
+
+      [WATERMARK] ФУНКЦІЇ КАРТА ТОПО
+      Редагування
+      Назва No Fly Zone
+      Векторний об'єкт
+      Редактор на карті
+      Розмір (м) 841 753
+      Колір лінії Помаранчевий
+      Товщина 3
+      Заливка Помаранчевий
+      Стиль лінії
+      T Ta
+      ТF
+      1 км
+
+      [WATERMARK] Сцена 2
+      Редагування
+      Назва No Fly Zone
+      Векторний об'єкт
+      Редактор на карті
+      Розмір (м) 3751 3161
+      Колір лінії Коричневий
+      Товщина 3
+      Заливка Коричневий
+      Стиль лінії
+      x: 56-94570 y: 56-68512 h: 147
+      КОП 1
+      14.0
+      ТF
+      1 км
+
+      [WATERMARK] Beregini
+      [WATERMARK] Beregini
+      [WATERMARK] Beregini
+      [WATERMARK] Beregini
+      [WATERMARK] Beregini
+      [WATERMARK] Beregini
+      [WATERMARK] Beregini
+      [WATERMARK] Beregini
+      [WATERMARK] Beregini
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a screenshot of a Ukrainian-language instructional document (likely a manual or tutorial) explaining how to add a "No Fly Zone" (NFZ) in what appears to be a tactical mapping application. The page includes a heading, an explanatory paragraph, and four screenshots of the application's interface. A repeated diagonal watermark reading "BEREG" covers the page.
+
+      ## Header
+
+      At the top is a horizontal banner containing a shield-shaped logo with a stylized eagle/emblem inside, bordered by yellow and gray lines.
+
+      ## Main Text
+
+      **Section heading:**
+      > 5. Додаємо зону заборони полютів (No Fly Zone, NFZ).
+
+      **Body paragraph:**
+      > Позначаємо населені пункти на шляху до Цілей через меню ФУНКЦІІ/Тактика тактичними об'єктами Загальні/ЧИТИРИКУТНИК. Цей об'єкт можна перетворити на багатокутник довільної форми додавши додаткові крапки в режимі «Редагувати на карті». Для цього треба торкнутися потрібної сторони чотирикутника і в меню справа з'являться потрібні кнопки. По закінченню редагування треба обов'язково зберегти зміни тактичного об'єкта натиснувши іконку «Дискета» в правому верхньому кутку.
+
+      ## Interface Screenshots
+
+      The document contains four embedded screenshots:
+
+      **Top row (three smaller screenshots, left to right):**
+
+      1. **Menu navigation** — Shows the top toolbar with tabs "ФУНКЦІІ" (Functions), "КАРТА" (Map), "ТОПО". The "Тактика" (Tactics) dropdown is open, with "Об'єкт" (Object) selected, revealing a submenu: "Конструктор позначок" (Marker constructor), "Конструктор сіток" (Grid constructor), "Проста сітка" (Simple grid), "Категорія" (Category), "Імпорт з файла" (Import from file), "Імпорт всіх об'єктів ієрархії" (Import all hierarchy objects).
+
+      2. **Object shapes** — Shows an "Об'єкти" (Objects) panel with a "Конструктор позначок" and "Останні об'єкти" (Recent objects) section displaying shape icons: a red rectangle (highlighted), circle, triangle, and other line/symbol options under "Загальні" (General).
+
+      3. **Editing panel** — Shows a map with a small orange polygon and a right-side "Редагування" (Editing) panel. Fields include: "Назва" (Name) = "No Fly Zone"; "Векторний об'єкт" (Vector object); "Редактор на карті" (Editor on map); "Розмір (м)" (Size in m) = 841, 753; "Колір лінії" (Line color) = orange ("Помаранчевий"); "Товщина" (Thickness) = 3; "Заливка" (Fill) = orange.
+
+      **Bottom row (one large screenshot):**
+
+      Shows a map with a large, irregular brown polygon drawn over a settlement area. The right-side "Редагування" panel shows: "Назва" = "No Fly Zone"; "Розмір (м)" = 3751, 3611; "Колір лінії" = brown ("Коричневий"); "Товщина" = 3; "Заливка" = brown. At the bottom-left corner, coordinates read: "x: 56-94570 y: 56-68512 h: 147". The map includes a scale indicator ("1 км"), a warning triangle icon labeled "КОП 1", and a top toolbar showing "Сцена 2" (Scene 2).
+
+      ## Notes on interface elements
+
+      Each screenshot shows the same top tab bar with "ФУНКЦІІ / КАРТА / ТОПО" and various toolbar icons (search, satellite view, layer controls). Blue and red boxes highlight specific buttons and actions being described in the instructions.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | screenshot'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] emblem | position | top-center'
+    - '[OBJECT] screenshot 1 | position | top-left'
+    - '[OBJECT] screenshot 2 | position | top-center'
+    - '[OBJECT] screenshot 3 | position | top-right'
+    - '[OBJECT] screenshot 4 | position | bottom-center'
+    - '[OBJECT] polygon 1 | color | orange (estimated)'
+    - '[OBJECT] polygon 2 | color | brown'
+    - '[COUNT] screenshot | number | 4'
+    - '[SETTING] document | type | instruction page'
+    - '[TEXT] heading | content | 5. Додаємо зону заборони польотів (No Fly Zone, NFZ).'
+    - '[TEXT] paragraph | content | Позначаємо населені пункти на шляху до Цілей через меню ФУНКЦІЇ/Тактка тактичими об''єктами
+      Загальні/ЧИТИКУТНИК. Цей об''єкт можна перетворити на багатокутник довільної formy...'
+    - '[TEXT] menu | content | ФУНКЦІЇ'
+    - '[TEXT] menu | content | КАРТА'
+    - '[TEXT] menu | content | ТОПО'
+    - '[TEXT] button | content | Тактика'
+    - '[TEXT] menu item | content | Об''єкт'
+    - '[TEXT] menu item | content | Об''єкти'
+    - '[TEXT] panel | content | Редагування'
+    - '[TEXT] label | content | Назва'
+    - '[TEXT] field | content | No Fly Zone'
+    - '[TEXT] label | content | Векторний об''єкт'
+    - '[TEXT] label | content | Редактор на карті'
+    - '[TEXT] label | content | Розмір (м)'
+    - '[TEXT] label | content | Колір лінії'
+    - '[TEXT] label | content | Товщина'
+    - '[TEXT] label | content | Заливка'
+    - '[TEXT] label | content | Стил лінії'
+    - '[TEXT] scene label | content | Сцена 2'
+    - '[TEXT] color option | content | Помаранчевий'
+    - '[TEXT] color option | content | Коричневий'
+    - '[TEXT] coordinate | content | x: 56-94570 y: 56-68512 h: 147'
+    - '[TEXT] scale | content | 1 км'
+    - '[DATA] editor 1 | value | 841 753'
+    - '[DATA] editor 2 | value | 3751 3611'
+    - '[WATERMARK] pattern | content | Bereg'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | screenshot'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] screenshot 1 | size relative to image | small'
+    - '[OBJECT] screenshot 2 | size relative to image | small'
+    - '[OBJECT] screenshot 3 | size relative to image | small'
+    - '[OBJECT] screenshot 4 | size relative to image | large'
+    - '[OBJECT] polygon | color | brown'
+    - '[COUNT] screenshot | number | 4'
+    - '[POSITION] screenshot 1 | location | top-left'
+    - '[POSITION] screenshot 2 | location | top-center'
+    - '[POSITION] screenshot 3 | location | top-right'
+    - '[POSITION] screenshot 4 | location | bottom'
+    - '[TEXT] heading | content | 5. Додаўмо зунан борони польотів (No Fly Zone, NFZ).'
+    - '[TEXT] editing field | content | Назва No Fly Zone'
+    - '[TEXT] coordinate text | content | x: 56-94570 y: 56-68512 h: 147'
+    - '[WATERMARK] watermark 1 | content | Bereg Online'
+    - '[UI] menu bar | content | ФУНКЦІЇ КАРТА ТОПО'
+    - '[UI] editing panel title | content | Редагування'
+    - '[LIMITATION] image | watermark | repeated watermark partially obscures content'
+  empty:
+    text: |-
+      Це документ-інструкція українською мовою, описаний використання тактичної картографічної програми. Ось що я бачу на зображенні:
+
+      ## Загальний зміст
+
+      **Розділ 5: «Додаємо зону забороны польотів (No Fly Zone, NFZ)»**
+
+      Інструкція пояснює, як позначити зону заборони польотів на карті:
+
+      1. **Створення об'єкта** — через меню **ФУНКЦІЇ → Тактика → Загальні/ЧОТИРИКУТНИК**
+      2. **Перетворення на багатокутник** довільної форми додаванням додаткових крапок у режимі «Редагувати на карті»
+      3. **Збереження змін** — натискання іконки «Дискета» у правому верхньому кутку
+
+      ## Що показано на скріншотах
+
+      | Елемент | Опис |
+      |---------|------|
+      | **Меню** | Вкладки ФУНКЦІЇ / КАРТА / ТОПО |
+      | **Панель редагування** | Назва об'єкта («No Fly Zone»), розмір (м), колір лінії, товщина, заливка |
+      | **Колір** | Помаранчевий / Коричневий (у прикладах) |
+      | **Стиль лінії** | Набір іконок для налаштування стилю об'єкта |
+      | **Мапа** | Топографічна карта з позначеними зонами |
+
+      Водяний знак **«BEREG»** повторюється по всьому документу — ймовірно, це бренд або назва розробника.
+
+      ---
+
+      **Чим можу допомогти?** Наприклад:
+      - 📝 Перекласти текст українською → англійською (або навпаки)
+      - 🔍 Пояснити конкретну функцію програми
+      - 🛠️ Допомогти з оформленням/структуруванням цієї інструкції
+      - ❓ Відповісти на інше питання про вміст
+
+      Що саме вас цікавить?

@@ -1,0 +1,17 @@
+[project]
+name = "model-spice"
+version = "0.1.0"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "ocrserve",
+    "spacy>=3.8,<3.9",
+    "en-core-web-lg",      # dependency parser (replaces Stanford CoreNLP)
+    "nltk",                # WordNet 3.0 synsets (replaces Meteor's), downloaded on first start
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+ocrserve = { path = "../../core", editable = true }
+en-core-web-lg = { url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_lg-3.8.0/en_core_web_lg-3.8.0-py3-none-any.whl" }

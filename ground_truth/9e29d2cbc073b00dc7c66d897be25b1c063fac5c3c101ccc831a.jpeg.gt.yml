@@ -1,0 +1,250 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: 9e29d2cbc073b00dc7c66d897be25b1c063fac5c3c101ccc831a.jpeg
+sha256: 25e7eb18687e9e29d2cbc073b00dc7c66d897be25b1c063fac5c3c101ccc831a
+prompts:
+  json-bboxes:
+    items:
+    - text: '21:05'
+      bbox: [28, 18, 137, 32]
+      polygon: [[28, 18], [137, 18], [137, 32], [28, 32]]
+    - text: ANVIL
+      bbox: [106, 65, 601, 141]
+      polygon: [[106, 65], [601, 65], [601, 141], [106, 141]]
+    - text: v1.0
+      bbox: [618, 123, 681, 138]
+      polygon: [[618, 123], [681, 123], [681, 138], [618, 138]]
+    - text: github.com/zblack57/anvil
+      bbox: [166, 143, 490, 158]
+      polygon: [[166, 143], [490, 143], [490, 158], [166, 158]]
+    - text: '[OK] LOAD TEST COMPLETED'
+      bbox: [219, 197, 548, 213]
+      polygon: [[219, 197], [548, 197], [548, 213], [219, 213]]
+    - text: 'Total Requests : 626'
+      bbox: [227, 222, 540, 237]
+      polygon: [[227, 222], [540, 222], [540, 237], [227, 237]]
+    - text: 'Successful : 626 (100.0%)'
+      bbox: [177, 238, 572, 253]
+      polygon: [[177, 238], [572, 238], [572, 253], [177, 253]]
+    - text: 'Failed : 0'
+      bbox: [243, 254, 483, 269]
+      polygon: [[243, 254], [483, 254], [483, 269], [243, 269]]
+    - text: 'Transient Errors : 0'
+      bbox: [214, 270, 512, 285]
+      polygon: [[214, 270], [512, 270], [512, 285], [214, 285]]
+    - text: 'Avg Latency : 1.763359386s'
+      bbox: [152, 286, 566, 301]
+      polygon: [[152, 286], [566, 286], [566, 301], [152, 301]]
+    - text: 'Min / Max : 433.382189ms / 14.7301998425'
+      bbox: [59, 302, 700, 317]
+      polygon: [[59, 302], [700, 302], [700, 317], [59, 317]]
+    - text: Press [q] to exit
+      bbox: [267, 342, 490, 357]
+      polygon: [[267, 342], [490, 342], [490, 357], [267, 357]]
+    - text: ESC
+      bbox: [40, 860, 99, 878]
+      polygon: [[40, 860], [99, 860], [99, 878], [40, 878]]
+    - text: CTRL
+      bbox: [315, 860, 406, 878]
+      polygon: [[315, 860], [406, 860], [406, 878], [315, 878]]
+    - text: ALT
+      bbox: [454, 860, 520, 878]
+      polygon: [[454, 860], [520, 860], [520, 878], [454, 878]]
+    - text: INS
+      bbox: [40, 898, 99, 916]
+      polygon: [[40, 898], [99, 898], [99, 916], [40, 916]]
+    - text: END
+      bbox: [172, 898, 250, 916]
+      polygon: [[172, 898], [250, 898], [250, 916], [172, 916]]
+    - text: SHIFT
+      bbox: [298, 898, 400, 916]
+      polygon: [[298, 898], [400, 898], [400, 916], [298, 916]]
+  plain-text-ocr:
+    text: |-
+      21:05
+
+      ANVIL v1.0
+      github.com/zblack57/anvil
+
+      [OK] LOAD TEST COMPLETED
+      Total Requests : 626
+      Successful : 626 (100.0%)
+      Failed : 0
+      Transient Errors : 0
+      Avg Latency : 1.763359386s
+      Min / Max : 433.382189ms / 14.730199842s
+
+      Press [q] to exit
+
+      ESC CTRL ALT
+      INS END SHIFT
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a vertical screenshot of a smartphone displaying a terminal-style application called "ANVIL" (v1.0) running a load test. The app is set against a wallpaper of a glowing golden eagle in flight, and a virtual on-screen keyboard occupies the bottom of the display.
+
+      ## Status Bar (top)
+
+      The Android status bar shows the time **21:05**, along with notification, connectivity (5G, VoLTE), signal strength, and a battery icon at **90%**.
+
+      ## Terminal Content
+
+      At the top, the application title appears in a blocky, pixelated cyan font:
+
+      **ANVIL** — with **v1.0** to its right, and the URL **github.com/zblack57/anvil** below.
+
+      A green rectangular box contains the load test results:
+
+      ```
+      [OK] LOAD TEST COMPLETED
+      Total Requests : 626
+      Successful     : 626 (100.0%)
+      Failed         : 0
+      Transient Errors : 0
+
+      Avg Latency    : 1.763359386s
+      Min / Max      : 433.382189ms / 14.730199842s
+      ```
+
+      Below the box, faint text reads: **"Press [q] to exit"**.
+
+      ## Background
+
+      The wallpaper depicts an eagle (resembling an eagle) with wings spread, rendered in warm golden and amber tones with glowing particle effects and radiating light behind it, against a dark background.
+
+      ## Virtual Keyboard (bottom)
+
+      A black on-screen keyboard shows two rows of keys: **ESC, CTRL, ALT** and **INS, END, SHIFT**, along with navigation arrows and symbols. Standard Android navigation buttons (square, circle, triangle) appear at the very bottom.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | screenshot'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] eagle | color | golden orange'
+    - '[OBJECT] keyboard | location | bottom'
+    - '[OBJECT] green box | location | upper-center'
+    - '[OBJECT] status bar | location | top'
+    - '[COUNT] keyboard | number | 1'
+    - '[COUNT] keyboard key | number | 13'
+    - '[POSITION] eagle | location | center'
+    - '[POSITION] ANVIL text | location | top-center'
+    - '[POSITION] green box | location | upper-center'
+    - '[POSITION] keyboard | location | bottom'
+    - '[POSITION] status bar | location | top'
+    - '[POSITION] green box | relative position | in front of eagle'
+    - '[POSITION] keyboard | relative position | below eagle'
+    - '[POSITION] ANVIL text | relative position | above green box'
+    - '[ACTION] eagle | pose | soaring with wings spread'
+    - '[SETTING] scene | location type | digital interface'
+    - '[SETTING] scene | time of day | evening'
+    - '[TEXT] status bar time | content | 21:05'
+    - '[TEXT] title | content | ANVIL'
+    - '[TEXT] version | content | v1.0'
+    - '[TEXT] repository | content | github.com/zblack57/anvil'
+    - '[TEXT] exit prompt | content | Press [q] to exit'
+    - '[DATA] load test | title | [OK] LOAD TEST COMPLETED'
+    - '[DATA] total requests | value | 626'
+    - '[DATA] successful requests | value | 626'
+    - '[DATA] successful percentage | value | 100.0%'
+    - '[DATA] failed requests | value | 0'
+    - '[DATA] transient errors | value | 0'
+    - '[DATA] average latency | value | 1.763359386s'
+    - '[DATA] minimum latency | value | 433.382189ms'
+    - '[DATA] maximum latency | value | 14.730199842s'
+    - '[UI] keyboard key | content | ESC'
+    - '[UI] keyboard key | content | CTRL'
+    - '[UI] keyboard key | content | ALT'
+    - '[UI] keyboard key | content | INS'
+    - '[UI] keyboard key | content | END'
+    - '[UI] keyboard key | content | SHIFT'
+    - '[UI] keyboard key | content | -'
+    - '[UI] keyboard key | content | ↑'
+    - '[UI] keyboard key | content | ↓'
+    - '[UI] keyboard key | content | :'
+    - '[UI] keyboard key | content | ←'
+    - '[UI] keyboard key | content | →'
+    - '[UI] navigation button | content | square'
+    - '[UI] navigation button | content | circle'
+    - '[UI] navigation button | content | triangle'
+    - '[UI] battery | percentage | 90'
+    - '[UI] network | type | 5G'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | screenshot'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color mode | color'
+    - '[OBJECT] eagle 1 | color | golden'
+    - '[OBJECT] terminal box | color | green'
+    - '[OBJECT] keyboard | color | black'
+    - '[COUNT] eagle | number | 1'
+    - '[POSITION] eagle 1 | location | center'
+    - '[POSITION] terminal box | location | upper-center'
+    - '[POSITION] keyboard | location | bottom'
+    - '[TEXT] status bar | content | 21:05'
+    - '[POSITION] status bar | location | top-left'
+    - '[TEXT] battery indicator | content | 90'
+    - '[POSITION] battery indicator | location | top-right'
+    - '[TEXT] network indicator | content | 5G'
+    - '[POSITION] network indicator | location | top-right'
+    - '[TEXT] ANVIL title | content | ANVIL'
+    - '[POSITION] ANVIL title | location | top-center'
+    - '[TEXT] version label | content | v1.0'
+    - '[POSITION] version label | location | top-right'
+    - '[TEXT] url | content | github.com/zblack57/anvil'
+    - '[POSITION] url | location | top-center'
+    - '[TEXT] load test header | content | [OK] LOAD TEST COMPLETED'
+    - '[POSITION] load test header | location | upper-center'
+    - '[TEXT] total requests | content | Total Requests : 626'
+    - '[POSITION] total requests | location | upper-center'
+    - '[TEXT] successful count | content | Successful : 626 (100.0%)'
+    - '[POSITION] successful count | location | upper-center'
+    - '[TEXT] failed count | content | Failed : 0'
+    - '[POSITION] failed count | location | upper-center'
+    - '[TEXT] transient errors | content | Transient Errors : 0'
+    - '[POSITION] transient errors | location | upper-center'
+    - '[TEXT] avg latency | content | Avg Latency : 1.763359386s'
+    - '[POSITION] avg latency | location | upper-center'
+    - '[TEXT] min max latency | content | Min / Max : 433.382189ms / 14.730199842s'
+    - '[POSITION] min max latency | location | upper-center'
+    - '[TEXT] exit prompt | content | Press [q] to exit'
+    - '[POSITION] exit prompt | location | center'
+    - '[TEXT] keyboard | content | ESC'
+    - '[TEXT] keyboard | content | CTRL'
+    - '[TEXT] keyboard | content | ALT'
+    - '[TEXT] keyboard | content | INS'
+    - '[TEXT] keyboard | content | END'
+    - '[TEXT] keyboard | content | SHIFT'
+    - '[UI] keyboard | type | virtual'
+    - '[UI] navigation bar | location | bottom'
+  empty:
+    text: |-
+      This is a screenshot showing **ANVIL v1.0**, a load testing tool from `github.com/zblack57/anvil`.
+
+      ## Load Test Results
+
+      The test completed successfully with these metrics:
+
+      | Metric | Value |
+      |--------|-------|
+      | **Total Requests** | 626 |
+      | **Successful** | 626 (100.0%) |
+      | **Failed** | 0 |
+      | **Transient Errors** | 0 |
+      | **Avg Latency** | 1.76 seconds |
+      | **Min Latency** | 433 ms |
+      | **Max Latency** | ~14.7 seconds |
+
+      The results look good—100% success rate with zero failures. Though the max latency of ~14.7s is quite high compared to the average, which might be worth investigating if that's a production target.
+
+      ## A few observations
+
+      - The app is running in what looks like a **terminal emulator** on Android (given the on-screen keyboard with ESC/CTRL/ALT/INS/END/SHIFT keys).
+      - The background is a striking **glowing golden eagle** artwork.
+      - Latency units are mixed (seconds vs milliseconds) in the display—minor formatting inconsistency in the tool itself.
+
+      Is there something specific you'd like help with? For example:
+      - Interpreting these results
+      - Troubleshooting the high max latency
+      - Understanding how the tool works
+      - Something else entirely?

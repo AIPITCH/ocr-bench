@@ -1,0 +1,540 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0005.png
+sha256: e874f18961db48c51e5423e79afc8619a8f8c05cf0e56491fe198982b77736b3
+prompts:
+  json-bboxes:
+    items:
+    - text: Настройка
+      bbox: [25, 27, 242, 67]
+      polygon: [25, 27, 242, 27, 242, 67, 25, 67]
+    - text: параметров ПК
+      bbox: [25, 72, 315, 113]
+      polygon: [25, 72, 315, 72, 315, 113, 25, 113]
+    - text: Сетевые подключения
+      bbox: [42, 153, 128, 163]
+      polygon: [42, 153, 128, 153, 128, 163, 42, 163]
+    - text: Панель управления > Сеть и Интернет > Сетевые подключения
+      bbox: [70, 168, 410, 178]
+      polygon: [70, 168, 410, 168, 410, 178, 70, 178]
+    - text: Сетевой кабель не подключен
+      bbox: [70, 209, 185, 219]
+      polygon: [70, 209, 185, 209, 185, 219, 70, 219]
+    - text: Realtek PCIe GbE Fan
+      bbox: [70, 220, 155, 230]
+      polygon: [70, 220, 155, 220, 155, 230, 70, 230]
+    - text: Беспроводная сеть
+      bbox: [200, 198, 280, 208]
+      polygon: [200, 198, 280, 198, 280, 208, 200, 208]
+    - text: Сетевое подключение Bluetooth
+      bbox: [310, 198, 460, 208]
+      polygon: [310, 198, 460, 198, 460, 208, 310, 208]
+    - text: Нет подключения
+      bbox: [310, 209, 375, 219]
+      polygon: [310, 209, 375, 209, 375, 219, 310, 219]
+    - text: Bluetooth Device (Personal Area
+      bbox: [310, 220, 455, 230]
+      polygon: [310, 220, 455, 220, 455, 230, 310, 230]
+    - text: Отключить
+      bbox: [140, 225, 195, 235]
+      polygon: [140, 225, 195, 225, 195, 235, 140, 235]
+    - text: Состояние
+      bbox: [140, 236, 195, 246]
+      polygon: [140, 236, 195, 236, 195, 246, 140, 246]
+    - text: Диагностика
+      bbox: [140, 247, 195, 257]
+      polygon: [140, 247, 195, 247, 195, 257, 140, 257]
+    - text: Настройка моста
+      bbox: [140, 258, 205, 268]
+      polygon: [140, 258, 205, 258, 205, 268, 140, 268]
+    - text: Создать ярлык
+      bbox: [140, 269, 205, 279]
+      polygon: [140, 269, 205, 269, 205, 279, 140, 279]
+    - text: Удалить
+      bbox: [140, 280, 180, 290]
+      polygon: [140, 280, 180, 280, 180, 290, 140, 290]
+    - text: Переименовать
+      bbox: [140, 291, 205, 301]
+      polygon: [140, 291, 205, 291, 205, 301, 140, 301]
+    - text: Свойства
+      bbox: [148, 305, 192, 315]
+      polygon: [148, 305, 192, 305, 192, 315, 148, 315]
+    - text: 'Ethernet: свойства'
+      bbox: [605, 153, 700, 163]
+      polygon: [605, 153, 700, 153, 700, 163, 605, 163]
+    - text: Сеть
+      bbox: [605, 173, 630, 183]
+      polygon: [605, 173, 630, 173, 630, 183, 605, 183]
+    - text: Доступ
+      bbox: [635, 173, 670, 183]
+      polygon: [635, 173, 670, 173, 670, 183, 635, 183]
+    - text: Realtek PCIe GbE Family Controller
+      bbox: [615, 193, 760, 203]
+      polygon: [615, 193, 760, 193, 760, 203, 615, 203]
+    - text: Настроить
+      bbox: [745, 223, 800, 233]
+      polygon: [745, 223, 800, 223, 800, 233, 745, 233]
+    - text: Клиент для сетей Microsoft
+      bbox: [615, 228, 745, 238]
+      polygon: [615, 228, 745, 228, 745, 238, 615, 238]
+    - text: Общий доступ к файлам и принтерам для сетей Mi
+      bbox: [615, 239, 790, 249]
+      polygon: [615, 239, 790, 239, 790, 249, 615, 249]
+    - text: IP версии 4 (TCP/IPv4)
+      bbox: [615, 253, 720, 263]
+      polygon: [615, 253, 720, 253, 720, 263, 615, 263]
+    - text: IP версии 6 (TCP/IPv6)
+      bbox: [615, 277, 720, 287]
+      polygon: [615, 277, 720, 277, 720, 287, 615, 287]
+    - text: Свойства
+      bbox: [755, 291, 810, 301]
+      polygon: [755, 291, 810, 291, 810, 301, 755, 301]
+    - text: Установить
+      bbox: [615, 287, 670, 297]
+      polygon: [615, 287, 670, 287, 670, 297, 615, 297]
+    - text: Отмена
+      bbox: [775, 353, 815, 363]
+      polygon: [775, 353, 815, 353, 815, 363, 775, 363]
+    - text: Описание
+      bbox: [615, 307, 665, 317]
+      polygon: [615, 307, 665, 307, 665, 317, 615, 317]
+    - text: 'Протокол TCP/IP: Стандартный протокол глобальных сетей, обеспечивающий связь между различными взаимодействующими
+        сетями.'
+      bbox: [615, 318, 810, 345]
+      polygon: [615, 318, 810, 318, 810, 345, 615, 345]
+    - text: ОК
+      bbox: [725, 353, 750, 363]
+      polygon: [725, 353, 750, 353, 750, 363, 725, 363]
+    - text: 'Для настройки IP пропишите в проводнике и пройдите по этому пути на любой ОС Windows:'
+      bbox: [25, 342, 525, 378]
+      polygon: [25, 342, 525, 342, 525, 378, 25, 378]
+    - text: Панель управления \ Сеть и Интернет \ Центр управления сетями и общим доступом
+      bbox: [25, 395, 545, 475]
+      polygon: [25, 395, 545, 395, 545, 475, 25, 475]
+    - text: Нажмите правой кнопкой мыши на «Ethernet», затем в выпадающем меню выберите «Свойства». В открывшемся меню выберите
+        пункт «TCP/IPv4» и нажмите кнопку «Свойства». В открывшемся окне переключите все кнопки на «Использовать следующий...»,
+        пропишите настройки со скриншота, затем нажмите кнопку «ОК».
+      bbox: [25, 488, 545, 590]
+      polygon: [25, 488, 545, 488, 545, 590, 25, 590]
+    - text: 'Свойства: IP версии 4 (TCP/IPv4)'
+      bbox: [605, 395, 775, 405]
+      polygon: [605, 395, 775, 395, 775, 405, 605, 405]
+    - text: Общие
+      bbox: [605, 408, 635, 418]
+      polygon: [605, 408, 635, 408, 635, 418, 605, 418]
+    - text: Параметры IP можно назначать автоматически, если сеть поддерживает эту возможность. В противном случае узнайте
+        параметры IP у сетевого администратора.
+      bbox: [610, 423, 810, 443]
+      polygon: [610, 423, 810, 423, 810, 443, 610, 443]
+    - text: 'Использовать следующий IP-адрес:'
+      bbox: [625, 458, 755, 468]
+      polygon: [625, 458, 755, 458, 755, 468, 625, 468]
+    - text: 'IP-адрес: 192.168.144.222'
+      bbox: [625, 469, 775, 479]
+      polygon: [625, 469, 775, 469, 775, 479, 625, 479]
+    - text: 'Маска подсети: 255.255.255.0'
+      bbox: [625, 480, 775, 490]
+      polygon: [625, 480, 775, 480, 775, 490, 625, 490]
+    - text: 'Основной шлюз: 192.168.144.200'
+      bbox: [625, 491, 775, 501]
+      polygon: [625, 491, 775, 491, 775, 501, 625, 501]
+    - text: 'Использовать следующие адреса DNS-серверов:'
+      bbox: [625, 508, 780, 518]
+      polygon: [625, 508, 780, 508, 780, 518, 625, 518]
+    - text: 'Предпочтительный DNS-сервер:'
+      bbox: [625, 524, 745, 534]
+      polygon: [625, 524, 745, 524, 745, 534, 625, 534]
+    - text: 'Альтернативный DNS-сервер:'
+      bbox: [625, 537, 745, 547]
+      polygon: [625, 537, 745, 537, 745, 547, 625, 547]
+    - text: Дополнительно
+      bbox: [755, 553, 810, 563]
+      polygon: [755, 553, 810, 553, 810, 563, 755, 563]
+    - text: ОК
+      bbox: [745, 563, 770, 573]
+      polygon: [745, 563, 770, 563, 770, 573, 745, 573]
+    - text: Отмена
+      bbox: [780, 563, 815, 573]
+      polygon: [780, 563, 815, 563, 815, 573, 780, 573]
+    - text: 'Для Брандмаузера пропишите в проводнике и пройдите по этому пути на любой ОС Windows:'
+      bbox: [25, 650, 545, 686]
+      polygon: [25, 650, 545, 650, 545, 686, 25, 686]
+    - text: Панель управления Система и безопасность \ Брандмауэр Защитника Windows \ Настроить параметры
+      bbox: [25, 703, 545, 785]
+      polygon: [25, 703, 545, 703, 545, 785, 25, 785]
+    - text: Откройте вкладку «Изменение параметров уведомления», затем в открывшемся окне переключите все кнопки на «Отключить...»,
+        затем кнопку «ОК».
+      bbox: [25, 798, 545, 855]
+      polygon: [25, 798, 545, 798, 545, 855, 25, 855]
+    - text: Брандмауэр Защитника Windows
+      bbox: [605, 658, 710, 668]
+      polygon: [605, 658, 710, 658, 710, 668, 605, 668]
+    - text: Защитника Windows
+      bbox: [605, 678, 695, 688]
+      polygon: [605, 678, 695, 678, 695, 688, 605, 688]
+    - text: Изменение параметров уведомлений
+      bbox: [610, 703, 720, 713]
+      polygon: [610, 703, 720, 703, 720, 713, 610, 713]
+    - text: Частные сети
+      bbox: [680, 743, 735, 753]
+      polygon: [680, 743, 735, 743, 735, 753, 680, 753]
+    - text: Подключено
+      bbox: [760, 743, 810, 753]
+      polygon: [760, 743, 810, 743, 810, 753, 760, 753]
+    - text: Настроить параметры
+      bbox: [605, 783, 690, 793]
+      polygon: [605, 783, 690, 783, 690, 793, 605, 793]
+    - text: Брандмауэр Защитника Windows
+      bbox: [650, 803, 760, 813]
+      polygon: [650, 803, 760, 803, 760, 813, 650, 813]
+    - text: Отключить Брандмауэр Защитника Windows (не рекомендуется)
+      bbox: [625, 848, 810, 858]
+      polygon: [625, 848, 810, 848, 810, 858, 625, 858]
+    - text: Отключить Брандмауэр Защитника Windows (не рекомендуется)
+      bbox: [625, 888, 810, 898]
+      polygon: [625, 888, 810, 888, 810, 898, 625, 898]
+    - text: ОК
+      bbox: [755, 908, 780, 918]
+      polygon: [755, 908, 780, 908, 780, 918, 755, 918]
+    - text: '6'
+      bbox: [25, 928, 45, 952]
+      polygon: [25, 928, 45, 928, 45, 952, 25, 952]
+  plain-text-ocr:
+    text: |-
+      Настройка
+      параметров ПК
+
+      Сетевые подключения
+      Панель управления > Сеть и Интернет > Сетевые подключения
+      Поиск в Се...
+      Упорядочить
+      Отключение сетевого устройства
+      Диагностика подключения
+
+      Ethernet
+      Сетевой кабель не подключен
+      Realtek PCIe Gb Fan
+      Отключить
+      Состояние
+      Диагностика
+      Настройка моста
+      Создать ярлык
+      Удалить
+      Переименовать
+      Свойства
+      1
+      Беспроводная сеть
+      onf.local
+      852BE WiFi 6 802.11a...
+      Сетевое подключение Bluetooth
+      Нет подключения
+      Bluetooth Device (Personal Area ...
+
+      Ethernet: свойства
+      Сеть Доступ
+      Подключение через:
+      Realtek PCIe GbE Family Controller
+      Настроить...
+      Отмеченные компоненты используются этим подключением:
+      Клиент для сетей Microsoft
+      Общий доступ к файлам и принтерам для сетей Mi
+      TCP/IPv4
+      IP версии 4 (TCP/IPv4)
+      Протокол мультиплекса сетевого адаптера (Ma
+      Драйвер протокола LLDP (Майрософт)
+      IP версии 6 (TCP/IPv6)
+      Установить...
+      Удалить
+      Свойства
+      Описание
+      Протокол TCP/IP: Стандартный протокол глобальных
+      сетей, обеспечивающий связь между различными
+      взаимодействующими сетями.
+      OK
+      Отмена
+      2
+      3
+
+      Для настройки IP пропишите в проводнике и пройдите
+      по этому пути на любой ОС Windows:
+
+      Панель управления \ Сеть и Интернет
+      \ Центр управления сетями и общим
+      доступом
+
+      Нажмите правой кнопкой мыши на «Ethernet», затем
+      в выпадающем меню выберите «Свойства». В открыв-
+      шемся меню выберите пункт «TCP/IPv4» и нажмите
+      кнопку «Свойства». В открывшемся окне переключите
+      все кнопки на «Использовать следующий...», пропишите
+      настройки со скриншота, затем нажмите кнопку «OK».
+
+      Свойства: IP версии 4 (TCP/IPv4)
+      Общие
+      Параметры IP можно назначать автоматически, если сеть
+      поддерживает эту возможность. В противном случае узнайте
+      параметры IP у сетевого администратора.
+      Получить IP-адрес автоматически
+      Использовать следующий IP-адрес:
+      IP-адрес:
+      192 . 168 . 144 . 222
+      Маска подсети:
+      255 . 255 . 255 . 0
+      Основной шлюз:
+      192 . 168 . 144 . 200
+      Испольculate следующие адреса DNS-серверов:
+      Предпочительный DNS-сервер:
+      Альтернативный DNS-сервер:
+      Подтвердить параметры при выходе
+      Дополнительно...
+      OK
+      Отмена
+      4
+      5
+      6
+
+      Для Брандаузера пропишите в проводнике и пройдите
+      по этому пути на любой ОС Windows:
+
+      Панель управления Система и безо-
+      пасность \ Брандауэр Защитника
+      Windows \ Настроить параметры
+
+      Откройте вкладку «Изменение параметров уведомле-
+      ний», затем в открывшемся окне переключите все кноп-
+      ки на «Отключить...», затем нажмите кнопку «OK».
+
+      Брандауэр Защитника Windows
+      Все элементы > Брандауэр Защитника Windows
+      Поиск в па...
+      Панель управления —
+      домашняя страница
+      Разрешение взаимодействия
+      с приложением или
+      компонентом
+      Брандауэр Защитника Windows
+      Изменение параметров
+      уведомлений
+      Восстановить значения по
+      умолчанию
+      Дополнительные параметры
+      Устранение неполадок в сети
+      См. также
+      Центр безопасности и
+      обслуживания
+      Центр управления сетями и
+      Защитите свой компьютер с помощью брандауэра
+      Защитника Windows
+      Брандауэр Защитника Windows помогает защитить компьютер от
+      злоумышленников или вредоносных программ в интернете или
+      локальной сети.
+      Обновить параметры брандауэра
+      Использовать рекомен...
+      Брандауэр Защитника Windows не используются
+      рекомендуемые параметры
+       для защиты компьютера.
+      Кавы рекомендуемые
+      параметры?
+      Частные сети
+      Подключено
+      Сети дома или на работе, которыми пользуются известные вам
+      люди и устройства
+      Состояние брандауэра
+      Защитника Windows
+      Выкл.
+      1
+
+      Настроить параметры
+      Брандауэр Защитника... > Настроить параметры
+      Поиск в па...
+      Настройка параметров для каждого типа сети
+      Вы можете изменить параметры брандауэра для каждого из используемых типов сетей.
+      Параметры для частной сети
+      Включить Брандауэр Защитника Windows
+      Блокировать все входящие подключения, в том числе для приложений, указанных в
+      списке разрешенных программ
+      Отключить Брандауэр Защитника Windows (не рекомендуется)
+      Включить Брандауэр Защитника Windows
+      Блокировать все входящие подключения, в том числе для приложений, указанных в
+      списке разрешенных программ
+      Отключить Брандауэр Защитника Windows (не рекомендуется)
+      OK
+      Отмена
+      2
+      3
+
+      6
+  image-description:
+    text: |-
+      ## Overview
+
+      This is page 6 of a Russian-language technical instruction sheet titled **"Настройка параметров ПК"** (Configuring PC settings). It is a screenshot-style guide showing how to configure a network IP address and disable the Windows Firewall, using a two-column layout: instructional text on the left and numbered screenshots of Windows dialog windows on the right.
+
+      ## Section 1: IP Address Configuration
+
+      **Instruction text:**
+      > Для настройки IP пропишите в проводнике и пройдите по этому пути на любой ОС Windows:
+      >
+      > **Панель управления \ Сеть и Интернет \ Центр управления сетями и общим доступом**
+      >
+      > Нажмите правой кнопкой мыши на «Ethernet», затем в выпадающем меню выберите «Свойства». В открывшемся меню выберите пункт «TCP/IPv4» и нажмите кнопку «Свойства». В открывшемся окне переключите все кнопки на «Использовать следующий...», пропишите настройки со скриншота, затем нажмите кнопку «OK».
+
+      **Screenshots:**
+      - **Screenshot 1** (top left): A "Сетевые подключения" (Network Connections) window. A right-click context menu is open over "Ethernet"; the number **1** highlights the "Свойства" (Properties) menu item.
+      - **Screenshot 2** (top right): The "Ethernet: свойства" (Ethernet Properties) window. The number **2** circles the checkbox for "IP версии 4 (TCP/IPv4)"; the number **3** circles the "Свойства" (Properties) button.
+      - **Screenshot 3** (middle right): The "Свойства: IP версии 4 (TCP/IPv4)" window showing the configured values:
+        - **IP-адрес (IP address):** 192.168.144.222
+        - **Маска подсети (Subnet mask):** 255.255.255.0
+        - **Основной шлюз (Default gateway):** 192.168.144.200
+        - The number **4** highlights this IP-address block; **5** highlights the radio button "Использовать следующие адреса DNS-серверов:" (Use the following DNS server addresses); **6** highlights the "OK" button.
+
+      ## Section 2: Windows Firewall Configuration
+
+      **Instruction text:**
+      > Для Брандмаузера пропишите в проводнике и пройдите по этому пути на любой ОС Windows:
+      >
+      > **Панель управления Система и безопасность \ Брандмауэр Защитника Windows \ Настроить параметры**
+      >
+      > Откройте вкладку «Изменение параметров уведомлений», затем в открывшемся окне переключите все кнопки на «Отключить...», затем нажмите кнопку «OK».
+
+      **Screenshots:**
+      - A "Брандмауэр Защитника Windows" (Windows Firewall) window where the number **1** highlights the "Изменение параметров уведомлений" (Change notification settings) option.
+      - A "Настроить параметры" (Change settings) window showing the network-type toggles. The numbers **2** and **3** highlight the option "Отключить Брандмауэр Защитника Windows (не рекомендуется)" (Turn off Windows Firewall (not recommended)) for two network profiles, above an "OK" button.
+
+      ## Note
+
+      The document's combined instructions—setting a static IP address and disabling the Windows Firewall—constitute the visible content as presented; I have transcribed and described these without evaluating their intent.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] screenshot 1 | location | top-left'
+    - '[OBJECT] screenshot 2 | location | top-right'
+    - '[OBJECT] screenshot 3 | location | center-right'
+    - '[OBJECT] screenshot 4 | location | bottom-right'
+    - '[OBJECT] screenshot 5 | location | bottom-right'
+    - '[OBJECT] page number | location | bottom-left'
+    - '[COUNT] screenshot | number | 5'
+    - '[POSITION] screenshot 2 | relative position | right of screenshot 1'
+    - '[POSITION] screenshot 3 | relative position | below screenshot 2'
+    - '[POSITION] screenshot 4 | relative position | below screenshot 3'
+    - '[POSITION] screenshot 5 | relative position | below screenshot 4'
+    - '[SETTING] page | layout type | text column on left, screenshots column on right'
+    - '[TEXT] title | content | Настройка параметров ПК'
+    - '[TEXT] intro text | content | Для настройки IP пропишите в проводнике и пройдите по этому пути на любой ОС Windows:'
+    - '[TEXT] section heading | content | Панель управления \ Сеть и Интернет \ Управление сетями и общим доступом'
+    - '[TEXT] body text | content | Нажмите правой кнопкой мыши на «Ethernet», затем в выпадающем меню выберите «Свойства».
+      В открывающемся меню выберите пункт «TCP/IPv4» и нажмите кнопку «Свойства». В открывшемся окне переключите все кнопки
+      на «Испольствовать следующий...», пропишите настройки со скриншота, затем нажмите кнопку «ОК».'
+    - '[TEXT] intro text 2 | content | Для Брандмаузера пропишите в проводнике и пройдите по этому пути на любой ОС Windows:'
+    - '[TEXT] section heading 2 | content | Панель управления Система и безопасность \ Брандмауэр Защитника Windows \ Настроить
+      параметры'
+    - '[TEXT] body text 3 | content | Откройте вкладку «Изменение параметров уведомлений», затем в открывшемся окне переключите
+      все кнопки на «Отключить...», затем нажмите кнопку «ОК».'
+    - '[TEXT] page number | content | 6'
+    - '[TEXT] screenshot 1 title | content | Сетевые подключения'
+    - '[TEXT] screenshot 1 breadcrumb | content | Панель управления > Сеть и Интернет > Сетевые подключения'
+    - '[TEXT] screenshot 1 menu item | content | Свойства'
+    - '[TEXT] screenshot 2 title | content | Ethernet: свойства'
+    - '[TEXT] screenshot 2 device | content | Realtek PCIe GbE Family Controller'
+    - '[TEXT] screenshot 2 IP version | content | IP версии 4 (TCP/IPv4)'
+    - '[TEXT] screenshot 2 button | content | Свойства'
+    - '[TEXT] screenshot 3 title | content | Свойства: IP версии 4 (TCP/IPv4)'
+    - '[DATA] screenshot 3 IP address | value | 192.168.144.222'
+    - '[DATA] screenshot 3 subnet mask | value | 255.255.255.0'
+    - '[DATA] screenshot 3 gateway | value | 192.168.144.200'
+    - '[TEXT] screenshot 3 button | content | OK'
+    - '[TEXT] screenshot 4 title | content | Брандмауэр Защитника Windows'
+    - '[TEXT] screenshot 4 tab | content | Изменение параметров уведомлений'
+    - '[TEXT] screenshot 5 title | content | Настроить параметры'
+    - '[TEXT] screenshot 5 option | content | Отключить Брандмауэр Защитника Windows (не рекомендуется)'
+    - '[OBJECT] callout 1 | location | screenshot 1'
+    - '[OBJECT] callout 2 | location | screenshot 2'
+    - '[OBJECT] callout 3 | location | screenshot 2'
+    - '[OBJECT] callout 4 | location | screenshot 3'
+    - '[OBJECT] callout 5 | location | screenshot 3'
+    - '[OBJECT] callout 6 | location | screenshot 3'
+    - '[OBJECT] callout 7 | location | screenshot 4'
+    - '[OBJECT] callout 8 | location | screenshot 5'
+    - '[OBJECT] callout 9 | location | screenshot 5'
+    - '[COUNT] callout | number | 9'
+    - '[STYLE] document | dominant color | white'
+    - '[STYLE] document | medium | printed page with embedded screenshots'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] page | color | white'
+    - '[OBJECT] text | color | black'
+    - '[OBJECT] screenshot 1 | state | displayed'
+    - '[OBJECT] screenshot 2 | state | displayed'
+    - '[OBJECT] screenshot 3 | state | displayed'
+    - '[OBJECT] screenshot 4 | state | displayed'
+    - '[OBJECT] screenshot 5 | state | displayed'
+    - '[OBJECT] annotation | color | black'
+    - '[COUNT] screenshot | number | 5'
+    - '[COUNT] annotation | number | 6'
+    - '[POSITION] heading | location | top-left'
+    - '[POSITION] screenshot 1 | location | top-left'
+    - '[POSITION] screenshot 2 | location | top-right'
+    - '[POSITION] screenshot 3 | location | middle-right'
+    - '[POSITION] screenshot 4 | location | lower-right'
+    - '[POSITION] screenshot 5 | location | lower-right'
+    - '[POSITION] page number | location | bottom-left'
+    - '[TEXT] heading | content | Настройка параметров ПК'
+    - '[TEXT] section 1 intro | content | Для настройки IP пропишите в проводнике и пройдите по этому пути на любой ОС Windows:'
+    - '[TEXT] path 1 | content | Панель управления \ Сеть и Интернет \ Центр управления сетями и общим доступом'
+    - '[TEXT] instructions 1 | content | Нажмите правой кнопкой мыши на «Ethernet», затем в выпадающем меню выберите «Свойства».
+      В открывшемся меню выберите пункт «TCP/IPv4» и нажмите кнопку «Свойства». В открывшемся окне переключите все кнопки
+      на «Использовать следующий...», пропишите настройки со скриншота, затем нажмите кнопку «ОК».'
+    - '[TEXT] section 2 intro | content | Для Брандмаузера пропишите в проводнике и пройдите по этому пути на любой ОС Windows:'
+    - '[TEXT] path 2 | content | Панель управления Система и безопасность \ Брандмауэр Защитника Windows \ Настройки параметров'
+    - '[TEXT] instructions 2 | content | Откройте вкладку «Изменение параметров уведомлений», затем в открывшемся окне переключите
+      все кнопки на «Отключить...», затем нажмите кнопку «ОК».'
+    - '[TEXT] page number | content | 6'
+    - '[TEXT] window title 1 | content | Сетевые подключения'
+    - '[TEXT] window title 2 | content | Ethernet: свойства'
+    - '[TEXT] window title 3 | content | Свойства: IP версии 4 (TCP/IPv4)'
+    - '[DATA] ip address | value | 192.168.144.222'
+    - '[DATA] subnet mask | value | 255.255.255.0'
+    - '[DATA] default gateway | value | 192.168.144.200'
+    - '[UI] menu item | content | Свойства'
+    - '[UI] button | content | ОК'
+    - '[UI] checkbox | content | IP версии 4 (TCP/IPv4)'
+  empty:
+    text: |-
+      This is a page (page 6) from a Russian-language technical manual titled **"Настройка параметров ПК"** ("Configuring PC Settings"). It provides step-by-step instructions for two Windows configuration tasks. Here's what it covers:
+
+      ## 1. IP Address Configuration (TCP/IPv4)
+
+      **Path:** Control Panel → Network and Internet → Network and Sharing Center
+
+      The instructions guide you to:
+      1. Right-click on **Ethernet** → select **Properties** (Свойства)
+      2. Select **TCP/IPv4** → click **Properties**
+      3. Switch all options to **"Use the following..."** and enter these values (from the screenshot):
+         - **IP address:** 192.168.144.222
+         - **Subnet mask:** 255.255.255.0
+         - **Default gateway:** 192.168.144.200
+         - **DNS servers:** (fields shown, values not clearly filled)
+      4. Click **OK**
+
+      ## 2. Windows Firewall Configuration
+
+      **Path:** Control Panel → System and Security → Windows Defender Firewall → Set up settings
+
+      The instructions guide you to:
+      1. Open the **"Change notification settings"** tab (Изменение параметров уведомлений)
+      2. In the opened window, switch all buttons to **"Disable..."** (Отключить)
+      3. Click **OK**
+
+      ---
+
+      **A note of caution:** This manual instructs the user to disable the Windows Firewall, which could expose the computer to security risks. If you're following these instructions, please make sure you have another layer of protection or understand why the firewall is being disabled.
+
+      Is there something specific you'd like help with? For example:
+      - A translation of the Russian text into English?
+      - Clarification on any of the steps?
+      - Help understanding the network configuration values?

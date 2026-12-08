@@ -1,0 +1,325 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0006.png
+sha256: bf0d53fa1af20b0b8c2f242ddd0a61d0622af4ef93bc17534f1b33ab19539780
+prompts:
+  json-bboxes:
+    items:
+    - text: Рекомендуемый набор
+      bbox: [80, 27, 545, 72]
+      polygon: [[80, 27], [545, 27], [545, 72], [80, 72]]
+    - text: оборудования для работы
+      bbox: [80, 77, 615, 122]
+      polygon: [[80, 77], [615, 77], [615, 122], [80, 122]]
+    - text: с оптовоконными FPV-
+      bbox: [80, 127, 590, 172]
+      polygon: [[80, 127], [590, 127], [590, 172], [80, 172]]
+    - text: дронами
+      bbox: [80, 145, 250, 190]
+      polygon: [[80, 145], [250, 145], [250, 190], [80, 190]]
+    - text: '[WATERMARK] Указанные позиции в комплекте с дронами'
+      bbox: [80, 223, 490, 248]
+      polygon: [[80, 223], [490, 223], [490, 248], [80, 248]]
+    - text: '[WATERMARK] не идут — приобретайте их на маркетплейсах.'
+      bbox: [80, 250, 515, 275]
+      polygon: [[80, 250], [515, 250], [515, 275], [80, 275]]
+    - text: Ремнабор оптоволокна
+      bbox: [80, 365, 285, 385]
+      polygon: [[80, 365], [285, 365], [285, 385], [80, 385]]
+    - text: со стриппером и скалы-
+      bbox: [80, 388, 300, 408]
+      polygon: [[80, 388], [300, 388], [300, 408], [80, 408]]
+    - text: вателем.
+      bbox: [80, 411, 150, 428]
+      polygon: [[80, 411], [150, 411], [150, 428], [80, 428]]
+    - text: Тестер сетевого кабеля RJ-45, RJ-11/12.
+      bbox: [370, 365, 585, 400]
+      polygon: [[370, 365], [585, 365], [585, 400], [370, 400]]
+    - text: Рефлектометр 980REV Mini Pro OTDR UPC.
+      bbox: [660, 365, 870, 400]
+      polygon: [[660, 365], [870, 365], [870, 400], [660, 400]]
+    - text: Набор отверток, шести-
+      bbox: [80, 505, 300, 525]
+      polygon: [[80, 505], [300, 505], [300, 525], [80, 525]]
+    - text: гранников и ключей.
+      bbox: [80, 528, 250, 545]
+      polygon: [[80, 528], [250, 528], [250, 545], [80, 545]]
+    - text: Зарядное устройство ToolkitRC M6DAC.
+      bbox: [370, 505, 575, 540]
+      polygon: [[370, 505], [575, 505], [575, 540], [370, 540]]
+    - text: Кримпер для обжима витой пары.
+      bbox: [660, 505, 860, 540]
+      polygon: [[660, 505], [860, 505], [860, 540], [660, 540]]
+    - text: Бесклеевые оптоволок-
+      bbox: [80, 645, 300, 665]
+      polygon: [[80, 645], [300, 645], [300, 665], [80, 665]]
+    - text: конные коннекторы
+      bbox: [80, 668, 280, 688]
+      polygon: [[80, 668], [280, 668], [280, 688], [80, 688]]
+    - text: типа FC/UPC SM.
+      bbox: [80, 691, 230, 708]
+      polygon: [[80, 691], [230, 691], [230, 708], [80, 708]]
+    - text: Жесткий_disk объёмом
+      bbox: [370, 645, 585, 665]
+      polygon: [[370, 645], [585, 645], [585, 665], [370, 665]]
+    - text: от 1 ТБ и выше для хра-
+      bbox: [370, 668, 590, 688]
+      polygon: [[370, 668], [590, 668], [590, 688], [370, 688]]
+    - text: нения видеозаписей.
+      polygon: [[370, 691], [250, 691], [250, 708], [370, 708]]
+    - text: '6'
+      bbox: [660, 585, 715, 650]
+      polygon: [[660, 585], [715, 585], [715, 650], [660, 650]]
+    - text: 'Скотч по 2 шт. каждого:'
+      bbox: [660, 645, 875, 665]
+      polygon: [[660, 645], [875, 645], [875, 665], [660, 665]]
+    - text: малярный, армирован-
+      bbox: [660, 668, 870, 688]
+      polygon: [[660, 668], [870, 668], [870, 688], [660, 688]]
+    - text: ный и двусторонний.
+      bbox: [660, 691, 850, 708]
+      polygon: [[660, 691], [850, 691], [850, 708], [660, 708]]
+    - text: '1'
+      bbox: [80, 730, 130, 800]
+      polygon: [[80, 730], [130, 730], [130, 800], [80, 800]]
+    - text: Ноутбук с минимальны-
+      bbox: [80, 780, 300, 800]
+      polygon: [[80, 780], [300, 780], [300, 800], [80, 800]]
+    - text: ми системными требо-
+      bbox: [80, 803, 300, 823]
+      polygon: [[80, 803], [300, 803], [300, 823], [80, 823]]
+    - text: 'ваниями: процессор i5,'
+      bbox: [80, 826, 300, 846]
+      polygon: [[80, 826], [300, 826], [300, 846], [80, 846]]
+    - text: 8 ГБ ОЗУ, SSD 500 ГБ
+      bbox: [80, 849, 290, 869]
+      polygon: [[80, 849], [290, 849], [290, 869], [80, 869]]
+    - text: и выше, Ethernet порт.
+      bbox: [80, 872, 280, 892]
+      polygon: [[80, 872], [280, 872], [280, 892], [80, 892]]
+    - text: '1'
+      bbox: [370, 730, 420, 800]
+      polygon: [[370, 730], [420, 730], [420, 800], [370, 800]]
+    - text: Витая пара STP с кон-
+      bbox: [370, 780, 590, 800]
+      polygon: [[370, 780], [590, 780], [590, 800], [370, 800]]
+    - text: некторами RJ-45 для-
+      bbox: [370, 803, 590, 823]
+      polygon: [[370, 803], [590, 803], [590, 823], [370, 823]]
+    - text: ной 1 (один) м и набор
+      bbox: [370, 826, 590, 846]
+      polygon: [[370, 826], [590, 826], [590, 846], [370, 846]]
+    - text: коннекторов RJ-45.
+      bbox: [370, 849, 550, 869]
+      polygon: [[370, 849], [550, 849], [550, 869], [370, 869]]
+    - text: '36'
+      bbox: [660, 725, 750, 800]
+      polygon: [[660, 725], [750, 725], [750, 800], [660, 800]]
+    - text: Печатные ножки из рас-
+      bbox: [660, 780, 880, 800]
+      polygon: [[660, 780], [880, 780], [880, 800], [660, 800]]
+    - text: счета 2 (две) ножки на 1
+      bbox: [660, 803, 880, 823]
+      polygon: [[660, 803], [880, 803], [880, 823], [660, 823]]
+    - text: (один) дрон.
+      bbox: [660, 826, 780, 846]
+      polygon: [[660, 826], [780, 826], [780, 846], [660, 846]]
+    - text: '7'
+      bbox: [950, 925, 965, 950]
+      polygon: [[950, 925], [965, 925], [965, 950], [950, 950]]
+  plain-text-ocr:
+    text: |-
+      Рекомендуемый набор
+      оборудования для работы
+      с оптовоконными FPV-
+      дронами
+
+      Указанные позиции в комплекте с дронами
+      не идут — приобретайте их на маркетплейсах.
+
+      Ремнабор оптовоконна
+      со стриппером и скалы-
+      вателем.
+
+      Тестер сетевого кабеля
+      RJ-45, RJ-11/12.
+
+      Рефлектометр 980REV
+      Mini Pro OTDR UPC.
+
+      Набор отверток, шести-
+      гранников и ключей.
+
+      Зарядное устройство
+      ToolkitRC M6DAC.
+
+      Кримпер для обжима
+      витой пары.
+
+      Бесклеевые оптоволо-
+      конные коннекторы
+      типа FC/UPC SM.
+
+      Жесткий диск объёмом
+      от 1 ТБ и выше для хра-
+      нения видеозаписей.
+
+      6
+      Скотч по 2 шт. каждого:
+      малярный, армирован-
+      ный и двусторонний.
+
+      1
+      Ноутбук с минимальны-
+      ми системными требо-
+      ваниями: процессор i5,
+      8 ГБ ОЗУ, SSD 500 ГБ
+      и выше, Ethernet порт.
+
+      1
+      Витая пара STP с кон-
+      некторами RJ-45 дли-
+      ной 1 (один) м и набор
+      коннекторов RJ-45.
+
+      36
+      Печатные ножки из рас-
+      счета 2 (две) ножки на 1
+      (один) дрон.
+
+      7
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a page (page 7) from a Russian-language document, likely a manual or guide. It lists a **recommended set of equipment for working with optical-fiber FPV drones**. The page uses a clean, text-and-icon layout: a title at top, a red warning banner, then a grid of nine items (arranged in three columns and four rows), eight of which pair a QR code with a description and three marked with large numbers.
+
+      ## Warning banner
+
+      A red highlighted box near the top reads:
+
+      > **Указанные позиции в комплекте с дронами не идут — приобретайте их на маркетплейсах.**
+      > (The listed items are not included with the drones — purchase them on marketplaces.)
+
+      ## Equipment list (reading order, by grid position)
+
+      **Row 1**
+      - **QR code** — Ремнабор оптоволокна со стриппером и скалы-вателем. *(Fiber-optics repair kit with stripper and scalpel.)*
+      - **QR code** — Тестер сетевого кабеля RJ-45, RJ-11/12. *(Network cable tester RJ-45, RJ-11/12.)*
+      - **QR code** — Рефлектометр 980REV Mini Pro OTDR UPC. *(Reflectometer 980REV Mini Pro OTDR UPC.)*
+
+      **Row 2**
+      - **QR code** — Набор отверток, шести-гранников и ключей. *(Set of screwdrivers, hex keys and wrenches.)*
+      - **QR code** — Зарядное устройство ToolkitRC M6DAC. *(Charging device ToolkitRC M6DAC.)*
+      - **QR code** — Кримпер для обжима витой пары. *(Crimper for twisted pair.)*
+
+      **Row 3**
+      - **QR code** — Бесклеевые оптоволоконные коннекторы типа FC/UPC SM. *(Glueless fiber-optic connectors, type FC/UPC SM.)*
+      - **QR code** — Жесткий диск объёмом от 1 ТБ и выше для хранения видеозписей. *(Hard drive of 1 TB or more for storing video recordings.)*
+      - **6** — Скотч по 2 шт. каждого: малярный, армированный и двусторонний. *(Tape, 2 of each: painter's, reinforced, and double-sided.)*
+
+      **Row 4**
+      - **1** — Ноутбук с минимальными системными требованиями: процессор i5, 8 ГБ ОЗУ, SSD 500 ГБ и выше, Ethernet порт. *(Laptop with minimum system requirements: i5 processor, 8 GB RAM, 500 GB SSD and above, Ethernet port.)*
+      - **1** — Витая пара STP с коннекторами RJ-45 длиной 1 (один) м и набор коннекторов RJ-45. *(STP twisted pair with RJ-45 connectors, 1 m long, plus a set of RJ-45 connectors.)*
+      - **36** — Печатные ножки из расчёта 2 (две) ножки на 1 (один) дрон. *(Printed feet, at a rate of 2 feet per 1 drone.)*
+
+      ## Notes on formatting
+
+      - The first eight entries are represented by QR codes (which encode information but are not decoded here); the last four entries use large grey numerals (6, 1, 1, 36) instead of QR codes.
+      - The numerals appear to indicate required quantities.
+      - Em dash and parenthetical clarifications (e.g., "1 (один) м", "2 (две) ножки") are preserved as written.
+      - Hyphens within words (e.g., "скалы-вателем", "шести-гранников") are line-break hyphenation from the original typesetting.
+      - Page number "7" appears in the bottom-right corner.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] qr code 1 | color | black and white'
+    - '[OBJECT] qr code 2 | color | black and white'
+    - '[OBJECT] qr code 3 | color | black and white'
+    - '[OBJECT] qr code 4 | color | black and white'
+    - '[OBJECT] qr code 5 | color | black and white'
+    - '[OBJECT] qr code 6 | color | black and white'
+    - '[OBJECT] highlight box | color | red'
+    - '[OBJECT] number 1 | color | gray'
+    - '[OBJECT] number 2 | color | gray'
+    - '[OBJECT] number 3 | color | gray'
+    - '[COUNT] qr code | number | 6'
+    - '[POSITION] qr code 1 | location | top-left'
+    - '[POSITION] qr code 2 | location | top-center'
+    - '[POSITION] qr code 3 | location | top-right'
+    - '[POSITION] qr code 4 | location | center-left'
+    - '[POSITION] qr code 5 | location | center'
+    - '[POSITION] qr code 6 | location | center-right'
+    - '[POSITION] qr code 2 | relative position | right of qr code 1'
+    - '[POSITION] qr code 3 | relative position | right of qr code 2'
+    - '[POSITION] qr code 4 | relative position | below qr code 1'
+    - '[POSITION] qr code 5 | relative position | below qr code 2'
+    - '[POSITION] qr code 6 | relative position | below qr code 3'
+    - '[POSITION] qr code 4 | relative position | left of qr code 5'
+    - '[POSITION] qr code 5 | relative position | left of qr code 6'
+    - '[POSITION] title | location | top'
+    - '[POSITION] highlight box | location | upper-center'
+    - '[POSITION] highlight box | relative position | below title'
+    - '[POSITION] qr code 1 | relative position | below highlight box'
+    - '[POSITION] number 1 | location | bottom-left'
+    - '[POSITION] number 2 | location | bottom-center'
+    - '[POSITION] number 3 | location | bottom-right'
+    - '[POSITION] number 1 | relative position | below qr code 4'
+    - '[POSITION] number 2 | relative position | below qr code 5'
+    - '[POSITION] number 3 | relative position | below qr code 6'
+    - '[POSITION] page number | location | bottom-right'
+    - '[SETTING] document | background | white'
+    - '[TEXT] title | content | Рекомендуемый набор оборудования для работы с оптоволоконными FPV-дронами'
+    - '[TEXT] highlight box | content | Указанные позиции в комплекте с дронами не идут — приобретайте их на маркетплейсах.'
+    - '[TEXT] qr code 1 caption | content | Ремнабор оптоволокна со стриппером и скалывателем.'
+    - '[TEXT] qr code 2 caption | content | Тестер сетевого кабеля RJ-45, RJ-11/12.'
+    - '[TEXT] qr code 3 caption | content | Рефлектометр 980REV Mini Pro OTDR UPC.'
+    - '[TEXT] qr code 4 caption | content | Набор отверток, шестигранников и ключей.'
+    - '[TEXT] qr code 5 caption | content | Зарядное устройство ToolkitRC M6DAC.'
+    - '[TEXT] qr code 6 caption | content | Кримпер для обжима витой пары.'
+    - '[TEXT] number 1 | content | 1'
+    - '[TEXT] number 1 caption | content | Ноутбук с минимальными системными требованиями: процессор i5, 8 ГБ ОЗУ, SSD 500
+      ГБ и выше, Ethernet порт.'
+    - '[TEXT] number 2 | content | 1'
+    - '[TEXT] number 2 caption | content | Витая пара STP с коннекторами RJ-45 длиной 1 (один) м и набор коннекторов RJ-45.'
+    - '[TEXT] number 3 | content | 36'
+    - '[TEXT] number 3 caption | content | Печатные ножки из расчёта 2 (две) ножки на 1 (один) дрон.'
+    - '[TEXT] page number | content | 7'
+    - '[STYLE] document | dominant colors | black, white and red'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+  empty:
+    text: |-
+      Looks like you've shared a page from what appears to be a drone manual or documentation. Here's what the document contains:
+
+      ## Рекомендуемый набор оборудования для работы с оптоволоконными FPV-дронами
+      *(Recommended equipment set for working with optical fiber FPV drones)*
+
+      **Red note:** The listed items are **not included** with the drones — buy them on marketplaces.
+
+      ### Tools & Equipment (with QR codes):
+      1. **Fiber repair kit** with stripper and cutter
+      2. **Network cable tester** RJ-45, RJ-11/12
+      3. **OTDR reflectometer** 980REV Mini Pro UPC
+      4. **Tool set** — screwdrivers, hex keys, and wrenches
+      5. **Charging device** ToolkitRC M6DAC
+      6. **Crimper tool** for twisted pair
+      7. **Glueless optical fiber connectors** FC/UPC SM
+      8. **Hard drive** 1TB+ for storing video recordings
+      9. **Tape** — 2 each of painter's, reinforced, and double-sided
+
+      ### Bottom section (numbered):
+      - **1** — Laptop with minimum specs: i5 processor, 8GB RAM, 500GB SSD+, Ethernet port
+      - **1** — STP twisted pair with RJ-45 connectors, 1m long, plus a set of RJ-45 connectors
+      - **36** — Printed feet, calculated at 2 feet per 1 drone
+
+      ---
+
+      What would you like me to help you with? For example:
+      - **Translate** the full document into another language
+      - **Explain** any specific tool or its purpose
+      - **Organize** this into a shopping checklist
+      - Something else?

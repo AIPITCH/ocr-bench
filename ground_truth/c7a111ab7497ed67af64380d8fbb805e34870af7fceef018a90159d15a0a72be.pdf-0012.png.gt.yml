@@ -1,0 +1,242 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0012.png
+sha256: 65f6218e60b6b38ea7b4a77fd325d0aad1460b6d73666b292ee9cf6fb5f24162
+prompts:
+  json-bboxes:
+    items:
+    - text: '13'
+      bbox: [479, 48, 514, 65]
+      polygon: [[479, 48], [514, 48], [514, 65], [479, 65]]
+    - text: Однотактная осколочно-термобарическая боевая часть «ТББЧ-
+      bbox: [125, 68, 940, 85]
+      polygon: [[125, 68], [940, 68], [940, 85], [125, 85]]
+    - text: 50М»(см. изображение 40-43) состоит из корпуса, готовых поражающих
+      bbox: [125, 88, 945, 105]
+      polygon: [[125, 88], [945, 88], [945, 105], [125, 105]]
+    - text: элементов, термобарического заряда и детонатора. Масса боевой части 52,4кг.
+      bbox: [125, 108, 946, 125]
+      polygon: [[125, 108], [946, 108], [946, 125], [125, 125]]
+    - text: Масса разрывного заряда – 30 кг
+      bbox: [125, 128, 445, 145]
+      polygon: [[125, 128], [445, 128], [445, 145], [125, 145]]
+    - text: '1'
+      bbox: [135, 160, 148, 180]
+      polygon: [[135, 160], [148, 160], [148, 180], [135, 180]]
+    - text: '2'
+      bbox: [925, 355, 940, 375]
+      polygon: [[925, 355], [940, 355], [940, 375], [925, 375]]
+    - text: '3'
+      bbox: [925, 600, 940, 620]
+      polygon: [[925, 600], [940, 600], [940, 620], [925, 620]]
+    - text: ТББЧ-50М
+      bbox: [215, 500, 410, 530]
+      polygon: [[215, 500], [410, 500], [410, 530], [215, 530]]
+    - text: 5-24
+      bbox: [255, 535, 360, 565]
+      polygon: [[255, 535], [360, 535], [360, 565], [255, 565]]
+    - text: Изображение 40-43. Боевая часть «ТББЧ-50М».
+      bbox: [305, 640, 745, 658]
+      polygon: [[305, 640], [745, 640], [745, 658], [305, 658]]
+    - text: 1-кольцевое угбление с готовыми поражающими элементами, 2- стакан основного детонатора,
+      bbox: [130, 662, 925, 678]
+      polygon: [[130, 662], [925, 662], [925, 678], [130, 678]]
+    - text: 3- крышка заливной горловины.
+      bbox: [395, 680, 925, 696]
+      polygon: [[395, 680], [925, 680], [925, 696], [395, 696]]
+    - text: Корпус боевой части изготовлен из стали, имеет цилиндрическую форму.
+      bbox: [175, 710, 945, 727]
+      polygon: [[175, 710], [945, 710], [945, 727], [175, 727]]
+    - text: Диаметр корпуса 255 мм, высота – 435 мм. В центре верхнего основания корпуса
+      bbox: [125, 730, 945, 747]
+      polygon: [[125, 730], [945, 730], [945, 747], [125, 747]]
+    - text: вварен стакан детонатора с внутренней резьбой, в центре нижнего основания
+      bbox: [125, 750, 945, 767]
+      polygon: [[125, 750], [945, 750], [945, 767], [125, 767]]
+    - text: вварена залавная горловина, которая закрывается винтовой крышкой. Стакан
+      bbox: [125, 770, 945, 787]
+      polygon: [[125, 770], [945, 770], [945, 787], [125, 787]]
+    - text: основного детонатора закрывается винтовой крышкой, в центре которой
+      bbox: [125, 790, 945, 807]
+      polygon: [[125, 790], [945, 790], [945, 807], [125, 807]]
+    - text: размещается дополнительный детонатор и предохранительно-исполнительный
+      bbox: [125, 810, 945, 827]
+      polygon: [[125, 810], [945, 810], [945, 827], [125, 827]]
+    - text: механизм взывателя. Дополнительный детонатор и предохранительно-
+      bbox: [125, 830, 945, 847]
+      polygon: [[125, 830], [945, 830], [945, 847], [125, 847]]
+    - text: исполнительный механизм фиксируется гайкой, которая вкручивается в крышку
+      bbox: [125, 850, 945, 867]
+      polygon: [[125, 850], [945, 850], [945, 867], [125, 867]]
+    - text: основного детонатора.
+      bbox: [125, 870, 340, 887]
+      polygon: [[125, 870], [340, 870], [340, 887], [125, 887]]
+    - text: На боковой поверхности корпуса имеется кольцевое угбление в виде пояса
+      bbox: [175, 890, 945, 907]
+      polygon: [[175, 890], [945, 890], [945, 907], [175, 907]]
+    - text: шириной 220 мм. В полости кольца угбления размещены готовые
+      bbox: [125, 910, 945, 927]
+      polygon: [[125, 910], [945, 910], [945, 927], [125, 927]]
+    - text: поразительные элементы (стальные шарики диаметром 9 мм в количестве 2306
+      bbox: [125, 930, 945, 947]
+      polygon: [[125, 930], [945, 930], [945, 947], [125, 947]]
+    - text: шт).
+      bbox: [125, 950, 165, 967]
+      polygon: [[125, 950], [165, 950], [165, 967], [125, 967]]
+    - text: t.me/skaz_engineera
+      bbox: [100, 975, 340, 990]
+      polygon: [[100, 975], [340, 975], [340, 990], [100, 990]]
+    - text: t.me/combat_engineer
+      bbox: [630, 975, 900, 990]
+      polygon: [[630, 975], [900, 975], [900, 990], [630, 990]]
+  plain-text-ocr:
+    text: |-
+      13
+      Однатактная осколочно-термобарическая боевая часть «ТББЧ-
+      50М»(см. изображение 40-43) состоит из корпуса, готовых поражающих
+      элементов, термобарического заряда и детонатора. Масса боевой части 52,4кг.
+      Масса разрывного заряда – 30 кг
+
+      ТББЧ-50М
+      5-24
+
+      Изображение 40-43. Боевая часть «ТББЧ-50М».
+      1-кольцевое углубление с готовыми поражающими элементами, 2- стакан основного детонатора,
+      3- крышка заливной горловины.
+
+      Корпус боевой части изготовлен из стали, имеет цилиндрическую форму.
+      Диаметр корпуса 255 мм, высота – 435 мм. В центре верхнего основания корпуса
+      варен стакан детонатора с внутренней резьбой, в центре нижнего основания
+      варена заливная горловина, которая закрывается винтовой крышкой. Стакан
+      основного детонатора закрается винтовой крышкой, в центре которой
+      размещается дополнительный детонатор и предохранительно-исполнительный
+      механизм взывателя. Дополнительный детонатор и предохранительно-
+      исполнительный механизм фиксируется гайкой, которая вкручивается в крышку
+      основного детонатора.
+
+      На боковой поверхности корпуса имеется кольцевое углубление в виде пояса
+      шириной 220 мм. В полости кольцевого углубления размещены готовые
+      поразительные элементы (стальные шарики диаметром 9 мм в количестве 2306
+      шт).
+
+      [WATERMARK] t.me/skaz_engineera
+      [WATERMARK] t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned page (page 13) of a Russian-language technical document describing a military warhead, the "ТББЧ-50М" (TBCH-50M). The page combines a bold heading, descriptive paragraphs, three labeled photographs, a figure caption, and footer watermarks. The content documents the construction and specifications of a fragmentation-thermobaric warhead.
+
+      ## Text (transcribed)
+
+      **Heading:**
+      "Однотактная осколочно-термобарическая боевая часть «ТББЧ-50М»(см. изображение 40-43) состоит из корпуса, готовых поражающих элементов, термобарического заряда и детонатора. Масса боевой части 52,4кг. Масса разрывного заряда – 30 кг"
+
+      **Figure caption:**
+      "Изображение 40-43. Боевая часть «ТББЧ-50М»."
+      "1-кольцевое углубление с готовыми поражающими элементами, 2- стакан основного детонатора, 3- кры[шк]а заливной горловины."
+      *(Note: the word "крышка" appears slightly garbled/unclear in the source.)*
+
+      **First body paragraph:**
+      "Корпус боевой части изготовлен из стали, имеет цилиндрическую форму. Диаметр корпуса 255 мм, высота – 435 мм. В центре верхнего основания корпуса вварен стакан детонатора с внутренней резьбой, в центре нижнего основания вварена заливная горловина, которая закрывается винтовой крышкой. С стакан основного детонатора закрывается винтовой крышкой, в центре которой размещается дополнительный детонатор и предохранительно-исполнительный механизм взывателя. Дополнительный детонатор и предохранительно-исполнительный механизм фиксируется гайкой, которая вкручивается в крышку основного детонатора."
+
+      **Second body paragraph:**
+      "На боковой поверхности корпуса имеется кольцевое угбление в виде пояса шириной 220 мм. В полости кольцевого углубления размещены готовые поражающие элементы (стальные шарики диаметром 9 мм в количестве 2306 шт)."
+
+      **Footer watermarks:** "t.me/skaz_engineera" (left) and "t.me/combat_engineer" (right)
+
+      ## Photographs
+
+      Three color photographs are arranged with one large image on the left and two stacked on the right. All are set against a raised diamond-plate metal floor.
+
+      - **Image 1 (left, large):** A light-blue painted steel cylinder — the warhead body — resting on the metal floor. A yellow folding ruler stands vertically beside it for scale. Black stenciled markings on the lower portion read "ТББЧ-50М" above "5-24". A red arrow labeled "1" points to a horizontal ring-shaped recess near the top of the cylinder.
+      - **Image 2 (top right):** A top-down view of a circular metal base showing a central cup-shaped component (detonator cup) with a short black wire/cable with a connector attached to it. A red arrow labeled "2" points to the center.
+      - **Image 3 (bottom right):** A top-down view of a circular metal cover/cap (the fill-port lid) with concentric machined rings and a central depression. A red arrow labeled "3" points to the center.
+
+      ## Noted specifications (from text)
+      - Warhead mass: 52.4 kg; fragmentation charge mass: 30 kg
+      - Body: steel, cylindrical; diameter 255 mm, height 435 mm
+      - Side recess (band) width: 220 mm
+      - Lethal elements: steel balls 9 mm diameter, quantity 2306
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color mode | color'
+    - '[OBJECT] page | size | full page visible'
+    - '[OBJECT] photograph 1 | location | left'
+    - '[OBJECT] photograph 2 | location | top-right'
+    - '[OBJECT] photograph 3 | location | bottom-right'
+    - '[OBJECT] warhead | color | blue-gray'
+    - '[OBJECT] warhead | shape | cylindrical'
+    - '[OBJECT] detonator cup | color | silver'
+    - '[OBJECT] filling neck cap | color | blue-gray'
+    - '[OBJECT] ruler | color | yellow'
+    - '[OBJECT] arrow 1 | color | red'
+    - '[OBJECT] arrow 2 | color | red'
+    - '[OBJECT] arrow 3 | color | red'
+    - '[OBJECT] number 1 | color | red'
+    - '[OBJECT] number 2 | color | red'
+    - '[OBJECT] number 3 | color | red'
+    - '[COUNT] photograph | number | 3'
+    - '[COUNT] arrow | number | 3'
+    - '[COUNT] number | number | 3'
+    - '[POSITION] photograph 1 | relative position | left of photograph 2'
+    - '[POSITION] photograph 3 | relative position | below photograph 2'
+    - '[POSITION] ruler | relative position | right of warhead'
+    - '[POSITION] arrow 1 | relative position | on top of warhead'
+    - '[POSITION] arrow 2 | relative position | on detonator cup'
+    - '[POSITION] arrow 3 | relative position | on filling neck cap'
+    - '[POSITION] page number 13 | location | top-center'
+    - '[POSITION] caption | location | below photographs'
+    - '[ACTION] arrow 1 | action | pointing at warhead top'
+    - '[ACTION] arrow 2 | action | pointing at detonator cup'
+    - '[ACTION] arrow 3 | action | pointing at filling neck cap'
+    - '[SETTING] scene | location | indoor'
+    - '[TEXT] page number | content | 13'
+    - '[TEXT] title | content | Однотактниая осколочно-термобарическая боевая часть «ТББЧ-50М»'
+    - '[TEXT] caption | content | Изображение 40-43. Боевая часть «ТББЧ-50М».'
+    - '[TEXT] footnote | content | 1-кольцевое утощение с готовыми поражающими элементами, 2- стакан основного детонатора,
+      3- крышка заливной горловины.'
+    - '[TEXT] warhead marking | content | ТББЧ-50М'
+    - '[TEXT] warhead marking | content | 5-24'
+    - '[DATA] warhead mass | value | 52,4 кг'
+    - '[DATA] charge mass | value | 30 кг'
+    - '[DATA] body diameter | value | 255 мм'
+    - '[DATA] body height | value | 435 мм'
+    - '[DATA] ring recess width | value | 220 мм'
+    - '[DATA] ball diameter | value | 9 мм'
+    - '[DATA] ball quantity | value | 2306 шт'
+    - '[WATERMARK] source | content | t.me/skaz_engineera'
+    - '[WATERMARK] source | content | t.me/combat_engineer'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+  empty:
+    text: |-
+      This is a page from a Russian technical manual describing the **ТББЧ-50М (TGBCH-50M)**, a single-action fragmentation-thermobaric warhead. Here's a summary of what it covers:
+
+      ## What it describes
+
+      The document explains the physical construction of the warhead, including:
+
+      - **Composition:** A body, ready-made destructive elements, a thermobaric charge, and a detonator
+      - **Weight:** 52.4 kg total; 30 kg explosive charge
+      - **Body:** Cylindrical steel construction, 255 mm diameter, 435 mm tall
+      - **Fragmentation elements:** Steel balls 9 mm in diameter (2,306 of them) stored in a ring-shaped recess (belt) 220 mm wide on the side of the body
+
+      ## The labeled images
+
+      1. **Ring recess** containing the pre-formed fragmentation elements (the steel balls)
+      2. **Main detonator cup** (shown with the cap removed, revealing the detonator assembly)
+      3. **Filling neck cap** (the screw cap on the bottom)
+
+      The text also describes the internal assembly: a detonator cup welded into the top base with internal thread, a filling neck welded into the bottom base, and the additional detonator plus safety-execution mechanism secured by a nut screwed into the main detonator cap.
+
+      ## A note on context
+
+      This warhead is associated with Soviet/Russian rocket systems. The markings you can see on the physical round ("ТББЧ-50М" and "5-24") are manufacturing/lot codes, suggesting this round has been demilitarized or is being documented for disposal purposes.
+
+      ---
+
+      Is there something specific you'd like to know about this document? For example, I could explain the thermobaric vs. fragmentation dual-effect design, the significance of the 2,306 steel balls, or help translate/clarify any part of the Russian text.

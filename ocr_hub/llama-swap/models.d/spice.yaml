@@ -1,0 +1,14 @@
+# SPICE (scene-graph tuple matching, /v1/compare), used by ocr-bench's compare.py.
+models:
+  "spice":
+    name: "SPICE (text comparison)"
+    description: "Candidate / reference texts -> precision, recall, F1 on /v1/compare (compare.py metric spice)"
+    cmd: |
+      ${hub}/models/spice/.venv/bin/ocrserve
+      --app-dir ${hub}/models/spice --backend backend:SPICEBackend
+      ${ocrserve_args}
+      --opt spacy_model=en_core_web_lg
+    env: ["OMP_NUM_THREADS=4"]
+    # ocr_hub capability (llama-swap's capabilities.in only knows text/audio/image/video):
+    # reported by ollama_api.py in /api/tags, skipped by run.py, only for compare.py
+    metadata: { capabilities: [comparison] }

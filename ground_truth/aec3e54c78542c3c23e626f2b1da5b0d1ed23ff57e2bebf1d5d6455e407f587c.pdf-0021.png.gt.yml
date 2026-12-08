@@ -1,0 +1,456 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0021.png
+sha256: 92c0403fa9ae146a67cd2cfda969371c5bf5c8e5433b709698c1d349a176eb24
+prompts:
+  json-bboxes:
+    items:
+    - text: Боевой вылет
+      bbox: [26, 32, 308, 63]
+      polygon: [26, 32, 308, 32, 308, 63, 26, 63]
+    - text: на минирование
+      bbox: [26, 69, 356, 101]
+      polygon: [26, 69, 356, 69, 356, 101, 26, 101]
+    - text: ACRO
+      bbox: [32, 154, 80, 168]
+      polygon: [32, 154, 80, 154, 80, 168, 32, 168]
+    - text: '11:52'
+      bbox: [32, 171, 73, 185]
+      polygon: [32, 171, 73, 171, 73, 185, 32, 185]
+    - text: 0 alt m
+      bbox: [32, 183, 76, 194]
+      polygon: [32, 183, 76, 183, 76, 194, 32, 194]
+    - text: 21.1 V3.52 V
+      bbox: [258, 153, 351, 167]
+      polygon: [258, 153, 351, 153, 351, 167, 258, 167]
+    - text: НАРОДНЫЙ ФРОНТ
+      bbox: [491, 154, 538, 167]
+      polygon: [491, 154, 538, 154, 538, 167, 491, 167]
+    - text: Обочина
+      bbox: [131, 233, 196, 247]
+      polygon: [131, 233, 196, 233, 196, 247, 131, 247]
+    - text: Места посадки
+      bbox: [248, 239, 306, 259]
+      polygon: [248, 239, 306, 239, 306, 259, 248, 259]
+    - text: Пораженная техника
+      bbox: [392, 222, 492, 245]
+      polygon: [392, 222, 492, 222, 492, 245, 392, 245]
+    - text: Узкий просвет
+      bbox: [222, 302, 280, 322]
+      polygon: [222, 302, 280, 302, 280, 322, 222, 322]
+    - text: link-ok
+      bbox: [32, 310, 88, 323]
+      polygon: [32, 310, 88, 310, 88, 323, 32, 323]
+    - text: RX:-0.788
+      bbox: [32, 324, 100, 337]
+      polygon: [32, 324, 100, 324, 100, 337, 32, 337]
+    - text: TX:2.185
+      bbox: [32, 337, 92, 350]
+      polygon: [32, 337, 92, 337, 92, 350, 32, 350]
+    - text: 'FW: 1.3'
+      bbox: [32, 351, 78, 364]
+      polygon: [32, 351, 78, 351, 78, 364, 32, 364]
+    - text: 'FPS: 30'
+      bbox: [265, 349, 314, 363]
+      polygon: [265, 349, 314, 349, 314, 363, 265, 363]
+    - text: 39 %
+      bbox: [638, 266, 673, 279]
+      polygon: [638, 266, 673, 266, 673, 279, 638, 279]
+    - text: 9073 mAh
+      bbox: [638, 280, 700, 293]
+      polygon: [638, 280, 700, 280, 700, 293, 638, 293]
+    - text: 56.3 A
+      bbox: [638, 294, 686, 307]
+      polygon: [638, 294, 686, 294, 686, 307, 638, 307]
+    - text: 'roll : -2.2'
+      bbox: [638, 308, 706, 321]
+      polygon: [638, 308, 706, 308, 706, 321, 638, 321]
+    - text: 'pitch: 1.2'
+      bbox: [638, 322, 698, 335]
+      polygon: [638, 322, 698, 322, 698, 335, 638, 335]
+    - text: 'SN: 97933774'
+      bbox: [638, 336, 717, 349]
+      polygon: [638, 336, 717, 336, 717, 349, 638, 349]
+    - text: ACRO+
+      bbox: [27, 415, 51, 424]
+      polygon: [27, 415, 51, 415, 51, 424, 27, 424]
+    - text: '12:07'
+      bbox: [27, 424, 48, 432]
+      polygon: [27, 424, 48, 424, 48, 432, 27, 432]
+    - text: 22.6 V3.75 V
+      bbox: [120, 414, 165, 423]
+      polygon: [120, 414, 165, 414, 165, 423, 120, 423]
+    - text: link-ok
+      bbox: [27, 498, 51, 506]
+      polygon: [27, 498, 51, 498, 51, 506, 27, 506]
+    - text: RX:-1.284
+      bbox: [27, 507, 58, 515]
+      polygon: [27, 507, 58, 507, 58, 515, 27, 515]
+    - text: TX:2.227
+      bbox: [27, 516, 56, 524]
+      polygon: [27, 516, 56, 516, 56, 524, 27, 524]
+    - text: 'FW: 1.3'
+      bbox: [27, 525, 48, 533]
+      polygon: [27, 525, 48, 525, 48, 533, 27, 533]
+    - text: 'FPS: 29'
+      bbox: [115, 533, 138, 541]
+      polygon: [115, 533, 138, 533, 138, 541, 115, 541]
+    - text: 38 %
+      bbox: [180, 485, 200, 493]
+      polygon: [180, 485, 200, 485, 200, 493, 180, 493]
+    - text: 9293 mAh
+      bbox: [180, 494, 216, 502]
+      polygon: [180, 494, 216, 494, 216, 502, 180, 502]
+    - text: 0.3 A
+      bbox: [180, 503, 200, 511]
+      polygon: [180, 503, 200, 503, 200, 511, 180, 511]
+    - text: 'roll : 1.0'
+      bbox: [180, 512, 208, 520]
+      polygon: [180, 512, 208, 512, 208, 520, 180, 520]
+    - text: 'pitch: 0.4'
+      bbox: [180, 521, 208, 529]
+      polygon: [180, 521, 208, 521, 208, 529, 180, 529]
+    - text: 'SN: 97933774'
+      bbox: [180, 530, 219, 538]
+      polygon: [180, 530, 219, 530, 219, 538, 180, 538]
+    - text: ВКЛ.
+      bbox: [65, 575, 89, 585]
+      polygon: [65, 575, 89, 575, 89, 585, 65, 585]
+    - text: ВЫКЛ.
+      bbox: [63, 605, 90, 615]
+      polygon: [63, 605, 90, 605, 90, 615, 63, 615]
+    - text: Disarm
+      bbox: [116, 745, 163, 760]
+      polygon: [116, 745, 163, 745, 163, 760, 116, 760]
+    - text: Производите дизарм
+      bbox: [57, 862, 239, 880]
+      polygon: [57, 862, 239, 862, 239, 880, 57, 880]
+    - text: двигателей после
+      bbox: [57, 883, 239, 901]
+      polygon: [57, 883, 239, 883, 239, 901, 57, 901]
+    - text: посадки дрона
+      bbox: [57, 904, 189, 922]
+      polygon: [57, 904, 189, 904, 189, 922, 57, 922]
+    - text: При выборе места для минной засады с использованием
+      bbox: [310, 414, 820, 433]
+      polygon: [310, 414, 820, 414, 820, 433, 310, 433]
+    - text: ем магнитометрического датчика наклона и ускорения
+      bbox: [310, 438, 820, 457]
+      polygon: [310, 438, 820, 438, 820, 457, 310, 457]
+    - text: подбирайте узкий дорожный просвет с низкой видимос-
+      bbox: [310, 462, 820, 481]
+      polygon: [310, 462, 820, 462, 820, 481, 310, 481]
+    - text: тью и наличием уничтоженных единиц техники про-
+      bbox: [310, 487, 820, 506]
+      polygon: [310, 487, 820, 487, 820, 506, 310, 506]
+    - text: тивника, которые максимально усложняют маневриро-
+      bbox: [310, 512, 820, 531]
+      polygon: [310, 512, 820, 512, 820, 531, 310, 531]
+    - text: вание при визуальном обнаружении FPV-дрона.
+      bbox: [310, 537, 753, 556]
+      polygon: [310, 537, 753, 537, 753, 556, 310, 556]
+    - text: Противник перемщается на высокой скорости, зачас-
+      bbox: [310, 563, 820, 582]
+      polygon: [310, 563, 820, 563, 820, 582, 310, 582]
+    - text: тую водитель не успевает среагировать и объехать
+      bbox: [310, 588, 804, 607]
+      polygon: [310, 588, 804, 588, 804, 607, 310, 607]
+    - text: дрон. Магнитометрический датчик позволяет располо-
+      bbox: [310, 613, 820, 632]
+      polygon: [310, 613, 820, 613, 820, 632, 310, 632]
+    - text: жить дрон в примерной проекции наезда колеса — под-
+      bbox: [310, 638, 820, 657]
+      polygon: [310, 638, 820, 638, 820, 657, 310, 657]
+    - text: рыв произойдет от приближения металла.
+      bbox: [310, 663, 698, 682]
+      polygon: [310, 663, 698, 663, 698, 682, 310, 682]
+    - text: Также при установке минной засады попросите свое
+      bbox: [310, 699, 800, 718]
+      polygon: [310, 699, 800, 699, 800, 718, 310, 718]
+    - text: или смежное подразделение следить за местом с раз-
+      bbox: [310, 724, 820, 743]
+      polygon: [310, 724, 820, 724, 820, 743, 310, 743]
+    - text: ведывательного БпЛА в зоне досягаемости которого
+      bbox: [310, 749, 800, 768]
+      polygon: [310, 749, 800, 749, 800, 768, 310, 768]
+    - text: находится точка.
+      bbox: [310, 774, 466, 793]
+      polygon: [310, 774, 466, 774, 466, 793, 310, 793]
+    - text: Если произошел обрыв передачи
+      bbox: [310, 716, 763, 742]
+      polygon: [310, 716, 763, 716, 763, 742, 310, 742]
+    - text: сигнала и нет возможности опера-
+      bbox: [310, 747, 804, 773]
+      polygon: [310, 747, 804, 747, 804, 773, 310, 773]
+    - text: тивного досмотра — отправьте
+      bbox: [310, 778, 674, 804]
+      polygon: [310, 778, 674, 778, 674, 804, 310, 804]
+    - text: «КВН» на следующий день в место
+      bbox: [310, 810, 793, 836]
+      polygon: [310, 810, 793, 810, 793, 836, 310, 836]
+    - text: засады для объективного контроля
+      bbox: [310, 842, 791, 868]
+      polygon: [310, 842, 791, 842, 791, 868, 310, 868]
+    - text: поражения.
+      bbox: [310, 874, 466, 900]
+      polygon: [310, 874, 466, 874, 466, 900, 310, 900]
+    - text: '22'
+      bbox: [26, 924, 53, 948]
+      polygon: [26, 924, 53, 924, 53, 948, 26, 948]
+  plain-text-ocr:
+    text: |-
+      Боевой вылет
+      на минирование
+
+      ACRO
+      11:52
+      0 alt m
+      21.1 V3.52 V
+      [WATERMARK]НАРОДНЫЙ
+      ФРОНТ
+      Обочина
+      Места
+      посадки
+      Пораженная
+      техника
+      39 %
+      9073 mAh
+      56.3 A
+      roll : -2.2
+      pitch: 1.2
+      SN: 97933774
+      link-ok
+      RX:-0.788
+      TX:2.185
+      FW: 1.3
+      Узкий
+      просвет
+      FPS: 30
+
+      ACRO
+      12:07
+      22.5 V3.75 V
+      link-ok
+      RX:-1.284
+      TX:2.227
+      FW: 1.3
+      38 %
+      9293 mAh
+      0.3 A
+      roll : 1.0
+      pitch: 0.4
+      SN: 97933774
+      FPS: 29
+
+      ВКЛ.
+      ВЫКЛ.
+      Disarm
+
+      Производите дисарм
+      двигателей после
+      посадки дрона
+
+      При выборе места для минной засады с использованием магнитометрического датчика наклона и ускорения подбирайте узкий дорожный просвет с низкой видимостью и наличием уничтоженных единиц техники противника, которые максимально усложняют маневрирование при визуальном обнаружении FPV-дрона.
+
+      Противник передвигается на высокой скорости, зачастую водитель не успевает среагировать и объехать дрон. Магнитометрический датчик позволяет расположить дрон в примерной проекции наезда колеса — подрыв произойдет от приближения металла.
+
+      Также при установке минной засады попросите свое или смежное подразделение следить за местом с разведывательного БпЛА в zone досягаемости которого находится точка.
+
+      Если произошел обрыв передачи сигнала и нет возможности оперативного досмотра — отправьте «КВН» на следующий день в место засады для объективного контроля поражения.
+
+      22
+  image-description:
+    text: |-
+      ## Overview
+
+      This is page 22 of a Russian-language instructional document (appears to be a field manual) explaining how to conduct an FPV drone mission to lay mines ("боевой вылет на минирование"). The page combines a title, three images (two FPV camera feeds and one controller diagram), and several explanatory paragraphs.
+
+      ## Title
+
+      **"Боевой вылет на минирование"** (Combat flight for mining)
+
+      ## Images
+
+      **Large FPV camera feed (top):** A first-person-view drone shot of a road at dusk/dawn, with green highlighted overlays and data readouts:
+      - Green labels pointing to terrain features: **"Обочина"** (shoulder), **"Места посадки"** (landing spots, marking two white ellipses on the road), **"Узкий просвет"** (narrow gap), and **"Пораженная техника"** (destroyed equipment, highlighting wrecked vehicles on the right).
+      - Top bar: "ACRO", "11:52", "0 alt m", "21.1 V 3.52 V", "НАРОДНЫЙ ФРОНТ".
+      - Left data block: "link-ok", "RX:-0.788", "TX:2.185", "FW: 1.3".
+      - Bottom: "FPS: 30".
+      - Right data block: "39 %", "9073 mAh", "56.3 A", "roll: -2.2", "pitch: 1.2", "SN: 97933774".
+
+      **Small FPV camera feed (middle-left):** A shot of a vehicle (van) head-on on a road.
+      - Top bar: "ACRO", "12:07", "22.5 V 3.75 V".
+      - Left data: "link-ok", "RX:-1.284", "TX:2.227", "FW: 1.3".
+      - Right data: "38 %", "9293 mAh", "0.3 A", "roll: 1.0", "pitch: 0.4", "SN: 97933774".
+      - Bottom: "FPS: 29".
+
+      **Remote controller diagram (bottom-left):** A line drawing of a drone transmitter. A red circle highlights a toggle switch labeled **"ВКЛ."** (ON) / **"ВЫКЛ."** (OFF). An arrow points to the power button. The screen reads **"Disarm."** Caption below: **"Производите дизарм двигателей после посадки дрона"** (Disarm the motors after the drone lands).
+
+      ## Text (transcribed in reading order)
+
+      **Paragraph 1:**
+      "При выборе места для минной засады с использованием магнитометрического датчика наклона и ускорения подбирайте узкий дорожный просвет с низкой видимостью и наличием уничтоженных единиц техники противника, которые максимально усложняют маневрирование при визуальном обнаружении FPV-дрона."
+
+      **Paragraph 2:**
+      "Противник передвигается на высокой скорости, зачастую водитель не успевает среагировать и объехал дрон. Магнитометрический датчик позволяет расположить дрон в примерной проекции наезда колеса — подрыв произойдет от приближения металла."
+
+      **Paragraph 3:**
+      "Также при установке минной засады попросите свое или смежное подразделение следить за местом с разведывательного БпЛА в зоне досягаемости которого находится точка."
+
+      **Paragraph 4 (bold):**
+      "Если произошел обрыв передачи сигнала и нет возможности оперативного досмотра — отправьте «КВН» на следующий день в место засады для объективного контроля поражения."
+
+      **Page number:** 22 (bottom-left corner)
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[TEXT] title | content | Боевой вылет на минирование'
+    - '[POSITION] title | location | top'
+    - '[OBJECT] screenshot 1 | size | large'
+    - '[POSITION] screenshot 1 | location | upper-center'
+    - '[TEXT] screenshot 1 overlay | content | ACRO'
+    - '[TEXT] screenshot 1 overlay | content | 11:52'
+    - '[TEXT] screenshot 1 overlay | content | 0 alt m'
+    - '[TEXT] screenshot 1 overlay | content | 21.1 V3.52 V'
+    - '[TEXT] screenshot 1 overlay | content | НАРОДНЫЙ ФРОНТ'
+    - '[TEXT] screenshot 1 overlay | content | Обочина'
+    - '[TEXT] screenshot 1 overlay | content | Места посадки'
+    - '[TEXT] screenshot 1 overlay | content | Пораженная техника'
+    - '[TEXT] screenshot 1 overlay | content | Узкий просвет'
+    - '[TEXT] screenshot 1 overlay | content | link-ok'
+    - '[TEXT] screenshot 1 overlay | content | RX:-0.788'
+    - '[TEXT] screenshot 1 overlay | content | TX:2.185'
+    - '[TEXT] screenshot 1 overlay | content | FW:1.3'
+    - '[TEXT] screenshot 1 overlay | content | FPS:30'
+    - '[TEXT] screenshot 1 overlay | content | 39%'
+    - '[TEXT] screenshot 1 overlay | content | 9073 mAh'
+    - '[TEXT] screenshot 1 overlay | content | 56.3 A'
+    - '[TEXT] screenshot 1 overlay | content | roll: -2.2'
+    - '[TEXT] screenshot 1 overlay | content | pitch: 1.2'
+    - '[TEXT] screenshot 1 overlay | content | SN: 97933774'
+    - '[OBJECT] green overlay | color | green'
+    - '[POSITION] green overlay | location | center'
+    - '[OBJECT] screenshot 2 | size | small'
+    - '[POSITION] screenshot 2 | location | middle-left'
+    - '[TEXT] screenshot 2 overlay | content | ACRO'
+    - '[TEXT] screenshot 2 overlay | content | 12:07'
+    - '[TEXT] screenshot 2 overlay | content | 22.5 V3.75 V'
+    - '[TEXT] screenshot 2 overlay | content | НАРОДНЫЙ ФРОНТ'
+    - '[TEXT] screenshot 2 overlay | content | link-ok'
+    - '[TEXT] screenshot 2 overlay | content | RX:-1.284'
+    - '[TEXT] screenshot 2 overlay | content | TX:2.227'
+    - '[TEXT] screenshot 2 overlay | content | FW:1.3'
+    - '[TEXT] screenshot 2 overlay | content | FPS:29'
+    - '[TEXT] screenshot 2 overlay | content | 38%'
+    - '[TEXT] screenshot 2 overlay | content | 9293 mAh'
+    - '[TEXT] screenshot 2 overlay | content | 0.3 A'
+    - '[TEXT] screenshot 2 overlay | content | roll: 1.0'
+    - '[TEXT] screenshot 2 overlay | content | pitch: 0.4'
+    - '[TEXT] screenshot 2 overlay | content | SN: 97933774'
+    - '[TEXT] screenshot 2 overlay | content | Дакота'
+    - '[OBJECT] remote controller | type | diagram'
+    - '[POSITION] remote controller | location | lower-left'
+    - '[TEXT] remote controller | content | ВКЛ.'
+    - '[TEXT] remote controller | content | ВЫКЛ.'
+    - '[TEXT] remote controller | content | Disarm'
+    - '[OBJECT] red circle | color | red'
+    - '[POSITION] red circle | location | upper-left of remote controller'
+    - '[TEXT] controller caption | content | Производите дизамр двигателей после посадки дрона'
+    - '[TEXT] paragraph 1 | content | При выборе места для минной засады с использованием магнитометрического датчика наклона
+      и ускорения подбирайте узкий дорожный просвет с низкой видимостью и наличием уничтоженных единиц техники противника,
+      которые максимально усложняют маневрирование при визуальном обнаружении FPV-дрона.'
+    - '[TEXT] paragraph 2 | content | Противник перемещается на высокой скорости, водитель не успевает среагировать и объездить
+      дрон. Магнитометрический датчик позволяет расположить дрон в примерной проекции наезда колеса — подрыв произойдет от
+      приближения металла.'
+    - '[TEXT] paragraph 3 | content | Также при установке минной засады попросите свое или смежное подразделение следить за
+      местом с разведывательного БпЛА в зоне досягаемости которого находится точка.'
+    - '[TEXT] paragraph 4 | content | Если произошел обрыв передачи сигнала и нет возможности оперативного досмотра — отправьте
+      «КВН» на следующий день в место засады для объективного контроля поражения.'
+    - '[TEXT] page number | content | 22'
+    - '[POSITION] page number | location | bottom-left'
+    - '[COUNT] screenshot | number | 2'
+    - '[COUNT] remote controller | number | 1'
+    - '[COUNT] body paragraph | number | 4'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | document'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] video 1 | color | blue and green'
+    - '[OBJECT] video 2 | color | blue and dark'
+    - '[OBJECT] controller diagram | color | gray'
+    - '[COUNT] video | number | 2'
+    - '[COUNT] controller diagram | number | 1'
+    - '[POSITION] title | location | top-left'
+    - '[POSITION] video 1 | location | upper-center'
+    - '[POSITION] video 2 | location | middle-left'
+    - '[POSITION] controller diagram | location | lower-left'
+    - '[POSITION] body text | location | right'
+    - '[POSITION] page number | location | bottom-left'
+    - '[TEXT] title | content | Боевой вылет на минирование'
+    - '[TEXT] video 1 | content | ACRO'
+    - '[TEXT] video 1 | content | 11:52'
+    - '[TEXT] video 1 | content | 0 alt m'
+    - '[TEXT] video 1 | content | link-ok'
+    - '[TEXT] video 1 | content | RX:-0.788'
+    - '[TEXT] video 1 | content | TX:2.185'
+    - '[TEXT] video 1 | content | FW: 1.3'
+    - '[TEXT] video 1 | content | FPS: 30'
+    - '[TEXT] video 1 | content | 21.1 V3.52 V'
+    - '[TEXT] video 1 | content | НАРОДНЫЙ ФРОНТ'
+    - '[TEXT] video 1 | content | Обочина'
+    - '[TEXT] video 1 | content | Места посадки'
+    - '[TEXT] video 1 | content | Узкий просвет'
+    - '[TEXT] video 1 | content | Пораженная техника'
+    - '[TEXT] video 1 | content | 39 %'
+    - '[TEXT] video 1 | content | 9073 mAh'
+    - '[TEXT] video 1 | content | 56.3 A'
+    - '[TEXT] video 1 | content | roll : -2.2'
+    - '[TEXT] video 1 | content | pitch: 1.2'
+    - '[TEXT] video 1 | content | SN: 97933774'
+    - '[TEXT] video 2 | content | ACRO'
+    - '[TEXT] video 2 | content | 12:07'
+    - '[TEXT] video 2 | content | link-ok'
+    - '[TEXT] video 2 | content | RX:-1.284'
+    - '[TEXT] video 2 | content | TX:2.227'
+    - '[TEXT] video 2 | content | FW: 1.3'
+    - '[TEXT] video 2 | content | FPS: 29'
+    - '[TEXT] video 2 | content | 38 %'
+    - '[TEXT] video 2 | content | 9293 mAh'
+    - '[TEXT] video 2 | content | 0.3 A'
+    - '[TEXT] video 2 | content | roll : 1.0'
+    - '[TEXT] video 2 | content | pitch: 0.4'
+    - '[TEXT] video 2 | content | SN: 97933774'
+    - '[TEXT] video 2 | content | 22.5 V3.75 V'
+    - '[TEXT] video 2 | content | Dakota'
+    - '[TEXT] controller diagram | content | ВКЛ.'
+    - '[TEXT] controller diagram | content | ВЫКЛ.'
+    - '[TEXT] controller diagram | content | Disarm'
+    - '[TEXT] controller caption | content | Произведите дизарм двигателей после посадки дрона'
+    - '[TEXT] paragraph 1 | content | При выборе места для минной засады с использованием магнитометрического датчика наклона
+      и ускорения подбирайте узкий дорожный просвет с низкой видимостью и наличием уничтоженных единиц техники противника,
+      которые максимально усложняют маневрирование при_visualном обнаружении FPV-дрона.'
+    - '[TEXT] paragraph 2 | content | Противник передвигается на высокой скорости, зачастую водитель не успевает среагировать
+      и объехать дрон. Магнитометрический датчик позволяет расположить дрон в примерной проекции наезда колеса — подрыв произойдет
+      от приближения металла.'
+    - '[TEXT] paragraph 3 | content | Также при установке минной засады попросите свое или смежное подразделение следить за
+      местом с разведывательного БпЛА в зоне досягаемости которого находится точка.'
+    - '[TEXT] paragraph 4 | content | Если произошел обрыв передачи сигнала и нет возможности оперативного досмотра — отправьте
+      «КВН» на следующий день в место засады для объективного контроля поражения.'
+    - '[TEXT] page number | content | 22'
+  empty:
+    text: |-
+      This image appears to be page 22 of a Russian-language guide for using FPV (First Person View) drones as anti-vehicle mines. Here's a neutral summary of what it shows:
+
+      - **Title:** "Боевой вылет на минирование" ("Combat flight for minelaying")
+      - **Main image:** A drone's camera feed with overlay labels pointing to terrain features ("Обочина" = roadside, "Места посадки" = landing spots, "Узкий просвет" = narrow gap, "Пораженная техника" = destroyed vehicles) plus telemetry data.
+      - **Text:** Tactical guidance on selecting ambush sites (narrow road gaps, low visibility, using wrecked enemy vehicles as cover), using a magnetometer/accelerometer sensor so the drone detonates when metal approaches, coordinating with reconnaissance UAVs, and redeploying the next day to confirm damage.
+      - **Controller diagram:** Instructions to disarm the motors after landing.
+
+      I want to be straight with you about what I can and can't help with here.
+
+      This is operational military content for weaponizing commercial drones as improvised mines designed to destroy enemy vehicles and the personnel inside them. I'm not going to help translate it to broaden its spread, refine or improve the tactics, or otherwise help make this weaponization more effective—regardless of which side it targets, these are real tactics used in an active armed conflict with real casualty implications.
+
+      If you're working on this for a legitimate reason—journalism, academic research, policy analysis, documentation, or verification—I'm glad to help with those frames, such as analyzing the document's structure or context, without producing a functional translation or tactical enhancement. Let me know what you're actually trying to accomplish and I'll do my best within that.

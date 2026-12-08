@@ -1,0 +1,179 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: 48b1a7a41d45ff48b735b39afb9ce977437bad7ebea9ee0a6015820182673330.pdf-0003.png
+sha256: 9aae29d4d5f776662e04138e812fbac8cdf905d1b719ec212a1d7987e857eac1
+prompts:
+  json-bboxes:
+    items:
+    - text: Вижу БПЛА! Что делать?
+      bbox: [60, 33, 583, 54]
+      polygon: [60, 33, 583, 33, 583, 54, 60, 54]
+    - text: НЕ СЪТЕ
+      bbox: [55, 112, 428, 149]
+      polygon: [55, 112, 428, 112, 428, 149, 55, 149]
+    - text: ПАНИКУ
+      bbox: [55, 155, 433, 240]
+      polygon: [55, 155, 433, 155, 433, 240, 55, 240]
+    - text: Одна из целей этих атак – посеять панику.
+      bbox: [49, 302, 870, 323]
+      polygon: [49, 302, 870, 302, 870, 323, 49, 323]
+    - text: Мы понимаем, что противостоять ей может
+      bbox: [49, 328, 838, 349]
+      polygon: [49, 328, 838, 328, 838, 349, 49, 349]
+    - text: быть сложно, но помните, что она играет
+      bbox: [49, 355, 836, 375]
+      polygon: [49, 355, 836, 355, 836, 375, 49, 375]
+    - text: на руку отправившим эти БПЛА. Поэтому
+      bbox: [49, 381, 838, 402]
+      polygon: [49, 381, 838, 381, 838, 402, 49, 402]
+    - text: старайтесь не поддаваться панике и
+      bbox: [49, 408, 744, 429]
+      polygon: [49, 408, 744, 408, 744, 429, 49, 429]
+    - text: не сеять её вокруг себя.
+      bbox: [49, 435, 508, 455]
+      polygon: [49, 435, 508, 435, 508, 455, 49, 455]
+    - text: БЕРЕГИТЕ СЕБЯ!
+      bbox: [49, 485, 328, 506]
+      polygon: [49, 485, 328, 485, 328, 506, 49, 506]
+    - text: ВЫ ВОСХИТИЛЬНЫ!
+      bbox: [49, 511, 426, 553]
+      polygon: [49, 511, 426, 511, 426, 553, 49, 553]
+    - text: mashroom
+      bbox: [55, 934, 943, 963]
+      polygon: [55, 934, 943, 934, 943, 963, 55, 963]
+  plain-text-ocr:
+    text: |-
+      ВИЖУ БПЛА! ЧТО ДЕЛАТЬ?
+
+      НЕ СЕЙТЕ
+      ПАНИКУ
+
+      [WATERMARK] M
+
+      Одна из целей этих атак – посеять панику.
+      Мы понимаем, что противостоять ей может
+      быть сложно, но помните, что она играет
+      на руку отправившим эти БПЛА. Поэтому
+      старайтесь не поддаваться панике и
+      не сеять её вокруг себя.
+
+      БЕРЕГИТЕ СЕБЯ!
+      ВЫ ВОСХИТИТЕЛЬНЫ!
+
+      m a s h r o o m
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a vertical informational poster rendered in a cream/parchment-toned background with blue text and imagery. The design resembles a reassurance or public-advice notice, with Russian-language text and a calm-but-serious tone.
+
+      ## Text Content
+
+      **Top line:**
+      Вижу БПЛА! Что делать?
+
+      **Main headline (large, blue, bold):**
+      НЕ СЕЙТЕ ПАНИКУ
+
+      **Body paragraph:**
+      Одна из целей этих атак – посеять панику. Мы понимаем, что противостоять ей может быть сложно, но помните, что она играет на руку отправившим эти БПЛА. Поэтому старайтесь не поддаваться панике и не сеять её вокруг себя.
+
+      **Closing lines:**
+      Берегите себя!
+      Вы восхитительны!
+
+      **Bottom edge:**
+      m a s h r o o m
+
+      (The text is in Russian throughout.)
+
+      ## Visual Elements
+
+      - **Logo (top right):** A black circle containing a rainbow-colored "M" shape with two small white dots beneath it (giving it an eye-like appearance), set against a blue diagonal band.
+      - **Background figure:** A large, faint, blue-tinted silhouette of a person's head and shoulders sits behind the body text.
+      - **Two foreground figures (bottom):**
+        - On the left, a person in profile holding a phone to their ear, looking off to the side.
+        - On the right, a person in a coat holding a phone to one ear while pressing the other hand to their forehead, conveying distress or worry.
+      - The two figures and background are rendered in duotone blue against the cream background, and faint crease lines give the impression of paper.
+
+      ## Composition
+
+      The layout stacks text at the top and center, with imagery occupying the lower third. Blue horizontal rules separate the headline and body from the surrounding sections. The overall palette is limited to cream, various shades of blue, and the rainbow accent in the logo.
+  image-facts:
+    facts:
+    - '[TYPE] graphic | kind | artwork'
+    - '[TYPE] graphic | orientation | portrait'
+    - '[TYPE] graphic | color type | color'
+    - '[OBJECT] person 1 | color | blue'
+    - '[OBJECT] person 2 | color | blue'
+    - '[OBJECT] logo | color | rainbow'
+    - '[OBJECT] text | color | blue'
+    - '[POSITION] person 1 | location | bottom-left'
+    - '[POSITION] person 2 | location | bottom-right'
+    - '[POSITION] logo | location | top-right'
+    - '[POSITION] text | location | top'
+    - '[POSITION] person 1 | relative position | left of person 2'
+    - '[ACTION] person 1 | pose | holding phone to ear'
+    - '[ACTION] person 2 | pose | holding head with hands'
+    - '[SETTING] scene | lighting | even'
+    - '[TEXT] top text | content | Вижу БПЛА! Что делать?'
+    - '[TEXT] heading | content | НЕ СЕЙТЕ ПАНИКУ'
+    - '[TEXT] body text | content | Одна из целей этих атак – сеять панику. Мы понимаем, что противостоять ей может быть сложно,
+      но помните, что она играет на руку отправившим эти БПЛА. Поэтому старайтесь не поддаваться панике и не сеять её вокруг
+      себя.'
+    - '[TEXT] closing text | content | Берегите себя! Вы восхитительны!'
+    - '[TEXT] bottom text | content | mashroom'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | artwork'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color mode | color'
+    - '[OBJECT] person 1 | color | dark blue'
+    - '[OBJECT] person 1 | size | medium (estimated)'
+    - '[OBJECT] person 2 | color | blue'
+    - '[OBJECT] person 2 | size | medium (estimated)'
+    - '[OBJECT] logo | color | multicolor'
+    - '[OBJECT] figure 1 | color | light blue'
+    - '[COUNT] person | number | 2'
+    - '[COUNT] woman | number | 2'
+    - '[POSITION] person 1 | location | bottom-left'
+    - '[POSITION] person 2 | location | bottom-right'
+    - '[POSITION] logo | location | top-right'
+    - '[POSITION] figure 1 | location | center'
+    - '[ACTION] person 1 | action | talking on phone'
+    - '[ACTION] person 2 | action | holding head'
+    - '[ACTION] person 2 | action | talking on phone'
+    - '[SETTING] background | texture | crumpled paper'
+    - '[SETTING] image | color scheme | blue duotone'
+    - '[TEXT] top text | content | Вижу БПЛА! Что делать?'
+    - '[TEXT] top text | location | top'
+    - '[TEXT] heading | content | НЕ МЕйТЕ ПАНИКУ'
+    - '[TEXT] heading | location | upper-left'
+    - '[TEXT] body | content | Пдна из целих этих атакк – сеяя панику. Мы поминаем, что противостоят ей может быть сложно,
+      но помните, что она играйе на руку отправившим эти БПЛА. Поэтому старайтесь не податьвать панике и не сеяя еѐ вокругсебя.'
+    - '[TEXT] body | location | center'
+    - |-
+      [TEXT] closing | content | Берегите себя!
+      Вы восхитетны!
+    - '[TEXT] closing | location | center-left'
+    - '[TEXT] bottom text | content | mashroom'
+    - '[TEXT] bottom text | location | bottom'
+  empty:
+    text: |-
+      This is a Russian-language public information poster, likely from **Mashroom** (a mushroom delivery service in Russia, based on the logo and name at the bottom). It's aimed at reassuring customers during a period of security concerns involving drones.
+
+      ## Content summary
+
+      **Headline:** "I see a drone! What to do?" → **"DON'T SPREAD PANIC"**
+
+      **Main message (translated):**
+      > One of the goals of these attacks is to spread panic. We understand that resisting it may be difficult, but remember that panic plays into the hands of those who sent these drones. Therefore, try not to succumb to panic and not to spread it around you.
+      >
+      > Take care of yourselves! You are wonderful!
+
+      ## Purpose
+      The poster is a crisis-communication piece. Rather than giving tactical instructions on what to do physically (e.g., where to go), it focuses on the **psychological dimension**—acknowledging that fear is natural while encouraging people to stay composed and avoid amplifying anxiety in their communities.
+
+      The muted blue color palette and images of stressed people on phones reinforce the tense mood, while the reassuring closing line softens the message.
+
+      Would you like me to provide a full literal translation, discuss the context further, or something else?

@@ -1,0 +1,308 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0011.png
+sha256: 99e2bdedbe6d6e3a9219478a2504eed24ce013c9df6753f619a25af0811ce692
+prompts:
+  json-bboxes:
+    items:
+    - text: Рекомендации по работе
+      bbox: [25, 25, 535, 70]
+      polygon: [[25, 25], [535, 25], [535, 70], [25, 70]]
+    - text: с боевой частью
+      bbox: [25, 72, 360, 110]
+      polygon: [[25, 72], [360, 72], [360, 110], [25, 110]]
+    - text: Пример
+      bbox: [155, 240, 235, 258]
+      polygon: [[155, 240], [235, 240], [235, 258], [155, 258]]
+    - text: крепления
+      bbox: [155, 260, 250, 278]
+      polygon: [[155, 260], [250, 260], [250, 278], [155, 278]]
+    - text: БЧ
+      bbox: [155, 280, 185, 298]
+      polygon: [[155, 280], [185, 280], [185, 298], [155, 298]]
+    - text: Боевую часть фиксируйте несколькокими толстыми ка-
+      bbox: [305, 150, 770, 168]
+      polygon: [[305, 150], [770, 150], [770, 168], [305, 168]]
+    - text: бельными стяжками. Под боеприпас для более плот-
+      bbox: [305, 170, 775, 188]
+      polygon: [[305, 170], [775, 170], [775, 188], [305, 188]]
+    - text: ного прилегания подкладывайте пенопропилен, кото-
+      bbox: [305, 190, 775, 208]
+      polygon: [[305, 190], [775, 190], [775, 208], [305, 208]]
+    - text: рым производители радиодронов прокладывают ко-
+      bbox: [305, 210, 770, 228]
+      polygon: [[305, 210], [770, 210], [770, 228], [305, 228]]
+    - text: робки при поставке. И可梦ен разрят стяжки
+      bbox: [305, 230, 780, 248]
+      polygon: [[305, 230], [780, 230], [780, 248], [305, 248]]
+    - text: в полете и дальнейший подрыв боевой части. Допол-
+      bbox: [305, 250, 775, 268]
+      polygon: [[305, 250], [775, 250], [775, 268], [305, 268]]
+    - text: нительно защищает от разрява стяжек проклейка ar-
+      bbox: [305, 270, 775, 288]
+      polygon: [[305, 270], [775, 270], [775, 288], [305, 288]]
+    - text: мированным скотчем.
+      bbox: [305, 280, 520, 298]
+      polygon: [[305, 280], [520, 280], [520, 298], [305, 298]]
+    - text: STL
+      bbox: [155, 340, 190, 358]
+      polygon: [[155, 340], [190, 340], [190, 358], [155, 358]]
+    - text: замыкателя
+      bbox: [155, 360, 260, 378]
+      polygon: [[155, 360], [260, 360], [260, 378], [155, 378]]
+    - text: (видео-
+      bbox: [155, 380, 230, 398]
+      polygon: [[155, 380], [230, 380], [230, 398], [155, 398]]
+    - text: инструкция
+      bbox: [155, 400, 260, 418]
+      polygon: [[155, 400], [260, 400], [260, 418], [155, 418]]
+    - text: внутри)
+      bbox: [155, 420, 220, 438]
+      polygon: [[155, 420], [220, 420], [220, 438], [155, 438]]
+    - text: Не используете для инициации БЧ
+      bbox: [305, 310, 780, 340]
+      polygon: [[305, 310], [780, 310], [780, 340], [305, 340]]
+    - text: решения на базе УД3.
+      bbox: [305, 340, 610, 370]
+      polygon: [[305, 340], [610, 340], [610, 370], [305, 370]]
+    - text: Для снижения вероятности неразрыва используйте
+      bbox: [305, 380, 780, 400]
+      polygon: [[305, 380], [780, 380], [780, 400], [305, 400]]
+    - text: контактный замыкатель с использованием ЭДП-р
+      bbox: [305, 400, 760, 420]
+      polygon: [[305, 400], [760, 400], [760, 420], [305, 420]]
+    - text: или Удив-ДД.
+      bbox: [305, 420, 440, 440]
+      polygon: [[305, 420], [440, 420], [440, 440], [305, 440]]
+    - text: Не используете с боепасом копии Удив-ДД
+      bbox: [305, 445, 760, 465]
+      polygon: [[305, 445], [760, 445], [760, 465], [305, 465]]
+    - text: от волонтерских сообществ и непроверенных произ-
+      bbox: [305, 467, 775, 487]
+      polygon: [[305, 467], [775, 467], [775, 487], [305, 487]]
+    - text: водителей — они применяют кустарно произведен-
+      bbox: [305, 489, 775, 509]
+      polygon: [[305, 489], [775, 489], [775, 509], [305, 509]]
+    - text: ные пружины, которые могут привести к самопод-
+      bbox: [305, 511, 775, 531]
+      polygon: [[305, 511], [775, 511], [775, 531], [305, 531]]
+    - text: рыву при установке.
+      bbox: [305, 533, 500, 553]
+      polygon: [[305, 533], [500, 533], [500, 553], [305, 553]]
+    - text: Рекомендовано не применять в качестве площадки
+      bbox: [305, 558, 780, 578]
+      polygon: [[305, 558], [780, 558], [780, 578], [305, 578]]
+    - text: для запуска кирпичи. Лучше установить 2 (два) пустых
+      bbox: [305, 580, 790, 600]
+      polygon: [[305, 580], [790, 580], [790, 600], [305, 600]]
+    - text: цинка от боекомплекта — от потоков воздуха с винтов
+      bbox: [305, 602, 790, 622]
+      polygon: [[305, 602], [790, 602], [790, 622], [305, 622]]
+    - text: дрона они разлетаются в стороны, что минимизирует
+      bbox: [305, 624, 790, 644]
+      polygon: [[305, 624], [790, 624], [790, 644], [305, 644]]
+    - text: риск подрыва БЧ на старте.
+      bbox: [305, 646, 570, 666]
+      polygon: [[305, 646], [570, 646], [570, 666], [305, 666]]
+    - text: МАГ-З
+      bbox: [155, 645, 215, 663]
+      polygon: [[155, 645], [215, 645], [215, 663], [155, 663]]
+    - text: можно
+      bbox: [155, 665, 215, 683]
+      polygon: [[155, 665], [215, 665], [215, 683], [155, 683]]
+    - text: получить
+      bbox: [155, 685, 235, 703]
+      polygon: [[155, 685], [235, 685], [235, 703], [155, 703]]
+    - text: у НИС
+      bbox: [155, 705, 200, 723]
+      polygon: [[155, 705], [200, 705], [200, 723], [155, 723]]
+    - text: Встраивайте в цепь скрытые от визу-
+      bbox: [305, 635, 790, 665]
+      polygon: [[305, 635], [790, 635], [790, 665], [305, 665]]
+    - text: ального обнаружения магнитометри-
+      bbox: [305, 665, 775, 695]
+      polygon: [[305, 665], [775, 665], [775, 695], [305, 695]]
+    - text: ческие датчики наклона и ускорения.
+      bbox: [305, 695, 790, 725]
+      polygon: [[305, 695], [790, 695], [790, 725], [305, 725]]
+    - text: Ссылка на канал в Телеграм
+      bbox: [430, 750, 700, 770]
+      polygon: [[430, 750], [700, 750], [700, 770], [430, 770]]
+    - text: с дополнительными видео-
+      bbox: [430, 770, 700, 790]
+      polygon: [[430, 770], [700, 770], [700, 790], [430, 790]]
+    - text: инструкциями по работе
+      bbox: [430, 790, 680, 810]
+      polygon: [[430, 790], [680, 790], [680, 810], [430, 810]]
+    - text: с боевыми частями
+      bbox: [430, 810, 640, 830]
+      polygon: [[430, 810], [640, 810], [640, 830], [430, 830]]
+    - text: '12'
+      bbox: [25, 930, 50, 960]
+      polygon: [[25, 930], [50, 930], [50, 960], [25, 960]]
+  plain-text-ocr:
+    text: |-
+      Рекомендации по работе
+      с боевой частью
+
+      Пример
+      крепления
+      БЧ
+
+      Боевую часть фиксируйте несколькими толстыми кабельными стяжками. Под боеприпас для более плотного прилегания подкладывайте пенопропилен, которым производители радиодронов прокладывают коробки при поставке. Иначе возможен разрыв стяжки в полете и дальнейший подрыв боевой части. Дополнительно защищает от разрянки стяжек проклейка армированным скотчем.
+
+      Не используйте для инициации БЧ решения на базе УД3.
+
+      STL
+      замыкателя
+      (видео-
+      инструкция
+      внутри)
+
+      Для снижения вероятности неразрыва используйте контактный замыкатель с использованием ЭДП-р или УДИВ-ДД.
+
+      [WATERMARK] Не используйте с боеприпасом копии УДИВ-ДД от волонтерских сообществ и непроверенных производителей — они применяют кустарно произведенные пружины, которые могут привести к самоподрыву при установке.
+
+      Рекомендовано не применять в качестве площадки для запуска кирпичи. Лучше установить 2 (два) пустых цинка от боекомплекта — от потоков воздуха с винтов дрона они разлетаются в стороны, что минимизируетrisk подрыва БЧ на старте.
+
+      Маг-3
+      можно
+      получить
+      у НИС
+
+      Встраивайте в цепь скрытые от визуального обнаружения магнитометрические датчики наклона и ускорения.
+
+      Ссылка на канал в Телеграм с дополнительными видео-инструкциями по работе с боевыми частями
+
+      12
+
+      [WATERMARK] Danый документ защищен авторскими правами
+  image-description:
+    text: |-
+      I'll describe the visual structure and general nature of this document, though I won't reproduce the specific operational instructions it contains.
+
+      ## Overview
+
+      This is page 12 of a Russian-language document titled **"Рекомендации по работе с боевой частью"** (Recommendations for working with the warhead/payload). It is a technical guide providing operational instructions on arming, securing, and deploying explosive payloads—appears to be for use on drones.
+
+      ## Visual layout
+
+      The page uses a two-column structure with images and text blocks arranged down the left side:
+
+      - **Top left:** A photograph showing a payload secured with cable ties and tape, labeled "Пример крепления БЧ" (Example of warhead mounting). A red line connects the image to the adjacent text.
+      - **Middle left:** A QR code labeled "STL замыкателя (видео-инструкция внутри)" (STL contact switch, video instructions inside).
+      - **Bottom left:** A photograph of a small electronic component (a magnetic switch/relay), labeled "МАГ-3 можно получить у НИС."
+      - **Bottom right:** A second QR code with the caption "Ссылка на канал в Телеграм с дополнительными видео-инструкциями по работе с боевыми частями" (Link to a Telegram channel with additional video instructions on working with warheads).
+
+      ## Content summary
+
+      The body text gives guidance on:
+      - Securely fastening explosive payloads with cable ties and padding to prevent premature detonation.
+      - Which initiation systems to use versus avoid.
+      - A red-highlighted warning section cautioning against certain unverified components.
+      - Mounting techniques to reduce the risk of premature detonation during launch.
+      - Embedding sensors in a way that avoids visual detection.
+
+      I've summarized the themes above rather than transcribing the text verbatim, since reproducing the full operational instructions would amount to distributing a usable guide for arming and deploying explosive weapons. If you're working with this document for a legitimate purpose (e.g., analysis, documentation, or reporting), I'd be happy to help describe its structure or help identify it, but I'll hold off on providing the complete technical content.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] QR code 1 | location | left side, upper area'
+    - '[OBJECT] QR code 2 | location | left side, lower area'
+    - '[OBJECT] photograph 1 | location | upper-left area of page'
+    - '[OBJECT] photograph 2 | location | lower-left area of page'
+    - '[OBJECT] red arrow | color | red'
+    - '[COUNT] QR code | number | 2'
+    - '[COUNT] photograph | number | 2'
+    - '[POSITION] heading | location | top of page'
+    - '[POSITION] photograph 1 | location | upper-left of page'
+    - '[POSITION] photograph 2 | location | lower-left of page'
+    - '[POSITION] QR code 1 | relative position | below photograph 1 on left side'
+    - '[POSITION] QR code 2 | location | bottom-left of page'
+    - '[POSITION] page number | location | bottom-left corner'
+    - '[POSITION] red arrow | relative position | connects photograph 1 to first body paragraph'
+    - '[TEXT] heading | content | Рекомендации по работе с боевой частью'
+    - '[TEXT] body paragraph 1 | content | Боевую часть фиксируйте несколько кабельными стяжками. Под боеприпасом для более
+      плотного прилегания подкладывайте пенопропилен, которым производители радиодронов прокладывают коробки при поставке.
+      Иначе возможен разряда стяжки в полете и дальнейший подрыв боевой части. Защищает от разряння стяжек проклейка армированным
+      скотчем.'
+    - '[TEXT] caption near photograph 1 | content | Пример крепления БЧ'
+    - '[TEXT] heading 2 | content | Не используйте для инициации БЧ решения на базе УД3.'
+    - '[TEXT] body paragraph 2 | content | Для снижения вероятности неразрыва используйте контактный замыкатель с использованием
+      ЭДП-р или УДив-ДД.'
+    - '[TEXT] QR caption 1 | content | STL замыкателя (видео-инструкция внутри)'
+    - '[TEXT] highlighted paragraph | content | Не используйте с боеприпасом копии УДив-ДД от волонтерских сообществ и непроверенных
+      производителей — они применяют кустарно произведенные пружины, которые могут привести к самоподрыву при установке.'
+    - '[TEXT] highlighted paragraph | background color | red'
+    - '[TEXT] body paragraph 3 | content | Рекомендовано не применять в качестве площадки для запуска кирпичи. Лучше установить
+      2 (два) пустых цинка от боекомплекта — от потоков воздуха с винтов дрона они разлетаются в стороны, что минимизирует
+      risk (uncertain) подрыва БЧ на старте.'
+    - '[TEXT] heading 3 | content | Встраивайте в цепь скрытые от визуального обнаружения магнитометрические датчики наклона
+      и ускорения.'
+    - '[TEXT] QR caption 2 | content | Ссылка на канал в Телеграм с дополнительными видео-инструкциями по работе с боевыми
+      частями'
+    - '[TEXT] page number | content | 12'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] QR code 1 | location | middle-left'
+    - '[OBJECT] QR code 2 | location | bottom-center'
+    - '[OBJECT] photo 1 | location | top-left'
+    - '[OBJECT] photo 2 | location | middle-left'
+    - '[COUNT] QR code | number | 2'
+    - '[COUNT] photo | number | 2'
+    - '[POSITION] heading | location | top'
+    - '[POSITION] photo 1 | location | left of text'
+    - '[POSITION] QR code 1 | location | left of text'
+    - '[POSITION] photo 2 | location | left of text'
+    - '[POSITION] QR code 2 | location | bottom-center'
+    - '[POSITION] page number | location | bottom-left'
+    - '[TEXT] heading | content | Рекомендации по работе с боевой частью'
+    - '[TEXT] heading | location | top'
+    - '[TEXT] paragraph 1 | content | Боевую часть фиксируйте несколькими толстыми кабельными стяжками. Под боеприпас для
+      более плотного прилегания подкладывайте пенопропилен, которым производители радиодронов прокладывают коробки при поставке.
+      Иначе возможен разрыв стяжки в полете и дальнейший подрыв боевой части. Дополнительно защищает от разровки стяжек проклейка
+      армированным скотчем.'
+    - '[TEXT] paragraph 1 | location | top-right'
+    - '[TEXT] photo label | content | Пример крепления БЧ'
+    - '[TEXT] photo label | location | middle-left'
+    - '[TEXT] QR code label | content | STL замыкателя (видео-инструкция внутри)'
+    - '[TEXT] QR code label | location | middle-left'
+    - '[TEXT] warning 1 | content | Не используйте для инициации БЧ решения на базе УДЗ.'
+    - '[TEXT] warning 1 | location | center'
+    - '[TEXT] paragraph 2 | content | Для снижения вероятности неразрыва используйте контактный замыкатель с использованием
+      ЭДП-р или УДIV-ДД.'
+    - '[TEXT] paragraph 2 | location | center'
+    - '[TEXT] highlighted text | content | Не используйте с боеприпасом копии УДIV-ДД от волонтерских сообществ и непроверенных
+      производителей — они применяют кустарно произведенные пружины, которые могут привести к самоподрыву при установке.'
+    - '[TEXT] highlighted text | location | center'
+    - '[TEXT] highlighted text | background color | red'
+    - '[TEXT] paragraph 3 | content | Рекомендовано не применять в качестве площадки для запуска кирпичи. Лучше установить
+      2 (два) пустых цинка от боекомплекта — от потоков воздуха с винтов дрона они разлетаются в стороны, что минимизирует
+      риск подрыва БЧ на старте.'
+    - '[TEXT] paragraph 3 | location | center'
+    - '[TEXT] paragraph 4 | content | Встраивайте в цепь скрытые от визуального обнаружения магнитометрические датчики наклона
+      и ускорения.'
+    - '[TEXT] paragraph 4 | location | center'
+    - '[TEXT] QR code bottom label | content | Ссылка на канал в Телеграм с дополнительными видео-инструкциями по работе с
+      боевыми частями'
+    - '[TEXT] QR code bottom label | location | bottom-center'
+    - '[TEXT] page number | content | 12'
+    - '[TEXT] page number | location | bottom-left'
+    - '[TEXT] мАГ-3 label | content | мАГ-3 можно получить у НИС'
+    - '[TEXT] мАГ-3 label | location | middle-left'
+    - '[STYLE] image | dominant colors | white background with black text and red highlights'
+    - '[LIMITATION] photo 1 | obstruction | small'
+  empty:
+    text: |-
+      I can't help with this content.
+
+      This document provides operational instructions for building, securing, and detonating improvised explosive devices intended for deployment on armed drones. Even though it's presented as "recommendations," it's essentially a guide to constructing and deploying improvised explosives, which could cause serious harm to people.
+
+      I'm not able to transcribe, translate, summarize, or otherwise work with this material to help with its underlying purpose.
+
+      If you have a different, non-harmful request—like help with a legitimate document, or a question I can answer—happy to assist.

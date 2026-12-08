@@ -1,0 +1,266 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0040.png
+sha256: 631b04f0e3616bc1d12483858af21a93ceefef0b977cc44877ddcecb3f740a41
+prompts:
+  json-bboxes:
+    items:
+    - text: '41'
+      bbox: [378, 48, 392, 65]
+      polygon: [[378, 48], [392, 48], [392, 65], [378, 65]]
+    - text: В момент удара в помеху замыкаются контакты датчика удара и
+      bbox: [118, 75, 940, 95]
+      polygon: [[118, 75], [940, 75], [940, 95], [118, 95]]
+    - text: электрический ток из контактов 1 и 3 поступает на электродетонатор, вызывая его
+      bbox: [118, 97, 952, 118]
+      polygon: [[118, 97], [952, 97], [952, 118], [118, 118]]
+    - text: взрыв.
+      bbox: [118, 120, 190, 140]
+      polygon: [[118, 120], [190, 120], [190, 140], [118, 140]]
+    - text: В электрической схеме предохранительно-исполнительного устройства
+      bbox: [118, 142, 947, 163]
+      polygon: [[118, 142], [947, 142], [947, 163], [118, 163]]
+    - text: присутствует конденсатор C, зарядка которого возможна через контакты 1 и 3 при
+      bbox: [118, 165, 952, 186]
+      polygon: [[118, 165], [952, 165], [952, 186], [118, 186]]
+    - text: разомкнутом датчике удара взведенного взрывателя. Данный конденсатор
+      bbox: [118, 188, 947, 208]
+      polygon: [[118, 188], [947, 188], [947, 208], [118, 208]]
+    - text: способен удерживать заряд электрического тока напряжением 15,8В в течение
+      bbox: [118, 210, 952, 231]
+      polygon: [[118, 210], [952, 210], [952, 231], [118, 231]]
+    - text: длительного времени (более двух суток). В результате проведенных
+      bbox: [118, 233, 947, 254]
+      polygon: [[118, 233], [947, 233], [947, 254], [118, 254]]
+    - text: экспериментов установлено, что конденсатор C, заряженным напряжением 15В,
+      bbox: [118, 256, 940, 277]
+      polygon: [[118, 256], [940, 256], [940, 277], [118, 277]]
+    - text: способен инициировать взрыв электродетонатора предохранительно-
+      bbox: [118, 279, 952, 300]
+      polygon: [[118, 279], [952, 279], [952, 300], [118, 300]]
+    - text: исполнительного механизма НУ-17.
+      bbox: [118, 302, 462, 322]
+      polygon: [[118, 302], [462, 302], [462, 322], [118, 322]]
+    - text: По внешним признакам можно отличить взведенный предупрежительно-
+      bbox: [166, 325, 952, 346]
+      polygon: [[166, 325], [952, 325], [952, 346], [166, 346]]
+    - text: исполнительный механизм НУ-17 от невзведенного не демонируя его и не
+      bbox: [118, 347, 952, 368]
+      polygon: [[118, 347], [952, 347], [952, 368], [118, 368]]
+    - text: отделяя от боевой части. Сгорание заряда пиротехнического стопора
+      bbox: [118, 370, 952, 391]
+      polygon: [[118, 370], [952, 370], [952, 391], [118, 391]]
+    - text: сопровождается выделением большого количества копоти, покрывающего стенки
+      bbox: [118, 393, 952, 414]
+      polygon: [[118, 393], [952, 393], [952, 414], [118, 414]]
+    - text: полости корпуса НУ-17, поэтому видимая часть взведенного предупрежительно-
+      bbox: [118, 416, 952, 437]
+      polygon: [[118, 416], [952, 416], [952, 437], [118, 437]]
+    - text: исполнительного механизма имеет выраженный серый цвет (см. Изображение
+      bbox: [118, 439, 952, 460]
+      polygon: [[118, 439], [952, 439], [952, 460], [118, 460]]
+    - text: 124)
+      bbox: [118, 462, 160, 482]
+      polygon: [[118, 462], [160, 462], [160, 482], [118, 482]]
+    - text: НУ-17
+      bbox: [285, 525, 420, 560]
+      polygon: [[285, 525], [420, 525], [420, 560], [285, 560]]
+    - text: 4-24-19
+      bbox: [285, 565, 445, 600]
+      polygon: [[285, 565], [445, 565], [445, 600], [285, 600]]
+    - text: НУ-17
+      bbox: [660, 525, 795, 560]
+      polygon: [[660, 525], [795, 525], [795, 560], [660, 560]]
+    - text: 5-24-19
+      bbox: [645, 565, 810, 600]
+      polygon: [[645, 565], [810, 565], [810, 600], [645, 600]]
+    - text: 1 2 3 4 5 6 7 8
+      bbox: [185, 762, 840, 790]
+      polygon: [[185, 762], [840, 762], [840, 790], [185, 790]]
+    - text: Изображение 124. Вид несводимого (слева) и взведенного предупрежительно-
+      bbox: [140, 805, 940, 826]
+      polygon: [[140, 805], [940, 805], [940, 826], [140, 826]]
+    - text: исполнительного механизма НУ-17.
+      bbox: [430, 828, 762, 848]
+      polygon: [[430, 828], [762, 828], [762, 848], [430, 848]]
+    - text: Приоритетным способом обезvreживания боевой части, снаряженной
+      bbox: [166, 855, 952, 876]
+      polygon: [[166, 855], [952, 855], [952, 876], [166, 876]]
+    - text: предупрительно-исполнительным механизмом НУ-17, является уничтожение на
+      bbox: [118, 878, 952, 899]
+      polygon: [[118, 878], [952, 878], [952, 899], [118, 899]]
+    - text: месте обнаружения. Для уничтожения применять приставной заряд массой 400 г
+      bbox: [118, 901, 952, 922]
+      polygon: [[118, 901], [952, 901], [952, 922], [118, 922]]
+    - text: (троилова шашка или ПВВ), размещаемый непосредственно на НУ-17.
+      bbox: [118, 924, 847, 945]
+      polygon: [[118, 924], [847, 924], [847, 945], [118, 945]]
+    - text: t.me/skaz_engineera
+      bbox: [118, 965, 340, 985]
+      polygon: [[118, 965], [340, 965], [340, 985], [118, 985]]
+    - text: t.me/combat_engineer
+      bbox: [630, 965, 875, 985]
+      polygon: [[630, 965], [875, 965], [875, 985], [630, 985]]
+  plain-text-ocr:
+    text: |-
+      41
+
+      В момент удара в помеху замыкаются контакты датчика удара и
+      электрический ток из контактов 1 и 3 поступает на электродетонатор, вызывая его
+      взрыв.
+      В электрической схемы предохранительно-исполнительного устройства
+      присутствует конденсатор С, зарядка которого возможна через контакты 1 и 3 при
+      разомкнутом датчике удара взведенного взрывателя. Данный конденсатор
+      способен удерживать заряд электрического тока напряжением 15,8В в течение
+      длительного времени (более двух суток). В результате проведенных
+      экспериментов установлено, что конденсатор С, заряженным напряжением 15В,
+      способен инициировать взрыв электродетонатора предохранительного-
+      исполнительного механизма НУ-17.
+      По внешним признакам можно отличить взведенного предупредительно-
+      исполнительный механизм НУ-17 от невзведенного не демонируя его и не
+      отделяя от боевой части. Сгорание заряда пиротехнического стопора
+      сопроводится выделением большого количества копоти, покрывающего стенки
+      полости корпуса НУ-17, поэтому видимая часть взведенного предупредительно-
+      исполнительного механизма имеет выраженный серый цвет (см. Изображение
+      124).
+
+      НУ-17
+      4-24-19
+
+      НУ-17
+      5-24-19
+
+      1 2 3 4 5 6 7 8 9
+
+      Изображение 124. Вид несводимого (слева) и взведенного предупредительно-
+      исполнительного механизма НУ-17.
+
+      Приоритетным способом обезреживания боевой части, снаряженной
+      предупрительно-исполнительным механизмом НУ-17, является уничтожение на
+      месте обнаружения. Для уничтожения применять приставной заряд массой 400 г
+      (тротилова шашка или ПВВ), размещаемый непосредственно на НУ-17.
+
+      t.me/skaz_engineera
+
+      t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned page (page 41) of a Russian-language technical document, likely of a military or explosive-safety subject. It contains three paragraphs of text, a photograph labeled "Изображение 124" (Figure 124) showing two small circular components measured against a ruler, a caption, a closing paragraph, and two faint watermark URLs at the bottom.
+
+      ## Text (transcribed in reading order)
+
+      **Page number:** 41
+
+      **First paragraph:**
+      "В момент удара в помеху замыкаются контакты датчика удара и электрический ток из контактов 1 и 3 поступает на электродетонатор, вызывая его взрыв."
+
+      **Second paragraph:**
+      "В электрической схеме предохранительно-исполнительного устройства присутствует конденсатор С, зарядка которого возможна через контакты 1 и 3 при размкнутом датчике удара взвённого взрывателя. Данный конденсатор способен удерживать заряд электрического тока напряжением 15,8В в течение длительного времени (более двух суток). В результате проведённых экспериментов установлено, что конденсатор С, заряженный напряжением 15В, способен инициировать взрыв электродетонатора предохранительно-исполнительного механизма НУ-17."
+
+      **Third paragraph:**
+      "По внешним признакам можно отличить взвённый предупреждительно-исполнительный механизм НУ-17 от взвённого [text reads "невзвённого"] не демонтажируя его и не отделяя от боевой части. Сгорание заряда пиротехнического стопора сопровождается выделением большого количества копоти, покрывающего полости корпуса НУ-17, поэтому видимая часть взвённого предупреждительно-исполнительного механизма имеет выраженный серый цвет (см. Изображение 124)."
+
+      **Figure 124 caption:**
+      "Изображение 124. Вид невзвённого (слева) и взвённого предупреждительно-исполнительного механизма НУ-17."
+
+      **Final paragraph:**
+      "Приоритетным способом обезврежвания боевой части, снаряженной предупреждительно-исполнительным механизмом НУ-17, является уничтожение на месте обнаружения. Для уничтожения применять приставной заряд массой 400 г (тротилова шашка или ПВВ), размещаемый непосредственно на НУ-17."
+
+      **Bottom watermarks:** `t.me/skaz_engineera` (left) and `t.me/combate_engineer` (right)
+
+      ## Figure 124 (photograph)
+
+      Two round, disc-shaped components (labelled "НУ-17") sit side by side above a yellow centimeter ruler.
+
+      - **Left object (unfuzed/невзвённый):** A cream/off-white disc with a reddish rim. Its top surface is stamped "НУ-17" and "4-24-19." A row of small metal electrical contacts runs along its bottom edge.
+      - **Right object (fuzed/взвённый):** Similar disc and reddish rim, but its surface is noticeably greyer and dirtier, consistent with the text's description of soot left by a burned pyrotechnic stop. It is stamped "НУ-17" and "5-24-19," with the same row of contacts below.
+      - **Ruler:** A yellow ruler with black markings spans the width, showing centimeter divisions from 1 to 9 (with millimeter subdivisions). Both discs are approximately 4 cm in diameter.
+
+      The visual contrast between the clean disc (left) and the soot-darkened disc (right) directly illustrates the text's point that a fuzed mechanism can be identified externally by its grey, soot-covered appearance.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] device 1 | shape | round'
+    - '[OBJECT] device 1 | color | pale yellow'
+    - '[OBJECT] device 1 | color | red rim'
+    - '[OBJECT] device 2 | shape | round'
+    - '[OBJECT] device 2 | color | pale green'
+    - '[OBJECT] device 2 | color | red rim'
+    - '[OBJECT] ruler | color | yellow'
+    - '[OBJECT] body text | color | black'
+    - '[COUNT] device | number | 2'
+    - '[COUNT] ruler | number | 1'
+    - '[POSITION] device 1 | location | center-left'
+    - '[POSITION] device 2 | location | center-right'
+    - '[POSITION] ruler | location | bottom'
+    - '[POSITION] device 2 | relative position | right of device 1'
+    - '[TEXT] page number | content | 41'
+    - '[TEXT] device 1 | content | НУ-17'
+    - '[TEXT] device 1 | content | 4-24-19'
+    - '[TEXT] device 2 | content | НУ-17'
+    - '[TEXT] device 2 | content | 5-24-19'
+    - '[TEXT] device 1 | content | [unclear]'
+    - '[TEXT] device 2 | content | [unclear]'
+    - '[TEXT] caption | content | Изображение 124. Вид несводимого (слева) и взведёного предупредительно-исполнительного механизма
+      НУ-17.'
+    - '[TEXT] footer | content | t.me/skaz_engineera'
+    - '[TEXT] footer | content | t.me/combat_engineer'
+    - '[DATA] ruler | unit | centimeter'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] mechanism 1 | color | cream'
+    - '[OBJECT] mechanism 2 | color | cream'
+    - '[OBJECT] ruler | color | yellow'
+    - '[OBJECT] mechanism 1 | size | medium (estimated)'
+    - '[OBJECT] mechanism 2 | size | medium (estimated)'
+    - '[OBJECT] ruler | size | large (estimated)'
+    - '[OBJECT] mechanism 1 | material | ceramic (estimated)'
+    - '[OBJECT] mechanism 2 | material | ceramic (estimated)'
+    - '[OBJECT] mechanism 1 | state | has four metal contacts'
+    - '[OBJECT] mechanism 2 | state | has four metal contacts'
+    - '[COUNT] mechanism | number | 2'
+    - '[COUNT] ruler | number | 1'
+    - '[POSITION] mechanism 1 | location | center-left'
+    - '[POSITION] mechanism 2 | location | center-right'
+    - '[POSITION] ruler | location | bottom-center'
+    - '[POSITION] page number | location | top-center'
+    - '[POSITION] caption | location | below image'
+    - '[POSITION] URL 1 | location | bottom-left'
+    - '[POSITION] URL 2 | location | bottom-right'
+    - '[TEXT] page number | content | 41'
+    - '[TEXT] mechanism 1 | content | НУ-17'
+    - '[TEXT] mechanism 1 | content | 4-24-19'
+    - '[TEXT] mechanism 2 | content | НУ-17'
+    - '[TEXT] mechanism 2 | content | 5-24-19'
+    - '[TEXT] caption | content | ИкОбражение 124. Вид несвомого (слева) и вкведенног предупреводительиспреводительног механикма
+      НУ-17.'
+    - '[TEXT] URL 1 | content | t.me/skaz_engineera'
+    - '[TEXT] URL 2 | content | t.me/combat_engineer'
+    - '[DATA] ruler | scale | centimeters 1 to 9'
+  empty:
+    text: |-
+      This appears to be page 41 from a Russian-language technical manual, likely an Explosive Ordance Disposal (EOD) or demining guide, about the **НУ-17 (NU-17)** arming/safety initiation mechanism.
+
+      Here's a summary of the content:
+
+      **Main technical points:**
+      - Describes the electrical circuit of the safety device, including a capacitor C that can hold a charge of ~15.8V for over two days and still trigger the detonator.
+      - Explains how to identify an **armed** NU-17 from an **un-armed** one *without* dismantling it or detaching it from the warhead — by looking for gray soot residue inside the housing cavity left by the burned pyrotechnic stop.
+      - The photo (Image 124) shows two units side by side with a ruler, labeled "НУ-17" with dates (4-24-19 and 5-24-19). The left one is un-armed, the right one is armed.
+      - The recommended neutralization method is on-site destruction using a 400g TNT charge (or PBV) placed directly on the unit.
+
+      The watermarks (t.me/skaz_engineera, t.me/combat_engineer) indicate this comes from combat-engineer/defense channels on Telegram.
+
+      **How can I help you with this?** For example, I could:
+      - Provide a full line-by-line translation of the Russian text
+      - Explain any specific technical detail (the capacitor circuit, identification method, etc.)
+      - Discuss the historical/technical background of the NU-17 device
+
+      Just let me know what you're looking for.

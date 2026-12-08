@@ -1,0 +1,120 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0023.png
+sha256: 9650c6be6e2563433ec8856157a1ba96baa7eaed29408751f01464e360b3edf5
+prompts:
+  json-bboxes:
+    items:
+    - text: НАРОДНЫЙ
+      bbox: [207, 340, 385, 366]
+      polygon: [[207, 340], [385, 340], [385, 366], [207, 366]]
+    - text: ФРОНТ
+      bbox: [238, 368, 353, 394]
+      polygon: [[238, 368], [353, 368], [353, 394], [238, 394]]
+    - text: Всё для победы!
+      bbox: [458, 308, 682, 432]
+      polygon: [[458, 308], [682, 308], [682, 432], [458, 432]]
+    - text: ↓ прямая связь с авторами ↓
+      bbox: [268, 718, 683, 749]
+      polygon: [[268, 718], [683, 718], [683, 749], [268, 749]]
+  plain-text-ocr:
+    text: |-
+      НАРОДНЫЙ
+      ФРОНТ
+
+      [WATERMARK]Всё для
+      победы!
+
+      ↓ прямая связь с авторами ↓
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a vertically oriented graphic poster on a flat, muted olive-gray background. It combines logos, heraldic imagery, and Cyrillic text, arranged in a loose vertical composition with a QR code at the bottom. The design appears to be promotional or informational material associated with Russian state/military messaging.
+
+      ## Top section
+
+      - **Upper left:** A white geometric symbol resembling a stylized "H" or cross, formed from curved and straight edges.
+      - **Upper right:** The emblem of the Russian Ministry of Defense — a silver double-headed eagle wearing a crown, holding a sword, with a red shield on its chest depicting St. George on horseback slaying a dragon.
+
+      ## Middle section
+
+      Two paired elements sit below the top logos:
+
+      - **Left:** The text "НАРОДНЫЙ ФРОНТ" (People's Front) in bold, white, uppercase letters, stacked on two lines.
+      - **Right:** The calligraphic slogan "Всё для победы!" (Everything for victory!) in white script, overlaid on two rough red brushstroke shapes.
+
+      ## Bottom section
+
+      - Below the middle elements, centered text reads: "↓ прямая связь с авторами ↓" (direct contact with the authors), flanked by downward-pointing arrows on each side.
+      - At the very bottom is a standard white QR code.
+
+      ## Notes
+
+      The imagery and Russian-language text identify this as propaganda-adjacent material tied to Russian state campaigns (the "Народный фронт" / People's Front organization and the "Всё для победы!" war slogan). The QR code's destination cannot be determined from the image itself.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | artwork'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] logo 1 | color | white'
+    - '[OBJECT] emblem | color | silver'
+    - '[OBJECT] emblem | color | red'
+    - '[OBJECT] logo 2 | color | white'
+    - '[OBJECT] logo 2 | color | red'
+    - '[OBJECT] text | color | white'
+    - '[OBJECT] qr code | color | white'
+    - '[COUNT] logo | number | 2'
+    - '[POSITION] logo 1 | location | top-left'
+    - '[POSITION] emblem | location | top-right'
+    - '[POSITION] logo 2 | location | center-left'
+    - '[POSITION] logo 3 | location | center-right'
+    - '[POSITION] text | location | center'
+    - '[POSITION] qr code | location | bottom-center'
+    - '[SETTING] scene | background color | gray-green'
+    - '[TEXT] logo 2 | content | "НАРОДНЫЙ'
+    - '[TEXT] logo 2 | content | ФРОНТ'
+    - '[TEXT] logo 3 | content | Всё для победы!'
+    - '[TEXT] text | content | ↓ прямая связь с авторами ↓'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | artwork'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] logo 1 | color | white'
+    - '[OBJECT] emblem 1 | color | silver and red'
+    - '[OBJECT] qr code | color | white'
+    - '[COUNT] logo | number | 1'
+    - '[COUNT] emblem | number | 1'
+    - '[COUNT] text | number | 3'
+    - '[COUNT] qr code | number | 1'
+    - '[POSITION] logo 1 | location | top-left'
+    - '[POSITION] emblem 1 | location | top-right'
+    - '[POSITION] text 1 | location | middle-left'
+    - '[POSITION] text 2 | location | middle-right'
+    - '[POSITION] text 3 | location | bottom-center'
+    - '[POSITION] qr code | location | bottom-center'
+    - '[TEXT] text 1 | content | НАРОДНЫЙ ФРОНТ'
+    - '[TEXT] text 2 | content | Всё для победы!'
+    - '[TEXT] text 3 | content | ↓ прямая связь с авторами ↓'
+    - '[STYLE] image | dominant colors | green, white, red'
+  empty:
+    text: |-
+      This appears to be a poster combining several Russian state-associated symbols and slogans. Here's what I can identify in the image:
+
+      **Top section:**
+      - A white geometric logo (left) paired with the text **"НАРОДНЫЙ ФРОНТ"** ("People's Front") — this is the logo of the "Alliance of the People's Front named after V.I. Lenin," a Russian civil-society organization.
+      - The **Russian Ministry of Defense emblem** (right) — the double-headed eagle with a shield depicting St. George.
+
+      **Middle section:**
+      - The slogan **"Всё для победы!"** ("Everything for Victory!") rendered in white script over a red brushstroke. This is a pro-war rallying cry associated with Russian wartime propaganda.
+
+      **Bottom section:**
+      - The text **"↓ прямая связь с авторами ↓"** ("direct contact with the authors")
+      - A **QR code**
+
+      ---
+
+      **Context worth noting:** These elements together form Russian wartime propaganda. The "Всё для победы!" slogan and the combination of military symbols are used to promote support for Russia's war against Ukraine. The "Народный фронт" organization is a state-aligned group that has supported the war effort.
+
+      If you have a specific question about the image — such as what it's for, how the QR code works, or something else — let me know and I can help further.

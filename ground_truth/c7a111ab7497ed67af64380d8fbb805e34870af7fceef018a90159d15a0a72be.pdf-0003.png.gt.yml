@@ -1,0 +1,48 @@
+# ocr-bench ground truth (schema v1), generated from 1796720431_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0003.png
+sha256: e89b59790a865417231572625c380d385c74a22370c6ecea0f0d4298a3c21411
+prompts:
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] component 1 | color | cream'
+    - '[OBJECT] component 1 | shape | cylindrical'
+    - '[OBJECT] component interior | color | copper'
+    - '[OBJECT] ruler 1 | color | yellow'
+    - '[OBJECT] ruler 2 | color | yellow'
+    - '[OBJECT] ruler 3 | color | yellow'
+    - '[OBJECT] label 1 | color | yellow'
+    - '[OBJECT] label 2 | color | yellow'
+    - '[OBJECT] arrow 1 | color | red'
+    - '[OBJECT] number 1 | color | red'
+    - '[OBJECT] photograph 1 | subject | side view of component'
+    - '[OBJECT] photograph 2 | subject | top view of component'
+    - '[OBJECT] photograph 3 | subject | interior view of component'
+    - '[COUNT] photograph | number | 3'
+    - '[COUNT] ruler | number | 3'
+    - '[POSITION] page number | location | top-center'
+    - '[POSITION] text block 1 | location | top of page'
+    - '[POSITION] photograph 1 | location | center'
+    - '[POSITION] photograph 2 | location | bottom-left'
+    - '[POSITION] photograph 3 | location | bottom-right'
+    - '[POSITION] caption 1 | location | below photographs'
+    - '[POSITION] text block 2 | location | bottom of page'
+    - '[POSITION] watermark 1 | location | bottom-left'
+    - '[POSITION] watermark 2 | location | bottom-right'
+    - '[DATA] label 1 | content | ASW105AA1103'
+    - '[DATA] label 2 | content | 1568'
+    - '[TEXT] top paragraph | content | винтами через отверстия в боковой стенке корпуса.'
+    - '[TEXT] caption 1 | content | Изображение 10-12. Предзаряд тандемной боевой части.'
+    - '[TEXT] caption 2 | content | 1-воспитательный стакан'
+    - '[DATA] dimension | diameter | 135 мм'
+    - '[DATA] dimension | length | 98 мм'
+    - '[DATA] weight | pre-charge | 3,5 кг'
+    - '[DATA] weight | explosive | 2,5 кг'
+    - '[TEXT] watermark 1 | content | t.me/skaz_engineera'
+    - '[TEXT] watermark 2 | content | t.me/combat_engineer'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'

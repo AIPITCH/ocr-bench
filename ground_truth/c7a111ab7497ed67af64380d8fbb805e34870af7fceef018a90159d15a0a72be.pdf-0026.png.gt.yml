@@ -1,0 +1,233 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0026.png
+sha256: ecd5a6b5766b953219c347f5209efe7bb2b365cb92af29374c86d8b6d2dee666
+prompts:
+  json-bboxes:
+    items:
+    - text: '27'
+      bbox: [509, 48, 533, 64]
+      polygon: [[509, 48], [533, 48], [533, 64], [509, 64]]
+    - text: '1'
+      bbox: [731, 143, 741, 157]
+      polygon: [[731, 143], [741, 143], [741, 157], [731, 157]]
+    - text: Изображение 87. Гнездо каркаса с движком невозводимого взрывателя.
+      bbox: [190, 210, 850, 226]
+      polygon: [[190, 210], [850, 210], [850, 226], [190, 226]]
+    - text: 1-шток пиротехнического стопора
+      bbox: [331, 228, 558, 243]
+      polygon: [[331, 228], [558, 228], [558, 243], [331, 243]]
+    - text: Самоликвидатор (см. изображение 88) представляет собой алюминиевую
+      bbox: [150, 259, 930, 275]
+      polygon: [[150, 259], [930, 259], [930, 275], [150, 275]]
+    - text: втулку в фигурный канал которойпрессован пиротехнический замедлитель с
+      bbox: [110, 280, 930, 296]
+      polygon: [[110, 280], [930, 280], [930, 296], [110, 296]]
+    - text: длительностью горения примерно 2,2 минуты. Самоликвидатор устанавливается в
+      bbox: [110, 301, 930, 317]
+      polygon: [[110, 301], [930, 301], [930, 317], [110, 317]]
+    - text: вертикальное гнездо каркаса. Заряд пиротехнической смеси самоликвидатора
+      bbox: [110, 322, 930, 338]
+      polygon: [[110, 322], [930, 322], [930, 338], [110, 338]]
+    - text: инициируется электроподжигателем EA1. В конце дорожки пиротехнической
+      bbox: [110, 343, 930, 359]
+      polygon: [[110, 343], [930, 343], [930, 359], [110, 359]]
+    - text: смеси самоликвидатора расположена запрессовка пиротехнического усилителя,
+      bbox: [110, 364, 930, 380]
+      polygon: [[110, 364], [930, 364], [930, 380], [110, 380]]
+    - text: предназначенная для инициирования капсуля-детонатора в движке взведенного
+      bbox: [110, 385, 930, 401]
+      polygon: [[110, 385], [930, 385], [930, 401], [110, 401]]
+    - text: взрывателя.
+      bbox: [110, 406, 233, 422]
+      polygon: [[110, 406], [233, 406], [233, 422], [110, 422]]
+    - text: '5'
+      bbox: [740, 459, 750, 473]
+      polygon: [[740, 459], [750, 459], [750, 473], [740, 473]]
+    - text: '6'
+      bbox: [661, 529, 671, 543]
+      polygon: [[661, 529], [671, 529], [671, 543], [661, 543]]
+    - text: '2'
+      bbox: [520, 659, 530, 673]
+      polygon: [[520, 659], [530, 659], [530, 673], [520, 673]]
+    - text: '1'
+      bbox: [265, 699, 275, 713]
+      polygon: [[265, 699], [275, 699], [275, 713], [265, 713]]
+    - text: '3'
+      bbox: [545, 699, 555, 713]
+      polygon: [[545, 699], [555, 699], [555, 713], [545, 713]]
+    - text: '4'
+      bbox: [705, 699, 715, 713]
+      polygon: [[705, 699], [715, 699], [715, 713], [705, 713]]
+    - text: Изображение 88. Каркас с обособленным самоликвидатором.
+      bbox: [252, 730, 806, 746]
+      polygon: [[252, 730], [806, 730], [806, 746], [252, 746]]
+    - text: 1-отверстие воспламенения самоликвидатора форсом огня от электроотопителя EA1,
+      bbox: [128, 748, 913, 764]
+      polygon: [[128, 748], [913, 748], [913, 764], [128, 764]]
+    - text: 2-отверстие передачи форса огня от самоликвидатора на капсуль-детонатор в движке,
+      bbox: [110, 769, 913, 785]
+      polygon: [[110, 769], [913, 769], [913, 785], [110, 785]]
+    - text: 3-моликвидатор, 4-гайка гнезда самоликвидатора, 5-прокладка, 6-прессовка
+      bbox: [148, 789, 875, 805]
+      polygon: [[148, 789], [875, 789], [875, 805], [148, 805]]
+    - text: пиротехнического усилителя.
+      bbox: [402, 809, 650, 825]
+      polygon: [[402, 809], [650, 809], [650, 825], [402, 825]]
+    - text: Двигатель с капсулем-детонатором лучевого действия (см. 89, 90)
+      bbox: [150, 831, 930, 847]
+      polygon: [[150, 831], [930, 831], [930, 847], [150, 847]]
+    - text: расположен в горизонтальном канале каркаса. Двигатель имеет гнездо с
+      bbox: [110, 852, 930, 868]
+      polygon: [[110, 852], [930, 852], [930, 868], [110, 868]]
+    - text: капслюм-детонатором лучевого действия, отверстие для штока соленоида, канал
+      bbox: [110, 873, 930, 889]
+      polygon: [[110, 873], [930, 873], [930, 889], [110, 889]]
+    - text: для пружины движка, гнездо для штока кнопки, канавку для фиксатора движка.
+      bbox: [110, 894, 930, 910]
+      polygon: [[110, 894], [930, 894], [930, 910], [110, 910]]
+    - text: При взведении взрывателя движок перемещается пружиной в боевое положение и
+      bbox: [110, 915, 930, 931]
+      polygon: [[110, 915], [930, 915], [930, 931], [110, 931]]
+    - text: фиксируется в этом положении фиксатором движка (см. рисунок 91).
+      bbox: [110, 936, 822, 952]
+      polygon: [[110, 936], [822, 936], [822, 952], [110, 952]]
+    - text: t.me/skaz_engineera
+      bbox: [110, 968, 345, 984]
+      polygon: [[110, 968], [345, 968], [345, 984], [110, 984]]
+    - text: t.me/combat_engineer
+      bbox: [655, 968, 890, 984]
+      polygon: [[655, 968], [890, 968], [890, 984], [655, 984]]
+  plain-text-ocr:
+    text: |-
+      27
+
+      Изображение 87. Гнездо каркаса с движком невозводимого взрывателя.
+      1-шток пиротехнического стопора
+
+      Самоликвидатор (см. изображение 88) представляет собой алюминиевую втулку в фигурный канал которой за色ован пиротехнический замедлитель с длительностью горения примерно 2,2 минуты. Самоликвидатор устанавливается в вертикальное гнездо каркаса. Заряд пиротехнической смеси самоликвидатора инициируется электроподжигателем ЕА1. В конце дорожки пиротехнической смеси самоликвидатора расположена за色овка пиротехнического усилителя, предназначенная для иницирования капюля-детонатора в движке взведенного взрывателя.
+
+      Изображение 88. Каркас с обособленным самоликвидатором.
+      1-отверстие воспламенения самоликвидатора форсом огня от электроотопита ЕА1,
+      2-отверстие передачи форса огня от самоликвидатора на капюль-детонатор в движке,
+      3-самоликвидатор, 4-гайка гнезда самоликвидатора, 5-прокладка, 6-за色овка пиротехнического усилителя.
+
+      Двигатель с капюлем-детонатором лучевого действия (см. 89, 90) расположен в горизонтальном канале каркаса. Двигатель имеет гнездо с капюлем-детонатором лучевого действия, отверстие для штока соленоида, канал для пружины движка, гнездо для штока кнопки, канавку для фиксатора движка. При взведении взрывателя движок перемещается пружной в боевое положение и фиксируется в этом положении фиксатором движка (см. рисунок 91).
+
+      [WATERMARK] t.me/skaz_engineera
+      [WATERMARK] t.me/combate_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is page 27 of a Russian-language technical document (likely a reference or manual) describing the internal components of a detonator/explosive device. The page contains two labeled photographs interspersed with explanatory paragraphs. Both photos show disassembled metal pyrotechnic/electronic components with red arrows and numbered callouts. A watermark of a cat is faintly visible in the upper-right corner.
+
+      ## Layout
+
+      **Top — Image 87**
+
+      A horizontal rectangular metal cavity (the "housing nest") with a sliding metal block inside. Two round depressions are visible on the block. A red arrow labeled **1** points to a small protruding pin at the right end.
+
+      - **Caption:** *Изображение 87. Гнездо каркаса с движком невозводимого взрывателя.*
+      - *1-шток пиротехнического стопора*
+
+      **Middle — paragraph**
+
+      Describes the self-destruct mechanism (самоликвидатор).
+
+      **Lower — Image 88**
+
+      Shows several parts on a light background:
+      - A circular metal housing on the left with red/green/white wires attached, two small cylindrical cells, and two visible holes.
+      - A flat tan disc with three holes (upper right).
+      - A translucent orange/pink disc with a spiral indentation and small holes (center).
+      - A metal ring (lower right).
+
+      Red arrows point to parts numbered **1–6**.
+
+      - **Caption:** *Изображение 88. Каркас с обособленным самоликвидатором.*
+      - *1-отверстие воспламенения самоликвидатора форсом огня от электроотопителя EA1, 2-отверстие передачи форса огня от самоликвидатора на капсуль-детонатор в движке, 3-самоликвидатор, 4-гайка гнезда самоликвидатора, 5-прокладка, 6-запрессовка пиротехнического усилителя.*
+
+      **Bottom — paragraph**
+
+      Describes the ray-action cap-detonator motor (двигатель).
+
+      **Footer:** `t.me/skaz_engineera` (left) and `t.me/combate_engineer` (right)
+
+      ## Transcribed text
+
+      **Paragraph 1 (above Image 88):**
+      > Самоликвидатор (см. изображение 88) представляет собой алюминиевую втулку в фигурный канал которой запрессован пиротехнический замедлитель с длительностью горения примерно 2,2 минуты. Самоликвидатор устанавливается в вертикальное гнездо каркаса. Заряд пиротехнической смеси самоликвидатора инициируется электроджигателем EA1. В конце дорожки пиротехнической смеси самоликвидатора расположена запрессовка пиротехнического усилителя, предназначенная для иницирования капсуля-детонатора в движке взведенного взрывателя.
+
+      **Paragraph 2 (below Image 88):**
+      > Двигатель с капсулем-детонатором лучевого действия (см. 89, 90) расположен в горизонтальном канале каркаса. Двигатель имеет гнездо с капсулем-детонатором лучевого действия, отверстие для штока соленоида, канал для пружины движка, гнездо для штока кнопки, канавку для фиксатора движка. При взведении взрывателя движок перемещается пружиной в боевое положение и фиксируется в этом положении фиксатором движка (см. рисунок 91).
+
+      ---
+
+      **Note:** The caption text for Image 88 contains the term "электроотопителя EA1," which appears unusual (possibly a transcription/OCR artifact in the source). The text is transcribed verbatim as it appears in the image.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color mode | color'
+    - '[OBJECT] image 87 | position | upper portion of page'
+    - '[OBJECT] image 87 | content | rectangular metal housing with sliding block'
+    - '[OBJECT] label 1 (image 87) | position | right side of image 87'
+    - '[OBJECT] label 1 (image 87) | color | red'
+    - '[OBJECT] image 88 | position | center of page'
+    - '[OBJECT] circular housing (image 88) | position | left side of image 88'
+    - '[OBJECT] circular housing (image 88) | attribute | has wires attached'
+    - '[OBJECT] wires (image 88) | color | red, black, and white'
+    - '[OBJECT] tan disc | position | top of image 88'
+    - '[OBJECT] tan disc | attribute | has three holes'
+    - '[OBJECT] orange disc | position | center-right of image 88'
+    - '[OBJECT] orange disc | color | orange'
+    - '[OBJECT] silver ring | position | right side of image 88'
+    - '[OBJECT] silver ring | color | silver'
+    - '[COUNT] figure | number | 2'
+    - '[COUNT] labeled part in image 88 | number | 6'
+    - '[COUNT] labeled part in image 87 | number | 1'
+    - '[SETTING] page | environment | document page'
+    - '[TEXT] page number | content | 27'
+    - '[TEXT] image 87 caption | content | Изображение 87. Гнездо каркаса с движком невозводимого взрывателя.'
+    - '[TEXT] image 87 caption subtitle | content | 1-шток пиротехнического стопора'
+    - '[TEXT] image 88 caption | content | Изображение 88. Каркас с обособленным самоликвидатором.'
+    - '[TEXT] image 88 caption details | content | 1-отверстие воспламенения самоликвидатора форсом огня от электроподжигателя
+      EA1, 2-отверстие передачи форса огня от самоликвидатора на капсуль-демонатор в движке, 3-смоликовидатор, 4-гайка гнезда
+      самоликвидатора, 5-прокладка, 6-запрессовка пиротехнического усилителя.'
+    - '[TEXT] body paragraph 1 | content | Самоликвидатор (см. изображение 88) представляет собой алюминиечную втулку в фигурный
+      канал которой запрессован пиротехнический замедлитель с длительностью горения примерно 2,2 минуты. Самоликвидатор устанавливается
+      в вертикальное гнездо каркаса. Заряд пиротехнической смеси самоликвидатора инизируется электроподжигателем EA1. В конце
+      дорожки пиротехнической смеси самоликвидатора расположена запрессовка пиротехнического усилителя, предназначенная для
+      инициирования капсуля-демонатора в движке взведенного взрывателя.'
+    - '[TEXT] body paragraph 2 | content | Двигатель с капсулем-демонатором лучевого действия (см. 89, 90) расположен в горизонтальном
+      канале каркаса.'
+    - '[WATERMARK] bottom-left | content | t.me/skaz_engineera'
+    - '[WATERMARK] bottom-right | content | t.me/combat_engineer'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+  empty:
+    text: |-
+      This appears to be a page from a Russian-language technical document describing the internal components of an explosive device / detonator assembly, specifically focusing on self-destruct (самоликвидатор) mechanisms. Here's a translation of the text:
+
+      ## Page 27
+
+      **Image 87** — Socket of the frame with slider of the immobilized detonator.
+      - 1 = rod of the pyrotechnic stop
+
+      **Image 88** — Frame with separate self-destruct mechanism.
+      - 1 = ignition hole of the self-destruct, using the force of fire from the electroadheater EA1
+      - 2 = hole for transferring the force of fire from the self-destruct to the cap-detonator in the slider
+      - 3 = self-destruct
+      - 4 = nut of the self-destruct socket
+      - 5 = gasket
+      - 6 = press-fit of the pyrotechnic booster
+
+      **Passage:** The self-destruct mechanism (see Image 88) is an aluminum bushing in which a pyrotechnic retardant charge with a burn duration of approximately 2.2 minutes is pressed. The self-destruct is installed in a vertical socket of the frame. The pyrotechnic charge of the self-destruct is initiated by the electric igniter EA1. At the end of the pyrotechnic track, there is a press-fit of the pyrotechnic booster, intended for initiating the cap-detonator in the slider of the armed detonator.
+
+      **Passage:** The motor with a radiant-action cap-detonator (see 89, 90) is located in the horizontal channel of the frame. The motor has a socket with a radiant-action cap-detonator, a hole for the solenoid rod, a channel for the slider spring, a socket for the button rod, and a groove for the slider fixator. When the detonator is armed, the slider is moved by a spring into the combat position and fixed there by the slider fixator (see drawing 91).
+
+      ---
+
+      Is there something specific you'd like me to help with — for example, a fuller translation, clarification of terminology, or context about this document? If you have a particular question, let me know.

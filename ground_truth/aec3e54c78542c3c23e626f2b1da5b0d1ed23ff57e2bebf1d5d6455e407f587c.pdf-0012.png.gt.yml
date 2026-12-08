@@ -1,0 +1,524 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0012.png
+sha256: 1bdccf7ae36f653311b9d5f4d0d78fe98efefdf491898ffb0cd2d7509044c200
+prompts:
+  json-bboxes:
+    items:
+    - text: Рекомендации по работе
+      bbox: [85, 35, 590, 65]
+      polygon: [[85, 35], [590, 35], [590, 65], [85, 65]]
+    - text: с боевой частью
+      bbox: [85, 70, 420, 105]
+      polygon: [[85, 70], [420, 70], [420, 105], [85, 105]]
+    - text: ПГ-7
+      bbox: [85, 150, 200, 185]
+      polygon: [[85, 150], [200, 150], [200, 185], [85, 185]]
+    - text: В/ВМ/
+      bbox: [85, 185, 190, 215]
+      polygon: [[85, 185], [190, 185], [190, 215], [85, 215]]
+    - text: ВС/ВЛ
+      bbox: [85, 215, 190, 245]
+      polygon: [[85, 215], [190, 215], [190, 245], [85, 245]]
+    - text: Подключите контакт №1 ЭДПр
+      bbox: [240, 160, 440, 178]
+      polygon: [[240, 160], [440, 160], [440, 178], [240, 178]]
+    - text: к балансиру АКБ, контакт №2
+      bbox: [240, 178, 450, 196]
+      polygon: [[240, 178], [450, 178], [450, 196], [240, 196]]
+    - text: к контакту №4 замъкателя
+      bbox: [240, 196, 430, 214]
+      polygon: [[240, 196], [430, 196], [430, 214], [240, 214]]
+    - text: ЭДПр
+      bbox: [290, 225, 330, 240]
+      polygon: [[290, 225], [330, 225], [330, 240], [290, 240]]
+    - text: №1
+      bbox: [500, 205, 525, 220]
+      polygon: [[500, 205], [525, 205], [525, 220], [500, 220]]
+    - text: №2
+      bbox: [500, 225, 525, 240]
+      polygon: [[500, 225], [525, 225], [525, 240], [500, 240]]
+    - text: Подключите контакт №3
+      bbox: [590, 160, 760, 178]
+      polygon: [[590, 160], [760, 160], [760, 178], [590, 178]]
+    - text: к балансиру АКБ
+      bbox: [590, 178, 710, 196]
+      polygon: [[590, 178], [710, 178], [710, 196], [590, 196]]
+    - text: Физический
+      bbox: [530, 275, 590, 290]
+      polygon: [[530, 275], [590, 275], [590, 290], [530, 290]]
+    - text: размыкатель
+      bbox: [530, 290, 590, 305]
+      polygon: [[530, 290], [590, 290], [590, 305], [530, 305]]
+    - text: (прищепка)
+      bbox: [530, 305, 590, 320]
+      polygon: [[530, 305], [590, 305], [590, 320], [530, 320]]
+    - text: Инструкция
+      bbox: [350, 310, 400, 322]
+      polygon: [[350, 310], [400, 310], [400, 322], [350, 322]]
+    - text: Снимите с БЧ
+      bbox: [780, 275, 880, 290]
+      polygon: [[780, 275], [880, 275], [880, 290], [780, 290]]
+    - text: ьезоэлемент
+      bbox: [780, 290, 880, 305]
+      polygon: [[780, 290], [880, 290], [880, 305], [780, 305]]
+    - text: ключом на 17
+      bbox: [780, 305, 880, 320]
+      polygon: [[780, 305], [880, 305], [880, 320], [780, 320]]
+    - text: Открутите шайбу
+      bbox: [55, 310, 180, 325]
+      polygon: [[55, 310], [180, 310], [180, 325], [55, 325]]
+    - text: съёмником стопор-
+      bbox: [55, 325, 190, 340]
+      polygon: [[55, 325], [190, 325], [190, 340], [55, 340]]
+    - text: ных колец — шайба
+      bbox: [55, 340, 200, 355]
+      polygon: [[55, 340], [200, 340], [200, 355], [55, 355]]
+    - text: закреплена герме-
+      bbox: [55, 355, 190, 370]
+      polygon: [[55, 355], [190, 355], [190, 370], [55, 370]]
+    - text: тиком, потребуется
+      bbox: [55, 370, 200, 385]
+      polygon: [[55, 370], [200, 370], [200, 385], [55, 385]]
+    - text: усилие. Затем дос-
+      bbox: [55, 385, 190, 400]
+      polygon: [[55, 385], [190, 385], [190, 400], [55, 400]]
+    - text: таньте штатный
+      bbox: [55, 400, 160, 415]
+      polygon: [[55, 400], [160, 400], [160, 415], [55, 415]]
+    - text: донный взыватель
+      bbox: [55, 415, 190, 430]
+      polygon: [[55, 415], [190, 415], [190, 430], [55, 430]]
+    - text: пассажиками.
+      bbox: [55, 430, 140, 445]
+      polygon: [[55, 430], [140, 430], [140, 445], [55, 445]]
+    - text: После того, как вы достали
+      bbox: [300, 340, 490, 355]
+      polygon: [[300, 340], [490, 340], [490, 355], [300, 355]]
+    - text: штатный взыватель, про-
+      bbox: [300, 355, 490, 370]
+      polygon: [[300, 355], [490, 355], [490, 370], [300, 370]]
+    - text: сверлите отверстие 6 мм
+      bbox: [300, 370, 480, 385]
+      polygon: [[300, 370], [480, 370], [480, 385], [300, 385]]
+    - text: ориентируясь на нижний
+      bbox: [300, 385, 490, 400]
+      polygon: [[300, 385], [490, 385], [490, 400], [300, 400]]
+    - text: край букв на стакане ПГ-7.
+      bbox: [300, 400, 490, 415]
+      polygon: [[300, 400], [490, 400], [490, 415], [300, 415]]
+    - text: Затем заполните стакан ВВ
+      bbox: [300, 415, 490, 430]
+      polygon: [[300, 415], [490, 415], [490, 430], [300, 430]]
+    - text: для инициации БЧ.
+      bbox: [300, 430, 440, 445]
+      polygon: [[300, 430], [440, 430], [440, 445], [300, 445]]
+    - text: №3
+      bbox: [560, 350, 585, 365]
+      polygon: [[560, 350], [585, 350], [585, 365], [560, 365]]
+    - text: №4
+      bbox: [560, 365, 585, 380]
+      polygon: [[560, 365], [585, 365], [585, 380], [560, 380]]
+    - text: Замъкатель
+      bbox: [650, 350, 730, 365]
+      polygon: [[650, 350], [730, 350], [730, 365], [650, 365]]
+    - text: В качестве альтернативы зам-
+      bbox: [640, 395, 880, 410]
+      polygon: [[640, 395], [880, 395], [880, 410], [640, 410]]
+    - text: ъкателя допускается использова-
+      bbox: [640, 410, 890, 425]
+      polygon: [[640, 410], [890, 410], [890, 425], [640, 425]]
+    - text: ние проволоки сечением 2,5 мм.
+      bbox: [640, 425, 890, 440]
+      polygon: [[640, 425], [890, 425], [890, 440], [640, 440]]
+    - text: ПТМ-3
+      bbox: [85, 480, 230, 515]
+      polygon: [[85, 480], [230, 480], [230, 515], [85, 515]]
+    - text: Инструкция
+      bbox: [250, 585, 300, 597]
+      polygon: [[250, 585], [300, 585], [300, 597], [250, 597]]
+    - text: Перед проведени-
+      bbox: [55, 615, 180, 630]
+      polygon: [[55, 615], [180, 615], [180, 630], [55, 630]]
+    - text: ем любых манипул-
+      bbox: [55, 630, 200, 645]
+      polygon: [[55, 630], [200, 630], [200, 645], [55, 645]]
+    - text: яций с ПТМ-3 до-
+      bbox: [55, 645, 190, 660]
+      polygon: [[55, 645], [190, 645], [190, 660], [55, 660]]
+    - text: станьте батарейку
+      bbox: [55, 660, 190, 675]
+      polygon: [[55, 660], [190, 660], [190, 675], [55, 675]]
+    - text: из круглого гнезда
+      bbox: [55, 675, 200, 690]
+      polygon: [[55, 675], [200, 675], [200, 690], [55, 690]]
+    - text: (торец взывате-
+      bbox: [55, 690, 170, 705]
+      polygon: [[55, 690], [170, 690], [170, 705], [55, 705]]
+    - text: ля, отмечен крас-
+      bbox: [55, 705, 190, 720]
+      polygon: [[55, 705], [190, 705], [190, 720], [55, 720]]
+    - text: ным).
+      bbox: [55, 720, 100, 735]
+      polygon: [[55, 720], [100, 720], [100, 735], [55, 735]]
+    - text: Снимаем штатный
+      bbox: [55, 730, 180, 745]
+      polygon: [[55, 730], [180, 730], [180, 745], [55, 745]]
+    - text: взыватель и узел
+      bbox: [55, 745, 180, 760]
+      polygon: [[55, 745], [180, 745], [180, 760], [55, 760]]
+    - text: detonации, крошим
+      bbox: [55, 760, 190, 775]
+      polygon: [[55, 760], [190, 760], [190, 775], [55, 775]]
+    - text: и удаляем ВВ под
+      bbox: [55, 775, 180, 790]
+      polygon: [[55, 775], [180, 775], [180, 790], [55, 790]]
+    - text: взывателем.
+      bbox: [55, 790, 130, 805]
+      polygon: [[55, 790], [130, 790], [130, 805], [55, 805]]
+    - text: Обрезаем ПТМ-3, оставляем 20 см от дна
+      bbox: [300, 560, 600, 575]
+      polygon: [[300, 560], [600, 560], [600, 575], [300, 575]]
+    - text: мины, выпиливаем на любой грани язычок
+      bbox: [300, 575, 610, 590]
+      polygon: [[300, 575], [610, 575], [610, 590], [300, 590]]
+    - text: для приamarca МАГ-3 шириной 5 см и высо-
+      bbox: [300, 590, 590, 605]
+      polygon: [[300, 590], [590, 590], [590, 605], [300, 605]]
+    - text: той 7 см.
+      bbox: [300, 605, 360, 620]
+      polygon: [[300, 605], [360, 605], [360, 620], [300, 620]]
+    - text: Привязывайте боеприпас куму-
+      bbox: [650, 560, 890, 575]
+      polygon: [[650, 560], [890, 560], [890, 575], [650, 575]]
+    - text: лятивной выемкой по направле-
+      bbox: [650, 575, 890, 590]
+      polygon: [[650, 575], [890, 575], [890, 590], [650, 590]]
+    - text: нию к цели
+      bbox: [650, 590, 730, 605]
+      polygon: [[650, 590], [730, 590], [730, 605], [650, 605]]
+    - text: МАГ-3
+      bbox: [330, 720, 380, 735]
+      polygon: [[330, 720], [380, 720], [380, 735], [330, 735]]
+    - text: МАГ-3
+      bbox: [440, 720, 490, 735]
+      polygon: [[440, 720], [490, 720], [490, 735], [440, 735]]
+    - text: ЭДПр
+      bbox: [650, 705, 690, 720]
+      polygon: [[650, 705], [690, 705], [690, 720], [650, 720]]
+    - text: ПВВ-7
+      bbox: [560, 750, 575, 790]
+      polygon: [[560, 750], [575, 750], [575, 790], [560, 790]]
+    - text: В отверстие вставляем
+      bbox: [300, 800, 450, 815]
+      polygon: [[300, 800], [450, 800], [450, 815], [300, 815]]
+    - text: ЭДПр и устанавливаем
+      bbox: [300, 815, 450, 830]
+      polygon: [[300, 815], [450, 815], [450, 830], [300, 830]]
+    - text: МАГ-3 в выемку в ВВ-7
+      bbox: [300, 830, 460, 845]
+      polygon: [[300, 830], [460, 830], [460, 845], [300, 845]]
+    - text: над штатным узлом де-
+      bbox: [300, 845, 450, 860]
+      polygon: [[300, 845], [450, 845], [450, 860], [300, 860]]
+    - text: tonации
+      bbox: [300, 860, 360, 875]
+      polygon: [[300, 860], [360, 860], [360, 875], [300, 875]]
+    - text: Штатный
+      bbox: [500, 860, 560, 875]
+      polygon: [[500, 860], [560, 860], [560, 875], [500, 875]]
+    - text: узел
+      bbox: [500, 875, 530, 890]
+      polygon: [[500, 875], [530, 875], [530, 890], [500, 890]]
+    - text: detonации
+      bbox: [500, 890, 570, 905]
+      polygon: [[500, 890], [570, 890], [570, 905], [500, 905]]
+    - text: В оставшуюся выемку набиваем
+      bbox: [650, 745, 890, 760]
+      polygon: [[650, 745], [890, 745], [890, 760], [650, 760]]
+    - text: ВВ-7 и оставляем в нем прямо-
+      bbox: [650, 760, 890, 775]
+      polygon: [[650, 760], [890, 760], [890, 775], [650, 775]]
+    - text: угольник для установки МАГ-3.
+      bbox: [650, 775, 890, 790]
+      polygon: [[650, 775], [890, 775], [890, 790], [650, 790]]
+    - text: Также небольшое ВВ-7 набива-
+      bbox: [650, 790, 890, 805]
+      polygon: [[650, 790], [890, 790], [890, 805], [650, 805]]
+    - text: ем в отверстие рядом со штат-
+      bbox: [650, 805, 890, 820]
+      polygon: [[650, 805], [890, 805], [890, 820], [650, 820]]
+    - text: ным узел detonации для креп-
+      bbox: [650, 820, 890, 835]
+      polygon: [[650, 820], [890, 820], [890, 835], [650, 835]]
+    - text: ления ЭДПр.
+      bbox: [650, 835, 740, 850]
+      polygon: [[650, 835], [740, 835], [740, 850], [650, 850]]
+    - text: Силуэт мины
+      bbox: [120, 890, 230, 905]
+      polygon: [[120, 890], [230, 890], [230, 905], [120, 905]]
+    - text: после обрезки
+      bbox: [120, 905, 230, 920]
+      polygon: [[120, 905], [230, 905], [230, 920], [120, 920]]
+    - text: '13'
+      bbox: [940, 930, 980, 955]
+      polygon: [[940, 930], [980, 930], [980, 955], [940, 955]]
+  plain-text-ocr:
+    text: |-
+      Рекомендации по работе
+      с боевой частью
+
+      ПГ-7
+      В/ВМ/
+      ВС/ВЛ
+
+      Подключите контакт №1 ЭДПр
+      к балансиру АКБ, контакт №2
+      к контакту №4 замокателя
+
+      Подключите контакт №3
+      к балансиру АКБ
+
+      ЭДПр
+      №1
+      №2
+      №3
+      №4
+
+      Физический
+      размыкатель
+      (приценка)
+
+      Инструкция
+
+      Открутите шайбу
+      съёмником стопор-
+      ных колец — шайба
+      закреплена герме-
+      тиком, потребуется
+      усилие. Затем дос-
+      таньте штатный
+      донный взыватель
+      пассами.
+
+      После того, как вы достали
+      штатный взыватель, про-
+      сверлите отверстие 6 мм
+      ориентируясь на нижний
+      край букв на стакане ПГ-7.
+      Затем заполните стакан ВВ
+      для инициации БЧ.
+
+      Снимите с БЧ
+      пезоэлемент
+      ключом на 17
+
+      Замокатель
+
+      В качестве альтернативы замок-
+      ателя допускается использова-
+      ние проволоки с сечением 2,5 мм.
+
+      ПТМ-3
+
+      Инструкция
+
+      Перед проведением
+      любых манипуля-
+      ций с ПТМ-3 до-
+      станьте батарейку
+      из круглого гнезда
+      (торец взыва-
+      теля, отмечен крас-
+      ным).
+
+      Снимаем штатный
+      взыватель и узел
+      детонации, крошим
+      и удаляем ВВ под
+      взывателем.
+
+      Обрезам ПТМ-3, оставляем 20 см от дны
+      мины, выпиливаем на любой грани язычок
+      для при МАГ-3 шириной 5 см и высо-
+      той 7 см.
+
+      Привязывайте боеприпас куму-
+      лятивной выемкой по направле-
+      нию к цели
+
+      МАГ-3
+      МАГ-3
+      ЭДПр
+      ВВ-7
+
+      В отверстие ставим ЭДПр и устанавливает
+      МАГ-3 в выемку в ВВ-7
+      над штатным узлом де-
+      тонации
+
+      Шатный
+      узел
+      детонации
+
+      В оставшуюся выемку набиваем
+      ВВ-7 и оставляем в нем прямо-
+      угольник для установки МАГ-3.
+      Также небольшое ВВ-7 набива-
+      ем в отверстие рядом со штат-
+      ным узлом детонации для кре-
+      ления ЭДПр.
+
+      Силуэт мины
+      после обрезки
+
+      13
+  image-description:
+    text: |-
+      ## Overview
+
+      This is page 13 of a Russian-language technical manual or instructional document titled **"Рекомендации по работе с боевой частью"** ("Recommendations for working with the warhead"). It contains two illustrated sections with labeled diagrams and step-by-step text describing the disassembly and modification of two types of ordnance: a **ПГ-7** rocket warhead (variants В/ВМ/ВС/ВЛ) and a **ПТМ-3** anti-tank mine.
+
+      The layout is a schematic diagram with component labels, connection lines, and explanatory text blocks arranged around the illustrations. Components are rendered in flat olive-grey tones, with red used to highlight wires, a "clip" disconnect, and certain parts.
+
+      ## Structure and Content
+
+      **Header:** Large title at the top, page number "13" in the bottom-right corner.
+
+      **Section 1 — ПГ-7 (В/ВМ/ВС/ВЛ):**
+      - A diagram of the conical warhead body showing a QR code labeled **"Инструкция"** (Instruction), wiring points labeled **№1/№2** and **№3/№4**, a component labeled **"Физический размыкатель (прищепка)"** (physical disconnect/clip), and a separate **"Замыкатель"** (closure/contact) unit.
+      - Text blocks describe connecting contacts to a battery balance, removing a piezo element with a size-17 wrench, and removing/replacing the standard detonator.
+      - Additional instructions reference drilling a hole and filling a cavity with explosive for initiation, plus a note that wire of 2.5 mm cross-section may be used as an alternative.
+
+      **Section 2 — ПТМ-3:**
+      - A top-down diagram of the rectangular mine body with a QR code, a cutting tool icon, and arrows.
+      - A red-parenthetical warning instructs removing the battery from the round socket (marked in red) before any manipulation.
+      - Lower diagram shows components labeled **МАГ-3** (×2), **ЭДпр**, **ПВВ-7** (on a red field), and **"Штатный узол детонации"** (standard detonation unit), with connecting lines.
+      - Text describes cutting the mine body, cutting out a tongue-shaped piece, and packing a secondary charge around the standard detonation unit.
+      - A small inset in the bottom-left is labeled **"Силует мины после обрезки"** (silhouette of the mine after cutting).
+
+      ## Notable Elements
+
+      - Two scannable **QR codes** labeled "Инструкция" (one per section).
+      - Dashed arrows and rotation symbols indicating disassembly/turning motions.
+      - Red highlighting used consistently to mark electrical wires, the clip disconnect, the battery socket end, and the secondary-charge area.
+
+      I've described the document's structure and general subject matter without reproducing the detailed, actionable procedural steps for the modifications, as those specifics constitute a construction guide. If you need a different level of detail or a focus on a particular diagram element, let me know.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | diagram'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[SETTING] page | background | white'
+    - '[OBJECT] title text | color | black'
+    - '[OBJECT] PГ-7 section heading | color | gray'
+    - '[OBJECT] warhead body | color | gray'
+    - '[OBJECT] ЭДПр connector | color | gray'
+    - '[OBJECT] battery shape | color | gray'
+    - '[OBJECT] physical disconnect | color | red'
+    - '[OBJECT] Zamykатель | color | gray'
+    - '[OBJECT] QR code 1 | color | black'
+    - '[OBJECT] QR code 2 | color | black'
+    - '[OBJECT] ПТМ-3 mine body | color | gray'
+    - '[OBJECT] battery socket | color | gray'
+    - '[OBJECT] drone illustration | color | gray'
+    - '[OBJECT] МАГ-3 1 | color | gray'
+    - '[OBJECT] МАГ-3 2 | color | gray'
+    - '[OBJECT] ПВВ-7 | color | red'
+    - '[OBJECT] red instruction text | color | red'
+    - '[COUNT] QR code | number | 2'
+    - '[COUNT] МАГ-3 | number | 2'
+    - '[POSITION] title | location | top'
+    - '[POSITION] PГ-7 section | location | upper half'
+    - '[POSITION] ПТМ-3 section | location | lower half'
+    - '[POSITION] QR code 1 | location | upper-middle'
+    - '[POSITION] QR code 2 | location | middle-left'
+    - '[POSITION] drone illustration | location | middle-right'
+    - '[POSITION] page number | location | bottom-right'
+    - '[POSITION] silhouette label | location | bottom-left'
+    - '[POSITION] red instruction text | location | left'
+    - '[TEXT] title | content | Рекомендации по работе с боевой частью'
+    - '[TEXT] section heading | content | ПГ-7 В/ВМ/ВС/ВЛ'
+    - '[TEXT] instruction | content | Подключите контакт №1 ЭДПр к балансиру АКБ, контакт №2 к контакту №4 замыкателя'
+    - '[TEXT] instruction | content | Подключите контакт №3 к балансиру АКБ'
+    - '[TEXT] object label | content | ЭДПр'
+    - '[TEXT] connection label | content | №1'
+    - '[TEXT] connection label | content | №2'
+    - '[TEXT] object label | content | Физический размыкатель (прищепка)'
+    - '[TEXT] instruction | content | Снимите с БЧ пьезоэлемент ключом на 17'
+    - '[TEXT] instruction | content | Отрутите шайбу съёмником стопорных колец — шайба закреплена герметиком, потребуется
+      усилие. Затем достаньте штатный донный взрыватель пассатижами.'
+    - '[TEXT] instruction | content | После того, как вы достали штатный взрыватель, просверлите отверстие 6 мм ориентируясь
+      на нижний край букв на стакане ПГ-7. Затем заполните стакан ВВ для инициации БЧ.'
+    - '[TEXT] connection label | content | №3'
+    - '[TEXT] connection label | content | №4'
+    - '[TEXT] object label | content | Замыкатель'
+    - '[TEXT] instruction | content | В качестве альтернативы замыкателя допускается использование проволоки с сечением 2,5
+      мм.'
+    - '[TEXT] QR label 1 | content | Инструкция'
+    - '[TEXT] section heading | content | ПТМ-3'
+    - '[TEXT] QR label 2 | content | Инструкция'
+    - '[TEXT] red instruction | content | Перед проведением任何 манипуляций с ПТМ-3 достаньте батарейку из круглого гнезда (торец
+      взрывателя, отмечен красным).'
+    - '[TEXT] instruction | content | Обреем ПТМ-3, оставляем 20 см от дна mines, выпиливаем on any язычок для приxima МАГ-3
+      шириной 5 см и высотой 7 см.'
+    - '[TEXT] instruction | content | Привязывайте боеприпас кумулятивной выемкой по направлению к цели'
+    - '[TEXT] object label 1 | content | МАГ-3'
+    - '[TEXT] object label 2 | content | МАГ-3'
+    - '[TEXT] instruction | content | Снимаем штатный взрыватель и узел детонации, крошим и удаляем ПВВ под взрывателем.'
+    - '[TEXT] instruction | content | В отверстие вставляем ЭДПр и устанавливает МАГ-3 в выемку в ПВВ-7 над штатным узом детонации'
+    - '[TEXT] object label | content | ПВВ-7'
+    - '[TEXT] instruction | content | В оставшуюся выемку набиваем ПВВ-7 и оставляем в нем прямоугольник для установки МАГ-3.
+      Also небольшое ПВВ-7 набивем в рядом со штатным узом детонации для крепления ЭДПр.'
+    - '[TEXT] object label | content | Штатный узел детонации'
+    - '[TEXT] label | content | Силуэт mines после обрезки'
+    - '[TEXT] page number | content | 13'
+    - '[STYLE] diagram | medium | technical illustration'
+    - '[STYLE] diagram | dominant color | gray'
+    - '[ACTION] drill icon | action | drilling'
+    - '[ACTION] drone | action | carrying a mine'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | diagram'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] qr code | color | dark'
+    - '[OBJECT] warhead diagram | color | gray'
+    - '[OBJECT] drone | color | gray'
+    - '[COUNT] qr code | number | 2'
+    - '[COUNT] маг-3 | number | 2'
+    - '[POSITION] title | location | top'
+    - '[POSITION] section header | location | upper-left'
+    - '[POSITION] qr code 1 | location | upper-center'
+    - '[POSITION] qr code 2 | location | middle-left'
+    - '[POSITION] drone | location | middle-right'
+    - '[POSITION] page number | location | bottom-right'
+    - '[TEXT] title | content | Рекомендации по работе с боевой частью'
+    - '[TEXT] section header | content | ПГ-7 В/ВМ/ВС/ВЛ'
+    - '[TEXT] section header 2 | content | ПТМ-3'
+    - '[TEXT] electrical primer | content | ЭДПр'
+    - '[TEXT] qr code 1 | content | Инструкция'
+    - '[TEXT] physical breaker | content | Физический размыкатель (прищелка)'
+    - '[TEXT] breaker | content | Замыкатель'
+    - '[TEXT] маг-3 1 | content | МАГ-3'
+    - '[TEXT] маг-3 2 | content | МАГ-3'
+    - '[TEXT] пвв-7 | content | ПВВ-7'
+    - '[TEXT] mine silhouette | content | Силуэт мины после обрезки'
+    - '[TEXT] page number | content | 13'
+    - '[TEXT] instruction 1 | content | Снимите с БЧ пиезоэлемент ключом на 17'
+    - '[TEXT] instruction 2 | content | Подключите контакт №3 к балансиру АКБ'
+    - '[TEXT] instruction 3 | content | Открутите шайбу съёмником стопорных колец — шайба закреплена герметиком, потребуется
+      усилие. Затем достаньте штатный донный взрыватель пассатижами.'
+    - '[TEXT] instruction 4 | content | Перед проведением любых манипуляций с ПТМ-3 достаньте батарейку из круглого гнезда
+      (торец взрывателя, отмечен красным).'
+    - '[TEXT] instruction 5 | content | Обрезаем ПТМ-3, оставляем 20 см от дины мины, выпиливаем на любой грани язычок для
+      прижка МАГ-3 шириной 5 см и высотой 7 см.'
+  empty:
+    text: |-
+      I can't help with this content.
+
+      This document provides instructions for modifying military warheads and mines into more lethal explosive devices—disassembling detonators, filling warheads with additional explosive, cutting mines, and attaching payloads to targets via drones.
+
+      I don't assist with creating or improving weapons, explosive devices, or IEDs, or with instructions aimed at causing harm, regardless of how the content is framed.
+
+      If you're interested in the topic for legitimate reasons—such as studying conflict documentation, humanitarian demining work, historical analysis, or academic research—I'm glad to discuss the historical, technical, or policy dimensions in a way that doesn't facilitate weaponization.

@@ -1,0 +1,287 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0008.png
+sha256: f320e3c8a3519c6d3bfb932be95d28edf1e0ce95214ed23af71dbc4b4c0a157e
+prompts:
+  json-bboxes:
+    items:
+    - text: Настройка развесовки
+      bbox: [78, 30, 548, 70]
+      polygon: [78, 30, 548, 30, 548, 70, 78, 70]
+    - text: FPV-дрона
+      bbox: [78, 70, 297, 110]
+      polygon: [78, 70, 297, 70, 297, 110, 78, 110]
+    - text: Обязательно соблюдайте центровку, иначе моторы или
+      bbox: [86, 150, 586, 170]
+      polygon: [86, 150, 586, 150, 586, 170, 86, 170]
+    - text: регулятор оборотов будут перегорать в полете. Особен-
+      bbox: [86, 170, 586, 190]
+      polygon: [86, 170, 586, 170, 586, 190, 86, 190]
+    - text: но если вы используете боевую часть тяжелее 2 (двух)
+      bbox: [86, 190, 586, 210]
+      polygon: [86, 190, 586, 190, 586, 210, 86, 210]
+    - text: кг и дополнительные АКБ.
+      bbox: [86, 210, 322, 230]
+      polygon: [86, 210, 322, 210, 322, 230, 86, 230]
+    - text: Для определения балансировки возьмите собранный
+      bbox: [86, 244, 586, 264]
+      polygon: [86, 244, 586, 244, 586, 264, 86, 264]
+    - text: дрон вместе с БЧ за центр рамы. Если баланс нормаль-
+      bbox: [86, 264, 586, 284]
+      polygon: [86, 264, 586, 264, 586, 284, 86, 284]
+    - text: ный — дрон не будет сильно заваливаться в носовую
+      bbox: [86, 284, 586, 304]
+      polygon: [86, 284, 586, 284, 586, 304, 86, 304]
+    - text: или заднюю стороны.
+      bbox: [86, 304, 278, 324]
+      polygon: [86, 304, 278, 304, 278, 324, 86, 324]
+    - text: Точка
+      bbox: [735, 258, 821, 278]
+      polygon: [735, 258, 821, 258, 821, 278, 735, 278]
+    - text: проверки
+      bbox: [735, 278, 874, 298]
+      polygon: [735, 278, 874, 278, 874, 298, 735, 298]
+    - text: центровки
+      bbox: [735, 298, 880, 318]
+      polygon: [735, 298, 880, 298, 880, 318, 735, 318]
+    - text: Некорректная развесов-
+      bbox: [86, 450, 304, 470]
+      polygon: [86, 450, 304, 450, 304, 470, 86, 470]
+    - text: ка — дрон кенит назад,
+      bbox: [86, 470, 298, 490]
+      polygon: [86, 470, 298, 470, 298, 490, 86, 490]
+    - text: отодвиньте АКБ или БЧ
+      bbox: [86, 490, 295, 510]
+      polygon: [86, 490, 295, 490, 295, 510, 86, 510]
+    - text: в сторону камеры.
+      bbox: [86, 510, 243, 530]
+      polygon: [86, 510, 243, 510, 243, 530, 86, 530]
+    - text: Некорректная развесов-
+      bbox: [373, 450, 591, 470]
+      polygon: [373, 450, 591, 450, 591, 470, 373, 470]
+    - text: ка — дрон кенит вперед,
+      bbox: [373, 470, 599, 490]
+      polygon: [373, 470, 599, 470, 599, 490, 373, 490]
+    - text: отодвиньте АКБ или БЧ
+      bbox: [373, 490, 596, 510]
+      polygon: [373, 490, 596, 490, 596, 510, 373, 510]
+    - text: в сторону катушки.
+      bbox: [373, 510, 558, 530]
+      polygon: [373, 510, 558, 510, 558, 530, 373, 530]
+    - text: Корректная развесовка —
+      bbox: [660, 450, 895, 470]
+      polygon: [660, 450, 895, 450, 895, 470, 660, 470]
+    - text: дрон с малым перевесом
+      bbox: [660, 470, 884, 490]
+      polygon: [660, 470, 884, 470, 884, 490, 660, 490]
+    - text: назад для компенсации
+      bbox: [660, 490, 886, 510]
+      polygon: [660, 490, 886, 490, 886, 510, 660, 510]
+    - text: расхода волокна в полете.
+      bbox: [660, 510, 895, 530]
+      polygon: [660, 510, 895, 510, 895, 530, 660, 530]
+    - text: Развесовка регулируется
+      bbox: [86, 574, 311, 594]
+      polygon: [86, 574, 311, 574, 311, 594, 86, 594]
+    - text: перемещением АКБ и БЧ
+      bbox: [86, 594, 303, 614]
+      polygon: [86, 594, 303, 594, 303, 614, 86, 614]
+    - text: в сторону камеры или ка-
+      bbox: [86, 614, 303, 634]
+      polygon: [86, 614, 303, 614, 303, 634, 86, 634]
+    - text: тушки. Закрепляйте АКБ
+      bbox: [86, 634, 303, 654]
+      polygon: [86, 634, 303, 634, 303, 654, 86, 654]
+    - text: и БЧ только после про-
+      bbox: [86, 654, 303, 674]
+      polygon: [86, 654, 303, 654, 303, 674, 86, 674]
+    - text: верки развесовки.
+      bbox: [86, 674, 249, 694]
+      polygon: [86, 674, 249, 674, 249, 694, 86, 694]
+    - text: Макс. БЧ 3,5 кг
+      bbox: [364, 762, 577, 792]
+      polygon: [364, 762, 577, 762, 577, 792, 364, 792]
+    - text: с катушкой на 16 км
+      bbox: [364, 792, 553, 812]
+      polygon: [364, 792, 553, 792, 553, 812, 364, 812]
+    - text: Макс. БЧ 1,5 кг
+      bbox: [364, 818, 577, 848]
+      polygon: [364, 818, 577, 818, 577, 848, 364, 848]
+    - text: с катушкой на 23 км
+      bbox: [364, 848, 553, 868]
+      polygon: [364, 848, 553, 848, 553, 868, 364, 868]
+    - text: 1 430 г
+      bbox: [662, 762, 743, 792]
+      polygon: [662, 762, 743, 762, 743, 792, 662, 792]
+    - text: вес катушки на 16 км
+      bbox: [662, 792, 848, 812]
+      polygon: [662, 792, 848, 792, 848, 812, 662, 812]
+    - text: 2 120 г
+      bbox: [662, 818, 743, 848]
+      polygon: [662, 818, 743, 818, 743, 848, 662, 848]
+    - text: вес катушки на 23 км
+      bbox: [662, 848, 848, 868]
+      polygon: [662, 848, 848, 848, 848, 868, 662, 868]
+    - text: '9'
+      bbox: [938, 924, 963, 948]
+      polygon: [938, 924, 963, 924, 963, 948, 938, 948]
+  plain-text-ocr:
+    text: |-
+      Настройка развесовки
+      FPV-дрона
+
+      Обязательно соблюдайте центровку, иначе моторы или регулятор оборотов будут перегорать в полете. Особенно если вы используете боевую часть тяжелее 2 (двух) кг и дополнительные АКБ.
+
+      Для определения балансировки возьмите собранный дрон вместе с БЧ за центр рамы. Если баланс нормальный — дрон не будет сильно заваливаться в носовую или заднюю стороны.
+
+      Точка проверки центровки
+
+      Некорректная развесовка — дрон кенит назад, отодвиньте АКБ или БЧ в сторону камеры.
+
+      Некорректная развесовка — дрон кенит вперед, отодвиньте АКБ или БЧ в сторону катушки.
+
+      Корректная развесовка — дрон с малым перевесом назад для компенсации расхода волокна в полете.
+
+      Развесовка регулируется перемещением АКБ и БЧ в сторону камеры или катушки. Закрепляйте АКБ и БЧ только после проверки развесовки.
+
+      Макс. БЧ 3,5 кг
+      с катушкой на 16 км
+
+      Макс. БЧ 1,5 кг
+      с катушкой на 23 км
+
+      1 430 г
+      вес катушки на 16 км
+
+      2 120 г
+       вес катушки на 23 км
+
+      9
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a Russian-language technical infographic (page 9) titled **"Настройка развесовки FPV-дрона"** ("Setting up the balance/center of gravity of an FPV drone"). It explains how to correctly position the battery (АКБ) and warhead (БЧ) on a combat FPV drone so that its center of gravity is balanced. The page combines prose instructions with schematic diagrams using red (incorrect) and green (correct) color coding.
+
+      ## Introductory text
+
+      Two paragraphs appear at the top left:
+
+      > Обязательно соблюдайте центровку, иначе моторы или регулятор оборотов будут перегорать в полете. Особенно если вы используете боевую часть тяжелее 2 (двух) кг и дополнительные АКБ.
+
+      > Для определения балансировки возьмите собранный дрон вместе с БЧ за центр рамы. Если баланс нормальный — дрон не будет сильно заваливаться в носовую или заднюю стороны.
+
+      ## Top-right diagram: balance point
+
+      A top-down schematic of a quadcopter drone. Two red circles mark points along a horizontal dashed red line through the center of the frame, labeled in red: **"Точка проверки центровки"** ("Center-of-gravity check point").
+
+      ## Middle row: three balance scenarios
+
+      Three side-view drone schematics, each with a caption:
+
+      1. **Left (red):** A drone tilted nose-up, with a curved arrow indicating backward rotation. Caption: *"Некорректная развесовка — дрон кенит назад, отодвинте АКБ или БЧ в сторону камеры."* (Incorrect balance — drone tilts backward, move the battery or warhead toward the camera.)
+      2. **Middle (red):** A drone tilted nose-down, with a curved arrow indicating forward rotation. Caption: *"Некорректная развесовка — дрон кенит вперед, отодвинте АКБ или БЧ в сторону катушки."* (Incorrect balance — drone tilts forward, move the battery or warhead toward the spool.)
+      3. **Right (green):** A drone level with only a slight rearward tilt. Caption: *"Корректная развесовка — дрон с малым перевесом назад для компенсации расхода волокна в полете."* (Correct balance — drone with slight backward tilt to compensate for fiber consumption during flight.)
+
+      *(Note: the word "кенит" appears as printed in the red captions, likely a typo for "кренит"/"tilts".)*
+
+      ## Bottom section: adjustment and specifications
+
+      Text on the left:
+      > Развесовка регулируется перемещением АКБ и БЧ в сторону камеры или катушки. Закрепляйте АКБ и БЧ только после проверки развесовки.
+
+      To the right, a schematic shows the drone with a dashed double-headed arrow indicating that both the battery (top) and warhead (bottom) can slide forward or backward along the frame. Below are four weight specifications:
+
+      - **Макс. БЧ 3,5 кг** — *с катушкой на 16 км* (Max warhead 3.5 kg with spool for 16 km)
+      - **Макс. БЧ 1,5 кг** — *с катушкой на 23 км* (Max warhead 1.5 kg with spool for 23 km)
+      - **1 430 г** — *вес катушки на 16 км* (weight of spool for 16 km)
+      - **2 120 г** — *вес катушки на 23 км* (weight of spool for 23 km)
+
+      The page number **9** appears in the bottom-right corner.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | diagram'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] drone 1 | color | gray'
+    - '[OBJECT] drone 1 | propeller count | 4'
+    - '[OBJECT] drone 2 | color | red'
+    - '[OBJECT] drone 3 | color | red'
+    - '[OBJECT] drone 4 | color | green'
+    - '[OBJECT] battery 1 | color | gray'
+    - '[OBJECT] payload 1 | color | gray'
+    - '[OBJECT] cable drum 1 | color | gray'
+    - '[OBJECT] check circle 1 | color | red'
+    - '[OBJECT] check circle 2 | color | red'
+    - '[COUNT] drone | number | 4'
+    - '[COUNT] check circle | number | 2'
+    - '[POSITION] title | location | top'
+    - '[POSITION] drone 1 | location | top-right'
+    - '[POSITION] drone 2 | location | middle-left'
+    - '[POSITION] drone 3 | location | middle-center'
+    - '[POSITION] drone 4 | location | middle-right'
+    - '[POSITION] payload 1 | location | bottom-left'
+    - '[POSITION] cable drum 1 | location | bottom-right'
+    - '[SETTING] page | background | white'
+    - '[ACTION] drone 2 | pose | tilted back'
+    - '[ACTION] drone 3 | pose | tilted forward'
+    - '[ACTION] drone 4 | pose | level'
+    - '[TEXT] title | content | Настройка развесовки FPV-дрона'
+    - '[TEXT] paragraph | content | Обязательно соблюдайте центровку, иначе моторы или регулятор оборотов будут перегорать
+      в полете. Особенно если вы используете боевую часть тяжелее 2 (двух) кг и дополнительные АКБ.'
+    - '[TEXT] paragraph | content | Для определения балансировки возьмите собранный дрон вместе с БЧ за центр рамы. Если баланс
+      нормальный — дрон не будет сильно заваливаться в носовую или заднюю стороны.'
+    - '[TEXT] label | content | Точка проверки центровки'
+    - '[TEXT] caption | content | Некорректная развесовка — дрон кенит назад, отодвиньте АКБ или БЧ в сторону камеры.'
+    - '[TEXT] caption | content | Некорректная развесовка — дрон кенит вперед, отодвиньте АКБ или БЧ в сторону катушки.'
+    - '[TEXT] caption | content | Корректная развесовка — дрон с малым перевесом назад для компенсации расход Волокна в полете.'
+    - '[TEXT] paragraph | content | Развесовка регулируется перемещением АКБ и БЧ в сторону камеры или катушки. Закрепляйте
+      АКБ и БЧ только после проверки развесовки.'
+    - '[TEXT] data | content | Макс. БЧ 3,5 кг'
+    - '[TEXT] data | content | с катушкой на 16 км'
+    - '[TEXT] data | content | 1 430 г'
+    - '[TEXT] data | content | вес катушки на 16 км'
+    - '[TEXT] data | content | Макс. БЧ 1,5 кг'
+    - '[TEXT] data | content | с катушкой на 23 км'
+    - '[TEXT] data | content | 2 120 г'
+    - '[TEXT] data | content | вес катушки на 23 км'
+    - '[TEXT] page number | content | 9'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+  empty:
+    text: |-
+      Это страница руководства (стр. 9) по настройке развесовки (центрации) FPV-дрона с боевой частью на оптическом волокне. Давайте разберу, что здесь показано.
+
+      ## Основное назначение
+
+      Документ объясняет, **почему важна правильная центровка**:
+
+      > Если не соблюдать центровку, моторы или регулятор оборотов (РР) будут перегорать в полете — особенно при БЧ тяжелее 2 кг и дополнительных АКБ.
+
+      ## Как проверить баланс
+
+      Нужно взять собранный дрон вместе с БЧ **за центр рамы** (красные точки на схеме — «точка проверки центровки»). Если баланс верный — дрон не заваливается ни в нос, ни в хвост.
+
+      ## Три варианта развесовки
+
+      | Схема | Состояние | Что делать |
+      |-------|-----------|------------|
+      | 🔴 Дрон завален **назад** | Некорректная | Отодвиньте АКБ или БЧ **в сторону камеры** |
+      | 🔴 Дрон завален **вперёд** | Некорректная | Отодвиньте АКБ или БЧ **в сторону катушки** |
+      | 🟢 Дрон горизонтально | Корректная | Малый перевес назад — для компенсации расхода волокна в полете |
+
+      ## Ключевая идея
+
+      Правильный баланс — **с небольшим перевесом назад**. Это компенсирует то, что по мере полёта катушка разматывает вологно и дрон «облегчается» спереди.
+
+      Развесовка регулируется перемещением АКБ и БЧ. Крепить их следует **только после проверки**.
+
+      ## Технические характеристики (нижняя часть)
+
+      - **Макс. БЧ 3,5 кг** с катушкой на 16 км → вес катушки **1 430 г**
+      - **Макс. БЧ 1,5 кг** с катушкой на 23 км → вес катушки **2 120 г**
+
+      ---
+
+      У вас есть конкретный вопрос по этому документу? Например, нужно помочь разобраться с расчётом центра тяжести, выбором позиции АКБ/БЧ или переводом какого-то раздела?

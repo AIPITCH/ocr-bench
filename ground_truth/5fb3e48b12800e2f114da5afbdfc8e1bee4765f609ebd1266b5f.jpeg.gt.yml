@@ -1,0 +1,250 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: 5fb3e48b12800e2f114da5afbdfc8e1bee4765f609ebd1266b5f.jpeg
+sha256: 01b31b4fd33f5fb3e48b12800e2f114da5afbdfc8e1bee4765f609ebd1266b5f
+prompts:
+  json-bboxes:
+    items:
+    - text: БАТАРЕЯ РАЗЛОКИРОВАНА
+      bbox: [248, 115, 400, 150]
+      polygon: [248, 115, 400, 122, 398, 150, 250, 143]
+    - text: 'Серийный номер: 4DRH86EA147S'
+      bbox: [256, 140, 424, 178]
+      polygon: [256, 140, 424, 147, 422, 178, 258, 171]
+    - text: 'Циклы запуска: 85'
+      bbox: [264, 166, 408, 200]
+      polygon: [264, 166, 408, 173, 406, 200, 266, 193]
+    - text: 'Дата выпуска: 04.11.2022'
+      bbox: [270, 191, 430, 228]
+      polygon: [270, 191, 430, 198, 428, 228, 272, 221]
+    - text: 'Температура: -23 C'
+      bbox: [276, 217, 428, 253]
+      polygon: [276, 217, 428, 224, 426, 253, 278, 246]
+    - text: 'Напряжение: 17.30 V'
+      bbox: [282, 243, 434, 279]
+      polygon: [282, 243, 434, 250, 432, 279, 284, 272]
+    - text: 'Емкость: 6000 mAh'
+      bbox: [288, 269, 440, 305]
+      polygon: [288, 269, 440, 276, 438, 305, 290, 298]
+    - text: 'Здоровье багажа: 80%'
+      bbox: [294, 295, 446, 331]
+      polygon: [294, 295, 446, 302, 444, 331, 296, 324]
+    - text: 'Вольтаж ячейки 1: 4320 mV'
+      bbox: [300, 321, 468, 357]
+      polygon: [300, 321, 468, 328, 466, 357, 302, 350]
+    - text: 'Вольтаж ячейки 2: 4324 mV'
+      bbox: [306, 347, 470, 383]
+      polygon: [306, 347, 470, 354, 468, 383, 308, 376]
+    - text: 'Вольтаж ячейки 3: 4325 mV'
+      bbox: [312, 373, 472, 409]
+      polygon: [312, 373, 472, 380, 470, 409, 314, 402]
+    - text: 'Вольтаж ячейки 4: 4326 mV'
+      bbox: [318, 399, 474, 435]
+      polygon: [318, 399, 474, 406, 472, 435, 320, 428]
+    - text: ШИП БАТАРЕИ ОРИГИНАЛЬНЫЙ
+      bbox: [324, 425, 476, 461]
+      polygon: [324, 425, 476, 432, 474, 461, 326, 454]
+    - text: ОБНОВИТЬ
+      bbox: [128, 353, 254, 405]
+      polygon: [128, 353, 254, 360, 252, 405, 130, 398]
+    - text: ЗАКРЫТЬ
+      bbox: [178, 405, 300, 455]
+      polygon: [178, 405, 300, 412, 298, 455, 180, 448]
+    - text: Введите номер объекта в модуль
+      bbox: [700, 200, 900, 258]
+      polygon: [700, 200, 900, 207, 898, 258, 702, 251]
+    - text: Состояние зарядного устройства
+      bbox: [680, 270, 880, 328]
+      polygon: [680, 270, 880, 277, 878, 328, 682, 321]
+    - text: '7500'
+      bbox: [742, 300, 790, 330]
+      polygon: [742, 300, 790, 302, 788, 330, 744, 328]
+    - text: '5000'
+      bbox: [742, 335, 790, 365]
+      polygon: [742, 335, 790, 337, 788, 365, 744, 363]
+  plain-text-ocr:
+    text: |-
+      БАТАРЕЯ РАЗЕЛОНОВАНА
+      Серийный номер: 4DFR8GE147S
+      Дата выпуска: 04.11.2022
+      Циклы зарядки: 85
+      Температура: +20 C
+      Напряжение: 17.30 V
+      Ёмкость: 6000 mAh
+      Здоровье батареи: 80%
+      Вольтаж ячейки 1: 4320 mV
+      Вольтаж ячейки 2: 4324 mV
+      Вольтаж ячейки 3: 4325 mV
+      Вольтаж ячейки 4: 4326 mV
+      ЧИП БАТАРЕИ ОРИГИНАЛЬНЫЙ
+      ОБНОВИТЬ
+      ЗАКРЫТЬ
+      [WATERMARK] 4DFR8GE147S
+
+      Настройка нового аккумулятора
+      Выберите тип аккумулятора:
+      18650
+      7750
+      8500
+      Кад
+      КИП БАТАРЕИ ОРИГИНАЛЬНЫЙ
+      ВОССТАНОВИТЬ
+      ЗАКРЫТЬ
+      Обновить аккумулятор для бот биоробот
+  image-description:
+    text: |-
+      ## Overview
+
+      The image is a side-by-side (split) photograph of a custom-built electronic device, shown from two angles. The device is a black enclosure with visible 3D-printing layer lines, fitted with a touchscreen display. It appears to be mounted on or paired with a lithium-ion battery pack. The on-screen text is in Russian and displays battery diagnostics and settings.
+
+      ## Left panel
+
+      A black, rectangular, 3D-printed housing holds a touchscreen that displays a battery information screen on a light-blue background. Below the screen, the device is attached to a larger black battery pack whose manufacturer label (with a QR code and small print) faces the camera.
+
+      The screen shows the following text (transcribed as visible):
+
+      - **БАТАРЕЯ РАЗЛОКИРОВАНА** (Battery unlocked)
+      - **Серийный номер: 4DP468E147S** (Serial number)
+      - **Дата выпуска: 04.11.2022** (Date of manufacture)
+      - **Циклы заряда: 85** (Charge cycles)
+      - **Температура: -20 C** (Temperature)
+      - **Напряжение: 17.30 V** (Voltage)
+      - **Емкость: 6000 mAh** (Capacity)
+      - **Здоровье батареи: 80%** (Battery health)
+      - **Вольтаж ячейки 1: 4320 mV** (Cell 1 voltage)
+      - **Вольтаж ячейки 2: 4324 mV** (Cell 2 voltage)
+      - **Вольтаж ячейки 3: 4325 mV** (Cell 3 voltage)
+      - **Вольтаж ячейки 4: 4326 mV** (Cell 4 voltage)
+      - **ЧИП БАТАРЕИ ОРИГИНАЛЬНЫЙ** (Battery chip is original)
+
+      Two buttons appear at the bottom: a green **"Обновить"** (Refresh) button and a dark **"Закрыть"** (Close) button. Bright reflections from overhead lights are visible on the glass.
+
+      ## Right panel
+
+      The same device is shown from a three-quarter angle, revealing its depth and the rounded edge. A round metallic button is visible on the side face. The screen now displays a different interface with sliders and numeric values (7500, 8000, 10000 are legible), along with buttons and labels that are partially obscured by reflections and viewing angle, making much of the text difficult to read.
+
+      ## Setting
+
+      Both panels are photographed on a light wood-grain surface. In the right panel, the edge of a dark mat and a stack of papers or notebooks are visible in the upper corner.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | photograph'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[TYPE] image | layout | two panels side by side'
+    - '[OBJECT] device 1 | color | black'
+    - '[OBJECT] device 1 | shape | rectangular'
+    - '[OBJECT] device 1 | size | large'
+    - '[OBJECT] device 1 | material | plastic'
+    - '[OBJECT] device 2 | color | black'
+    - '[OBJECT] device 2 | shape | rectangular'
+    - '[OBJECT] device 2 | size | large'
+    - '[OBJECT] device 2 | material | 3D printed'
+    - '[OBJECT] screen 1 | color | blue'
+    - '[OBJECT] screen 2 | color | blue'
+    - '[OBJECT] cable | color | black'
+    - '[OBJECT] button | color | silver'
+    - '[OBJECT] button | shape | round'
+    - '[OBJECT] table | color | brown'
+    - '[OBJECT] table | material | wood'
+    - '[OBJECT] notebook | color | blue'
+    - '[COUNT] device | number | 2'
+    - '[COUNT] screen | number | 2'
+    - '[COUNT] button | number | 1'
+    - '[POSITION] device 1 | location | left panel'
+    - '[POSITION] device 2 | location | right panel'
+    - '[POSITION] screen 1 | location | top of device 1'
+    - '[POSITION] button | location | right side of device 2'
+    - '[POSITION] cable | relative position | below device 1'
+    - '[POSITION] notebook | location | top-right'
+    - '[SETTING] scene | location | indoor'
+    - '[SETTING] scene | surface | wooden table'
+    - '[TEXT] screen 1 | content | [unclear]'
+    - '[TEXT] screen 1 | content | Серийный номер 4DRK8BEA147S'
+    - '[TEXT] screen 1 | content | Дата выпуска 04.11.2022'
+    - '[TEXT] screen 1 | content | Циклы заряда 85'
+    - '[TEXT] screen 1 | content | Температура -20 C'
+    - '[TEXT] screen 1 | content | Напряжение 17.30 V'
+    - '[TEXT] screen 1 | content | Ёмкость -6000 mAч'
+    - '[TEXT] screen 1 | content | Здоровье батареи 80%'
+    - '[TEXT] screen 1 | content | Вольтаж ячейки 1 4320 mV'
+    - '[TEXT] screen 1 | content | Вольтаж ячейки 2 4324 mV'
+    - '[TEXT] screen 1 | content | Вольтаж ячейки 3 4325 mV'
+    - '[TEXT] screen 1 | content | Вольтаж ячейки 4 4326 mV'
+    - '[TEXT] screen 1 | content | ЧИП БАТЕРЕИ ОРИГИНАЛЬНЫЙ'
+    - '[TEXT] screen 1 | content | ОБНОВИТЬ'
+    - '[TEXT] screen 1 | content | ЗАКРЫТЬ'
+    - '[DATA] screen 2 | value | 100'
+    - '[DATA] screen 2 | value | 7500'
+    - '[DATA] screen 2 | value | 5000'
+    - '[DATA] screen 2 | value | 2500'
+    - '[LIMITATION] screen 1 | obstruction | light reflection'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] device 1 | color | black'
+    - '[OBJECT] device 1 | material | 3D-printed plastic'
+    - '[OBJECT] device 2 | color | black'
+    - '[OBJECT] device 2 | material | 3D-printed plastic'
+    - '[OBJECT] battery pack | color | black'
+    - '[OBJECT] screen 1 | color | blue'
+    - '[OBJECT] screen 2 | color | blue'
+    - '[COUNT] device | number | 2'
+    - '[COUNT] screen | number | 2'
+    - '[POSITION] device 1 | location | left'
+    - '[POSITION] device 2 | location | right'
+    - '[POSITION] battery pack | location | bottom-left'
+    - '[SETTING] image | location type | indoor'
+    - '[SETTING] table | material | wood'
+    - '[TEXT] screen 1 | content | Серийный номер: 4DRN8EVA147S'
+    - '[TEXT] screen 1 | content | Циклы заряда: 85'
+    - '[TEXT] screen 1 | content | Дата выпуска: 04.11.2022'
+    - '[TEXT] screen 1 | content | Температура: -20 C'
+    - '[TEXT] screen 1 | content | Напряжение: 17.30 V'
+    - '[TEXT] screen 1 | content | Ёмкость: 6000 mAh'
+    - '[TEXT] screen 1 | content | Здоровье батареи: 80%'
+    - '[TEXT] screen 1 | content | Вольттаж ячейки 1: 4320 mV'
+    - '[TEXT] screen 1 | content | Вольттаж ячейки 2: 4324 mV'
+    - '[TEXT] screen 1 | content | Вольттаж ячейки 3: 4325 mV'
+    - '[TEXT] screen 1 | content | Вольттаж ячейки 4: 4326 mV'
+    - '[TEXT] screen 1 | content | ЧИП БАТЕРЕИ ОРИГИНАЛЬНЫЙ'
+    - '[UI] screen 1 | button | ОБНОВИТЬ'
+    - '[UI] screen 1 | button | ЗАКРЫТЬ'
+    - '[TEXT] screen 2 | content | 7500'
+    - '[TEXT] screen 2 | content | 8000'
+    - '[TEXT] screen 2 | content | 9000'
+  empty:
+    text: |-
+      This appears to be a **battery analyzer/calibration tool**, likely for laptop batteries. Here's what I can observe:
+
+      ## Device Overview
+      - **3D-printed black enclosure** (visible layer lines on the right image)
+      - **Touchscreen display** showing diagnostic information
+      - **Side button** (likely power or navigation)
+      - **Connector port** on the bottom (for attaching to a battery)
+
+      ## Screen Content (Left Image - Battery Info)
+      The screen displays battery diagnostics in **Russian**:
+
+      | Parameter | Value |
+      |-----------|-------|
+      | **Serial number** | ADPM88E147S |
+      | **Release date** | 04.11.2022 |
+      | **Charge cycles** | 85 |
+      | **Temperature** | 23°C |
+      | **Voltage** | 17.30 V |
+      | **Capacity** | 6000 mAh |
+      | **Battery health** | 80% |
+      | **Cell voltages** | 4320, 4224, 4325, 4326 mV (4 cells) |
+      | **Chip status** | "ЧИП БАТАРЕИ ОРИГИНАЛЬНЫЙ" (Original chip) |
+
+      The **17.30V** and **4-cell** configuration suggests this is a **Samsung laptop battery** (the ADPM88E serial format is typical of Samsung batteries).
+
+      ## Second Screen (Right Image)
+      Shows what appears to be a **calibration or charge/discharge cycle interface** with bar graphs and percentage settings.
+
+      ---
+
+      Is this your project? I'd be happy to help explain how the tool works, or if you have a specific question about it, feel free to ask!

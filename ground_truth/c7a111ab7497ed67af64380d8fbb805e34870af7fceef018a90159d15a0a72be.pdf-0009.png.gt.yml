@@ -1,0 +1,301 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0009.png
+sha256: 15d4d24888857cace82876d0f9fa2b13936e0c1845f1586ceab54a58fa3f2702
+prompts:
+  json-bboxes:
+    items:
+    - text: '10'
+      bbox: [473, 48, 501, 66]
+      polygon: [473, 48, 501, 48, 501, 66, 473, 66]
+    - text: с готовыми поражающими элементами на боковой поверхности корпуса боевой
+      bbox: [118, 70, 939, 88]
+      polygon: [118, 70, 939, 70, 939, 88, 118, 88]
+    - text: части (см. рисунок 23) обеспечивает круговое поражение целей.
+      bbox: [118, 90, 767, 108]
+      polygon: [118, 90, 767, 90, 767, 108, 118, 108]
+    - text: Изображение 29, 30. Готовые поражающими элементами и фрагмент полосы с
+      bbox: [125, 266, 802, 284]
+      polygon: [125, 266, 802, 266, 802, 284, 125, 284]
+    - text: готовыми поражающими элементами.
+      bbox: [336, 286, 691, 302]
+      polygon: [336, 286, 691, 286, 691, 302, 336, 302]
+    - text: Боевая часть «БСФ» снаряжается донным электронным взравателем "493М".
+      bbox: [125, 305, 901, 323]
+      polygon: [125, 305, 901, 305, 901, 323, 125, 323]
+    - text: Осколочно-фугасно-зажигательная боевая часть «ОФБЧ-50»(см.
+      bbox: [125, 328, 942, 352]
+      polygon: [125, 328, 942, 328, 942, 352, 125, 352]
+    - text: изображение 31-33) состоит из корпуса с двумя крышками, разрывного заряда, шести
+      bbox: [118, 352, 942, 370]
+      polygon: [118, 352, 942, 352, 942, 370, 118, 370]
+    - text: гермоэлементов с каркасом, разрывного заряда и детонатора.
+      bbox: [118, 372, 691, 390]
+      polygon: [118, 372, 691, 372, 691, 390, 118, 390]
+    - text: ОФБЧ-50
+      bbox: [222, 547, 336, 567]
+      polygon: [222, 547, 336, 547, 336, 567, 222, 567]
+    - text: '192'
+      bbox: [264, 569, 297, 585]
+      polygon: [264, 569, 297, 569, 297, 585, 264, 585]
+    - text: 47,5
+      bbox: [263, 586, 300, 603]
+      polygon: [263, 586, 300, 586, 300, 603, 263, 603]
+    - text: 314.302.00.00
+      bbox: [194, 606, 357, 624]
+      polygon: [194, 606, 357, 606, 357, 624, 194, 624]
+    - text: ОП-10
+      bbox: [258, 625, 308, 641]
+      polygon: [258, 625, 308, 625, 308, 641, 258, 641]
+    - text: '24'
+      bbox: [272, 643, 294, 658]
+      polygon: [272, 643, 294, 643, 294, 658, 272, 658]
+    - text: ТГФ-35П2
+      bbox: [233, 658, 324, 676]
+      polygon: [233, 658, 324, 658, 324, 676, 233, 676]
+    - text: Изображение 31-33. Боевая часть «ОФБЧ-50»
+      bbox: [263, 801, 684, 819]
+      polygon: [263, 801, 684, 801, 684, 819, 263, 819]
+    - text: (вид сбоку, главная крышка и донная крышка).
+      bbox: [295, 820, 653, 838]
+      polygon: [295, 820, 653, 820, 653, 838, 295, 838]
+    - text: 1-головная крышка, 2- донная крышка, 3-
+      bbox: [313, 840, 636, 858]
+      polygon: [313, 840, 636, 840, 636, 858, 313, 858]
+    - text: зажигательный стакан.
+      bbox: [374, 859, 574, 877]
+      polygon: [374, 859, 574, 859, 574, 877, 374, 877]
+    - text: t.me/skaz_engineera
+      bbox: [125, 965, 347, 983]
+      polygon: [125, 965, 347, 965, 347, 983, 125, 983]
+    - text: t.me/combat_engineer
+      bbox: [630, 965, 875, 983]
+      polygon: [630, 965, 875, 965, 875, 983, 630, 983]
+  plain-text-ocr:
+    text: |-
+      10
+      с готовыми поражающими элементами на боковой поверхности корпуса боевой
+      части (см. рисунок 23) обеспечивает круговое поражение целей.
+
+      Изображение 29, 30. Готовые поражающие элементы и фрагмент полосы с
+      готовыми поражающими элементами.
+      Боевая часть «БСФ» снаряжается донным электронным взрывателем "493М".
+      Осколочно-фугасно-зажигательная боевая часть «ОФБЧ-50»(см.
+      изображение 31-33) состоит из корпуса с двумя крышками, разрывного заряда, шести
+      гермоэлементов с каркасом, разрывного заряда и детонатора.
+
+      ОФБЧ-50
+      192
+      47,5
+      314.302.00.00
+      ОП-10
+      24
+      ТГФ-35П2
+
+      Изображение 31-33. Боевая часть «ОФБЧ-50»
+      (вид сбоку, главная крышка и донная крышка).
+      1-головная крышка, 2- донная крышка, 3-
+      зажигательный стакан.
+
+      t.me/skaz_engineera
+      t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned page (page 10) of a Russian-language technical document, likely a manual on munitions. It combines body text with four numbered photographs illustrating warhead components. Watermark URLs appear at the bottom.
+
+      ## Body Text
+
+      The visible Russian text reads (transcribed):
+
+      > 10
+      > с готовыми поражающими элементами на боковой поверхности корпуса боевой части (см. рисунок 23) обеспечивает круговое поражение целей.
+      >
+      > **Изображение 29, 30.** Готовые поражающие элементы и фрагмент полосы с готовыми поражающими элементами.
+      > Боевая часть «БСФ» снаряжается донным электронным взрывателем "493М".
+      >
+      > **Осколочно-фугасно-зажигательная боевая часть «ОФБЧ-50»**(см. изображение 31-33) состоит из корпуса с крышками, рывного заряда, шести гермоэлементов с каркасом, рывного заряда и детонатора.
+
+      The text refers to a "fragmentary-incendiary warhead ОФБЧ-50" and its composition.
+
+      ## Photographs
+
+      **Images 29 & 30** (top pair):
+      - **Left (Image 29):** Two dark gray metallic spheres resting above a yellow ruler with black markings.
+      - **Right (Image 30):** A light-colored woven rectangular fragment (a strip of banding material) shown above a ruler.
+
+      **Images 31–33** (bottom row, three images):
+      - **Left (Image 31):** A large, gray, cylindrical metal container viewed from the side, standing on a wooden surface, with a white ruler beside it. It bears stenciled black markings:
+        ```
+        ОФБЧ-50
+        192
+        47,5
+        314.302.00.00
+        ОП-10
+        24
+        ТТР-35П2
+        Н
+        ```
+      - **Top right (Image 32):** A flat circular metal disk viewed from above, showing concentric rings and a central bore, resting on dry grass.
+      - **Bottom right (Image 33):** Another flat circular metal disk viewed from below, with a curved recessed section and bolt holes around the perimeter.
+
+      **Red annotation arrows:**
+      - Arrow **2** points to the upper rim of the cylinder (Image 31).
+      - Arrow **1** points to the lower base of the cylinder (Image 31).
+      - Arrow **1** points to the edge of the top-right disk (Image 32).
+      - Arrow **3** points to the central opening of the top-right disk (Image 32).
+
+      ## Caption
+
+      > **Изображение 31-33. Боевая часть «ОФБЧ-50»** (вид сбоку, главная крышка и донная крышка).
+      > 1-головная крышка, 2- донная крышка, 3- зажигательный стакан.
+
+      ## Other Elements
+
+      - Page number "10" at the top center.
+      - Faint watermark at bottom: `t.me/skaz_engineera` (left) and `t.me/combat_engineer` (right).
+      - A small faint graphic (possibly a crest/logo) appears in the top-right corner.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | mixed'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] sphere 1 | color | gray'
+    - '[OBJECT] sphere 2 | color | gray'
+    - '[OBJECT] sphere 1 | shape | round'
+    - '[OBJECT] sphere 2 | shape | round'
+    - '[OBJECT] fabric fragment | color | off-white'
+    - '[OBJECT] fabric fragment | shape | square'
+    - '[OBJECT] fabric fragment | texture | woven'
+    - '[OBJECT] cylinder 1 | color | blue'
+    - '[OBJECT] cylinder 1 | shape | cylindrical'
+    - '[OBJECT] cap 1 | color | gray'
+    - '[OBJECT] cap 1 | shape | circular'
+    - '[OBJECT] cap 2 | color | gray'
+    - '[OBJECT] cap 2 | shape | circular'
+    - '[OBJECT] ruler 1 | color | yellow'
+    - '[OBJECT] ruler 2 | color | yellow'
+    - '[OBJECT] arrow 1 | color | red'
+    - '[OBJECT] arrow 2 | color | red'
+    - '[OBJECT] arrow 3 | color | red'
+    - '[OBJECT] page | color | white'
+    - '[COUNT] sphere | number | 2'
+    - '[COUNT] cap | number | 2'
+    - '[COUNT] arrow | number | 3'
+    - '[COUNT] ruler | number | 2'
+    - '[COUNT] photograph | number | 5'
+    - '[POSITION] sphere 1 | location | top-left'
+    - '[POSITION] sphere 2 | location | top-center'
+    - '[POSITION] fabric fragment | location | top-right'
+    - '[POSITION] cylinder 1 | location | center-left'
+    - '[POSITION] cap 1 | location | center-right'
+    - '[POSITION] cap 2 | location | bottom-right'
+    - '[POSITION] arrow 1 | location | bottom of cylinder 1'
+    - '[POSITION] arrow 2 | location | top rim of cylinder 1'
+    - '[POSITION] arrow 3 | location | center of cap 1'
+    - '[SETTING] scene | location type | indoor'
+    - '[SETTING] scene | subject | scanned document page'
+    - '[TEXT] page number | content | 10'
+    - '[TEXT] paragraph | content | с готовыми поражающими элементами на боковой поверхности корпуса боевой части (см. рисунок
+      23) обеспечивает круговое поражение целей.'
+    - '[TEXT] caption | content | Изображение 29, 30. Готовые поражающие элементы и фрагмент полосы с готовыми поражающими
+      элементами.'
+    - '[TEXT] paragraph | content | Боевая часть «БСФ» снаряжается донным электронным взравателем "493М".'
+    - '[TEXT] heading | content | Осколочно-фугасно-зажигательная боевая часть «ОФБЧ-50»'
+    - '[TEXT] paragraph | content | изображение 31-33) состоит из корпуса с двумя крышками, разрывного заряда, шести гермоэлементов
+      с каркасом, разрывного заряда и детонатора.'
+    - '[TEXT] caption | content | Изображение 31-33. Боевая часть «ОФБЧ-50»'
+    - '[TEXT] caption | content | (вид сбоку, главная крышка и донная крышка).'
+    - '[TEXT] caption | content | 1-головная крышка, 2-донная крышка, 3-зажигательный стакан.'
+    - '[TEXT] cylinder marking | content | ОФБЧ-50'
+    - '[TEXT] cylinder marking | content | 192'
+    - '[TEXT] cylinder marking | content | 47,5'
+    - '[TEXT] cylinder marking | content | 314.302.00.00'
+    - '[TEXT] cylinder marking | content | ОП-10'
+    - '[TEXT] cylinder marking | content | 24'
+    - '[TEXT] cylinder marking | content | ТТР-35П2'
+    - '[TEXT] watermark | content | t.me/skaz_engineera'
+    - '[TEXT] watermark | content | t.me/combat_engineer'
+    - '[DATA] cylinder | marking | ОФБЧ-50'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] sphere 1 | color | gray'
+    - '[OBJECT] sphere 2 | color | gray'
+    - '[OBJECT] ruler 1 | color | yellow'
+    - '[OBJECT] textile fragment | color | cream'
+    - '[OBJECT] ruler 2 | color | yellow'
+    - '[OBJECT] warhead | color | blue-gray'
+    - '[OBJECT] ruler 3 | color | white'
+    - '[OBJECT] metal cap 1 | color | gray'
+    - '[OBJECT] metal cap 2 | color | gray'
+    - '[COUNT] sphere | number | 2'
+    - '[COUNT] ruler | number | 3'
+    - '[COUNT] photograph | number | 5'
+    - '[COUNT] metal cap | number | 2'
+    - '[POSITION] sphere 1 | location | top-left'
+    - '[POSITION] sphere 2 | location | top-center'
+    - '[POSITION] warhead | location | bottom-left'
+    - '[POSITION] metal cap 1 | location | right'
+    - '[POSITION] metal cap 2 | location | bottom-right'
+    - '[POSITION] page number | location | top-center'
+    - '[POSITION] paragraph 1 | location | top-center'
+    - '[POSITION] caption 29, 30 | location | center-upper'
+    - '[POSITION] БСФ sentence | location | center'
+    - '[POSITION] ОФБЧ-50 heading | location | center'
+    - '[POSITION] warhead marking | location | bottom-left'
+    - '[POSITION] caption 31-33 | location | bottom-center'
+    - '[TEXT] page number | content | 10'
+    - '[TEXT] paragraph 1 | content | с готовыми поражающими элементами на боковой поверхности корпуса боевой части (см. рисунок
+      23) обеспечивает круговое поражение целей.'
+    - '[TEXT] caption 29, 30 | content | Изображение 29, 30. Готовые поражающие элементы и фрагмент полосы с готовыми поражающими
+      элементами.'
+    - '[TEXT] БСФ sentence | content | Боевая часть «БСФ» снаряжается донным электронным взравателем “493М”.'
+    - '[TEXT] ОФБЧ-50 heading | content | Осколочно-фугасно-зажигательная боевая часть «ОФБЧ-50»(см. изображение 31-33) состоит
+      из корпуса с двумя крышками, разрывного заряда, шести гермоэлементов с каркасом, разрывного заряда и детонатора.'
+    - |-
+      [TEXT] warhead marking | content | ОФБЧ-50
+      192
+      47,5
+      314.302.00.00
+      ОП-10
+      24
+      ТТР-35П2
+    - '[TEXT] caption 31-33 | content | Изображение 31-33. Боевая часть «ОФБЧ-50» (вид боку, главная крышка и донная крышка).
+      1-головная крышка, 2- донная крышка, 3- зажигательный стакан.'
+    - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+    - '[SETTING] background | color | white'
+  empty:
+    text: |-
+      It looks like you've shared a page from a Russian-language technical document about munitions/warheads, but you haven't asked a specific question. Let me give you an overview of what's in the image in case it's helpful:
+
+      ## Content summary
+
+      This is page 10 of what appears to be an intelligence/forensic analysis document describing two types of warheads:
+
+      **1. "БСФ" warhead** (near the top)
+      - Loaded with a base electronic detonator ("493М")
+      - Images 29–30 show pre-manufactured lethal/fragmentation elements and a strip of these elements
+
+      **2. "ОФБЧ-50" warhead** (main section, images 31–33)
+      - Full name: *Осколочно-фугасно-зажигательная боевая часть* — a fragmentation-fugasive-incendiary warhead
+      - Components: a body with two caps, an explosive charge, six hermetic elements on a frame, another explosive charge, and a detonator
+      - The photos show the cylinder from the side, the front cap, and the bottom cap, labeled:
+        - **1** — front cap (головная крышка)
+        - **2** — bottom cap (донная крышка)
+        - **3** — incendiary cup (зажигательный стакан)
+
+      The bottom of the page has two Telegram watermarks (t.me/skaz_engineera and t.me/combate_engineer).
+
+      ## How can I help?
+
+      Since you didn't include a question, could you let me know what you'd like? For example, I could:
+      - **Translate** the Russian text into English
+      - **Explain** any of the technical terms
+      - **Describe** any specific part in more detail
+
+      Just let me know what you're looking for.

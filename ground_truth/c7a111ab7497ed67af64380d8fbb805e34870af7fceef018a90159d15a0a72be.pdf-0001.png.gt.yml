@@ -1,0 +1,219 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0001.png
+sha256: 2a497528770354b2710906390dfa8923c8c4459f74ccf517340e608174a53f22
+prompts:
+  json-bboxes:
+    items:
+    - text: '2'
+      bbox: [470, 46, 486, 66]
+      polygon: [[470, 46], [486, 46], [486, 66], [470, 66]]
+    - text: 3, 4. Варианты конструкции шпангоута, на котором закрепляется боевая
+      bbox: [155, 301, 821, 320]
+      polygon: [[155, 301], [821, 301], [821, 320], [155, 320]]
+    - text: часть в фюзеляже.
+      bbox: [418, 321, 597, 341]
+      polygon: [[418, 321], [597, 321], [597, 341], [418, 341]]
+    - text: В варианте тандемной боевой части (проникающая основная БЧ и кумулятивный
+      bbox: [98, 353, 942, 373]
+      polygon: [[98, 353], [942, 353], [942, 373], [98, 373]]
+    - text: предзаряд перед ней) предзаряд крепится к полимерному шпангоуту в обтекателе (см.
+      bbox: [88, 374, 942, 394]
+      polygon: [[88, 374], [942, 374], [942, 394], [88, 394]]
+    - text: 5-7). В таком варианте боевой части доступ к взывателю предзаряда осуществляется
+      bbox: [88, 395, 942, 415]
+      polygon: [[88, 395], [942, 395], [942, 415], [88, 415]]
+    - text: из полости обтекателя со стороны основной боевой части.
+      bbox: [88, 416, 658, 436]
+      polygon: [[88, 416], [658, 416], [658, 436], [88, 436]]
+    - text: Изображение 5-7. Полимерный шпангоут с предзарядом и его положение
+      bbox: [168, 883, 838, 903]
+      polygon: [[168, 883], [838, 883], [838, 903], [168, 903]]
+    - text: обтекатели.
+      bbox: [418, 904, 518, 924]
+      polygon: [[418, 904], [518, 904], [518, 924], [418, 924]]
+    - text: t.me/skaz_engineera
+      bbox: [120, 963, 350, 984]
+      polygon: [[120, 963], [350, 963], [350, 984], [120, 984]]
+    - text: t.me/combate_engineer
+      bbox: [628, 963, 880, 984]
+      polygon: [[628, 963], [880, 963], [880, 984], [628, 984]]
+  plain-text-ocr:
+    text: |-
+      2
+
+      3, 4. Варианты конструкции шпангоута, на котором закрепляется боевая часть в фюзеляже.
+
+      В варианте тандемной боевой части (проникающая основная БЧ и кумулятивный предзаряд перед ней) предзаряд крепится к полимерному шпангоуту в обтекателе (см. 5-7). В таком варианте боевой части доступ к взвателю предзаряда осуществляется из полости обтекателя со стороны основной боевой части.
+
+      Изображение 5-7. Полимерный шпангоут с предзарядом и его положение обтекатели.
+
+      [WATERMARK] t.me/skaz_engineera
+      [WATERMARK] t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned or photographed document page (marked "2" at the top) from a technical or forensic report written in Russian. The page combines four photographs with explanatory captions and a body paragraph. The subject is the internal construction of a munition—specifically the mounting frame (a "spantgut," i.e., structural rib/frame) to which a warhead is attached, and details of a tandem-charge warhead design. At the bottom are two Telegram source links in pink text.
+
+      ## Top images (Photos 3–4)
+
+      Two side-by-side photographs show a curved metal panel that functions as a mounting frame:
+
+      - **Photo 3 (left):** A grayish metal plate bent into a curve, lying on dry grass. A circular component is bolted to its center with four fasteners.
+      - **Photo 4 (right):** A similar curved panel with a shiny, iridescent (heat-colored/welded) metal surface. A circular component sits in the center with a thin wire looped to it, and there are two round cutouts on either side.
+
+      **Caption:** "3, 4. Варианты конструкции шпангоута, на котором закрепляется боевая часть в фюзеляже."
+
+      ## Middle paragraph
+
+      The body text (transcribed below) explains that in a tandem-charge warhead variant—consisting of a penetrating main warhead with a cumulative pre-charge (shaped charge) in front of it—the pre-charge is attached to a polymer frame inside the fairing, and access to the pre-charge detonator is gained from the fairing cavity on the side of the main warhead.
+
+      **Transcription:**
+      > В варианте тандемной боевой части (проникающая основная БЧ и кумулятивный предзаряд перед ней) предзаркрепится к полимерному шпангоуту в обтекателе (см. 5-7). В таком варианте боевой части доступ к взывателю предзаряда осуществляется из полости обтекателя со стороны основной боевой части.
+
+      *(Note: The transcription reflects the text as printed; there appear to be minor typographical artifacts in the source.)*
+
+      ## Bottom images (Image 5–7)
+
+      Three photographs show a dark circular polymer/composite disc with components mounted on it, plus the interior of the fairing:
+
+      - **Photo 5 (upper left):** The dark disc viewed from above, with a brass-colored circular component bolted to its center, a small yellow sticker, and a black-and-white scale bar placed alongside for reference.
+      - **Photo 6 (lower left):** Another view of the dark disc featuring a copper-colored conical component in the center. Handwritten markings (appearing to read "0351") are visible on the disc, along with the scale bar.
+      - **Photo 7 (right):** A view down into the interior of the dark, cylindrical fairing, showing the circular assembly mounted at the far end; the inside surface looks rough and the opening is surrounded by dry grass.
+
+      **Caption:** "Изображение 5-7. Полимерный шпангоут с предзарядом и его положение обтекатели."
+
+      *(The caption's final phrase appears slightly garbled/grammatically incomplete in the source.)*
+
+      ## Footer
+
+      Two faint pink hyperlinks run along the bottom edge: "t.me/skaz_engineera" (left) and "t.me/combat_engineer" (right).
+
+      ## Limitations
+
+      Some small text on the central components (e.g., markings within the circular parts) is too small/blurry to read reliably, so it is not transcribed.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] photo 1 | material | metal'
+    - '[OBJECT] photo 1 | color | gray'
+    - '[OBJECT] photo 2 | material | metal'
+    - '[OBJECT] photo 2 | color | iridescent'
+    - '[OBJECT] photo 3 | material | polymer'
+    - '[OBJECT] photo 3 | color | dark gray'
+    - '[OBJECT] photo 4 | material | polymer'
+    - '[OBJECT] photo 4 | color | dark gray'
+    - '[OBJECT] photo 5 | material | polymer'
+    - '[OBJECT] photo 5 | color | black'
+    - '[OBJECT] component in photo 2 | color | gold and blue'
+    - '[OBJECT] component in photo 3 | color | gold'
+    - '[OBJECT] component in photo 4 | color | copper'
+    - '[OBJECT] scale bar 1 | color | black and white'
+    - '[OBJECT] scale bar 2 | color | black and white'
+    - '[COUNT] photo | number | 5'
+    - '[COUNT] scale bar | number | 2'
+    - '[POSITION] photo 1 | location | top-left'
+    - '[POSITION] photo 2 | location | top-right'
+    - '[POSITION] photo 3 | location | center-left'
+    - '[POSITION] photo 3 | relative position | below photo 1'
+    - '[POSITION] photo 4 | location | bottom-left'
+    - '[POSITION] photo 4 | relative position | below photo 3'
+    - '[POSITION] photo 5 | location | right'
+    - '[POSITION] photo 5 | relative position | right of photo 3 and photo 4'
+    - '[SETTING] photos | background | dry grass'
+    - '[SETTING] photos | lighting | daylight'
+    - '[SETTING] photo 5 | background | water and grass'
+    - '[TEXT] page number | content | 2'
+    - '[TEXT] caption 1 | content | 3, 4. Варианты конструкции шпангоута, на котором закрепляется боевая часть в фязеляже.'
+    - '[TEXT] body paragraph | content | В варианте тандемной боевой части (проникающая основная БЧ и кумулявный предзаряд
+      перед ней) предзаряд крепится к полимерному шпангоату в обтекателе (см. 5-7). В таком варианте боевой части доступ к
+      взывателю предзарряда осуществляется из полости обтекателя со стороны основной боевой части.'
+    - '[TEXT] caption 2 | content | Изображение 5-7. Полимерный шпангоут с предзарядом и его положение обтекателя.'
+    - '[TEXT] footer left | content | t.me/skaz_engineera'
+    - '[TEXT] footer right | content | t.me/combat_engineer'
+    - '[TEXT] marking on photo 4 | content | [unclear]'
+    - '[WATERMARK] page | description | faint cat face image in top-right corner'
+    - '[STYLE] layout | style | technical document with photographs and captions'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] photo 1 | color | gray'
+    - '[OBJECT] photo 1 | size | medium (estimated)'
+    - '[OBJECT] photo 1 | material | metal'
+    - '[OBJECT] photo 1 | state | worn'
+    - '[OBJECT] photo 2 | color | metallic gold and silver'
+    - '[OBJECT] photo 2 | size | medium (estimated)'
+    - '[OBJECT] photo 2 | material | metal'
+    - '[OBJECT] photo 2 | state | used'
+    - '[OBJECT] photo 3 | color | dark gray'
+    - '[OBJECT] photo 3 | size | medium (estimated)'
+    - '[OBJECT] photo 3 | material | polymer'
+    - '[OBJECT] photo 4 | color | dark gray and copper'
+    - '[OBJECT] photo 4 | size | medium (estimated)'
+    - '[OBJECT] photo 4 | material | polymer'
+    - '[OBJECT] photo 5 | color | black'
+    - '[OBJECT] photo 5 | size | large (estimated)'
+    - '[OBJECT] photo 5 | material | polymer'
+    - '[OBJECT] photo 5 | state | hollow'
+    - '[COUNT] photo | number | 5'
+    - '[COUNT] text block | number | 7'
+    - '[POSITION] photo 1 | location | top-left'
+    - '[POSITION] photo 2 | location | top-right'
+    - '[POSITION] photo 3 | location | bottom-left'
+    - '[POSITION] photo 4 | location | bottom-left'
+    - '[POSITION] photo 5 | location | bottom-right'
+    - '[POSITION] page number | location | top-center'
+    - '[POSITION] caption 1 | location | center'
+    - '[POSITION] body text | location | center'
+    - '[POSITION] caption 2 | location | bottom'
+    - '[POSITION] url 1 | location | bottom-left'
+    - '[POSITION] url 2 | location | bottom-right'
+    - '[SETTING] photo 1 | background | dry grass'
+    - '[SETTING] photo 5 | background | grass and water'
+    - '[TEXT] page number | content | 2'
+    - '[TEXT] caption 1 | content | 3, 4. Варанты конструкции шпангоута, на котором запрепляется боевая часть в фюеляж.'
+    - '[TEXT] body text | content | В варанте тандемной боевой части (проникающая основная БЧ и кумулятивыв предзаяд преред
+      ней) предзаяд крепритс к полимерному шпангоуту в обтекателе (см. 5-7). В тамом варанте боевой части доступ к взывателью
+      предзаяда осуществляе из полости обтекатела со стороны основной боевой части.'
+    - '[TEXT] caption 2 | content | Изображени 5-7. Полимерны шпангоут с предзаядом и его положени обтекателе.'
+    - '[TEXT] url 1 | content | t.me/skaz_engineera'
+    - '[TEXT] url 2 | content | t.me/combat_engineer'
+    - '[TEXT] handwriting | content | [unclear] (uncertain)'
+    - '[WATERMARK] watermark 1 | content | faint cat image top-right'
+  empty:
+    text: |-
+      This appears to be a page from a technical analysis document about munitions warhead construction, written in Russian. Here's what it contains:
+
+      ## Overview
+
+      The page documents two variants of how a warhead is mounted inside a projectile/fuselage, with photographic evidence of recovered components.
+
+      ## Content breakdown
+
+      **Images 3–4 (top):** Show two design variants of a *шпангоут* (a structural frame/bulkhead/rack) on which the warhead is mounted inside the fuselage. These are the metal mounting structures that hold the warhead in place.
+
+      **Images 5–7 (bottom):** Show a *polymer frame with a pre-charge and its position inside the fairing* (обтекатель). The bottom-right image shows the interior of the fairing with the warhead assembly visible.
+
+      ## Key technical description (translated)
+
+      The text explains the **tandem warhead configuration**:
+
+      - It consists of a **penetrating main warhead** (проникающая основная БЧ) plus a **cumulative/pre-charge** (кумулятивный предзаряд) positioned in front of it.
+      - The pre-charge is attached to a **polymer frame** inside the fairing.
+      - Access to the pre-charge's detonator (взрыватель) is made from the cavity of the fairing, from the side of the main warhead.
+
+      ## Context
+
+      This is characteristic of **forensic/reverse-engineering analysis** of downed munitions—likely Iranian-style *Shahed*-type kamikaze drones or similar, given the tandem warhead design (which is used to defeat reactive/armored protection). The Telegram watermarks (*t.me/skaz_engineer*, *t.me/combat_engineer*) indicate this comes from channels that analyze captured/downed Russian military equipment.
+
+      ---
+
+      Would you like me to:
+      - Explain any of the technical terms (tandem warhead, penetrator, cumulative charge, etc.)?
+      - Describe the physical components shown in the images in more detail?
+      - Provide the full text in a different format?

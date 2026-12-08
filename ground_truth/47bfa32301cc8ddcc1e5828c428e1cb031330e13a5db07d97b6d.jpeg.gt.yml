@@ -1,0 +1,185 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: 47bfa32301cc8ddcc1e5828c428e1cb031330e13a5db07d97b6d.jpeg
+sha256: 3647c7746b7447bfa32301cc8ddcc1e5828c428e1cb031330e13a5db07d97b6d
+prompts:
+  json-bboxes:
+    items:
+    - text: Latest claims (as of July 26, 2026)
+      bbox: [136, 74, 758, 116]
+      polygon: [136, 74, 758, 74, 758, 116, 136, 116]
+    - text: Date
+      bbox: [156, 164, 232, 198]
+      polygon: [156, 164, 232, 164, 232, 198, 156, 198]
+    - text: Claim
+      bbox: [336, 164, 442, 198]
+      polygon: [336, 164, 442, 164, 442, 198, 336, 198]
+    - text: July 23
+      bbox: [156, 248, 276, 285]
+      polygon: [156, 248, 276, 248, 276, 285, 156, 285]
+    - text: SCADA / industrial control
+      bbox: [336, 248, 754, 285]
+      polygon: [336, 248, 754, 248, 754, 285, 336, 285]
+    - text: system access
+      bbox: [336, 292, 542, 326]
+      polygon: [336, 292, 542, 292, 542, 326, 336, 326]
+    - text: July 22
+      bbox: [156, 367, 276, 404]
+      polygon: [156, 367, 276, 367, 276, 404, 156, 404]
+    - text: DDoS attack
+      bbox: [336, 367, 541, 404]
+      polygon: [336, 367, 541, 367, 541, 404, 336, 404]
+    - text: July 20
+      bbox: [156, 450, 276, 487]
+      polygon: [156, 450, 276, 450, 276, 487, 156, 487]
+    - text: Coordinated DDoS / service
+      bbox: [336, 450, 784, 487]
+      polygon: [336, 450, 784, 450, 784, 487, 336, 487]
+    - text: disruption against multiple
+      bbox: [336, 494, 759, 528]
+      polygon: [336, 494, 759, 494, 759, 528, 336, 528]
+    - text: Israeli sites
+      bbox: [336, 533, 521, 567]
+      polygon: [336, 533, 521, 533, 521, 567, 336, 567]
+    - text: July 15
+      bbox: [156, 613, 276, 650]
+      polygon: [156, 613, 276, 613, 276, 650, 156, 650]
+    - text: Cyberattack on university site
+      bbox: [336, 613, 814, 650]
+      polygon: [336, 613, 814, 613, 814, 650, 336, 650]
+    - text: + OT/HMI claim
+      bbox: [336, 656, 581, 690]
+      polygon: [336, 656, 581, 656, 581, 690, 336, 690]
+    - text: July 9
+      bbox: [156, 771, 259, 807]
+      polygon: [156, 771, 259, 771, 259, 807, 156, 807]
+    - text: DDoS causing temporary
+      bbox: [336, 771, 739, 807]
+      polygon: [336, 771, 739, 771, 739, 807, 336, 807]
+    - text: outages
+      bbox: [336, 813, 475, 847]
+      polygon: [336, 813, 475, 813, 475, 847, 336, 847]
+  plain-text-ocr:
+    text: |-
+      Latest claims (as of July 26, 2026)
+
+      Date Claim
+
+      July 23 SCADA / industrial control system access
+
+      July 22 DDoS attack
+
+      July 20 Coordinated DDoS / service disruption against multiple Israeli sites
+
+      July 15 Cyberattack on university site + OT/HMI claim
+
+      July 9 DDoS causing temporary outages
+  image-description:
+    text: |-
+      ## Overview
+
+      The image shows a dark, rounded-rectangle panel containing a two-column table, set against a purple and magenta smoky or cloudy background. The panel is titled "Latest claims (as of July 26, 2026)."
+
+      ## Table Content
+
+      The table has two columns labeled **Date** and **Claim**, listing entries in reverse chronological order:
+
+      | Date | Claim |
+      |------|-------|
+      | July 23 | SCADA / industrial control system access |
+      | July 22 | DDoS attack |
+      | July 20 | Coordinated DDoS / service disruption against multiple Israeli sites |
+      | July 15 | Cyberattack on university site + OT/HMI claim |
+      | July 9 | DDoS causing temporary outages |
+
+      ## Visual Details
+
+      - The panel has a near-black background with light gray/white text.
+      - A slightly lighter gray header bar contains the column labels "Date" and "Claim."
+      - Thin horizontal lines separate each row.
+      - Dates are left-aligned and bolded; claim descriptions wrap onto multiple lines where needed.
+      - The surrounding background is an abstract blend of deep purple, violet, and magenta, resembling smoke or clouds.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | artwork'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] table | color | black'
+    - '[OBJECT] table | state | containing text and rows'
+    - '[OBJECT] background | color | purple and pink'
+    - '[OBJECT] background | texture | smoky'
+    - '[COUNT] row | number | 5'
+    - '[COUNT] column | number | 2'
+    - '[POSITION] table | location | center'
+    - '[POSITION] background | location | surrounding table'
+    - '[SETTING] background | type | smoky abstract'
+    - '[SETTING] table | theme | dark'
+    - '[TEXT] title | content | Latest claims (as of July 26, 2026)'
+    - '[TEXT] column header | content | Date'
+    - '[TEXT] column header | content | Claim'
+    - '[TEXT] row 1 date | content | July 23'
+    - '[TEXT] row 1 claim | content | SCADA / industrial control system access'
+    - '[TEXT] row 2 date | content | July 22'
+    - '[TEXT] row 2 claim | content | DDoS attack'
+    - '[TEXT] row 3 date | content | July 20'
+    - '[TEXT] row 3 claim | content | Coordinated DDoS / service disruption against multiple Israeli sites'
+    - '[TEXT] row 4 date | content | July 15'
+    - '[TEXT] row 4 claim | content | Cyberattack on university site + OT/HMI claim'
+    - '[TEXT] row 5 date | content | July 9'
+    - '[TEXT] row 5 claim | content | DDoS causing temporary outages'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | mixed'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] card 1 | color | black'
+    - '[OBJECT] card 1 | size relative to image | large (estimated)'
+    - '[OBJECT] background 1 | color | purple'
+    - '[COUNT] claim | number | 5'
+    - '[COUNT] date | number | 5'
+    - '[POSITION] card 1 | location | center'
+    - '[POSITION] background 1 | location | behind card 1'
+    - '[DATA] table title | content | Latest claims (as of July 26, 2026)'
+    - '[DATA] column header date | content | Date'
+    - '[DATA] column header claim | content | Claim'
+    - '[DATA] row 1 date | content | July 23'
+    - '[DATA] row 1 claim | content | SCADA / industrial control system access'
+    - '[DATA] row 2 date | content | July 22'
+    - '[DATA] row 2 claim | content | DDoS attack'
+    - '[DATA] row 3 date | content | July 20'
+    - '[DATA] row 3 claim | content | Coordinated DDoS / service disruption against multiple Israeli sites'
+    - '[DATA] row 4 date | content | July 15'
+    - '[DATA] row 4 claim | content | Cyberattack on university site + OT/HMI claim'
+    - '[DATA] row 5 date | content | July 9'
+    - '[DATA] row 5 claim | content | DDoS causing temporary outages'
+  empty:
+    text: |-
+      This image shows a **claims board** — a list published by a cyber group (likely a hacktivist collective or similar actor) publicizing attacks they claim to have carried out. Here's a breakdown of what it contains:
+
+      ## The Claims
+
+      | Date | Type of activity claimed |
+      |------|-------------------------|
+      | July 23 | Access to SCADA / industrial control systems |
+      | July 22 | DDoS attack |
+      | July 20 | Coordinated DDoS / service disruption against multiple Israeli sites |
+      | July 15 | Cyberattack on a university + OT/HMI claim |
+      | July 9 | DDoS causing temporary outages |
+
+      ## Terminology explained
+
+      - **SCADA** — Supervisory Control and Data Acquisition systems that monitor and control critical infrastructure (power, water, manufacturing, etc.)
+      - **OT / HMI** — Operational Technology / Human-Machine Interface: the software operators use to control industrial equipment
+      - **DDoS** — Distributed Denial of Service: overwhelming a target with traffic to knock it offline
+
+      ## Context
+
+      The reference to "multiple Israeli sites" and the escalation from simple DDoS attacks toward claims of accessing industrial control systems is characteristic of politically-motivated cyber groups that publicize their activities to gain notoriety.
+
+      **A few things worth noting:**
+      - Claims boards like this are often **exaggerated or fabricated**. Groups frequently overstate what they've actually achieved (e.g., claiming "access" without proof).
+      - The date (July 2026) suggests this is either recent or hypothetical.
+
+      ---
+
+      Is there something specific you'd like to know? For example, I can explain any of these attack types in more depth, discuss how these claims boards typically work, or help you evaluate the credibility of such lists.

@@ -1,0 +1,453 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0014.png
+sha256: 5a97548fa476dafc8c540fa4eef2425109a6bafacc779202382244832fc48ff0
+prompts:
+  json-bboxes:
+    items:
+    - text: Инструкция по работе
+      bbox: [78, 30, 540, 72]
+      polygon: [78, 30, 540, 30, 540, 72, 78, 72]
+    - text: с платой инициации (ПИ)
+      bbox: [78, 72, 595, 114]
+      polygon: [78, 72, 595, 72, 595, 114, 78, 114]
+    - text: Для работы с ПИ обно-
+      bbox: [82, 152, 297, 168]
+      polygon: [82, 152, 297, 152, 297, 168, 82, 168]
+    - text: вите ПО до версии 2.1.8
+      bbox: [82, 170, 297, 186]
+      polygon: [82, 170, 297, 170, 297, 186, 82, 186]
+    - text: и выше.
+      bbox: [82, 188, 150, 204]
+      polygon: [82, 188, 150, 188, 150, 204, 82, 204]
+    - text: Вывод индикации платы
+      bbox: [82, 212, 297, 228]
+      polygon: [82, 212, 297, 212, 297, 228, 82, 228]
+    - text: 'на OSD: «Настройки» →'
+      bbox: [82, 230, 297, 246]
+      polygon: [82, 230, 297, 230, 297, 246, 82, 246]
+    - text: «OSD» → «Плата инициа-
+      bbox: [82, 248, 297, 264]
+      polygon: [82, 248, 297, 248, 297, 264, 82, 264]
+    - text: ции» поставьте галочку.
+      bbox: [82, 266, 297, 282]
+      polygon: [82, 266, 297, 266, 297, 282, 82, 282]
+    - text: После постановки на боеевой взвод
+      bbox: [372, 152, 862, 182]
+      polygon: [372, 152, 862, 152, 862, 182, 372, 182]
+    - text: ЗАПРАЩЕНО проводить любые ма-
+      bbox: [372, 184, 862, 214]
+      polygon: [372, 184, 862, 184, 862, 214, 372, 214]
+    - text: нипуляции с платой или боееприпа-
+      bbox: [372, 216, 862, 246]
+      polygon: [372, 216, 862, 216, 862, 246, 372, 246]
+    - text: сом. Порядок постановки на боеевой
+      bbox: [372, 248, 862, 278]
+      polygon: [372, 248, 862, 248, 862, 278, 372, 278]
+    - text: 'взво: достать из платы предохра-'
+      bbox: [372, 280, 862, 310]
+      polygon: [372, 280, 862, 280, 862, 310, 372, 310]
+    - text: нительную чеку → запустить мото-
+      bbox: [372, 312, 862, 342]
+      polygon: [372, 312, 862, 312, 862, 342, 372, 342]
+    - text: ры дрона → подавать более 10%
+      bbox: [372, 344, 862, 374]
+      polygon: [372, 344, 862, 344, 862, 374, 372, 374]
+    - text: в течение 30 (тридцать секунд).
+      bbox: [372, 376, 862, 406]
+      polygon: [372, 376, 862, 376, 862, 406, 372, 406]
+    - text: Индикация
+      bbox: [82, 374, 235, 404]
+      polygon: [82, 374, 235, 374, 235, 404, 82, 404]
+    - text: на OSD
+      bbox: [82, 406, 178, 436]
+      polygon: [82, 406, 178, 406, 178, 436, 82, 436]
+    - text: «Радиоканал» — горит
+      bbox: [82, 440, 297, 456]
+      polygon: [82, 440, 297, 440, 297, 456, 82, 456]
+    - text: если настроен дистан-
+      bbox: [82, 458, 297, 474]
+      polygon: [82, 458, 297, 458, 297, 474, 82, 474]
+    - text: ционный подрыв с ТУМ-
+      bbox: [82, 476, 297, 492]
+      polygon: [82, 476, 297, 476, 297, 492, 82, 492]
+    - text: блера.
+      bbox: [82, 494, 130, 510]
+      polygon: [82, 494, 130, 494, 130, 510, 82, 510]
+    - text: «Нажат датчик» — если
+      bbox: [82, 514, 297, 530]
+      polygon: [82, 514, 297, 514, 297, 530, 82, 530]
+    - text: контактный датчик зам-
+      bbox: [82, 532, 297, 548]
+      polygon: [82, 532, 297, 532, 297, 548, 82, 548]
+    - text: кнут, НЕ ЗАПУСКАТЬ ЕС-
+      bbox: [82, 550, 297, 566]
+      polygon: [82, 550, 297, 550, 297, 566, 82, 566]
+    - text: ЛИ ГОРИТ.
+      bbox: [82, 568, 162, 584]
+      polygon: [82, 568, 162, 568, 162, 584, 82, 584]
+    - text: «30» — таймер элек-
+      bbox: [82, 588, 297, 604]
+      polygon: [82, 588, 297, 588, 297, 604, 82, 604]
+    - text: тронного предохраните-
+      bbox: [82, 606, 297, 622]
+      polygon: [82, 606, 297, 606, 297, 622, 82, 622]
+    - text: ля. Как только отсчет за-
+      bbox: [82, 624, 297, 640]
+      polygon: [82, 624, 297, 624, 297, 640, 82, 640]
+    - text: кончится, предохани-
+      bbox: [82, 642, 297, 658]
+      polygon: [82, 642, 297, 642, 297, 658, 82, 658]
+    - text: тель будет выключен.
+      bbox: [82, 660, 297, 676]
+      polygon: [82, 660, 297, 660, 297, 676, 82, 676]
+    - text: '«Э. пред: ...» — индика-'
+      bbox: [82, 680, 297, 696]
+      polygon: [82, 680, 297, 680, 297, 696, 82, 696]
+    - text: тор электронного пред-
+      bbox: [82, 698, 297, 714]
+      polygon: [82, 698, 297, 698, 297, 714, 82, 714]
+    - text: охранителя, имеет 2
+      bbox: [82, 716, 297, 732]
+      polygon: [82, 716, 297, 716, 297, 732, 82, 732]
+    - text: (два) состояния «вкл.»
+      bbox: [82, 734, 297, 750]
+      polygon: [82, 734, 297, 734, 297, 750, 82, 750]
+    - text: и «выкл.».
+      bbox: [82, 752, 162, 768]
+      polygon: [82, 752, 162, 752, 162, 768, 82, 768]
+    - text: «Чека» — индикатор ус-
+      bbox: [82, 772, 297, 788]
+      polygon: [82, 772, 297, 772, 297, 788, 82, 788]
+    - text: тановленной чеки в пла-
+      bbox: [82, 790, 297, 806]
+      polygon: [82, 790, 297, 790, 297, 806, 82, 806]
+    - text: ту, имеет 2 (два) состоя-
+      bbox: [82, 808, 297, 824]
+      polygon: [82, 808, 297, 808, 297, 824, 82, 824]
+    - text: ния «есть» и «нет».
+      bbox: [82, 826, 297, 842]
+      polygon: [82, 826, 297, 826, 297, 842, 82, 842]
+    - text: ACRO*
+      bbox: [402, 404, 448, 420]
+      polygon: [402, 404, 448, 404, 448, 420, 402, 420]
+    - text: 00:00
+      bbox: [402, 422, 432, 438]
+      polygon: [402, 422, 432, 422, 432, 438, 402, 438]
+    - text: 1.1 alt m
+      bbox: [402, 440, 452, 456]
+      polygon: [402, 440, 452, 440, 452, 456, 402, 456]
+    - text: 26.9V 4.48V
+      bbox: [552, 404, 632, 420]
+      polygon: [552, 404, 632, 404, 632, 420, 552, 420]
+    - text: Радиоканал
+      bbox: [402, 480, 472, 496]
+      polygon: [402, 480, 472, 480, 472, 496, 402, 496]
+    - text: Нажат датчик
+      bbox: [402, 498, 472, 514]
+      polygon: [402, 498, 472, 498, 472, 514, 402, 514]
+    - text: '30'
+      bbox: [402, 516, 418, 532]
+      polygon: [402, 516, 418, 516, 418, 532, 402, 532]
+    - text: 'Э. пред.: вкл.'
+      bbox: [402, 534, 472, 550]
+      polygon: [402, 534, 472, 534, 472, 550, 402, 550]
+    - text: 'Чека: есть'
+      bbox: [402, 552, 472, 568]
+      polygon: [402, 552, 472, 552, 472, 568, 402, 568]
+    - text: 0.5 A
+      bbox: [762, 500, 792, 516]
+      polygon: [762, 500, 792, 500, 792, 516, 762, 516]
+    - text: 14 mAh
+      bbox: [762, 518, 792, 534]
+      polygon: [762, 518, 792, 518, 792, 534, 762, 534]
+    - text: 99 %
+      bbox: [762, 536, 792, 552]
+      polygon: [762, 536, 792, 536, 792, 552, 762, 552]
+    - text: 'ras: 0 %'
+      bbox: [762, 554, 792, 570]
+      polygon: [762, 554, 792, 554, 792, 570, 762, 570]
+    - text: 'pitch: 2.2'
+      bbox: [762, 572, 792, 588]
+      polygon: [762, 572, 792, 572, 792, 588, 762, 588]
+    - text: 'FW: 2.18'
+      bbox: [402, 576, 452, 592]
+      polygon: [402, 576, 452, 576, 452, 592, 402, 592]
+    - text: 'FPS: 30'
+      bbox: [592, 576, 632, 592]
+      polygon: [592, 576, 632, 576, 632, 592, 592, 592]
+    - text: 'SN: 12345678'
+      bbox: [762, 580, 842, 596]
+      polygon: [762, 580, 842, 580, 842, 596, 762, 596]
+    - text: Предохранительная чека физически разрывает цепь
+      bbox: [372, 672, 862, 690]
+      polygon: [372, 672, 862, 672, 862, 690, 372, 690]
+    - text: на плате. Контролируйте состояние чеки, отсутствие
+      bbox: [372, 692, 862, 710]
+      polygon: [372, 692, 862, 692, 862, 710, 372, 710]
+    - text: на ней влаги, правильную установку и фиксацию в пазу
+      bbox: [372, 712, 862, 730]
+      polygon: [372, 712, 862, 712, 862, 730, 372, 730]
+    - text: на плате. Вставляйте чеку обратно в паз плавно, без
+      bbox: [372, 732, 862, 750]
+      polygon: [372, 732, 862, 732, 862, 750, 372, 750]
+    - text: резких движений — контакт, замыкающий цепь на пла-
+      bbox: [372, 752, 862, 770]
+      polygon: [372, 752, 862, 752, 862, 770, 372, 770]
+    - text: те хрупкий и может переломиться.
+      bbox: [372, 772, 592, 790]
+      polygon: [372, 772, 592, 772, 592, 790, 372, 790]
+    - text: В ПИ есть накопитель, в случае вынужденного снятия
+      bbox: [372, 794, 862, 814]
+      polygon: [372, 794, 862, 794, 862, 814, 372, 814]
+    - text: дрона с позиции и отключения от платы ЭДПр дожди-
+      bbox: [372, 816, 862, 836]
+      polygon: [372, 816, 862, 816, 862, 836, 372, 836]
+    - text: тесь разряда накопителя (7 мин.) и только затем под-
+      bbox: [372, 838, 862, 858]
+      polygon: [372, 838, 862, 838, 862, 858, 372, 858]
+    - text: ключайте ЭДПр заново, риск ПОДРЫВА.
+      bbox: [372, 860, 862, 880]
+      polygon: [372, 860, 862, 860, 862, 880, 372, 880]
+    - text: '15'
+      bbox: [942, 924, 978, 950]
+      polygon: [942, 924, 978, 924, 978, 950, 942, 950]
+  plain-text-ocr:
+    text: |-
+      Инструкция по работе
+      с платой инициации (ПИ)
+
+      Для работы с ПИ обно-
+      вите ПО до версии 2.1.8
+      и выше.
+      Вывод индикации платы
+      на OSD: «Настройки» →
+      «OSD» → «Плата инициа-
+      ции» поставьте галочку.
+
+      После постановки на бое взwod
+      ЗАПРЕЩЕНО проводить любые ма-
+      нипуляции с платой или боеприпа-
+      сом. Порядок постановки на боевой
+      взвод: достать из платы предохра-
+      нительную чеку → запустить мото-
+      ры дрона → подавать газ более 10%
+      в течение 30 (тридцать секунд).
+
+      Индикация
+      на OSD
+
+      «Радиоканал» — горит
+      если настроен дистан-
+      ционный подрив с тум-
+      блера.
+      «Нажат датчик» — если
+      контактный датчик зам-
+      кнут, НЕ ЗАПУСКАТЬ ЕС-
+      ЛИ ГОРИТ.
+      «30» — таймер элек-
+      тронного предохраните-
+      ля. Как только отсчет за-
+      кончится, предорани-
+      тель будет выключен.
+      «Э. пред: ...» — индика-
+      тор электронного пред-
+      охранителя, имеет 2
+      (два) состояния «вкл.»
+      и «выкл.».
+      «Чека» — индикатор ус-
+      тановленной чеки в пла-
+      ту, имеет 2 (два) состоя-
+      ния «есть» и «нет».
+
+      ACRO*
+      00:00
+      1.1 alt m
+      26.9V 4.48V
+      Радиоканал
+      Нажат датчик
+      30
+      Э. пред.: вкл.
+      Чека: есть
+      +
+      0.5 A
+      14 mAh
+      99 %
+      ras: 0 %
+      pitch: 2.2
+      FW: 2.18
+      FPS: 30
+      SN: 12345678
+
+      Предохранительная чека физически разрывает цепь
+      на плате. Контролируйте состояние чеки, отсутствие
+      на ней влаги, правильную установку и фиксацию в пазу
+      на плате. Вставляйте чеку обратно в паз плавно, без
+      резких движений — контакт, замыкающий цепь на пла-
+      те хрупкий и может переломиться.
+
+      В ПИ есть накопитель, в случае вынужденного снятия
+      дрона с позиции и отключения от платы ЭДПр дожди-
+      тесь разряда накопителя (7 мин.) и только затем под-
+      ключайте ЭДПр заново, риск ПОДРЫВА.
+
+      15
+  image-description:
+    text: |-
+      ## Overview
+
+      This is page 15 of a Russian-language technical manual titled **"Инструкция по работе с платой инициации (ПИ)"** ("Operating instructions for the initiation board (PI)"). The page explains how to work with an electronic initiation board used in a drone, including pre-commissioning safety procedures and interpreting the board's on-screen display (OSD) readouts. The layout has a left column of explanatory text, a right column containing a red warning box, an illustration of the OSD screen, and a second red warning box.
+
+      ## Transcription
+
+      **Title (top):**
+      > Инструкция по работе с платой инициации (ПИ)
+
+      **Left column — intro:**
+      > Для работы с ПИ обновите ПО до версии 2.1.8 и выше.
+      > Вывод индикации платы на OSD: «Настройки» → «OSD» → «Плата инициации» поставьте галочку.
+
+      **Left column — "Индикация на OSD" (OSD Indication):**
+      > «Радиоканал» — горит если настроен дистанционный подрыв с тумблера.
+      > «Нажат датчик» — если контактный датчик замкнут, НЕ ЗАПУСКАТЬ ЕСЛИ ГОРИТ.
+      > «30» — таймер электронного предохранителя. Как только отсчет закончится, предохранитель будет выключен.
+      > «Э. пред.: ...» — индикатор электронного предохранителя, имеет 2 (два) состояния «вкл.» и «выкл.».
+      > «Чека» — индикатор установленной чеки в плату, имеет 2 (два) состояния «есть» и «нет».
+
+      **Right column — first red warning box:**
+      > После постановки на боеовом взрод ЗАПРЕЩЕНО проводить любые манипуляции с платой или боеприпасом. Порядок постановки на боеовом взрод: достать из платы предохранительную чеку → запустить моторы дрона → подавать газ более 10% в течение 30 (тридцать секунд).
+
+      *(Note: "боеовом взрод" appears in the source as shown; it reads as a misspelling of "бое взвод".)*
+
+      **OSD screen illustration** (a laptop-style display showing flight telemetry):
+      - Top left: `ACRO*`, `00:00`, `1.1 alt m`
+      - Top center: `26.9V 4.48V`
+      - Left (red text): `Радиоканал`, `Нажат датчик`; below it in black `30`; then in green `Э. пред.: вкл.` and `Чека: есть`
+      - Center: a `+` crosshair
+      - Right: `0.5 A`, `14 mAh`, `99 %`, `ras: 0 %`, `pitch: 2.2`
+      - Bottom: `FW: 2.18` (left), `FPS: 30` (center), `SN: 12345678` (right)
+
+      **Text below the screen:**
+      > Предохранительная чека физически разрывает цепь на плате. Контролируйте состояние чеки, отсутствие на ней влаги, правильную установку и фиксацию в пазе на плате. Вставляйте чеку обратно в паз плавно, без резких движений — контакт, замыкающий цепь на плате хрупкий и может переломиться.
+
+      **Right column — second red warning box:**
+      > В ПИ есть накопитель, в случае вынужденного снятия дрона с позиции и отключения от платы ЭДПр дождитесь разряда накопителя (7 мин.) и только затем подключайте ЭДПр заново, риск ПОДРЫВА.
+
+      **Bottom right:** page number `15`
+
+      ## Key points
+      The document emphasizes two safety warnings (highlighted in red): (1) once the board is armed for combat ("боевой взрод"), no handling of the board or payload is permitted; and (2) after forcibly removing the drone from its mount and disconnecting the electronic trigger (ЭДПр), one must wait ~7 minutes for the internal battery to discharge before reconnecting, due to explosion risk.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] screen illustration | color | gray'
+    - '[OBJECT] screen illustration | size | medium'
+    - '[OBJECT] laptop base | color | gray'
+    - '[POSITION] title | location | top-center'
+    - '[POSITION] left text column | location | left'
+    - '[POSITION] screen illustration | location | center-right'
+    - '[POSITION] bottom paragraph | location | bottom-right'
+    - '[POSITION] page number | location | bottom-right'
+    - '[TEXT] title | content | Инструкция по работе с платой инициации (ПИ)'
+    - '[TEXT] instruction | content | Для работы с ПИ обновите ПО до версии 2.1.8 и выше.'
+    - '[TEXT] instruction | content | Вывод индикации платы на OSD: «Настройки» → «OSD» → «Плата инициации» поставьте галочку.'
+    - '[TEXT] section heading | content | Индикация на OSD'
+    - '[TEXT] description | content | «Радиоканал» — горит если настроен дистанционный подрив с тумблера.'
+    - '[TEXT] description | content | «Нажат датчик» — если контактный датчик замкнут, НЕ ЗАПускать ЕСЛИ ГОРИТ.'
+    - '[TEXT] description | content | «30» — таймер электронного предохранителя. Как только отсчет закончится, предохранитель
+      будет выключен.'
+    - '[TEXT] description | content | «Э. пред.: ...» — индикатор электронного предохранителя, имеет 2 (два) состояния «вкл.»
+      и «выкл».'
+    - '[TEXT] description | content | «Чека» — индикатор установленной чеки в плату, имеет 2 (два) состояния «есть» и «нет».'
+    - '[TEXT] warning | content | Посел постановки на боееезvod ЗАПРАВЕЩЕННО проводить любые манипуляции с платой или боееприпасом.
+      Порядок постановки на боееезvod: достать из платы предохранительную чеку → запустить моторы дрона → подавать газ более
+      10% в течение 30 (тридцать секунд).'
+    - '[TEXT] description | content | Предохранительная чека физически разрывает цепь на плате. Контролируйте состояние чеки,
+      отсутствие на ней влаги, правильную установку и фиксацию в паз на плате. Вставляйте чеку обратно в паз плавно, без резких
+      движений — контакт, замыкающий цепь на плате хрупкий и может переломиться.'
+    - '[TEXT] warning | content | В ПИ есть накопитель, в случае вынужденного снятия дрона с позиции и отключения от платы
+      ЭДПр дождитесь разряда накопителя (7 мин.) и только затем подключайте ЭДпр заново,风险 ПОДРЫВА.'
+    - '[TEXT] page number | content | 15'
+    - '[UI] OSD display | top-left | ACRO*'
+    - '[UI] OSD display | top-left | 00:00'
+    - '[UI] OSD display | top-left | 1.1 alt m'
+    - '[UI] OSD display | top-right | 26.9V 4.48V'
+    - '[UI] OSD display | left | Радиоканал'
+    - '[UI] OSD display | left | Нажат датчик'
+    - '[UI] OSD display | left | 30'
+    - '[UI] OSD display | left | Э. пред.: вкл.'
+    - '[UI] OSD display | left | Чека: есть'
+    - '[UI] OSD display | right | 0.5 A'
+    - '[UI] OSD display | right | 14 mAh'
+    - '[UI] OSD display | right | 99 %'
+    - '[UI] OSD display | right | ras: 0 %'
+    - '[UI] OSD display | right | pitch: 2.2'
+    - '[UI] OSD display | bottom-left | FW: 2.18'
+    - '[UI] OSD display | bottom-center | FPS: 30'
+    - '[UI] OSD display | bottom-right | SN: 12345678'
+    - '[UI] OSD display | center | crosshair symbol'
+    - '[OBJECT] "Радиоканал" text | color | red'
+    - '[OBJECT] "Нажат датчик" text | color | red'
+    - '[OBJECT] "Э. пред.: вкл." text | color | green'
+    - '[OBJECT] "Чека: есть" text | color | green'
+    - '[COUNT] warning block | number | 2'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | screenshot'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] red box 1 | color | red'
+    - '[OBJECT] red box 2 | color | red'
+    - '[OBJECT] osd screen | color | gray'
+    - '[COUNT] red box | number | 2'
+    - '[POSITION] title | location | top-left'
+    - '[POSITION] red box 1 | location | top-right'
+    - '[POSITION] intro paragraph | location | left'
+    - '[POSITION] osd setup paragraph | location | left'
+    - '[POSITION] indication heading | location | left'
+    - '[POSITION] osd screen | location | center-right'
+    - '[POSITION] red box 2 | location | bottom-right'
+    - '[POSITION] page number | location | bottom-right'
+    - '[TEXT] title | content | IИниструкция рп сабпте т рлатпй инициации (РИ)'
+    - '[TEXT] intro paragraph | content | Dбровраты с РИ обновите РП до версии 2.1.8 и выше.'
+    - '[TEXT] osd setup paragraph | content | Vыввпд инидикации рсаты на OSD: „Настройства ‟ → „OSD ‟ → „Ралата инициации
+      ‟ поставьте галлочку.'
+    - '[TEXT] indication heading | content | IИниструкция на OSD'
+    - '[TEXT] red box 1 | content | Pустовки на боевовой взвод ЗАПРЕЩЕНО роводить любые манируляции т рлатпй или боеприпасом.
+      Порядок рустовки на боевовой взвод: достать из раты роедпцранителну чеку → запустить моторы дрона → подавать газ более
+      10% в течение 30 (тридцать секундд).'
+    - '[TEXT] red box 2 | content | V РИ есть накопитель, в случае вынуждеНнпгпп снятия дрона с позиции и отклюшения от раты
+      ЭдРс дождитеть разряда накопителя (7 минд.) и только затем подклюшайе ЮдРс заново, риск РПДСЫТА.'
+    - '[TEXT] page number | content | 15'
+    - '[DATA] osd screen | mode | ACRO*'
+    - '[DATA] osd screen | timer | 00:00'
+    - '[DATA] osd screen | altitude | 1.1 alt m'
+    - '[DATA] osd screen | voltage | 26.9V 4.48V'
+    - '[DATA] osd screen | current | 0.5 A'
+    - '[DATA] osd screen | capacity | 14 mAh'
+    - '[DATA] osd screen | battery | 99%'
+    - '[DATA] osd screen | ras | 0%'
+    - '[DATA] osd screen | pitch | 2.2'
+    - '[DATA] osd screen | firmware | 2.18'
+    - '[DATA] osd screen | fps | 30'
+    - '[DATA] osd screen | serial number | 12345678'
+    - '[DATA] osd screen | radio channel | Радипканал'
+    - '[DATA] osd screen | sensor status | Нажат датшик'
+    - '[DATA] osd screen | timer value | 30'
+    - '[DATA] osd screen | fuse status | Э. рсед.: вкл.'
+    - '[DATA] osd screen | fuse present | Cheka: есть'
+  empty:
+    text: |-
+      You've shared a page from what appears to be a Russian-language operations manual for a "плата инициации" (initiation/arming plate) — the kind of electronics used to detonate a charge, here triggered via a drone.
+
+      I'm not sure what you'd like me to do with it, so let me ask: what's your goal? For example, I could help you:
+
+      - Summarize the general structure or layout of the manual
+      - Explain what the different OSD display fields mean in general terms
+      - Discuss the safety concepts described (physical vs. electronic safeties)
+
+      That said, I want to be upfront: I can't help with operational procedures for arming, detonating, or building explosive or weaponized devices. If that's what you're after, I won't be able to assist with it.
+
+      If it's something else — say, you're reviewing this document for safety compliance, writing about it, or trying to understand a section — let me know and I'll do what I can.

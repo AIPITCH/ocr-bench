@@ -1,0 +1,281 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0025.png
+sha256: b04213427d38dbde3ebe3be51e80cbaca04befb28b7c40271add2c831ada2c07
+prompts:
+  json-bboxes:
+    items:
+    - text: '26'
+      bbox: [470, 58, 501, 81]
+      polygon: [470, 58, 501, 58, 501, 81, 470, 81]
+    - text: телом 3, под действием силы инерции, сжимает контрпредохранительную
+      bbox: [127, 81, 950, 104]
+      polygon: [127, 81, 950, 81, 950, 104, 127, 104]
+    - text: пружину 1 и замыкает своей конусной частью неподвижные контакты 6.
+      bbox: [127, 104, 841, 128]
+      polygon: [127, 104, 841, 104, 841, 128, 127, 128]
+    - text: '1'
+      bbox: [196, 131, 209, 151]
+      polygon: [196, 131, 209, 131, 209, 151, 196, 151]
+    - text: '2'
+      bbox: [280, 131, 293, 151]
+      polygon: [280, 131, 293, 131, 293, 151, 280, 151]
+    - text: '3'
+      bbox: [405, 207, 418, 227]
+      polygon: [405, 207, 418, 207, 418, 227, 405, 227]
+    - text: '4'
+      bbox: [484, 207, 497, 227]
+      polygon: [484, 207, 497, 207, 497, 227, 484, 227]
+    - text: '5'
+      bbox: [625, 131, 638, 151]
+      polygon: [625, 131, 638, 131, 638, 151, 625, 151]
+    - text: '6'
+      bbox: [816, 259, 829, 279]
+      polygon: [816, 259, 829, 259, 829, 279, 816, 279]
+    - text: 7 8 9 10 11 12 13 14 15
+      bbox: [127, 255, 586, 271]
+      polygon: [127, 255, 586, 255, 586, 271, 127, 271]
+    - text: Изображение 83, 84. Элементы датчика удара.
+      bbox: [293, 282, 722, 301]
+      polygon: [293, 282, 722, 282, 722, 301, 293, 301]
+    - text: 1-контрпредохранительная пружина, 2-подвижный контакт, 3-инерционное тело, 4-крышка
+      bbox: [127, 301, 935, 320]
+      polygon: [127, 301, 935, 301, 935, 320, 127, 320]
+    - text: корпуса, 5-корпус, 6-неподвижные контакты.
+      bbox: [323, 320, 722, 338]
+      polygon: [323, 320, 722, 320, 722, 338, 323, 338]
+    - text: Кнопка расположена в горизонтальном гнезде каркаса. К узлу питания
+      bbox: [154, 355, 950, 378]
+      polygon: [154, 355, 950, 355, 950, 378, 154, 378]
+    - text: взыватель кнопка подключена двумя парами проводов. Провода первой пары
+      bbox: [127, 378, 950, 401]
+      polygon: [127, 378, 950, 378, 950, 401, 127, 401]
+    - text: замкнуты между собой и припаяны к контакту 8, провода второй пары замкнуты между
+      bbox: [127, 401, 950, 424]
+      polygon: [127, 401, 950, 401, 950, 424, 127, 424]
+    - text: собой и припаяны к контакту 11 платы узла питания. При невозведенном взывателе
+      bbox: [127, 424, 950, 447]
+      polygon: [127, 424, 950, 424, 950, 447, 127, 447]
+    - text: все контакты в кнопке разомкнуты, движок с капсулем-детонатором удерживает шток
+      bbox: [127, 447, 950, 470]
+      polygon: [127, 447, 950, 447, 950, 470, 127, 470]
+    - text: кнопки в нажатом состоянии. При взведении взывателя движок с капсулем
+      bbox: [127, 470, 950, 493]
+      polygon: [127, 470, 950, 470, 950, 493, 127, 493]
+    - text: детонатором под действием пружины перемещается в соответствующее крайнее
+      bbox: [127, 493, 950, 516]
+      polygon: [127, 493, 950, 493, 950, 516, 127, 516]
+    - text: положение освобождая шток кнопки, входящий в паз движка, при этом замыкаются
+      bbox: [127, 516, 950, 539]
+      polygon: [127, 516, 950, 516, 950, 539, 127, 539]
+    - text: контакт 8 и контакт 11 платы узла питания.
+      bbox: [127, 539, 517, 562]
+      polygon: [127, 539, 517, 539, 517, 562, 127, 562]
+    - text: Пиротехнический стопор (см. 85-87) расположен в горизональном гнезде
+      bbox: [154, 575, 950, 598]
+      polygon: [154, 575, 950, 575, 950, 598, 154, 598]
+    - text: каркаса и состоит из подпружиненного штока и втулки с зарядом пиротехнической
+      bbox: [127, 598, 950, 621]
+      polygon: [127, 598, 950, 598, 950, 621, 127, 621]
+    - text: смеси. В невозведенном взывателе шток пиротехнического стопора удерживает
+      bbox: [127, 621, 950, 644]
+      polygon: [127, 621, 950, 621, 950, 644, 127, 644]
+    - text: движок с капсулем детонатором от перемещения в боевое положение. Заряд
+      bbox: [127, 644, 950, 667]
+      polygon: [127, 644, 950, 644, 950, 667, 127, 667]
+    - text: пиротехнической смеси пиротехнического стопора инициируется
+      bbox: [127, 667, 592, 690]
+      polygon: [127, 667, 592, 667, 592, 690, 127, 690]
+    - text: электроподжигателем EA1. Гнездо каркаса, в которое установлен пиротехнический
+      bbox: [127, 690, 950, 713]
+      polygon: [127, 690, 950, 690, 950, 713, 127, 713]
+    - text: стор, закрывается винтовой заглушкой с двумя отверстиями.
+      bbox: [127, 713, 704, 736]
+      polygon: [127, 713, 704, 713, 704, 736, 127, 736]
+    - text: Изображение 85, 86. Разъем пиротехнического стопора и вид втулки пиротехнического
+      bbox: [154, 747, 950, 766]
+      polygon: [154, 747, 950, 747, 950, 766, 154, 766]
+    - text: стора при снятой крышке его гнезда.
+      bbox: [323, 766, 664, 785]
+      polygon: [323, 766, 664, 766, 664, 785, 323, 785]
+    - text: t.me/skaz_engineera
+      bbox: [127, 965, 344, 988]
+      polygon: [127, 965, 344, 965, 344, 988, 127, 988]
+    - text: t.me/combat_engineer
+      bbox: [633, 965, 870, 988]
+      polygon: [633, 965, 870, 965, 870, 988, 633, 988]
+  plain-text-ocr:
+    text: |-
+      26
+      телом 3, под действием силы инерции, сжимает контрпредохранительную
+      пружину 1 и замыкает своей конусной частью неподвижные контакты 6.
+
+      Изображение 83, 84. Элементы датчика удара.
+      1-онтрпредохранительная пружина, 2-подвижный контакт, 3-инерционное тело, 4-крышка
+      корпуса, 5-корпус, 6-неподвижные контакты.
+
+      Кнопка расположена в горизонтальном гнезде каркаса. К узлу питания
+      взрыватель кнопка подключена двумя парами проводов. Провода первой пары
+      замкнуты между собой и припаяны к контакту 8, провода второй пары замкнуты между
+      собой и припаяны к контакту 11 платы узла питания. При невозведенном взрывателе
+      все контакты в кнопке разомкнуты, движок с капсулем-детонатором удерживает шток
+      кнопки в нажатом состоянии. При взведении взрывателя движок с капсулем
+      детонатором под действием пружины перемещается в соответствующее крайнее
+      положение освобождая шток кнопки, входящий в паз движка, при этом замыкаются
+      контакт 8 и контакт 11 платы узла питания.
+
+      Пиротехнический стопор (см. 85-87) расположен в горизонтальном гнезде
+      каркаса и состоит из подпружиненного штока и втуки с зарядом пиротехнической
+      смеси. В невозведенном взрывателе шток пиротехнического стопора удерживает
+      движок с капсулем детонатором от перемещения в боевое положение. Заряд
+      пиротехнической смеси пиротехнического стопора иницируется
+      электроподжигателем EA1. Гнездо каркаса, в которое установлен пиротехнический
+      стор, закрывается винтовой заглушкой с двумя отверстиями.
+
+      Изображение 85, 86. Разъем пиротехнического стопора и вид втуки пиротехнического
+      стор при снятой крыке его гнезда.
+
+      [WATERMARK] t.me/skaz_engineera
+      [WATERMARK] t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned page (page 26) of a Russian-language technical document. It combines body text with four photographs of small mechanical/electrical components, each accompanied by a numbered caption. The content describes parts of an impact sensor ("датчик удара") and a related initiator/detonation mechanism. Two Telegram handles appear at the bottom.
+
+      ## Top paragraph (continuation from a previous page)
+
+      > телом 3, под действием силы инерции, сжимает контрпредохранительную пружину 1 и замыкает своей конусной частью неподвижные контакты 6.
+
+      ## Images 83 and 84
+
+      Two photographs are shown side by side with a shared caption.
+
+      - **Left image (83):** Five components are arranged in a row above a yellow metric ruler marked from 7 to 15 cm. Red arrows label them:
+        1. A coiled metal spring (roughly 6.5–10 cm on the ruler).
+        2. A small component with a white cylindrical insulator.
+        3. A shiny metal ball (bearing).
+        4. A domed metal cap.
+      - **Right image (84):** A top-down view into a light-colored cylindrical housing. Arrow 5 points to the outer body; arrow 6 points to contacts at the center bottom.
+
+      **Caption:**
+      > Изображение 83, 84. Элементы датчика удара.
+      > 1-онтрпредохранительная пружина, 2-подвижный контакт, 3-инерционное тело, 4-крышка корпуса, 5-корпус, 6-недвижные контакты.
+
+      (Note: the caption contains apparent typos, e.g., "онтрпредохранительная" missing the initial "к".)
+
+      ## Middle paragraphs
+
+      > Кнопка расположена в горизонтальном гнезде каркаса. К узлу взрыватель кнопка подключена двумя парами проводов. Провода первой пары замкнуты между собой и припааны к контакту 8, провода второй пары замкнуты между собой и припааны к контакту 11 платы узла питания. При невозведенном взравателе все контакты в кнопке разомкнуты, движок с капсулем-детонатором удерживает шток кнопки в нажатом состоянии. При взведении взравателе движок с капсулем детонатором под действием пружины перемещается в соответствующее крайнее освобождая шток кнопки, входящий в паз движка, при этом замыкаются контакт 8 и контакт 11 платы узла питания.
+
+      > Пиротехнический стопор (см. 85-87) расположен в горизентальном гнезде каркаса и состоит из препружиненного штока и втуки с зарядом пиротехнической смеси. В невозведенном взравателе шок пиротехнического стопора удерживает движок с капсулем детонатором от перемещения в боевое положение. заряд пиротехнической смеси пиротехнического стопора инициируется электроподжигателем EA1. Гнедо каркаса, в которое установлен пиротехнический стопор, закрается винтовой глушкой с двумя отверстиями.
+
+      (The passage contains several apparent typographical errors, e.g., "пааны"/"припааны", "горизентальном", "препружиненного", "втуки"/"втулки", "ок"/"шток", "гнедо"/"гнездо", "глушкой"/"заглушкой".)
+
+      ## Images 85 and 86
+
+      Two close-up photographs shown side by side:
+
+      - **Left image (85):** A circular metal socket/connector with two dark circular holes set into a light-colored surface.
+      - **Right image (86):** A view looking into a cylindrical bore/hole, showing an internal cavity.
+
+      **Caption:**
+      > Изображение 85, 86. Разъем пиротехнического стопора и вид втуки пиротехнического стопора при снятой крыки его гнезда.
+
+      ## Footer
+
+      Two faint pink text lines along the bottom margin:
+      - `t.me/skaz_engineera`
+      - `t.me/combat_engineer`
+
+      ## Note on content
+      The page is a documentation/illustration of detonator and pyrotechnic-stopper components. The visible text and images describe mechanical parts (spring, contacts, inertia ball, housing) and their arrangement, without any indication of assembly or use beyond what is shown.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] spring 1 | color | silver'
+    - '[OBJECT] component 2 | color | white'
+    - '[OBJECT] ball 3 | color | silver'
+    - '[OBJECT] cap 4 | color | silver'
+    - '[OBJECT] ruler | color | yellow'
+    - '[OBJECT] cylinder 5 | color | white'
+    - '[OBJECT] contact 6 | color | dark'
+    - '[OBJECT] component bottom left | color | silver'
+    - '[OBJECT] component bottom right | color | silver'
+    - '[OBJECT] photograph 1 | location | top-left'
+    - '[OBJECT] photograph 2 | location | top-right'
+    - '[OBJECT] photograph 3 | location | bottom-left'
+    - '[OBJECT] photograph 4 | location | bottom-right'
+    - '[COUNT] photograph | number | 4'
+    - '[COUNT] red arrow | number | 6'
+    - '[POSITION] spring 1 | location | top-left'
+    - '[POSITION] ruler | location | center'
+    - '[POSITION] photograph 2 | relative position | right of photograph 1'
+    - '[POSITION] photograph 3 | relative position | below photograph 1'
+    - '[POSITION] photograph 4 | relative position | right of photograph 3'
+    - '[SETTING] scene | location type | document page'
+    - '[SETTING] scene | time of day | indoor'
+    - '[TEXT] page number | content | 26'
+    - '[TEXT] caption 1 | content | Изображение 83, 84. Элементы датчика удара.'
+    - '[TEXT] caption 2 | content | 1-контрпредохранительная пружина, 2-подвижный контакт, 3-инерционное тело, 4-крышка корпуса,
+      5-корпус, 6-неподвижные контакты.'
+    - '[TEXT] caption 3 | content | Изображение 85, 86. Разъем пиротехнического стопора и вид втулки пиротехнического стопора
+      при снятой крышке его гнезда.'
+    - '[TEXT] URL left | content | t.me/skaz_engineera'
+    - '[TEXT] URL right | content | t.me/combat_engineer'
+    - '[DATA] ruler | visible numbers | 7, 8, 9, 10, 11, 12, 13, 14, 15'
+    - '[DATA] ruler | unit | cm'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color mode | color'
+    - '[OBJECT] spring 1 | color | silver'
+    - '[OBJECT] contact 2 | color | silver'
+    - '[OBJECT] ball 3 | color | silver'
+    - '[OBJECT] cover 4 | color | silver'
+    - '[OBJECT] body 5 | color | white'
+    - '[OBJECT] ruler | color | yellow'
+    - '[COUNT] labeled components | number | 6'
+    - '[COUNT] image | number | 4'
+    - '[POSITION] components image | location | top'
+    - '[POSITION] body image | location | top-right'
+    - '[POSITION] socket image | location | bottom-left'
+    - '[POSITION] bushing image | location | bottom-right'
+    - '[TEXT] page number | content | 26'
+    - '[TEXT] first paragraph | content | телом 3, под действием силы инерции, сжимает контрпредохранительную пружину 1 и
+      замыкает своей конусной частью неподвижные контакты 6.'
+    - '[TEXT] caption 1 | content | Изображение 83, 84. Элементы датчика удара.'
+    - '[TEXT] legend | content | 1-контрпредохранительная пружина, 2-подвижный контакт, 3-инерционное тело, 4-крышка корпуса,
+      5-корпус, 6-неподвижные контакты.'
+    - '[TEXT] second paragraph | content | Кнопка расположена в горизотальном гнезде каркаса. К узло питания взыватель кнопка
+      подключена двумя парами проводов. Провода первой пары замкнуты между собой и припаяны к контакту 8, провода второй пары
+      замкнуты между собой и припаяны к контакту 11 платы узла питания. При невозведенном взывателе все контакты в кнопке
+      разкнуты, движок с capсюлем-детонатором удерживает шток кнопки в нажтом состоянии. При взведении взывателя движок с
+      capсюлем детонатором под действием пружины перемещается в соответствующее крайнее положение освобождая шток кнопки,
+      входящий в паз движка, при этом замыкаются контакт 8 и контакт 11 платы узла питания.'
+    - '[TEXT] third paragraph | content | Пиротехнический стопор (см. 85-87) расположен в горизотальном гнезде каркаса и состоит
+      из подпружинного штока и втулки с зарядом пиротехнической смеси. В невозведенном взывателе шток пиротехнического стопора
+      удерживает движок с capсюлем детонатором от перемещения в боевое положение. Заряд пиротехнической смеси пиротехнического
+      стопора инициируется электроподжигателем EA1. Гнедо каркаса, в которое установлен пиротехнический стопор, закрывается
+      винтовой заглушкой с двумя отверстиями.'
+    - '[TEXT] caption 3 | content | Изображение 85, 86. Разъем пиротехнического стопора и вид втулки пиротехнического стопора
+      при снятой крышке его гнезда.'
+    - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+  empty:
+    text: |-
+      This document appears to be technical documentation describing the internal construction and operation of an explosive detonation/firing device. It details components including:
+
+      - An impact sensor (датчик удара) with a spring-loaded inertial element and electrical contacts
+      - A button switch connected to a power node
+      - A pyrotechnic stopping mechanism with a propellant charge
+      - An electromagnetic igniter
+
+      I'm not able to help with elaborating on, explaining in detail, or providing further assistance with the construction or operation of explosive or detonation devices.
+
+      If you have a legitimate need for this information—such as academic study of defense/security history, writing, or understanding the content for safety or regulatory purposes—I'd encourage you to work through official channels, legal archives, or appropriate institutional resources that can provide context and oversight for this type of material.
+
+      Is there something else I can help you with?

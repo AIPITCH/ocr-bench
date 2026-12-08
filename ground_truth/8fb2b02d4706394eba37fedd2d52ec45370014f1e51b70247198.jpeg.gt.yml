@@ -1,0 +1,262 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: 8fb2b02d4706394eba37fedd2d52ec45370014f1e51b70247198.jpeg
+sha256: 54323ae5627f8fb2b02d4706394eba37fedd2d52ec45370014f1e51b70247198
+prompts:
+  json-bboxes:
+    items:
+    - text: https://clb.ac.il/
+      bbox: [268, 60, 560, 117]
+      polygon: [268, 60, 560, 60, 560, 117, 268, 117]
+    - text: '1'
+      bbox: [808, 68, 826, 104]
+      polygon: [808, 68, 826, 68, 826, 104, 808, 104]
+    - text: Bad gateway
+      bbox: [33, 229, 233, 278]
+      polygon: [33, 229, 233, 229, 233, 278, 33, 278]
+    - text: Error code 502
+      bbox: [247, 245, 327, 266]
+      polygon: [247, 245, 327, 245, 327, 266, 247, 266]
+    - text: Visit cloudflare.com for more information.
+      bbox: [33, 285, 335, 308]
+      polygon: [33, 285, 335, 285, 335, 308, 33, 308]
+    - text: 2026-08-02 12:43:05 UTC
+      bbox: [33, 321, 213, 342]
+      polygon: [33, 321, 213, 321, 213, 342, 33, 342]
+    - text: '[WATERMARK] FREE PALESTINE'
+      bbox: [582, 366, 850, 428]
+      polygon: [582, 366, 850, 366, 850, 428, 582, 428]
+    - text: '[WATERMARK] STAND WITH PALESTINE'
+      bbox: [585, 428, 845, 456]
+      polygon: [585, 428, 845, 428, 845, 456, 585, 456]
+    - text: You
+      bbox: [153, 607, 180, 627]
+      polygon: [153, 607, 180, 607, 180, 627, 153, 627]
+    - text: Browser
+      bbox: [108, 652, 202, 678]
+      polygon: [108, 652, 202, 652, 202, 678, 108, 678]
+    - text: Working
+      bbox: [108, 688, 200, 718]
+      polygon: [108, 688, 200, 688, 200, 718, 108, 718]
+    - text: Tokyo
+      bbox: [482, 607, 520, 627]
+      polygon: [482, 607, 520, 607, 520, 627, 482, 627]
+    - text: Cloudflare
+      bbox: [447, 652, 555, 678]
+      polygon: [447, 652, 555, 652, 555, 678, 447, 678]
+    - text: Working
+      bbox: [453, 688, 545, 718]
+      polygon: [453, 688, 545, 688, 545, 718, 453, 718]
+    - text: clb.ac.il
+      bbox: [803, 607, 858, 627]
+      polygon: [803, 607, 858, 607, 858, 627, 803, 627]
+    - text: Host
+      bbox: [810, 652, 858, 678]
+      polygon: [810, 652, 858, 652, 858, 678, 810, 678]
+    - text: Error
+      bbox: [813, 688, 858, 718]
+      polygon: [813, 688, 858, 688, 858, 718, 813, 718]
+    - text: What happened?
+      bbox: [33, 823, 256, 868]
+      polygon: [33, 823, 256, 823, 256, 868, 33, 868]
+    - text: The web server reported a bad gateway error.
+      bbox: [33, 880, 357, 902]
+      polygon: [33, 880, 357, 880, 357, 902, 33, 902]
+    - text: What can I do?
+      bbox: [500, 823, 700, 868]
+      polygon: [500, 823, 700, 823, 700, 868, 500, 868]
+    - text: Please try again in a few minutes.
+      bbox: [500, 880, 740, 902]
+      polygon: [500, 880, 740, 880, 740, 902, 500, 902]
+  plain-text-ocr:
+    text: |-
+      https://clb.ac.il/
+      1
+
+      Bad gateway
+      Error code 502
+      Visit cloudflare.com for more information.
+      2026-08-02 12:43:05 UTC
+
+      [WATERMARK] FREE PALESTINE
+      STAND WITH PALESTINE
+
+      You
+      Browser
+      Working
+
+      Tokyo
+      Cloudflare
+      Working
+
+      clb.ac.il
+      Host
+      Error
+
+      What happened?
+      The web server reported a bad gateway error.
+
+      What can I do?
+      Please try again in a few minutes.
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a screenshot of a web browser displaying a Cloudflare "Bad gateway" (HTTP 502) error page for the site **https://clb.ac.il/**. A graphic featuring a Palestinian flag with political text is overlaid on the upper-right portion of the page.
+
+      ## Browser Interface (top)
+
+      - A dark purple address bar containing the URL `https://clb.ac.il/`, preceded by a shield icon with a checkmark (indicating a secure connection).
+      - A trash/delete icon on the far left and a three-dot menu icon on the far right.
+      - A tab counter showing the number "1".
+
+      ## Error Page Content
+
+      The main body is a white Cloudflare error page with the following text:
+
+      - **Heading:** "Bad gateway"
+      - **Badge:** "Error code 502"
+      - **Instruction:** "Visit cloudflare.com for more information."
+      - **Timestamp:** "2026-08-02 12:43:05 UTC"
+
+      ### Status diagram
+
+      Three icons arranged horizontally illustrate the request path, each with a status label:
+
+      1. **You** — a browser window icon with a green checkmark; labeled "Browser" / "Working" (green text).
+      2. **Tokyo** — a cloud icon with a green checkmark; labeled "Cloudflare" / "Working" (green text).
+      3. **clb.ac.il** — a server icon with a red "X"; labeled "Host" / "Error" (red text).
+
+      This indicates the browser and Cloudflare (Tokyo node) are functioning, but the destination host is failing.
+
+      ### Explanatory sections
+
+      - **"What happened?"** — "The web server reported a bad gateway error."
+      - **"What can I do?"** — "Please try again in a few minutes."
+
+      ## Overlaid graphic (upper right)
+
+      A rectangular image is placed over the page, showing:
+
+      - A Palestinian flag (red triangle on the hoist side with black, white, and green horizontal stripes) rendered in a rough brushstroke style on a black flagpole.
+      - The text **"FREE PALESTINE"** — "FREE" in red and "PALESTINE" in green.
+      - Below it, the text **"STAND WITH PALESTINE"** in black.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | screenshot'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] address bar | color | dark purple'
+    - '[OBJECT] url text | color | light gray'
+    - '[OBJECT] flag | color | red, black, white, green'
+    - '[OBJECT] free palestine banner | background color | white'
+    - '[OBJECT] free palestine text | color | red and green'
+    - '[OBJECT] working text | color | green'
+    - '[OBJECT] error text | color | red'
+    - '[OBJECT] checkmark circle | color | green'
+    - '[OBJECT] cross circle | color | red'
+    - '[TEXT] url | content | https://clb.ac.il/'
+    - '[TEXT] title | content | Bad gateway'
+    - '[TEXT] error code badge | content | Error code 502'
+    - '[TEXT] information line | content | Visit cloudflare.com for more information.'
+    - '[TEXT] timestamp | content | 2026-08-02 12:43:05 UTC'
+    - '[TEXT] label | content | You'
+    - '[TEXT] label | content | Browser'
+    - '[TEXT] status | content | Working'
+    - '[TEXT] label | content | Tokyo'
+    - '[TEXT] label | content | Cloudflare'
+    - '[TEXT] status | content | Working'
+    - '[TEXT] label | content | clb.ac.il'
+    - '[TEXT] label | content | Host'
+    - '[TEXT] status | content | Error'
+    - '[TEXT] section heading | content | What happened?'
+    - '[TEXT] description | content | The web server reported a bad gateway error.'
+    - '[TEXT] section heading | content | What can I do?'
+    - '[TEXT] description | content | Please try again in a few minutes.'
+    - '[TEXT] banner | content | FREE PALESTINE'
+    - '[TEXT] banner | content | STAND WITH PALESTINE'
+    - '[POSITION] url | location | top-center'
+    - '[POSITION] free palestine banner | location | top-right'
+    - '[POSITION] you browser section | location | left'
+    - '[POSITION] tokyo cloudflare section | location | center'
+    - '[POSITION] clb.ac.il host section | location | right'
+    - '[COUNT] status icon | number | 3'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | screenshot'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] trash icon | color | white'
+    - '[OBJECT] browser top bar | color | dark purple'
+    - '[OBJECT] url bar | color | purple'
+    - '[OBJECT] shield icon | color | white'
+    - '[OBJECT] tab | color | white'
+    - '[OBJECT] menu | color | white'
+    - '[OBJECT] flag image | color | red black white green'
+    - '[OBJECT] flag image | design | palestinian flag'
+    - '[OBJECT] status icon you | color | gray and green'
+    - '[OBJECT] status icon tokyo | color | gray and green'
+    - '[OBJECT] status icon host | color | gray and red'
+    - '[COUNT] working status | number | 2'
+    - '[COUNT] error status | number | 1'
+    - '[POSITION] trash icon | location | top-left'
+    - '[POSITION] url bar | location | top-center'
+    - '[POSITION] tab | location | top-right'
+    - '[POSITION] menu | location | top-right'
+    - '[POSITION] bad gateway heading | location | upper-left'
+    - '[POSITION] flag image | location | top-right'
+    - '[POSITION] status icon you | location | center-left'
+    - '[POSITION] status icon tokyo | location | center'
+    - '[POSITION] status icon host | location | center-right'
+    - '[POSITION] what happened | location | bottom-left'
+    - '[POSITION] what can i do | location | bottom-right'
+    - '[SETTING] image | location type | web browser'
+    - '[TEXT] url bar | content | https://clb.ac.il/'
+    - '[TEXT] bad gateway heading | content | Bad gateway'
+    - '[TEXT] error code badge | content | Error code 502'
+    - '[TEXT] info line | content | Visit cloudflare.com for more information.'
+    - '[TEXT] date | content | 2026-08-02 12:43:05 UTC'
+    - '[TEXT] tab | content | 1'
+    - '[TEXT] you label | content | You'
+    - '[TEXT] browser label | content | Browser'
+    - '[TEXT] you status | content | Working'
+    - '[TEXT] tokyo label | content | Tokyo'
+    - '[TEXT] cloudflare label | content | Cloudflare'
+    - '[TEXT] tokyo status | content | Working'
+    - '[TEXT] host label | content | clb.ac.il'
+    - '[TEXT] host role | content | Host'
+    - '[TEXT] host status | content | Error'
+    - '[TEXT] what happened heading | content | What happened?'
+    - '[TEXT] what happened description | content | The web server reported a bad gateway error.'
+    - '[TEXT] what can i do heading | content | What can I do?'
+    - '[TEXT] what can i do description | content | Please try again in a few minutes.'
+    - '[TEXT] flag text | content | FREE PALESTINE'
+    - '[TEXT] flag text | content | STAND WITH PALESTINE'
+    - '[TEXT] flag text | color | red and green'
+    - '[WATERMARK] watermark 1 | content | [unclear] (uncertain)'
+    - '[STYLE] flag image | medium | brush stroke'
+  empty:
+    text: |-
+      This is a screenshot of a **Cloudflare 502 Bad Gateway error page** for the website `https://clb.ac.il/`.
+
+      **What the page shows:**
+
+      - **Error:** Bad gateway (Error code 502)
+      - **Timestamp:** 2026-08-02 12:43:05 UTC
+      - **Connection flow diagram:**
+        - You (Browser) → **Working** ✅
+        - Tokyo (Cloudflare) → **Working** ✅
+        - clb.ac.il (Host) → **Error** ❌
+
+      **What a 502 error means:**
+      A 502 Bad Gateway occurs when a server acting as a gateway or proxy receives an invalid response from an upstream server. In this case, Cloudflare's Tokyo node connected fine, but the host server for `clb.ac.il` failed to respond properly (it may be down, overloaded, or misconfigured). The page advises trying again in a few minutes.
+
+      **Note:** There's a "FREE PALESTINE / STAND WITH PALESTINE" image with the Palestinian flag superimposed over the screenshot.
+
+      ---
+
+      A few things I can clarify if helpful:
+      - `clb.ac.il` appears to be an Israeli academic institution's domain (`.il` = Israel, `.ac` = academic)
+      - The 502 error itself is just a technical issue and isn't necessarily related to anything political
+
+      Is there something specific you'd like to know—like troubleshooting the error, or something about what's shown?

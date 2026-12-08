@@ -1,0 +1,231 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0023.png
+sha256: dda66fdb3d53bd77d6435c25db771eb574b148f01ce1e7d3339919f8cdfdcaf3
+prompts:
+  json-bboxes:
+    items:
+    - text: '24'
+      bbox: [470, 48, 492, 68]
+      polygon: [[470, 48], [492, 48], [492, 68], [470, 68]]
+    - text: Изображение 76, 77. Электронная плата узла питания (вид с двух сторон).
+      bbox: [138, 336, 816, 354]
+      polygon: [[138, 336], [816, 336], [816, 354], [138, 354]]
+    - text: Предохранительно-исполнительный механизм (См. Изображение 78-81) состоит
+      bbox: [68, 368, 940, 389]
+      polygon: [[68, 368], [940, 368], [940, 389], [68, 389]]
+    - text: из двух электроподжигателей (EA1 и EA2), электропиротехнического переключателя,
+      bbox: [68, 394, 940, 414]
+      polygon: [[68, 394], [940, 394], [940, 414], [68, 414]]
+    - text: соленоида, датчика удара, кнопки, пиротехнического стопора, самоликвидатора,
+      bbox: [68, 417, 940, 437]
+      polygon: [[68, 417], [940, 417], [940, 437], [68, 437]]
+    - text: движка с капсулем-детонатором лучевом действии.
+      bbox: [68, 442, 612, 461]
+      polygon: [[68, 442], [612, 442], [612, 461], [68, 461]]
+    - text: '2'
+      bbox: [201, 465, 211, 481]
+      polygon: [[201, 465], [211, 465], [211, 481], [201, 481]]
+    - text: '3'
+      bbox: [431, 466, 441, 482]
+      polygon: [[431, 466], [441, 466], [441, 482], [431, 482]]
+    - text: '1'
+      bbox: [491, 466, 500, 482]
+      polygon: [[491, 466], [500, 466], [500, 482], [491, 482]]
+    - text: '1'
+      bbox: [155, 636, 165, 652]
+      polygon: [[155, 636], [165, 636], [165, 652], [155, 652]]
+    - text: '4'
+      bbox: [415, 641, 425, 657]
+      polygon: [[415, 641], [425, 641], [425, 657], [415, 657]]
+    - text: '3'
+      bbox: [501, 651, 511, 667]
+      polygon: [[501, 651], [511, 651], [511, 667], [501, 667]]
+    - text: '5'
+      bbox: [791, 656, 801, 672]
+      polygon: [[791, 656], [801, 656], [801, 672], [791, 672]]
+    - text: '8'
+      bbox: [436, 691, 446, 707]
+      polygon: [[436, 691], [446, 691], [446, 707], [436, 707]]
+    - text: '6'
+      bbox: [156, 836, 166, 852]
+      polygon: [[156, 836], [166, 836], [166, 852], [156, 852]]
+    - text: '7'
+      bbox: [396, 841, 406, 857]
+      polygon: [[396, 841], [406, 841], [406, 857], [396, 857]]
+    - text: '9'
+      bbox: [776, 826, 786, 842]
+      polygon: [[776, 826], [786, 826], [786, 842], [776, 842]]
+    - text: 78-81. Каркас с элементами предохранительно-исполнительного механизма.
+      bbox: [138, 841, 828, 860]
+      polygon: [[138, 841], [828, 841], [828, 860], [138, 860]]
+    - text: 1-электропиротехнический переключатель, 2-соленоид, 3-датчик удара, 4-крышка
+      bbox: [138, 865, 845, 885]
+      polygon: [[138, 865], [845, 865], [845, 885], [138, 885]]
+    - text: втулки пиротехнической самоликвидации, 5-прижимная пластина, 6-провода
+      bbox: [75, 889, 845, 909]
+      polygon: [[75, 889], [845, 889], [845, 909], [75, 909]]
+    - text: электроподжигателя EA2, 7-крышка пиротехнического стопора, 8-электросжигатель
+      bbox: [58, 914, 850, 934]
+      polygon: [[58, 914], [850, 914], [850, 934], [58, 934]]
+    - text: EA1, 9-кнопка
+      bbox: [425, 937, 510, 957]
+      polygon: [[425, 937], [510, 937], [510, 957], [425, 957]]
+    - text: t.me/skaz_engineera
+      bbox: [128, 961, 340, 981]
+      polygon: [[128, 961], [340, 961], [340, 981], [128, 981]]
+    - text: t.me/combat_engineer
+      bbox: [635, 961, 872, 981]
+      polygon: [[635, 961], [872, 961], [872, 981], [635, 981]]
+  plain-text-ocr:
+    text: |-
+      24
+
+      Изображение 76, 77. Электронная плата узла питания (вид с двух сторон).
+
+      Предохранительно-исполнительный механизм (См. Изображение 78-81) состоит из двух электродвигателей (EA1 и EA2), электопиротехнического переключателя, соленоида, датчика удара, кнопки, пиротехнического стопора, самоликвидатора, движка с капсюлем-детонатором лучевого действия.
+
+      2
+      3
+      1
+      4
+      1
+      3
+      5
+      6
+      7
+      8
+      9
+
+      78-81. Каркас с элементами предохранительно-исполнительного механизма.
+      1-электопиротехнический переключатель, 2-солой, 3-датчик удара, 4-крышка втулки пиротехнической самоликвидации, 5-прижимная пластина, 6-проводы электродвигателя EA2, 7-крышка пиротехнического стопора, 8-электросжигатель EA1, 9-кнопка
+
+      t.me/skaz_engineera
+      t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned page (page 24) from a Russian-language technical document containing four photographs of electronic/mechanical assemblies, captions, and a labeled legend. Two images at the top show a circular printed circuit board from both sides; four images at the bottom show a cylindrical metallic component assembly with numbered red callout arrows.
+
+      ## Photographs (top row)
+
+      - **Image 76 (left):** A green, circular printed circuit board viewed from one side. It carries surface-mount components—chips, resistors, capacitors, and two prominent yellow rectangular components in the center. Multicolored wires are soldered around the perimeter.
+      - **Image 77 (right):** The same circular board shown from the reverse side, revealing two square integrated-circuit packages in the center and additional components and solder points.
+
+      **Caption:** *Изображение 76, 77. Электронная плата узла питания (вид с двух сторон).* (Images 76, 77. Electronic board of the power unit (view from both sides).)
+
+      ## Photographs (bottom row)
+
+      Four images (78–81) show a cylindrical metal frame assembly, each with red numbered arrows:
+      - **78 (top-left):** Top view of the circular assembly with cylindrical parts and wires; callouts 1, 2, 3, 4.
+      - **79 (top-right):** A brass-colored rectangular plate (callout 5) mounted on the disc, with callouts 1 and 3.
+      - **80 (bottom-left):** Cylindrical coil/motor elements with connecting wires; callouts 6, 7, 8.
+      - **81 (bottom-right):** A cylindrical element with bundled red/white wires; callout 9.
+
+      ## Text
+
+      **Introductory paragraph:**
+      > Предохранительно-исполнительный механизм (См. Изображение 78-81) состоит из двух электродвигателей (EA1 и EA2), электропиротехнического переключателя, соленоида, датчика удара, кнопки, пиротехнического стопора, самоликвидатора, движка с капсулем-детонатором лучевых действия.
+
+      **Image caption:**
+      > 78-81. Каркас с элементами предохранительно-исполнительного механизма.
+
+      **Legend (numbered):**
+      1-электронный переключатель, 2-соленоид, 3-датчик удара, 4-крышка втуки пиротехнической самоликвидации, 5-прижимная пластина, 6-проводы электродвигателя EA2, 7-крышка пиротехнического стопора, 8-электросжигатель EA1, 9-кнопка
+
+      **Footer (watermark URLs):**
+      t.me/skaz_engineera · t.me/combat_engineer
+
+      ## Note on content
+
+      The document describes the internal components of a pyrotechnic/explosive-type assembly (electromagnets, a pyrotechnic switch, solenoid, shock sensor, detonator capsule, and a self-destruct/"самоликвидатор" element). The transcription above reflects the text as printed; the quality of the source limits some word-level certainty, but all transcribed words are readable as shown.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[SETTING] page | type | document page'
+    - '[OBJECT] circuit board 1 | color | green'
+    - '[OBJECT] circuit board 2 | color | green'
+    - '[OBJECT] mechanism part 1 | color | silver'
+    - '[OBJECT] mechanism part 1 | material | metal'
+    - '[OBJECT] callout arrow | color | red'
+    - '[COUNT] circuit board | number | 2'
+    - '[COUNT] mechanism part | number | 4'
+    - '[POSITION] circuit board 1 | location | top-left'
+    - '[POSITION] circuit board 2 | location | top-right'
+    - '[POSITION] circuit board 1 | relative position | left of circuit board 2'
+    - '[POSITION] mechanism part 1 | location | center-left'
+    - '[POSITION] mechanism part 2 | location | center-right'
+    - '[POSITION] mechanism part 1 | relative position | below circuit board 1'
+    - '[POSITION] mechanism part 3 | location | bottom-left'
+    - '[POSITION] mechanism part 4 | location | bottom-right'
+    - '[TEXT] page number | content | 24'
+    - '[TEXT] page number | location | top-center'
+    - '[TEXT] image caption | content | Изображение 76, 77. Электронная плата узла питания (вид с двух сторон).'
+    - '[TEXT] image caption | location | below top images'
+    - '[TEXT] body text | content | Предохранительно-исполнительный механизм (См. Изображение 78-81) состоит из двух электроподжигателей
+      (EA1 и EA2), электропиротехнического переключателя, соленоида, датчика удара, кнопки, пиротехнического стопора, самоликвидатора,
+      движка с капсулем-детонатором лучевых действия.'
+    - '[TEXT] body text | location | center'
+    - '[TEXT] image caption bottom | content | 78-81. Каркас с элементами предохранительно-исполнительного механизма.'
+    - '[TEXT] image caption bottom | location | below bottom images'
+    - '[TEXT] legend | content | 1-электропиротехнический переключатель, 2-соленоид, 3-датчик удара, 4-крышка втуки пиротехнической
+      самоликвидации, 5-прижимная пластина, 6- провода электроподжигателя EA2, 7-крышка пиротехнического стопора, 8-электросжигатель
+      EA1, 9-кнопка'
+    - '[TEXT] legend | location | below bottom images'
+    - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark 1 | location | bottom-left'
+    - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+    - '[WATERMARK] watermark 2 | location | bottom-right'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] circuit board 1 | color | green'
+    - '[OBJECT] circuit board 2 | color | green'
+    - '[OBJECT] circuit board | shape | round'
+    - '[OBJECT] assembly housing | color | silver'
+    - '[OBJECT] housing | shape | round'
+    - '[OBJECT] metal plate | color | gold'
+    - '[OBJECT] red arrow | color | red'
+    - '[COUNT] circuit board | number | 2'
+    - '[COUNT] assembly photo | number | 4'
+    - '[POSITION] circuit board 1 | location | top-left'
+    - '[POSITION] circuit board 2 | location | top-right'
+    - '[POSITION] assembly photo 1 | location | middle-left'
+    - '[POSITION] assembly photo 2 | location | middle-right'
+    - '[POSITION] assembly photo 3 | location | bottom-left'
+    - '[POSITION] assembly photo 4 | location | bottom-right'
+    - '[TEXT] page number | content | 24'
+    - '[TEXT] caption 1 | content | Изображенния 76, 77. Элктронная плата узла питания (вид с двух сторон).'
+    - '[TEXT] paragraph | content | Пренохранительноотлительноный механизм (См. Изображенния 78-81) состоил из двух элктродподжигательятей
+      (EA1 и EA2), элктропиротехнического переключатель, соленоида, датчика удара, кнопка, пиротехнического стопора, самоликвидатора,
+      движка с капсулем-детонатором лучевого действия.'
+    - '[TEXT] caption 2 | content | 78-81. Каркас с элементами Пренохранительноотлительногоо механизм.'
+    - '[TEXT] legend | content | 1-элктропиротехнический переключатель, 2-соленоид, 3-датчик удара, 4-крышка втуки пиротехнической
+      самоликвидации, 5-примжная пластина, 6- провода элктродподжигателья EA2, 7- крышка пиротехнического стопора, 8-электросрожигатель
+      EA1, 9-кнопка'
+    - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+    - '[POSITION] page number | location | top-center'
+    - '[POSITION] caption 1 | location | below circuit boards'
+    - '[POSITION] paragraph | location | middle'
+    - '[POSITION] caption 2 | location | below assembly photos'
+    - '[POSITION] legend | location | below assembly photos'
+    - '[POSITION] watermark 1 | location | bottom-left'
+    - '[POSITION] watermark 2 | location | bottom-right'
+  empty:
+    text: |-
+      This appears to be page 24 from a technical document (in Russian) describing components of what looks like an explosive or pyrotechnic device's initiation and safety system. Specifically, it shows:
+
+      - **Images 76-77:** A printed circuit board for a power unit, shown from both sides
+      - **Images 78-81:** A framework containing the "safety-execution mechanism" with labeled components like pyrotechnic switches, a solenoid, impact sensor, electric igniters, a self-destruct mechanism, and a pyrotechnic stop
+
+      The footer references two Telegram channels (`t.me/skaz_engineera` and `t.me/combat_engineer`).
+
+      I'm not entirely sure what you'd like me to do with this, so let me ask: are you looking for a **translation** of the text, some **context** about what this is, or something else?
+
+      One caveat I want to be upfront about: if the goal is to understand how to construct, assemble, or modify an explosive or incendiary device, I can't help with that. If it's a legitimate question—historical/archival context, translation for research, understanding a document you've come across—I'm happy to help. What's the context?

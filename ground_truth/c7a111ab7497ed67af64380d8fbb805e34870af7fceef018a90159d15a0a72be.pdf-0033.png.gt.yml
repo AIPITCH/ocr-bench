@@ -1,0 +1,229 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0033.png
+sha256: 913fbc5b24d7c0d931d1b49609635e2e4003744846d52755ab16458adbc47feb
+prompts:
+  json-bboxes:
+    items:
+    - text: '34'
+      bbox: [472, 45, 501, 66]
+      polygon: [[472, 45], [501, 45], [501, 66], [472, 66]]
+    - text: Принцип действия взывателя
+      bbox: [355, 75, 653, 98]
+      polygon: [[355, 75], [653, 75], [653, 98], [355, 98]]
+    - text: В невзведенном подрывателе жало ударного механизма утоплено в отверстие
+      bbox: [65, 102, 945, 115]
+      polygon: [[65, 102], [945, 102], [945, 115], [65, 115]]
+    - text: движка детонирующего устройства (см. 107), контрпредохранительная пружина сжата.
+      bbox: [65, 120, 948, 133]
+      polygon: [[65, 120], [948, 120], [948, 133], [65, 133]]
+    - text: В этом положении жало зафиксировано чекой механического предохранителя. При
+      bbox: [65, 140, 951, 153]
+      polygon: [[65, 140], [951, 140], [951, 153], [65, 153]]
+    - text: подготовке взывателя к применению чека механического предохранителя выводится в
+      bbox: [65, 158, 948, 171]
+      polygon: [[65, 158], [948, 158], [948, 171], [65, 171]]
+    - text: боевое положение (см. изображение 110), при этом она освобождает жало, которое под
+      bbox: [65, 178, 951, 191]
+      polygon: [[65, 178], [951, 178], [951, 191], [65, 191]]
+    - text: действием контрпредохранительной пружины поднимается вверх и упирается в
+      bbox: [65, 197, 927, 210]
+      polygon: [[65, 197], [927, 197], [927, 210], [65, 210]]
+    - text: чашечку ударного механизма, продолжая при этом блокировать двигатель от
+      bbox: [65, 215, 945, 228]
+      polygon: [[65, 215], [945, 215], [945, 228], [65, 228]]
+    - text: перемещение в боевое положение.
+      bbox: [65, 235, 410, 248]
+      polygon: [[65, 235], [410, 235], [410, 248], [65, 248]]
+    - text: 109, 110. Транспортное (слева) и боевое положение чеки механического предохранителя.
+      bbox: [100, 458, 917, 475]
+      polygon: [[100, 458], [917, 458], [917, 475], [100, 475]]
+    - text: На соответствующем участке траектории полета БПЛА, с его бортовой
+      bbox: [122, 490, 948, 503]
+      polygon: [[122, 490], [948, 490], [948, 503], [122, 503]]
+    - text: электросети на контакты штекера взывателя, подключенные к проводам
+      bbox: [65, 508, 948, 521]
+      polygon: [[65, 508], [948, 508], [948, 521], [65, 521]]
+    - text: электрической цепи дальнего взвода, поступает электрический ток, приводящий к
+      bbox: [65, 528, 951, 541]
+      polygon: [[65, 528], [951, 528], [951, 541], [65, 541]]
+    - text: изнозу электроподжигателя, форс огня которое инициирует пиротехнический заряд
+      bbox: [65, 547, 948, 560]
+      polygon: [[65, 547], [948, 547], [948, 560], [65, 560]]
+    - text: во втуке замедлителя электро. После сгорания пиротехнического заряда замедлителя
+      bbox: [65, 566, 948, 579]
+      polygon: [[65, 566], [948, 566], [948, 579], [65, 579]]
+    - text: форс огня зажигает петарду усилителя, форс огня петарды зажигает заряд
+      bbox: [65, 585, 945, 598]
+      polygon: [[65, 585], [945, 585], [945, 598], [65, 598]]
+    - text: пиротехнического стопора детонирующего устройства и заряд в чашечке ударного
+      bbox: [65, 604, 951, 617]
+      polygon: [[65, 604], [951, 604], [951, 617], [65, 617]]
+    - text: механизма. После сгорания заряда в чашечке ударного механизма шток утопливается
+      bbox: [65, 623, 948, 636]
+      polygon: [[65, 623], [948, 623], [948, 636], [65, 636]]
+    - text: в чашечку, при этом жало, упораясь в чашечку, под действием
+      bbox: [102, 642, 945, 655]
+      polygon: [[102, 642], [945, 642], [945, 655], [102, 655]]
+    - text: контрпредохранительной пружины поднимается в крайнее верхное положение
+      bbox: [65, 661, 951, 674]
+      polygon: [[65, 661], [951, 661], [951, 674], [65, 674]]
+    - text: освобождая движок. После сгорания заряда пиротехнического стопора двигатель в
+      bbox: [65, 680, 948, 693]
+      polygon: [[65, 680], [948, 680], [948, 693], [65, 693]]
+    - text: ' корпусе ударного механизма движок, под действием пружины, возвращается в боевое'
+      bbox: [65, 699, 951, 712]
+      polygon: [[65, 699], [951, 699], [951, 712], [65, 712]]
+    - text: положение, при этом капсуль-детонатор становится на одну линию с жалом и
+      bbox: [65, 718, 945, 731]
+      polygon: [[65, 718], [945, 718], [945, 731], [65, 731]]
+    - text: детонатором. Взыватель взведен. Взаимрасположение элементов взведенного
+      bbox: [65, 737, 951, 750]
+      polygon: [[65, 737], [951, 737], [951, 750], [65, 750]]
+    - text: взывателя приведено на изображении 111.
+      bbox: [65, 756, 410, 769]
+      polygon: [[65, 756], [410, 756], [410, 769], [65, 769]]
+    - text: При ударе площадки ударного механизма в препятствие стержням, на котором
+      bbox: [122, 780, 948, 793]
+      polygon: [[122, 780], [948, 780], [948, 793], [122, 793]]
+    - text: закреплена площадка, толкает ударник, ударник через шток и чашечку, толкает жало,
+      bbox: [65, 799, 948, 812]
+      polygon: [[65, 799], [948, 799], [948, 812], [65, 812]]
+    - text: сжимает контрпредохранительную пружину и накаливает капсуль-детонатор,
+      bbox: [65, 818, 948, 831]
+      polygon: [[65, 818], [948, 818], [948, 831], [65, 831]]
+    - text: вызывая его взрыв. Взрыв капсуля-детонатора в движке вызывает взрыв детонатора
+      bbox: [65, 837, 951, 850]
+      polygon: [[65, 837], [951, 837], [951, 850], [65, 850]]
+    - text: взывателя, иничирующий взрыв детонатора боевой части.
+      bbox: [65, 856, 683, 869]
+      polygon: [[65, 856], [683, 856], [683, 869], [65, 869]]
+    - text: t.me/skaz_engineera
+      bbox: [122, 968, 345, 988]
+      polygon: [[122, 968], [345, 968], [345, 988], [122, 988]]
+    - text: t.me/combat_engineer
+      bbox: [640, 968, 878, 988]
+      polygon: [[640, 968], [878, 968], [878, 988], [640, 988]]
+  plain-text-ocr:
+    text: |-
+      34
+
+      Принцип действия взрывателя
+
+      В невзведенном подрывателе жало ударного механизма утоплено в отверстие движка детонирующего устройства (см. 107), контрпредохранительная пружина сжата. В этом положении жало зафиксировано чекой механического предохранителя. При подготовке взрывателя к применению чека механического предохранителя выводится в боевое положение (см. изображение 110), при этом она освобождает жало, которое под действием контрпредохранительной пружины поднимается вверх и упирается в чашечку ударного механизма, продолжая при этом блокировать двигатель от перемещение в боевое положение.
+
+      109, 110. Транспортное (слева) и боевое положение чеки механического предохранителя.
+
+      На соответствующем участке траектории полета БПЛА, с его бортовой электросети на контакты штекера взрывателя, подключенные к проводам электрической цепи дальнего взвода, поступает электрический ток, приводящий к износу электроподжигателя, форс огня которого инициирует пиротехнический заряд во втулке замедителя электро. После сгорания пиротехнического заряда замедителя форс огня зажигает петарду усилителя, форс огня петарды зажигает заряд пиротехнического стопора детонирующего устройства и заряд в чашечке ударного механизма. После сгорания заряда в чашечке ударного механизма шток утапливается в чашечку, при этом жало, упираясь в чашечку, под действием контрпредохранительной пружины поднимается в крайнее верхнее положение освобождая движок. После сгорания заряда пиротехнического стопора двигатель в корпусе ударного механизма движок, под действием пружины, возвращается в боевое положение, при этом капсуль-детонатор становится на одну линию с жалом и детонатором. Взрыватель взведен. Взаимарасположение элементов взведенного взрывателя приведено на изображении 111.
+
+      При ударе площадки ударного механизма в препятствие стержням, на котором закреплена площадка, толкает ударник, ударник через шток и чашечку, толкает жало, сжимает контрпредохранительную пружину и накаывает капсуль-детонатор, вызывая его взрыв. Взрыв капсуля-детонатора в движке вызывает взрыв детонатора взрывателя, инициирующий взрыв детонатора боевой части.
+
+      t.me/skaz_engineera
+      t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned page (page 34) of a Russian-language technical document describing the operating principle of a detonator/initiator (взыватель). The page contains a heading, three body paragraphs, two side-by-side color photographs, an image caption, and two footer URLs. The topic is pyrotechnic/mechanical fusing mechanisms.
+
+      ## Text (transcribed in reading order)
+
+      **Page number:** 34
+
+      **Heading (italic):** *Принцип действия взывателя*
+
+      **Paragraph 1:**
+      > В незведенном подрывателе жало ударного механизма утоплено в отверстие движка детонирующего устройства (см. 107), контрпредохранительная пружина сжата. В этом положении жало зафиксировано чекой механического предохранителя. При подготовке взывателя к применению чека механического предохранителя выводится в боевое положение (см. изображение 110), при этом она освобождает жало, которое под действием контрпредохранительной пружины поднимается вверх и упирается в чашечку ударного механизма, продолжая при этом блокировать двигатель от перемещение в боевое положение.
+
+      **Image caption:**
+      > 109, 110. Транспортное (слева) и боевое положение чеки механического предохранителя.
+
+      **Paragraph 2:**
+      > На соответствующем участке траектории полета БПЛА, с его бортовой электросети на контакты штекера взывателя, подключенные к проводам электрической цепи дального взвода, поступает электрический ток, приводящий к износу электроподжигателя, форс огня которого инициирует пиротехнический заряд во втуке замедлителя электро. После сгорания пиротехнического заряда замедлителя форс огня зажигает петарду усилителя, форс огня петарды зажигает заряд пиротехнического стопора детонирующего устройства и заряд в чашечке ударного механизма. После сгорания заряда в чашечке ударного механизма шток утапливается в чашечку, при этом жало, упирясь в чашечку, под действием контрпредохранительной пружины поднимается в крайнее верхнее освобождая движок. После сгорания заряда пиротехнического стопора двигатель в корпусе ударного механизма движок, под действием пружины, возвращается в боевое положение, при этом капсуль-детонатор становится на одну линию с жалом и детонатором. Взыватель взведен. Взаимрасположение элементов взведенного взывателя приведено на изображении 111.
+
+      **Paragraph 3:**
+      > При ударе площадки ударного механизма в препятствие стержнем, на котором закреплена площадка, толкает ударник, ударник через шток и чашечку, толкает жало, сжимает контрпредохранительную пружину и накаывает капсуль-детонатор, вызывая его взрыв. Взрыв капсуля-детонатора в движке вызывает взрыв детонатора взывателя, инициирующий взрыв детонатора боевой части.
+
+      **Footers (bottom of page):**
+      - Left: `t.me/skaz_engineera`
+      - Right: `t.me/combat_engineer`
+
+      *(Note: The transcription reflects spelling/typos as printed, e.g. "незведенном", "дального", "втуке", "взаимрасположение".)*
+
+      ## Photographs
+
+      Two rectangular color photos are placed side by side, each showing a top-down view of the interior of a shallow, circular metal housing (a detonator/initiator body).
+
+      - **109 (left):** Shows the device in "transport" position. A central white component with a red dot is visible within a dark concentric ring; a threaded cylindrical connector protrudes from the upper-right side of the housing.
+      - **110 (right):** Shows the "battle" (armed) position of the same mechanism. The interior appears visually similar, with the same central element and the protruding connector on the upper right.
+
+      ## Notable observations
+
+      - The text contains references to figures not shown on this page ("изображение 111"), indicating this is an excerpt from a larger document.
+      - A faint watermark or logo is partially visible in the upper-right corner of the page.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] photograph 1 | relative size | small'
+    - '[OBJECT] photograph 2 | relative size | small'
+    - '[OBJECT] device 1 | color | silver'
+    - '[OBJECT] device 1 | material | metal'
+    - '[OBJECT] device 2 | color | silver'
+    - '[OBJECT] device 2 | material | metal'
+    - '[OBJECT] pin 1 | color | silver'
+    - '[OBJECT] pin 2 | color | silver'
+    - '[COUNT] photograph | number | 2'
+    - '[POSITION] photograph 1 | location | center'
+    - '[POSITION] photograph 2 | location | center-right'
+    - '[POSITION] photograph 1 | relative position | left of photograph 2'
+    - '[SETTING] page | location type | document page'
+    - '[TEXT] page number | content | 34'
+    - '[TEXT] heading | content | Принцип действия взрывателя'
+    - '[TEXT] caption | content | 109, 110. Транспортное (слева) и боевое положение чеки механического предохранителя.'
+    - '[TEXT] footer left | content | t.me/skaz_engineera'
+    - '[TEXT] footer right | content | t.me/combat_engineer'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] device 1 | color | silver'
+    - '[OBJECT] device 2 | color | silver'
+    - '[COUNT] device | number | 2'
+    - '[POSITION] device 1 | location | center-left'
+    - '[POSITION] device 2 | location | center-right'
+    - '[POSITION] device 1 | location | left of device 2'
+    - '[TEXT] page number | content | 34'
+    - '[TEXT] heading | content | Принцип действия взывателя'
+    - '[TEXT] caption | content | 109, 110. Транспортное (слева) и боевое положение чки механического предохранителя.'
+    - '[TEXT] watermark left | content | t.me/skaz_engineera'
+    - '[TEXT] watermark right | content | t.me/combat_engineer'
+    - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+  empty:
+    text: |-
+      I can see this is page 34 of a Russian-language technical book describing the operating principle of an explosive initiator (взрыватель) used in what appears to be a UAV/drone warhead. There's no specific question, so let me offer what's most useful.
+
+      ## Summary of the content
+
+      The page describes a **firing/arming sequence** for a pyrotechnic-mechanical detonator:
+
+      1. **Unarmed (transport) position** — a latch/needle (жало) is held down and fixed by a mechanical safety clip (чека), blocking the movement mechanism (движок).
+
+      2. **Arming** — during flight, current from the drone's electrical network triggers an electro-igniter → pyrotechnic delay charge → booster petard → pyrotechnic stop. The burning frees the moving parts, and the initiator becomes "armed" (all components aligned on one line).
+
+      3. **Detonation** — on impact against an obstacle, the platform drives the striker (ударник), which compresses the spring and fires the capsule-detonator, initiating the warhead detonator.
+
+      The images (109, 110) show the transport vs. combat position of the safety clip.
+
+      ---
+
+      **How can I help?** I can:
+      - 📖 **Translate** the full text into English (or another language)
+      - 🔍 **Explain** any specific part of the mechanism in more detail
+      - 📝 **Summarize** or restructure the content
+      - ❓ **Answer questions** you have about it
+
+      Just let me know what you need.

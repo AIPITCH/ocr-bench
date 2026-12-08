@@ -1,0 +1,51 @@
+# ocr-bench ground truth (schema v1), generated from 1796720431_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: 48b1a7a41d45ff48b735b39afb9ce977437bad7ebea9ee0a6015820182673330.pdf-0006.png
+sha256: 8d66ea6773afc7be5222d321f707a9aab025d1b72780b2df0a25d6413bb3f094
+prompts:
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | artwork'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] drone | color | blue'
+    - '[OBJECT] logo | color | multicolor'
+    - '[OBJECT] logo | shape | letter M'
+    - '[COUNT] drone | number | 1'
+    - '[COUNT] logo | number | 1'
+    - '[POSITION] drone | location | bottom-right'
+    - '[POSITION] logo | location | top-right'
+    - '[POSITION] drone | relative position | below body text'
+    - '[SETTING] poster | location type | graphic design'
+    - '[TEXT] heading | content | Вижу БПЛА! Что делать?'
+    - '[TEXT] title | content | УПАЛ — НЕ ПОДХОДИ!'
+    - '[TEXT] body | content | Если видите упавший беспилотник, ни в коем случае не подходите к нему. Он может взорваться
+      даже от приближения смартфона — почувствует сигнал и может \"бахнуть\". Поэтому уговорите свой интерес, вернитесь к
+      предыдущему пункту и сообщите информацию на 112. Ну и предупреждайте окружающих, что туда ходить не стоит!'
+    - '[TEXT] footer | content | mashroom'
+    - '[LIMITATION] poster | obstruction | wrinkles on paper surface'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color mode | color'
+    - '[OBJECT] drone 1 | color | blue'
+    - '[OBJECT] drone 2 | color | blue'
+    - '[OBJECT] logo | color | multicolor'
+    - '[COUNT] drone | number | 2'
+    - '[POSITION] body | location | center'
+    - '[POSITION] bottom text | location | bottom'
+    - '[POSITION] drone 1 | location | bottom-center'
+    - '[POSITION] drone 2 | location | center'
+    - '[POSITION] heading | location | upper-center'
+    - '[POSITION] logo | location | top-right'
+    - '[POSITION] top line | location | top'
+    - '[ACTION] drone 1 | pose | upside down'
+    - '[TEXT] body | content | Если видите упавший беспилотник, ни в коме случае не подходите к нему. Он может взорваться
+      даже от приближения смартфона – почувствует сигнал и может “бахнуть”. Помомую угомоните свой интерес, вернитесь к предыдущему
+      пункту и сообщите информацию на 112. Ну и предупереждайте окружающих, что тудк ходить не стоит!'
+    - '[TEXT] bottom text | content | mashroom'
+    - '[TEXT] heading | content | УПАЛ — НЕ ПОДХОДИ!'
+    - '[TEXT] top line | content | Бижу ВПЛА! Что делать?'
+    - '[STYLE] poster | medium | graphic design'
+    - '[STYLE] poster | dominant colors | blue and cream'

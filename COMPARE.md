@@ -1,0 +1,221 @@
+# Comparison with a ground truth (`compare.py`)
+
+`compare.py` takes one or more run reports written by `run.py`
+(`run_results/<ts>_run_results.json`) and a ground truth (see
+[GROUND_TRUTH.md](GROUND_TRUTH.md)), scores every model answer against the
+reference written for the same image and prompt, and writes a comparison
+report.
+
+## Installation
+
+The `embeddinggemma2`, `bertscore` and `spice` metrics use the
+`embeddinggemma2`, `bertscore` and `spice` modules of ocr_hub, which have their
+own environments (`ocr_hub/models/embeddinggemma2`, `ocr_hub/models/bertscore`,
+`ocr_hub/models/spice`, created by `make setup_ocr_hub`). The `bertscore` and
+`spice` modules have the ocr_hub `comparison` capability: they are only usable
+by `compare.py` (`run.py` does not offer them).
+
+ocr_hub must be running during `evaluate` (`make start_ocr_hub`, see
+[EVAL.md](EVAL.md)); its URL is the `hub_url` option of each metric (default
+`http://127.0.0.1:8080`, e.g.  `-s embeddinggemma2.hub_url=http://host:8080`.
+The model id / type, device, dtype and the other load-time settings are options
+of the hub modules (`ocr_hub/llama-swap/models.d/*.yaml`).
+Other metrics are available in `ocr_eval/plugins` (e.g. `--plugin
+ocr_eval/plugins/cer_metric.py -M cer`).
+
+The first run after ocr_hub start downloading required models from Hugging Face
+
+## Usage
+
+```bash
+# Create ground-truth skeletons (one YAML per image), pre-filled with a model's answers as drafts:
+./compare.py init-gt -f run_results/1764686400_run_results.json -o ground_truth/ --from-model glm-ocr:latest
+
+# Check the references and remove the "draft: true" markers:
+./compare.py validate-gt -g ground_truth/ -f run_results/1764686400_run_results.json --accept-drafts
+
+# Or take a model's answers as the ground truth:
+./compare.py report-to-gt -f run_results/1764686400_run_results.json -o ground_truth/ --model glm-ocr:latest
+
+# Create a comparison report
+./compare.py evaluate -f run_results/1764686400_run_results.json -g ground_truth/ -o eval_results/
+```
+
+`evaluate` options:
+
+| Option | Effect |
+|---|---|
+| `-f A.json [B.json ...]` | one or more run reports (results of the same model are pooled) |
+| `-g DIR_OR_FILE ...` | ground truth |
+| `-o DIR`, `-n STEM` | output directory (default `eval_results/`) and file stem (default `<run ids>_comparison`) |
+| `-M NAME` (repeatable) | metrics to run, in order; default `embeddinggemma2`, `bertscore` (add `-M spice`, or use `-c compare_metrics.yml`, for SPICE) |
+| `-c compare_metrics.yml` | metric options and text normalisation (see the commented file) |
+| `-s METRIC.OPTION=VALUE` | override one option, e.g. `-s bertscore.idf=true` |
+| `--plugin FILE.py\|module` | load extra metrics |
+| `--models`, `--prompts`, `--files` | comma-separated filters |
+| `--failures empty\|skip` | error/timeout results scored as empty answers (default, so failing is penalised) or left out |
+| `--include-drafts` | also use references still marked `draft: true` |
+| `--ignore-hash` | keep references whose image sha256 changed |
+| `--force` | run despite ground-truth validation errors |
+
+Results whose references are all still `draft: true` are not evaluated: they
+are counted in the "Draft only" column of the coverage table and listed (image
+and prompt) in a warning. When nothing is left to evaluate, `evaluate` says how
+many results had no ground truth, draft references only or a changed image.
+
+`validate-gt` options:
+
+| Option | Effect |
+|---|---|
+| `-g DIR_OR_FILE ...` | ground truth to check |
+| `-f A.json ...` | also check it against run reports (images, prompts, sha256) |
+| `--accept-drafts` | once the references are reviewed: remove their `draft: true` lines (and the init-gt header about them) from the files, if the ground truth is valid. Comments and layout are kept; a file is left untouched (with a warning) if the edit would change anything else |
+
+Other commands: `list-metrics` (with options and defaults), `list-formats`.
+
+### Converting a run report to a ground truth
+
+`report-to-gt` turns the answers of one model of a run report into a ground
+truth, ready to be used by `evaluate` (for example the run of a trusted
+reference model, or a report whose answers were corrected by hand):
+
+```bash
+./compare.py report-to-gt -f run_results/1764686400_run_results.json -o ground_truth/ --model glm-ocr:latest
+```
+
+| Option | Effect |
+|---|---|
+| `-f A.json` | the run report to convert |
+| `-o DIR_OR_FILE` | directory (one `<image>.gt.yml` per image + `_prompt_specs.yml`) or a single `.yml` file |
+| `--model NAME` | model whose answers become the references; optional when the run holds a single model |
+| `--iteration N` | iteration to take (default: the first successful one) |
+| `--draft` | mark the references `draft: true`, to be reviewed before use |
+| `--prompts`, `--files` | comma-separated filters |
+| `--force` | overwrite existing files |
+
+Each answer is parsed with the format of its prompt and written in the
+reference schema of that format (items with their valid boxes, fact lines).
+Answers that do not follow the format (reported as warnings) are kept as plain
+text; failed runs (error/timeout) give no reference. Image and prompt sha256
+are copied from the report, and the result is validated (exit code 1 on
+errors). It differs from `init-gt --from-model`, which always writes drafts
+and also creates empty skeletons for missing answers.
+
+## Metrics
+
+| Metric | Measures | Values | Notes |
+|---|---|---|---|
+| `embeddinggemma2` | overall semantic similarity | `cosine` | [EmbeddingGemma 2](https://huggingface.co/google/embeddinggemma-2) (Gemma 4 based, 768-d, 8K-token context, 100+ languages). Both texts embedded with the symmetric `STS` prompt (`task: sentence similarity \| query: `), mean pooled and L2-normalised; cosine of the two. Computed by ocr_hub's `embeddinggemma2` module (`/v1/embeddings`). Robust to wording/layout, lenient on missing details. Values are anisotropic: unrelated texts still get about 0.6 to 0.8, so compare models with each other. |
+| `bertscore` | token-level semantic alignment | `f1` (primary), `precision`, `recall` | Greedy matching of contextual token embeddings ([Zhang et al. 2020](https://github.com/Tiiiger/bert_score)). Precision: is what the model wrote in the reference (hallucinations lower it). Recall: is the reference covered (omissions lower it). Default encoder `xlm-roberta-large` layer 17 (multilingual). Same numbers as `bert_score` on texts up to 512 tokens; longer pages use sliding windows instead of being truncated (`long_text: truncate` gives the original behaviour). Optional `idf` and `rescale_with_baseline` (+ `lang`). Computed by ocr_hub's `bertscore` module (`/v1/compare`); the encoder (`model_type`, `num_layers`) is set in `ocr_hub/llama-swap/models.d/bertscore.yaml`. |
+| `spice` | objects, attributes and relations | `f1` (primary), `precision`, `recall` | [SPICE](https://github.com/peteanderson80/SPICE) (Anderson et al. 2016): both texts are parsed into scene graphs, i.e. semantic tuples (`(car)`, `(car, red)`, `(car, park in, street)`), and the tuples are matched (same lemma or WordNet synonym). Precision: share of the tuples of the answer found in the reference. Recall: matched tuples over the tuples of the reference. Python port of the Java original, with spaCy (`en_core_web_lg`) instead of Stanford CoreNLP and NLTK's WordNet instead of Meteor's: close to, not identical to, the original scores (Pearson 0.95 on SPICE's own 1000-caption test set). Designed for English captions: it ignores word order and most numbers, and on other languages only lemmas can match. `synsets: false` matches exact lemmas only (`-noSynsets`), `subset` scores only `object`, `attribute`, `relation`, `color`, `count` or `size` tuples (`-subset`; 0 when the reference has none). Not run by default. Computed by ocr_hub's `spice` module (`/v1/compare`); the spaCy model is set in `ocr_hub/llama-swap/models.d/spice.yaml`. |
+
+All metrics see the canonical text of the answer and of the reference (see
+output formats in GROUND_TRUTH.md) after normalisation (NFC, trimming,
+removal of a Markdown fence wrapping the whole answer; configurable).
+
+Edge cases: an empty answer, or a failed run with `--failures empty`, scores 0
+(both texts empty scores 1). With several references, the best one per metric
+counts (its index is recorded in `best_reference`).
+
+## Comparison report
+
+Four files in the output directory:
+
+- `<stem>.md`: human summary. Metric settings, coverage, warnings, then, for
+  every prompt (in `prompts.yml` order), a ranking of the models with mean ± std
+  across images of every metric value, run success rate, format compliance
+  (`Format OK`: valid JSON / fact lines for structured prompts) and average time
+  per image, followed by a per-image matrix (± = spread over iterations,
+  ⚠ = a failed iteration).
+- `<stem>.html`: the same summary as a standalone web page (one file, no
+  external resources, light/dark theme): coverage cards, warnings, metrics,
+  then for every prompt the model ranking and the per-image matrix with scores
+  coloured from worst (red) to best (green) over the metric range, and a
+  collapsed table of all samples (scores, status, beginning of the answer,
+  parsing notes). Click a column header to sort a table.
+- `<stem>.json`: everything, for further processing: inputs (paths + sha256 of
+  run reports and ground truth), settings, metric descriptions with resolved
+  configuration, counts, warnings, `summary` (per prompt and model), `per_file`
+  (per prompt, model and image, aggregated over iterations), and `samples`
+  (one per run result: scores, chosen reference, parsing notes, answer preview).
+- `<stem>_samples.csv`: one row per run result and one column per metric value.
+
+Aggregation: iterations are averaged per image first, then images are averaged
+per (prompt, model), so every image weighs the same whatever the number of
+iterations. Ranks are computed per prompt on the first metric's primary value
+(and stored for every metric in the JSON).
+
+## Adding a metric
+
+A metric is a class registered in `ocr_eval.metrics`:
+
+```python
+from ocr_eval.metrics import Metric, register_metric
+
+@register_metric
+class MyMetric(Metric):
+    name = "my_metric"                 # -M my_metric, key in configs and reports
+    label = "MyMetric"
+    description = "what it measures"
+    primary = "score"                  # used for ranking / best reference
+    values = ("score", "detail")       # every value returned per pair
+    higher_is_better = True
+    value_range = (0.0, 1.0)
+    formats = None                     # or e.g. ("bbox_items",) to restrict to some prompts
+    text_only = True                   # False if you read pair.candidate.data / pair.reference.data
+    default_config = {"model_id": "org/model", "device": "auto"}   # options accepted from configs
+
+    def setup(self):                   # load models once, lazily (only if something must be scored)
+        ...
+
+    def compute(self, pairs):          # pairs: list[Pair] -> list of {value: float}
+        return [{"score": ..., "detail": ...} for p in pairs]
+
+    def teardown(self):                # free memory before the next metric
+        ...
+```
+
+Each `Pair` gives `candidate_text` / `reference_text` (normalised canonical
+text), `candidate` / `reference` (`Parsed` objects with `.data`: items with
+boxes, fact dicts...) and `meta` (model, file, prompt, format, iteration,
+run id). Degenerate pairs (empty texts) never reach `compute()`; override
+`empty_values()` to change that.
+
+Then either:
+
+- put it in a file and pass `--plugin path/to/file.py` (see
+  `ocr_eval/plugins/cer_metric.py`, a CER/WER metric):
+  `./compare.py evaluate ... --plugin ocr_eval/plugins/cer_metric.py -M embeddinggemma2 -M bertscore -M cer`
+- add it to `ocr_eval/metrics/` and import it in `ocr_eval/metrics/__init__.py`
+  (and in `DEFAULT_METRICS` to run it by default),
+- or ship it in a package exposing an entry point in group `ocr_eval.metrics`.
+
+Nothing else changes: reports get new columns automatically.
+
+## Adding a prompt or an output format
+
+- New prompt returning free text: nothing to do, write references under its name.
+- New prompt returning one of the existing structures: add `format: <name>` to
+  it in `prompts.yml`.
+- New structure: subclass `ocr_eval.formats.OutputFormat` (`parse_response`,
+  `parse_reference`, `validate_reference`, `skeleton`) and decorate it with
+  `@register_format`.
+
+## Code layout
+
+```
+compare.py              command line entry point
+compare_metrics.yml     commented metric / normalisation configuration
+ocr_eval/
+  report.py             run report loader
+  groundtruth.py        ground-truth format, loading, validation, integrity checks
+  formats.py            output formats (text, bbox_items, fact_lines, fact_json)
+  textutil.py           JSON recovery, normalisation
+  metrics/base.py       Metric / Pair API
+  metrics/__init__.py   registry, plugin loading
+  metrics/embeddinggemma2.py, metrics/bertscore.py, metrics/spice.py
+                        (clients of ocr_hub's embeddinggemma2, bertscore and spice modules)
+  engine.py             pairing, scoring (deduplicated), aggregation
+  render.py             JSON / Markdown / HTML / CSV
+  cli.py                sub-commands
+```

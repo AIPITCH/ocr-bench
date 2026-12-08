@@ -1,0 +1,396 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0017.png
+sha256: 5373b3d15eae8b3ec2674dcf341d78312c1349cd251b5cfd1b7ac9faf2098b4b
+prompts:
+  json-bboxes:
+    items:
+    - text: '18'
+      bbox: [385, 45, 415, 62]
+      polygon: [[385, 45], [415, 45], [415, 62], [385, 62]]
+    - text: СТРОЕНИЕ И ПРИНЦИП ДЕЙСТВИЯ ПОДРЕВАТЕЛЕЙ БОЕВЫХ
+      bbox: [130, 72, 870, 92]
+      polygon: [[130, 72], [870, 72], [870, 92], [130, 92]]
+    - text: ЧАСТЕЙ
+      bbox: [320, 95, 530, 115]
+      polygon: [[320, 95], [530, 95], [530, 115], [320, 115]]
+    - text: По состоянию на начало марта 2025 г. для снаряжения приведенных выше
+      bbox: [75, 115, 960, 132]
+      polygon: [[75, 115], [960, 115], [960, 132], [75, 132]]
+    - text: 'боевых частей применяются следующие взрыватели:'
+      bbox: [70, 135, 600, 152]
+      polygon: [[70, 135], [600, 135], [600, 152], [70, 152]]
+    - text: '- электромеханический взрыватель;'
+      bbox: [95, 158, 490, 175]
+      polygon: [[95, 158], [490, 158], [490, 175], [95, 175]]
+    - text: '- взрыватель «493М»;'
+      bbox: [95, 178, 350, 195]
+      polygon: [[95, 178], [350, 178], [350, 195], [95, 195]]
+    - text: '- взрыватель «УЗ»;'
+      bbox: [95, 198, 320, 215]
+      polygon: [[95, 198], [320, 198], [320, 215], [95, 215]]
+    - text: '- электронный взрыватель с предупредительно-исполнительным механизмом'
+      bbox: [95, 218, 965, 235]
+      polygon: [[95, 218], [965, 218], [965, 235], [95, 235]]
+    - text: «НУ-17».
+      bbox: [130, 238, 245, 255]
+      polygon: [[130, 238], [245, 238], [245, 255], [130, 255]]
+    - text: Электромеханический взрыватель(см. 58-60) является донным взрывателем
+      bbox: [70, 258, 965, 275]
+      polygon: [[70, 258], [965, 258], [965, 275], [70, 275]]
+    - text: инерционного действия и применяется для снаряжения проникающей фугасной боевой
+      bbox: [55, 278, 965, 295]
+      polygon: [[55, 278], [965, 278], [965, 295], [55, 295]]
+    - text: части и кумулявного предзаряда тандемной боевой части.
+      bbox: [55, 298, 675, 315]
+      polygon: [[55, 298], [675, 298], [675, 315], [55, 315]]
+    - text: '1'
+      bbox: [253, 315, 263, 330]
+      polygon: [[253, 315], [263, 315], [263, 330], [253, 330]]
+    - text: '2'
+      bbox: [338, 315, 348, 330]
+      polygon: [[338, 315], [348, 315], [348, 330], [338, 330]]
+    - text: '3'
+      bbox: [453, 315, 463, 330]
+      polygon: [[453, 315], [463, 315], [463, 330], [453, 330]]
+    - text: '4'
+      bbox: [678, 315, 688, 330]
+      polygon: [[678, 315], [688, 315], [688, 330], [678, 330]]
+    - text: '[WATERMARK] Plombe'
+      bbox: [380, 395, 540, 425]
+      polygon: [[380, 395], [540, 395], [540, 425], [380, 425]]
+    - text: P1
+      bbox: [195, 385, 225, 415]
+      polygon: [[195, 385], [225, 385], [225, 415], [195, 415]]
+    - text: Изображение 58. Электромеханический взрыватель.
+      bbox: [265, 470, 735, 490]
+      polygon: [[265, 470], [735, 470], [735, 490], [265, 490]]
+    - text: 1-детонирующее устройство, 2-соединяющая муфта, 3-корпус узла взвода, 4-крышка корпуса
+      bbox: [195, 492, 905, 509]
+      polygon: [[195, 492], [905, 492], [905, 509], [195, 509]]
+    - text: узла взведения
+      bbox: [420, 512, 555, 529]
+      polygon: [[420, 512], [555, 512], [555, 529], [420, 529]]
+    - text: Детонатор состоит из детонирующего устройства, ударного механизма и узла
+      bbox: [120, 532, 965, 552]
+      polygon: [[120, 532], [965, 532], [965, 552], [120, 552]]
+    - text: звода.
+      bbox: [55, 555, 120, 572]
+      polygon: [[55, 555], [120, 555], [120, 572], [55, 572]]
+    - text: Детонирующее устройство(см. изображение 59-62) состоит из корпуса, движка
+      bbox: [95, 575, 965, 595]
+      polygon: [[95, 575], [965, 575], [965, 595], [95, 595]]
+    - text: с капсулем-детонатором накольного типа, передаточного заряда, и анкерного
+      bbox: [55, 598, 965, 615]
+      polygon: [[55, 598], [965, 598], [965, 615], [55, 615]]
+    - text: временного механизма.
+      bbox: [55, 618, 295, 635]
+      polygon: [[55, 618], [295, 618], [295, 635], [55, 635]]
+    - text: '1'
+      bbox: [90, 725, 100, 740]
+      polygon: [[90, 725], [100, 725], [100, 740], [90, 740]]
+    - text: '2'
+      bbox: [290, 760, 300, 775]
+      polygon: [[290, 760], [300, 760], [300, 775], [290, 775]]
+    - text: '3'
+      bbox: [305, 650, 315, 665]
+      polygon: [[305, 650], [315, 650], [315, 665], [305, 665]]
+    - text: '4'
+      bbox: [425, 650, 435, 665]
+      polygon: [[425, 650], [435, 650], [435, 665], [425, 665]]
+    - text: '5'
+      bbox: [375, 760, 385, 775]
+      polygon: [[375, 760], [385, 760], [385, 775], [375, 775]]
+    - text: '[WATERMARK] QC.OK'
+      bbox: [545, 685, 630, 715]
+      polygon: [[545, 685], [630, 685], [630, 715], [545, 715]]
+    - text: '[WATERMARK] Iq'
+      bbox: [750, 665, 780, 695]
+      polygon: [[750, 665], [780, 665], [780, 695], [750, 695]]
+    - text: Изображение 59, 60. Детонирущее
+      bbox: [145, 772, 450, 789]
+      polygon: [[145, 772], [450, 772], [450, 789], [145, 789]]
+    - text: устройство(вид боку и со стороны ударного
+      bbox: [95, 792, 450, 809]
+      polygon: [[95, 792], [450, 792], [450, 809], [95, 809]]
+    - text: механизма).
+      bbox: [80, 812, 180, 829]
+      polygon: [[80, 812], [180, 812], [180, 829], [80, 829]]
+    - text: 1-сигнальное окошко, 2-капсуль-детонатор, 3-зубчатое колесо анкерного
+      bbox: [95, 832, 590, 849]
+      polygon: [[95, 832], [590, 832], [590, 849], [95, 849]]
+    - text: механизма, 4-анкер, 5-движок
+      bbox: [130, 852, 375, 869]
+      polygon: [[130, 852], [375, 852], [375, 869], [130, 869]]
+    - text: о
+      bbox: [495, 780, 505, 790]
+      polygon: [[495, 780], [505, 780], [505, 790], [495, 790]]
+    - text: Изображение 61, 62. Детонирущее
+      bbox: [520, 772, 845, 789]
+      polygon: [[520, 772], [845, 772], [845, 789], [520, 789]]
+    - text: устройство (вид со стороны детонатора).
+      bbox: [520, 792, 845, 809]
+      polygon: [[520, 792], [845, 792], [845, 809], [520, 809]]
+    - text: 1-передаточный заряд
+      bbox: [600, 812, 760, 829]
+      polygon: [[600, 812], [760, 812], [760, 829], [600, 829]]
+    - text: Двигатель с капсулем-детонатором имеет ось, на которой он, под действием
+      bbox: [120, 882, 965, 902]
+      polygon: [[120, 882], [965, 882], [965, 902], [120, 902]]
+    - text: пружины, вращается при взведении взрывателя. Скорость вращения двигателя
+      bbox: [55, 905, 965, 922]
+      polygon: [[55, 905], [965, 905], [965, 922], [55, 922]]
+    - text: замедляется за счет работы временного механизма. Двигатель имеет продольный
+      bbox: [55, 925, 965, 942]
+      polygon: [[55, 925], [965, 925], [965, 942], [55, 942]]
+    - text: сквозной канал, в котором размещен капсуль-детонатор и несквозной канал.
+      bbox: [55, 945, 905, 965]
+      polygon: [[55, 945], [905, 945], [905, 965], [55, 965]]
+    - text: t.me/skaz_engineera
+      bbox: [80, 975, 330, 995]
+      polygon: [[80, 975], [330, 975], [330, 995], [80, 995]]
+    - text: t.me/combat_engineer
+      bbox: [650, 975, 900, 995]
+      polygon: [[650, 975], [900, 975], [900, 995], [650, 995]]
+  plain-text-ocr:
+    text: |-
+      18
+
+      СТРОЕНИЕ И ПРИНИЦИП ДЕЙСТВИЯ ПОДРЕВАТЕЛЕЙ БОЕВЫХ ЧАСТЕЙ
+
+      По состоянию на начало марта 2025 г. для снаряжения приведенных выше боевых частей применяются следующие взрыватели:
+      - электромеханический взрыватель;
+      - взрыватель «493М»;
+      - взрыватель «УЗ»;
+      - электронный взрыватель с предупредительно-исполнительным механизмом «НУ-17».
+
+      Электромеханический взрыватель(см. 58-60) является донным взрывателем инерционного действия и применяется для снаряжения проникающей фугасной боевой части и кумулятивного предзаряда тандемной боевой части.
+
+      [1] [2] [3] [4]
+      [Plombe] AS0770
+      1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19
+
+      Изображение 58. Электромеханический взрыватель.
+      1-детонирующее устройство, 2-соединяющая муфта, 3-корпус узла взвода, 4-крышка корпуса узла взведения
+
+      Детонатор состоит из детонирующего устройства, ударного механизма и узла взвода.
+
+      Детонирующее устройство(см. изображение 59-62) состоит из корпуса, движка с капсулем-детонатором накольного типа, передаточного заряда, и анкерного временного механизма.
+
+      [1]
+      1 2 3 4 5
+      [2] [3] [4] [5]
+      [QC.OK]
+      [1]
+
+      Изображение 59, 60. Детонирующее устройство(вид сбоку и со стороны ударного механизма). 1-сигнальное окошко, 2-капсуль-детонатор, 3-зубчатое колесо анкерного механизма, 4-анкер, 5-движок
+      о Изображение 61, 62. Детонирующее устройство (вид со стороны детонатора). 1-передаточный заряд
+
+      Двигатель с капсулем-детонатором имеет ось, на которой он, под действием пружины, вращается при взведении взрывателя. Скорость вращения двигателя замедляется за счет работы временного механизма. Двигатель имеет продольный сквозной канал, в котором размещен капсуль-детонатор и несквозной канал.
+
+      t.me/skaz_engineera
+      t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned page (page 18) of a Russian-language technical document describing the structure and operating principle of warhead initiators (detonators/fuzes). The page combines body text, a bulleted list, four labeled photographs of metallic components (with a ruler for scale), and captions. A watermark-style graphic appears faintly in the upper-right corner.
+
+      ## Text Content
+
+      **Heading (page 18):** "СТРОЕНИЕ И ПРИНЦИП ДЕЙСТВИЯ ПОДРЕВАТЕЛЕЙ БОЕВЫХ ЧАСТЕЙ" (Structure and operating principle of warhead initiators).
+
+      **Introductory paragraph and list:**
+      "По состоянию на начало марта 2025 г. для снаряжения приведенных выше боевых частей применяются следующие взрыватели:
+      - электромеханический взрыватель;
+      - взрыватель «493М»;
+      - взрыватель «УЗ»;
+      - электронный взрыватель с предупредительно-исполнительным механизмом «НУ-17»."
+
+      **Next paragraph:** "Электромеханический взрыватель(см. 58-60) является донным взрывателем инерционного действия и применяется для снаряжения проникающей фугасной боевой части и кумулятивного предзаряда тандемной боевой части."
+
+      **Following paragraphs:**
+      - "Детонатор состоит из детонирующего устройства, ударного механизма и узла взвода."
+      - "Детонирующее устройство(см. изображение 59-62) состоит из корпуса, движка с капсулем-детонатором накольного типа, передаточного заряда, и анкерного временного механизма."
+      - Final paragraph: "Двигатель с капсулем-детонатором имеет ось, на которой он, под действием пружины, вращается при взведении взрывателя. Скорость вращения двигателя замедляется за счет работы временного механизма. Двигатель имеет продольный сквозной канал, в котором размещен капсуль-детонатор и несквозной канал."
+
+      **Footer (pink text):** "t.me/skaz_engineera" (left) and "t.me/combat_engineer" (right).
+
+      ## Images and Captions
+
+      **Изображение 58. Электромеханический взрыватель.**
+      A brass/gold-colored cylindrical device lying horizontally above a centimeter ruler (visible markings roughly 2–19 cm). Red arrows label four parts. A yellow label reads "Plombe" (text appears mirrored/reversed) with "PA0770", plus a "P1" label and Cyrillic "ОП" text near the right end.
+      Caption: "1-детонирующее устройство, 2-соединяющая муфта, 3-корпус узла взвода, 4-крышка корпуса узла взведения"
+
+      **Изображение 59, 60. Детонирующее устройство (вид сбоку и со стороны ударного механизма).**
+      Two photographs: the left shows the device from the side with a small dark circular window above a ruler; the right shows the internal impact mechanism (gears and metal parts). Red arrows label five parts.
+      Caption: "1-сигнальное окошко, 2-капсуль-детонатор, 3-зубчатое колесо анкерного механизма, 4-анкер, 5-движок"
+
+      **Изображение 61, 62. Детонирующее устройство (вид со стороны детонатора).**
+      Two photographs of the detonator end: the left shows a yellow label stamped "QC.OK"; the right shows a small circular transfer charge component. A red arrow (1) points to the charge.
+      Caption: "1-передаточный заряд"
+
+      ## Note
+      The text contains minor typographic irregularities (e.g., missing spaces before parentheses such as "взрыватель(см.)"), which are reproduced as they appear.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] page | content | page number 18'
+    - '[OBJECT] detonator 1 | color | gold'
+    - '[OBJECT] detonator 1 | shape | cylinder'
+    - '[OBJECT] detonator 1 | material | metal'
+    - '[OBJECT] detonator 1 | state | threaded on left end'
+    - '[OBJECT] detonator 1 | state | has yellow label'
+    - '[OBJECT] detonator 1 | length | 18 cm (estimated)'
+    - '[OBJECT] label 1 | content | Plombe'
+    - '[OBJECT] label 2 | content | R1'
+    - '[OBJECT] ruler 1 | color | yellow'
+    - '[OBJECT] ruler 1 | state | has centimeter markings'
+    - '[OBJECT] component 1 | color | gold'
+    - '[OBJECT] component 1 | state | threaded on right end'
+    - '[OBJECT] internal mechanism 1 | color | gold'
+    - '[OBJECT] internal mechanism 1 | state | has gear'
+    - '[OBJECT] cover 1 | color | gold'
+    - '[OBJECT] cover 1 | state | flat circular top'
+    - '[OBJECT] detonator 2 | color | gold'
+    - '[OBJECT] detonator 2 | state | has central detonator'
+    - '[COUNT] photograph | number | 5'
+    - '[COUNT] ruler | number | 2'
+    - '[POSITION] detonator 1 | location | center'
+    - '[POSITION] ruler 1 | relative position | below detonator 1'
+    - '[POSITION] image 59 | location | bottom-left'
+    - '[POSITION] image 60 | location | center-left'
+    - '[POSITION] image 61 | location | center-right'
+    - '[POSITION] image 62 | location | bottom-right'
+    - '[SETTING] scene | location type | page of a document'
+    - '[SETTING] scene | lighting | even'
+    - '[TEXT] page number | content | 18'
+    - '[TEXT] heading | content | СТРОЕНИЕ И ПРИНЦИП ДЕЙСТВИЯ ПОДРЕВАТЕЛЕЙ БОЕВЫХ ЧАСТЕЙ'
+    - '[TEXT] paragraph | content | По состоянию на начало марта 2025 г. для снаряжения приведенных выше боевых частей применяются
+      следующие взрыватели:'
+    - '[TEXT] list item | content | электромеханический взрыватель'
+    - '[TEXT] list item | content | взрыватель «493М»'
+    - '[TEXT] list item | content | взрыватель «УЗ»'
+    - '[TEXT] list item | content | электронный взрыватель с предупреждительно-исполнительным механизмом «НУ-17»'
+    - '[TEXT] paragraph | content | Электромеханический взрыватель(см. 58-60) является донным взрывателем инерционного действия
+      и применяется для снаряжения проникающей фугасной боевой части и кумулятивного предзаряда тандемной боевой части.'
+    - '[TEXT] caption | content | Изображение 58. Электромеханический взрыватель.'
+    - '[TEXT] caption | content | 1-детонирующее устройство, 2-соединяющая муфта, 3-корпус узла взвода, 4-крышка корпуса узла
+      взведения'
+    - '[TEXT] paragraph | content | Детонатор состоит из детонирующего устройства, ударного механизма и узла взвода.'
+    - '[TEXT] paragraph | content | Детонирующее устройство(см. изображение 59-62) состоит из корпуса, движка с капсулем-детонатором
+      накольного типа, передаточного заряда, и анкерного временного механизма.'
+    - '[TEXT] caption | content | Изображение 59, 60. Детонирующее устройство(вид сбоку и со стороны ударного механизма).
+      1-сигнальное окошко, 2-капсуль-детонатор, 3-зубчатое колесо анкерного механизма, 4-анкер, 5-движок'
+    - '[TEXT] caption | content | Изображение 61, 62. Детонирующее устройство (вид со стороны детонатора). 1-передаточный
+      заряд'
+    - '[TEXT] paragraph | content | Двигатель с капсулем-детонатором имеет ось, на которой он, под действием пружины, вращается
+      при взведении взрывателя. Скорость вращения двигателя замедляется за счет работы временного механизма. Двигатель имеет
+      продольный сквозной канал, в котором размещен капсуль-детонатор и несквозной канал.'
+    - '[TEXT] label | content | QC.OK'
+    - '[WATERMARK] footer | content | t.me/skaz_engineera'
+    - '[WATERMARK] footer | content | t.me/combat_engineer'
+    - '[STYLE] page | medium | printed document on white paper'
+    - '[STYLE] page | dominant color | gold and yellow'
+    - '[LIMITATION] label 1 | state | text Plombe is upside down'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] detonator 1 | color | gold'
+    - '[OBJECT] detonator 2 | color | gold'
+    - '[OBJECT] detonator 3 | color | gold'
+    - '[OBJECT] fuse 1 | color | gold'
+    - '[OBJECT] fuse 1 | material | metal'
+    - '[OBJECT] fuse 1 | shape | cylindrical'
+    - '[OBJECT] ruler 1 | color | yellow'
+    - '[OBJECT] ruler 2 | color | yellow'
+    - '[COUNT] detonator | number | 4'
+    - '[COUNT] photo | number | 5'
+    - '[COUNT] ruler | number | 2'
+    - '[POSITION] detonator 1 | location | bottom-left'
+    - '[POSITION] detonator 2 | location | bottom-center'
+    - '[POSITION] detonator 3 | location | bottom-center-right'
+    - '[POSITION] fuse 1 | location | center'
+    - '[POSITION] page number | location | top-center'
+    - '[TEXT] page number | content | 18'
+    - '[TEXT] title | content | СТРОЕНИЕ И ПРИНЦИП ДЕЙСТВИЯ ПОДРЕВАТЕЛЕЙ БОЕВЫХ ЧАСТЕЙ'
+    - '[TEXT] intro paragraph | content | По состоянию на начало марта 2025 г. для снаряжения приведенных выше боевых частей
+      применяются следующие взрыватели:'
+    - '[TEXT] bullet 1 | content | - электромеханический взрыватель;'
+    - '[TEXT] bullet 2 | content | - взрыватель «493М»;'
+    - '[TEXT] bullet 3 | content | - взрыватель «УЗ»;'
+    - '[TEXT] bullet 4 | content | - взрыватель с предупрежительно-исполнительным механизмом «НУ-17»;'
+    - '[TEXT] fuse description | content | Электромеханический взрыватель(см. 58-60) является донным взрывателем инерционного
+      действия и применяется для снаряжения проникающей фугасной боевой части и кумулятивного предзаряда тандемной боевой
+      части.'
+    - '[TEXT] image 58 caption | content | Изображение 58. Электромеханический взрыватель.'
+    - '[TEXT] image 58 labels | content | 1-детонирующее устройство, 2-соединяющая муфта, 3-корпуск узла взвода, 4-крышка
+      корпуса узла взведения'
+    - '[TEXT] detonator paragraph | content | Детонатор состоит из детонирующего устройства, ударного механизма и узла взвода.'
+    - '[TEXT] detonating device paragraph | content | Детонирующее устройство(см. изображение 59-62) состоит из корпуса, движка
+      с капсулем-детонатором накольного типа, передаточного заряда, и анкерного временного механизма.'
+    - '[TEXT] image 59 60 caption | content | Изображение 59, 60. Детонирующее устройство(вид сбоку и со стороны ударного
+      механизма).1-сигнальное окошко, 2-капсуль-детонатор, 3-зубчатое колесо анкерного механизма, 4-анкер, 5-движок'
+    - '[TEXT] image 61 62 caption | content | Изображение 61, 62. Детонирующее устройство (вид со стороны детонатора). 1-передаточный
+      заряд'
+    - '[TEXT] bottom paragraph | content | Двигатель с капсулем-детонатором имеет ось, на которой он, под действием пружины,
+      вращается при взведении взрывателя. Скорость вращения двигателя замедляется за счет работы временного механизма. Двигатель
+      имеет продольный сквозной канал, в котором размещен капсуль-детонатор и несквозной канал.'
+    - '[TEXT] fuse label | content | Plombe'
+    - '[TEXT] fuse label 2 | content | Р1'
+    - '[TEXT] cap label | content | [QC.OK]'
+    - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+  empty:
+    text: |-
+      This appears to be a page (p. 18) from a Russian-language technical/military training document describing the structure and operating principle of detonators (инициаторы/подрыватели) used in warheads.
+
+      Since you haven't asked a specific question, here's an overview of what the page contains, along with a translation of the main text. Let me know what you'd like—translation, detailed explanation of a component, etc.
+
+      ## Title
+      **"Structure and Principle of Operation of Detonators of Warheads"**
+
+      ## Key content
+
+      **Introductory text:** As of early March 2025, the following initiators are used to arm the warheads described above:
+      - Electromechanical initiator
+      - Initiator "493M"
+      - Initiator "УЗ"
+      - Electronic initiator with pre-arming-execution mechanism "НУ-17"
+
+      **Electromechanical initiator** (see images 58–60): a bottom-mounted inertial-action initiator, used for arming a penetrating fragmentation warhead and the shaped-charge pre-charge of a tandem warhead.
+
+      **Image 58** labels:
+      1. Detonating device
+      2. Coupling
+      3. Body of the arming mechanism
+      4. Cap of the arming unit body
+
+      **Detonator composition:** detonating device, impact mechanism, and arming unit.
+
+      **Detonating device** (see images 59–62): consists of the body, a slide carrying a needle-type capsule-detonator, a transfer charge, and an anchor-type timing mechanism.
+
+      **Image 59, 60** (side and impact-mechanism views):
+      1. Signal window
+      2. Capsule-detonator
+      3. Cog wheel of the anchor mechanism
+      4. Anchor
+      5. Slide
+
+      **Image 61, 62** (view from detonator side):
+      1. Transfer charge
+
+      **Operating principle (final paragraph):** The motor with capsule-detonator sits on an axis; under spring action it rotates when the initiator is armed. The motor's rotation speed is slowed by the timing mechanism. The motor has a longitudinal through-channel containing the capsule-detonator, plus a blind channel.
+
+      ---
+
+      Note: the device in Image 58 bears French markings ("Plombe," "LOPP," "AQ770"), suggesting it may be a French-origin component.
+
+      **What would you like me to do with this?** For example:
+      - Translate the full document
+      - Explain how any specific component works
+      - Discuss the general operating principle of such initiators

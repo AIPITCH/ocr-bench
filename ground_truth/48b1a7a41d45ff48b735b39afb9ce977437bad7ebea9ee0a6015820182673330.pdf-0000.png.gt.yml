@@ -1,0 +1,134 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: 48b1a7a41d45ff48b735b39afb9ce977437bad7ebea9ee0a6015820182673330.pdf-0000.png
+sha256: 7eca42bb8797d8c4d898aa39f169fdfa64badaa8267a0fbde1e79a606d6af414
+prompts:
+  json-bboxes:
+    items:
+    - text: ВИЖУ БПЛА!
+      bbox: [55, 200, 615, 299]
+      polygon: [55, 200, 615, 200, 615, 299, 55, 299]
+    - text: ЧТО
+      bbox: [50, 308, 212, 339]
+      polygon: [50, 308, 212, 308, 212, 339, 50, 339]
+    - text: ДЕЛАТЬ?
+      bbox: [48, 342, 420, 377]
+      polygon: [48, 342, 420, 342, 420, 377, 48, 377]
+    - text: UJ-22 AIRBORNE
+      bbox: [808, 495, 955, 519]
+      polygon: [808, 495, 955, 495, 955, 519, 808, 519]
+    - text: mashroom
+      bbox: [55, 930, 940, 963]
+      polygon: [55, 930, 940, 930, 940, 963, 55, 963]
+  plain-text-ocr:
+    text: |-
+      ВИЖУ БПЛА!
+      ЧТО
+      ДЕЛАТЬ?
+
+      UJ-22 AIRBORNE
+
+      m a s h r o o m
+  image-description:
+    text: |-
+      This is a poster or graphic design rendered entirely in a blue monochrome tint, with a visible crumpled-paper texture (vertical creases and wrinkles running through the image).
+
+      **Text (top left):**
+      Large white Cyrillic text reads "ВИЖУ БПЛА!" followed by smaller text "ЧТО ДЕЛАТЬ?" — Russian for "I SEE A DRONE! WHAT TO DO?" (БПЛА is the abbreviation for unmanned aerial vehicle).
+
+      **Logo (top right):**
+      A circular logo on a white triangular banner. It shows a black circle containing a rainbow-colored, stylized "M" with two small white dots beneath it (giving it a face-like appearance).
+
+      **Central image:**
+      A fixed-wing drone flies horizontally across the middle of the poster, oriented left with a propeller at the front. The text "UJ-22 AIRBORNE" is printed on the underside of its wing.
+
+      **Lower image:**
+      A bearded man, shown from the chest up in profile facing right, holds a pair of binoculars to his eyes. He wears a dark jacket with a raised collar. Faintly, in the blue background behind the drone, a larger, ghosted silhouette of a head is visible.
+
+      **Bottom text:**
+      The word "mashroom" appears in spaced-out lowercase Latin letters along the bottom edge.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | artwork'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] drone 1 | color | light blue (estimated)'
+    - '[OBJECT] drone 1 | size | large (estimated)'
+    - '[OBJECT] man 1 | size | large (estimated)'
+    - '[OBJECT] man 1 | feature | beard'
+    - '[OBJECT] binoculars 1 | color | dark'
+    - '[OBJECT] logo 1 | color | black circle with rainbow M'
+    - '[OBJECT] propeller 1 | color | dark'
+    - '[OBJECT] hand 1 | color | light blue (estimated)'
+    - '[OBJECT] sleeve 1 | color | dark'
+    - '[COUNT] drone | number | 1'
+    - '[COUNT] man | number | 1'
+    - '[COUNT] binoculars | number | 1'
+    - '[POSITION] drone 1 | location | center'
+    - '[POSITION] drone 1 | relative position | above man 1'
+    - '[POSITION] man 1 | location | bottom'
+    - '[POSITION] binoculars 1 | location | center-bottom'
+    - '[POSITION] logo 1 | location | top-right'
+    - '[POSITION] hand 1 | location | center'
+    - '[POSITION] propeller 1 | location | left-center'
+    - '[ACTION] man 1 | action | looking through binoculars'
+    - '[ACTION] hand 1 | action | holding binoculars'
+    - '[TEXT] title | content | ВИЖУ БПЛА!'
+    - '[TEXT] subtitle line 1 | content | ЧТО'
+    - '[TEXT] subtitle line 2 | content | ДЕЛАТЬ?'
+    - '[TEXT] drone text | content | UJ-22 AIRBORNE'
+    - '[TEXT] bottom text | content | mashroom'
+    - '[SETTING] image | color scheme | blue monochrome'
+    - '[STYLE] image | medium | graphic design'
+    - '[STYLE] image | dominant color | blue'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | artwork'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] logo 1 | color | multicolor'
+    - '[OBJECT] drone 1 | color | light blue'
+    - '[OBJECT] drone 1 | size | large'
+    - '[OBJECT] binoculars 1 | color | dark'
+    - '[OBJECT] person 1 | color | blue'
+    - '[COUNT] drone | number | 1'
+    - '[COUNT] person | number | 1'
+    - '[COUNT] binoculars | number | 1'
+    - '[POSITION] logo 1 | location | top-right'
+    - '[POSITION] drone 1 | location | center'
+    - '[POSITION] binoculars 1 | location | center-bottom'
+    - '[POSITION] person 1 | location | bottom'
+    - '[ACTION] person 1 | holding | binoculars'
+    - '[ACTION] person 1 | looking through | binoculars'
+    - '[TEXT] headline | content | ВИЖУ БПЛА!'
+    - '[TEXT] headline | location | top-left'
+    - '[TEXT] subtitle | content | ЧТО ДЕЛАТь?'
+    - '[TEXT] subtitle | location | top-left'
+    - '[TEXT] drone text | content | UJ-22 AIRBORNE'
+    - '[TEXT] drone text | location | center-right'
+    - '[TEXT] bottom text | content | m a s h r o o m'
+    - '[TEXT] bottom text | location | bottom'
+    - '[STYLE] image | medium | poster'
+    - '[STYLE] image | dominant color | blue'
+  empty:
+    text: |-
+      Это информационный плакат на русском языке, посвящённый безопасности при обнаружении дрона.
+
+      **Что на плакате:**
+      - **Заголовок:** «ВИЖУ БПЛА! ЧТО ДЕЛАТЬ?» (БПЛА = беспилотный летательный аппарат)
+      - **Изображение:** дрон с надписью «UJ-22 AIRBORNE» (разведывательный дрон) и человек, наблюдающий в бинокуляр
+      - **Лого:** в правом верхнем углу и надпись «mashroom» внизу — это, вероятно, организация-издатель
+
+      Плакат, судя по стилю — часть серии памяток по безопасности. Похоже, что полное руководство с инструкцией «что делать» находится на обратной стороне или на других плакатах этой серии.
+
+      ---
+
+      **Базовые рекомендации при обнаружении дрона** (общие меры безопасности):
+
+      1. **Не приближайтесь и не пытайтесь сбить дрон** — это опасно, особенно если он может быть боевым.
+      2. **Отойдите вглубь помещения** или в укрытие, подальше от окон.
+      3. **Не снимайте дрон на телефон и не выставляйтесь в окна** — это может помочь противнику скорректировать удар.
+      4. **Сообщите в службы экстренного реагирования** (в Украине — 101, 102, 103 или 451).
+      5. **Следуйте официальным предупреждениям** о воздушной тревоге.
+
+      Если вам нужна помощь с **переводом**, **описанием содержания плаката** или **поиском полного руководства** — уточните, пожалуйста, что именно вас интересует. 😊

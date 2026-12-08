@@ -1,0 +1,282 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0019.png
+sha256: 1f0022f57b1a28c6e0454ed720ddb108f45c5853b6cd8df82f52b7704dd55e88
+prompts:
+  json-bboxes:
+    items:
+    - text: '20'
+      bbox: [486, 45, 514, 68]
+      polygon: [486, 45, 514, 45, 514, 68, 486, 68]
+    - text: В полость муфты устанавливается ударник с жалом, контр предохранительная пружина
+      bbox: [65, 70, 935, 90]
+      polygon: [65, 70, 935, 70, 935, 90, 65, 90]
+    - text: и втука продольного перемещения в которую, в свою очередь, по резьбе вкручивается
+      bbox: [65, 92, 935, 112]
+      polygon: [65, 92, 935, 92, 935, 112, 65, 112]
+    - text: резьбровая втулка, установленная на вал редуктора электромотора. Резьбровая втулка
+      bbox: [65, 114, 935, 134]
+      polygon: [65, 114, 935, 114, 935, 134, 65, 134]
+    - text: зафиксирована неподвижно на валу редуктора винтом. Соединяющая муфта имеет 3
+      bbox: [65, 136, 935, 156]
+      polygon: [65, 136, 935, 136, 935, 156, 65, 156]
+    - text: канавки на внутренней поверхности корпуса, а втука продольного перемещения имеет
+      bbox: [65, 158, 935, 178]
+      polygon: [65, 158, 935, 158, 935, 178, 65, 178]
+    - text: на боковой поверхности 3 выступа. В собранном подрывателе выступы втуки
+      bbox: [65, 180, 935, 200]
+      polygon: [65, 180, 935, 180, 935, 200, 65, 200]
+    - text: продольного перемещения находятся в канавках соединяющей муфты за счет чего
+      bbox: [65, 202, 935, 222]
+      polygon: [65, 202, 935, 202, 935, 222, 65, 222]
+    - text: втука продольного перемещения не может вращаться вокруг своей оси и может
+      bbox: [65, 224, 935, 244]
+      polygon: [65, 224, 935, 224, 935, 244, 65, 244]
+    - text: двигаться только вдоль подрывателя, в пределах канавок соединяющей муфты (см. рис.
+      bbox: [65, 246, 935, 266]
+      polygon: [65, 246, 935, 246, 935, 266, 65, 266]
+    - text: 67, 69).
+      bbox: [65, 268, 122, 288]
+      polygon: [65, 268, 122, 268, 122, 288, 65, 288]
+    - text: '1'
+      bbox: [118, 300, 128, 318]
+      polygon: [118, 300, 128, 300, 128, 318, 118, 318]
+    - text: '2'
+      bbox: [145, 285, 158, 305]
+      polygon: [145, 285, 158, 285, 158, 305, 145, 305]
+    - text: '3'
+      bbox: [405, 290, 418, 310]
+      polygon: [405, 290, 418, 290, 418, 310, 405, 310]
+    - text: AT-16664
+      bbox: [645, 315, 732, 352]
+      polygon: [645, 315, 732, 315, 732, 352, 645, 352]
+    - text: '1'
+      bbox: [548, 460, 558, 478]
+      polygon: [548, 460, 558, 460, 558, 478, 548, 478]
+    - text: '2'
+      bbox: [558, 285, 572, 305]
+      polygon: [558, 285, 572, 285, 572, 305, 558, 305]
+    - text: '3'
+      bbox: [815, 460, 825, 478]
+      polygon: [815, 460, 825, 460, 825, 478, 815, 478]
+    - text: 65. Положение втуки продольного
+      bbox: [95, 510, 450, 528]
+      polygon: [95, 510, 450, 510, 450, 528, 95, 528]
+    - text: перемещения в соединяющей муфте.
+      bbox: [95, 528, 450, 548]
+      polygon: [95, 528, 450, 528, 450, 548, 95, 548]
+    - text: 1-соединяющая муфта, 2-тулка
+      bbox: [95, 548, 450, 568]
+      polygon: [95, 548, 450, 548, 450, 568, 95, 568]
+    - text: продольного перемещения, 3-торцевая часть
+      bbox: [95, 568, 450, 588]
+      polygon: [95, 568, 450, 568, 450, 588, 95, 588]
+    - text: ударника.
+      bbox: [168, 588, 236, 608]
+      polygon: [168, 588, 236, 588, 236, 608, 168, 608]
+    - text: 66. Резьбровая втулка и корпус узла взвода.
+      bbox: [520, 505, 880, 523]
+      polygon: [520, 505, 880, 505, 880, 523, 520, 523]
+    - text: 1-винты крепления редуктора с
+      bbox: [585, 523, 815, 543]
+      polygon: [585, 523, 815, 523, 815, 543, 585, 543]
+    - text: электромотором корпус узла взведения, 2-
+      bbox: [520, 543, 880, 563]
+      polygon: [520, 543, 880, 543, 880, 563, 520, 563]
+    - text: резьбровая втулка, 3-корпус узла взведения
+      bbox: [520, 563, 880, 583]
+      polygon: [520, 563, 880, 563, 880, 583, 520, 583]
+    - text: Электромотор с редуктором размещен в корпусе узла взвода и закрыт крышкой.
+      bbox: [155, 605, 935, 627]
+      polygon: [155, 605, 935, 605, 935, 627, 155, 627]
+    - text: Крышка узла ввода имеет отверстие с прижимной пластиной для вывода и фиксации
+      bbox: [65, 627, 935, 649]
+      polygon: [65, 627, 935, 627, 935, 649, 65, 649]
+    - text: проводов электромотора и гнездо под шестигранник 8 мм в центре торцевой части
+      bbox: [65, 649, 935, 671]
+      polygon: [65, 649, 935, 649, 935, 671, 65, 671]
+    - text: крышки (гнездо под шестигранник предположительно предназначено для вкручивания
+      bbox: [65, 671, 935, 693]
+      polygon: [65, 671, 935, 671, 935, 693, 65, 693]
+    - text: взрывателя в запальный стакан боевой части).
+      bbox: [65, 693, 540, 715]
+      polygon: [65, 693, 540, 693, 540, 715, 65, 715]
+    - text: '1'
+      bbox: [315, 730, 328, 748]
+      polygon: [315, 730, 328, 730, 328, 748, 315, 748]
+    - text: '2'
+      bbox: [435, 725, 448, 745]
+      polygon: [435, 725, 448, 725, 448, 745, 435, 745]
+    - text: '3'
+      bbox: [545, 730, 555, 748]
+      polygon: [545, 730, 555, 730, 555, 748, 545, 748]
+    - text: 67. Крышка корпус узла взвода и электромотор с
+      bbox: [95, 905, 575, 923]
+      polygon: [95, 905, 575, 905, 575, 923, 95, 923]
+    - text: редуктором.
+      bbox: [270, 923, 360, 943]
+      polygon: [270, 923, 360, 923, 360, 943, 270, 943]
+    - text: 1-электромотор, 2-редуктор, 3-вал редуктора.
+      bbox: [95, 943, 520, 963]
+      polygon: [95, 943, 520, 943, 520, 963, 95, 963]
+    - text: 68. Торцевая часть
+      bbox: [655, 905, 840, 923]
+      polygon: [655, 905, 840, 905, 840, 923, 655, 923]
+    - text: крышки корпус узла
+      bbox: [655, 923, 840, 943]
+      polygon: [655, 923, 840, 923, 840, 943, 655, 943]
+    - text: взвода.
+      bbox: [710, 943, 780, 963]
+      polygon: [710, 943, 780, 943, 780, 963, 710, 963]
+    - text: t.me/skaz_engineera
+      bbox: [120, 975, 340, 995]
+      polygon: [120, 975, 340, 975, 340, 995, 120, 995]
+    - text: t.me/combat_engineer
+      bbox: [630, 975, 880, 995]
+      polygon: [630, 975, 880, 975, 880, 995, 630, 995]
+  plain-text-ocr:
+    text: |-
+      20
+
+      В полость муфты устанавливается ударник с жалом, контрпредохранительная пружина и втулка продольного перемещения в которую, в свою очередь, по резьбе вкручивается резьбовая втулка, установленная на вал редуктора электромотора. Резбoвая втулка зафиксирована неподвижно на валu редуктора винтом. Соединяющая муфта имеет 3 канавки на внутренней поверхности корпуса, а втулка продольного перемещения имеет на боковой поверхности 3 выступа. В собранном подрывателе выступы втуки продольного перемещения находятся в канавках соединяющей муфты за счет чего втука продольного перемещения не может вращаться вокруг своей оси и может двигаться только вдоль подрывателя, в пределах канавок соединяющей муфты (см. рис. 67, 69).
+
+      2
+      1
+      3
+
+      65. Положение втуки продольного перемещения в соединительной муфте.
+      1-соединяющая муфта, 2-тука продольного перемещения, 3-торцевая части ударника.
+
+      2
+      AT-16664
+      1
+      3
+
+      66. Резбoвая втулка и корпус узла взвода.
+      1-винты крепления редуктора с электромотором к корпусу узла взведения, 2-резбoвая втулка, 3-корпус узла взведения
+
+      Электромотор с редуктором размещен в корпусе узла взвода и закрыт крышкой. Крышка узла ввода имеет отверстие с прижимной пластиной для вывода и фиксации проводов электромотора и гнездо под шестигранник 8 мм в центре торцевой части крышки (гнездо под шестигранник предположительно предназначено для вкручивания взрывателя в запальный стакан боевой части).
+
+      1
+      2
+      3
+
+      67. Крышка корпуса узла взвода и электромотор с редуктором.
+      1-электромотор, 2-редуктор, 3-вал редуктора.
+
+      68. Торцевая часть крышки корпуса узла взвода.
+
+      t.me/skaz_engineera
+      t.me/combate_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned page (page 20) of a Russian-language technical manual documenting the mechanical assembly of a device containing an electric motor, reduction gear, and coupling components. The page alternates between two paragraphs of explanatory text and four labeled photographs (numbered 65–68) of machined metal parts, with red callout arrows and numbered labels identifying components.
+
+      ## Text (transcribed as shown)
+
+      **Page number:** 20
+
+      **First paragraph:**
+
+      > В полость муфты устанавливается ударник с жалом, контрпредохранительная пружина и втука продольного перемещения в которую, в свою очередь, по резьбе вкручивается резьбовая втулка, установленная на вал редуктора электромотора. Резбовая втулка зафиксирована неподвижно на валу редуктора винтом. Соединяющая муфта имеет 3 канавки на внутренней поверхности корпуса, а втука продольного перемещения имеет на боковой поверхности 3 выступа. В собранном подрывателе выступы втуки продольного перемещения находятся в канавках соединяющей муфты за счет чего втука продольного перемещения не может вращаться вокруг своей оси и может двигаться только вдоль подрывателя, в пределах канавок соединяющей муфты (см. рис. 67, 69).
+
+      **Second paragraph:**
+
+      > Электромотор с редуктором размещен в корпусе узла взвода и закрыт крышкой. Крышка узла ввода имеет отверстие с прижимной пластиной для вывода и фиксации проводов электромотора и гнездо под шестигранник 8 мм в центре торцевой части крышки (гнездо под шестигранник предположительно предназначено для вкручивания взрывателя в запальный стакан боевой части).
+
+      *Note: the printed text contains apparent typos (e.g., "Резбовая," "втука," "узел взведения"), transcribed here exactly as printed.*
+
+      ## Image captions
+
+      - **65.** Положение втуки продольного перемещения в соединяющей муфте. 1-соединяющая муфта, 2-тука продольного перемещения, 3-торцевая части ударника.
+      - **66.** Резбовая втулка и корпус узла взвода. 1-винты крепления редуктора с электромотором корпус узла взведения, 2-резбовая втулка, 3-корпус узла взведения
+      - **67.** Крышка корпуса узла взвода и электромотор с редуктором. 1-электромотор, 2-редуктор, 3-вал редуктора.
+      - **68.** Торцевая часть крышки корпуса узла взвода.
+
+      ## Photographs
+
+      - **Figure 65** (top left): A top-down view of a brass, internally-threaded cylindrical component. Red callout arrows labeled 1, 2, and 3 point to the outer body, an inner sleeve, and the inner threaded bore.
+      - **Figure 66** (top right): A similar brass assembly with a smaller cylindrical cap fitted into the top, stamped with the marking "АТ-16664." Red arrows labeled 1, 2, and 3 indicate screws, the threaded sleeve, and the outer body.
+      - **Figure 67** (bottom left): A silver electric motor with a reduction gear attached, lying beside a yellowed housing component. A yellow metric ruler (centimeters, showing roughly 3–14 cm) is placed below for scale. Red arrows 1, 2, and 3 label the motor, reduction gear, and gear shaft.
+      - **Figure 68** (bottom right): A top-down view of a brass cap showing a recessed square opening with a central hexagonal socket and two screws.
+
+      ## Other elements
+
+      - Faint watermark-style text along the bottom margin reads "t.me/skaz_engineera" (left) and "t.me/combat_engineer" (right).
+      - A partially visible decorative emblem appears in the top-right corner.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[SETTING] page | location type | technical manual page'
+    - '[OBJECT] figure 65 component | color | gold'
+    - '[OBJECT] figure 65 component | material | brass'
+    - '[OBJECT] figure 65 component | state | internally threaded'
+    - '[OBJECT] figure 66 component | color | gold'
+    - '[OBJECT] figure 66 component | material | brass'
+    - '[OBJECT] figure 67 cover | color | gold'
+    - '[OBJECT] figure 67 cover | material | brass'
+    - '[OBJECT] figure 67 motor | color | silver'
+    - '[OBJECT] figure 67 motor | material | metal'
+    - '[OBJECT] figure 67 reducer | color | silver'
+    - '[OBJECT] figure 67 reducer | material | metal'
+    - '[OBJECT] figure 67 shaft | color | silver'
+    - '[OBJECT] figure 67 shaft | material | metal'
+    - '[OBJECT] figure 68 cover | color | gold'
+    - '[OBJECT] figure 68 cover | material | brass'
+    - '[OBJECT] ruler | color | yellow'
+    - '[OBJECT] ruler | material | plastic or metal'
+    - '[OBJECT] red arrow | color | red'
+    - '[COUNT] figure | number | 4'
+    - '[COUNT] red arrow | number | 9'
+    - '[POSITION] figure 65 | location | upper-left'
+    - '[POSITION] figure 66 | location | upper-right'
+    - '[POSITION] figure 67 | location | lower-left'
+    - '[POSITION] figure 68 | location | lower-right'
+    - '[POSITION] ruler | relative position | below figure 67'
+    - '[TEXT] page number | content | 20'
+    - '[TEXT] figure 65 caption | content | 65. Положение втулки продольного перемещения в соединительной муфте.'
+    - '[TEXT] figure 65 subcaption | content | 1-соединяющая муфта, 2-тулка продольного перемещения, 3-торцевая части ударника.'
+    - '[TEXT] figure 66 caption | content | 66. Резбовая втулка и корпус узла взвода.'
+    - '[TEXT] figure 66 subcaption | content | 1-винты крепления редуктора с электромотором к корпусу узла взведения, 2-резбовая
+      втулка, 3-корпус узла взведения'
+    - '[TEXT] figure 66 engraving | content | АТ-16664'
+    - '[TEXT] figure 67 caption | content | 67. Крышка корпуса узла взвода и электромотор с редуктором.'
+    - '[TEXT] figure 67 subcaption | content | 1-электромотор, 2-редуктор, 3-вал редуктора.'
+    - '[TEXT] figure 68 caption | content | 68. Торцевая часть крышки корпуса узла взвода.'
+    - '[TEXT] footer left | content | t.me/skaz_engineera'
+    - '[TEXT] footer right | content | t.me/combat_engineer'
+    - '[DATA] ruler | value | 3-14'
+    - '[DATA] figure number | value | 65'
+    - '[DATA] figure number | value | 66'
+    - '[DATA] figure number | value | 67'
+    - '[DATA] figure number | value | 68'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+  empty:
+    text: |-
+      I can see this is a page (p. 20) from a technical document in Russian, likely a translated analysis of an explosive/ignition device's internal mechanics. The watermarks at the bottom (t.me/skaz_engineera, t.me/combat_engineer) suggest it's from a channel that translates technical/military documentation.
+
+      ## What the page describes
+
+      **Main text (Figures 65–66):**
+      The passage explains the coupling mechanism:
+      - A **striker with a punch** (ударник с жалом), a **counter-safety spring** (контрпредохранительная пружина), and a **longitudinal movement bushing** (втулка продольного перемещения) are installed in the coupling cavity.
+      - The bushing threads onto the **reducer shaft of the electric motor** (вал редуктора электромотора), which is fixed in place by a screw.
+      - The coupling has **3 grooves** on its inner surface; the bushing has **3 protrusions** on its outer surface. These interlock so the bushing **cannot rotate** around its axis—it can only slide **along** the device within the limits of the coupling's grooves.
+
+      **Figures 65 & 66:**
+      - **65:** Longitudinal movement bushing positioned in the coupling (1 = coupling, 2 = bushing, 3 = end part of striker)
+      - **66:** Threaded bushing and arming-unit body (1 = reducer mounting screws, 2 = threaded bushing, 3 = arming-unit body)
+
+      **Lower text (Figure 67–68):**
+      - The electric motor with reducer is housed in the arming-unit body, covered by a lid.
+      - The lid has an opening with a pressure plate for motor wiring, and a **8 mm hex socket** in the center of the end face (used to thread the detonator into the warhead's fuze cup).
+
+      ---
+
+      Is there something specific you'd like me to help with — a full translation of a particular section, explanation of the mechanism, or something else? Let me know.

@@ -1,0 +1,240 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0017.png
+sha256: e154e84f7374c4c4993e97384978dd4c7301fd1b7f69c6c86eb58c0aca0f9b51
+prompts:
+  json-bboxes:
+    items:
+    - text: Правила построения
+      bbox: [25, 28, 445, 68]
+      polygon: [25, 28, 445, 28, 445, 68, 25, 68]
+    - text: маршрута
+      bbox: [25, 70, 225, 110]
+      polygon: [25, 70, 225, 70, 225, 110, 25, 110]
+    - text: Для успешного выполнения-
+      bbox: [25, 152, 255, 172]
+      polygon: [25, 152, 255, 152, 255, 172, 25, 172]
+    - text: ния задачи и соверше-
+      bbox: [25, 173, 205, 193]
+      polygon: [25, 173, 205, 173, 205, 193, 25, 193]
+    - text: ния полета на макси-
+      bbox: [25, 194, 205, 214]
+      polygon: [25, 194, 205, 194, 205, 214, 25, 214]
+    - text: мально возможную дис-
+      bbox: [25, 215, 245, 235]
+      polygon: [25, 215, 245, 215, 245, 235, 25, 235]
+    - text: 'танцию необходимо:'
+      bbox: [25, 236, 210, 256]
+      polygon: [25, 236, 210, 236, 210, 256, 25, 256]
+    - text: Заранее изучить мест-
+      bbox: [25, 252, 205, 272]
+      polygon: [25, 252, 205, 252, 205, 272, 25, 272]
+    - text: ность по спутниковой
+      bbox: [25, 273, 225, 293]
+      polygon: [25, 273, 225, 273, 225, 293, 25, 293]
+    - text: карте и продумать мар-
+      bbox: [25, 294, 235, 314]
+      polygon: [25, 294, 235, 294, 235, 314, 25, 314]
+    - text: шrut движения до цели;
+      bbox: [25, 315, 250, 335]
+      polygon: [25, 315, 250, 315, 250, 335, 25, 335]
+    - text: Стройте маршрут, избе-
+      bbox: [25, 329, 230, 349]
+      polygon: [25, 329, 230, 329, 230, 349, 25, 349]
+    - text: гая попадания волокна
+      bbox: [25, 350, 225, 370]
+      polygon: [25, 350, 225, 350, 225, 370, 25, 370]
+    - text: в огонь и реки.
+      bbox: [25, 371, 145, 391]
+      polygon: [25, 371, 145, 371, 145, 391, 25, 391]
+    - text: При необходимости пересечения
+      bbox: [25, 458, 255, 478]
+      polygon: [25, 458, 255, 458, 255, 478, 25, 478]
+    - text: реки постарайтесь найти наиболее
+      bbox: [25, 479, 255, 499]
+      polygon: [25, 479, 255, 479, 255, 499, 25, 499]
+    - text: узкую часть русла с раститель-
+      bbox: [25, 500, 255, 520]
+      polygon: [25, 500, 255, 500, 255, 520, 25, 520]
+    - text: ностью по краям береговой
+      bbox: [25, 521, 235, 541]
+      polygon: [25, 521, 235, 521, 235, 541, 25, 541]
+    - text: линии. Пролетая над водой, по-
+      bbox: [25, 542, 245, 562]
+      polygon: [25, 542, 245, 542, 245, 562, 25, 562]
+    - text: старайтесь «повесить» волокно
+      bbox: [25, 563, 245, 583]
+      polygon: [25, 563, 245, 563, 245, 583, 25, 583]
+    - text: на деревья, чтобы оно не касал-
+      bbox: [25, 584, 255, 604]
+      polygon: [25, 584, 255, 584, 255, 604, 25, 604]
+    - text: ось воды.
+      bbox: [25, 605, 105, 625]
+      polygon: [25, 605, 105, 605, 105, 625, 25, 625]
+    - text: Подробнее про
+      bbox: [305, 458, 530, 493]
+      polygon: [305, 458, 530, 458, 530, 493, 305, 493]
+    - text: преодоление
+      bbox: [305, 494, 485, 529]
+      polygon: [305, 494, 485, 494, 485, 529, 305, 529]
+    - text: водных преград
+      bbox: [305, 530, 530, 565]
+      polygon: [305, 530, 530, 530, 530, 565, 305, 565]
+    - text: на 20 стр.
+      bbox: [305, 566, 440, 601]
+      polygon: [305, 566, 440, 566, 440, 601, 305, 601]
+    - text: При необходимости полота че-
+      bbox: [590, 425, 820, 445]
+      polygon: [590, 425, 820, 425, 820, 445, 590, 445]
+    - text: рез ЛЭП прокладывайте волокно
+      bbox: [590, 446, 820, 466]
+      polygon: [590, 446, 820, 446, 820, 466, 590, 466]
+    - text: под проводами. Если проложить
+      bbox: [590, 467, 820, 487]
+      polygon: [590, 467, 820, 467, 820, 487, 590, 487]
+    - text: волокно по проводам, повышает-
+      bbox: [590, 488, 820, 508]
+      polygon: [590, 488, 820, 488, 820, 508, 590, 508]
+    - text: я риск перегибов и разрыва.
+      bbox: [590, 509, 800, 529]
+      polygon: [590, 509, 800, 509, 800, 529, 590, 529]
+    - text: '18'
+      bbox: [25, 930, 55, 960]
+      polygon: [25, 930, 55, 930, 55, 960, 25, 960]
+  plain-text-ocr:
+    text: |-
+      Правила построения маршрута
+
+      Для успешного выполнения задачи и совершения полета на максимально возможную дистанцию необходимо:
+
+      Заранее изучить местность по спутниковой карте и продумать маршрут движения до цели;
+
+      Стройте маршрут, избегая попадания волокна в огонь и реки.
+
+      При необходимости пересечения реки постарайтесь найти наиболее узкую часть русла с растительностью по краям береговой линии. Пролетая над водой, постарайтесь «повесить» волокно на деревья, чтобы оно не касалось воды.
+
+      Подробнее про преодоление водных преград на 20 стр.
+
+      При необходимости полета через ЛЭП прокладывайте волокно под проводами. Если проложить волокно по проводам, повышается риск перегибов и разрыва.
+
+      18
+  image-description:
+    text: |-
+      ## Overview
+
+      This is page 18 of a Russian-language document giving instructions for planning a route, most likely for flying a drone that deploys a fiber-optic cable. It combines text blocks with two isometric illustrations: one showing overhead power lines, and one showing a river crossing. Text is black, with key warnings highlighted in red.
+
+      ## Title
+
+      **Правила построения маршрута** (Route planning rules)
+
+      ## Main instructions (upper left)
+
+      > Для успешного выполнения задачи и совершения полета на максимально возможную дистанцию необходимо:
+      > Заранее изучить местность по спутниковой карте и продумать маршрут движения до цели;
+      > **Стройте маршрут, избегая попадания волокна в огонь и реки.** (red)
+
+      ## Illustration 1: power lines (upper right)
+
+      An isometric plot of dry grassy ground with two wooden utility poles. A translucent red plane is drawn across the top, spanning the wires. A glowing yellow line with an arrow traces a path along the ground beneath the cables.
+
+      **Caption (right of the image):**
+      > При необходимости полета через ЛЭП прокладывайте волокно под проводами. **Если проложить волокно по проводам, повышается риск перегибов и разрыва.** (red)
+
+      ## Section heading (center)
+
+      A small icon of three wavy lines (water). Below it:
+      > **Подробнее преодоление водных преград на 20 стр.**
+
+      ## Water crossing guidance (lower left)
+
+      > При необходимости пересечения реки постарайтесь найти наиболее узкую часть русла с растительностью по краям береговой линии. Пролетая над водой, постарайтесь «повесить» волокно на деревья, чтобы оно не касалось воды.
+
+      ## Illustration 2: river crossing (bottom)
+
+      An isometric landscape showing a winding river (rendered in solid red) cutting through sandy ground with clusters of green trees and shrubs on both banks. A glowing yellow line follows a curved route across the scene.
+
+      ## Page number
+
+      **18** (bottom left corner)
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | diagram'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] grassy field | color | yellow-green'
+    - '[OBJECT] grassy field | size | large'
+    - '[OBJECT] utility pole 1 | color | brown'
+    - '[OBJECT] utility pole 2 | color | brown'
+    - '[OBJECT] red corridor | color | red'
+    - '[OBJECT] red corridor | state | semi-transparent'
+    - '[OBJECT] yellow route line 1 | color | yellow'
+    - '[OBJECT] river | color | red'
+    - '[OBJECT] river | size | large'
+    - '[OBJECT] forest | color | green'
+    - '[OBJECT] forest | size | large'
+    - '[OBJECT] sand | color | beige'
+    - '[OBJECT] sand | size | large'
+    - '[OBJECT] sparse vegetation 1 | color | green'
+    - '[OBJECT] trees 1 | color | green'
+    - '[OBJECT] yellow route line 2 | color | yellow'
+    - '[OBJECT] water icon | color | black'
+    - '[COUNT] utility pole | number | 2'
+    - '[COUNT] river | number | 1'
+    - '[COUNT] illustration | number | 2'
+    - '[POSITION] grassy field | location | top-center'
+    - '[POSITION] utility pole 1 | location | top-center'
+    - '[POSITION] utility pole 2 | location | top-center'
+    - '[POSITION] river | location | bottom-center'
+    - '[POSITION] forest | location | bottom-left'
+    - '[POSITION] sand | location | bottom-right'
+    - '[POSITION] water icon | location | center'
+    - '[POSITION] yellow route line 2 | relative position | over river'
+    - '[SETTING] top illustration | location type | grassy field'
+    - '[SETTING] bottom illustration | location type | river and desert'
+    - '[TEXT] title | content | Правила построения маршрута'
+    - '[TEXT] paragraph 1 | content | Для успешного выполнения задачи и совершения полета на максимально возможную дистанцию
+      необходимо:'
+    - '[TEXT] red instruction | content | Стройте маршрут, избегая попадания волокна в огонь и реки.'
+    - '[TEXT] left paragraph | content | При необходимости пересечения реки постарайтесь найти наиболее узкую часть русла
+      с растительностью по краям береговой линии. Пролетая над водой, постарайтесь «повесить» волокна на деревья, чтобы оно
+      не касалось воды.'
+    - '[TEXT] middle text | content | Подробнее про преодоление водных преград на 20 стр.'
+    - '[TEXT] right paragraph | content | При необходимости полета через ЛЭП прокладывайте волокно под проводами. Если проложить
+      волокно по проводам, повышается риск перегибов и разрыва.'
+    - '[TEXT] page number | content | 18'
+    - '[STYLE] illustration | medium | 3D terrain render'
+    - '[STYLE] dominant colors | color | red, green, beige, yellow'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+  empty:
+    text: |-
+      This appears to be page 18 of a Russian-language manual, likely for a **fiber-laying drone** (a drone that deploys fiber optic cable). Here's an overview of the content:
+
+      ## Title: "Rules for Building a Route"
+
+      ### General principles (top section)
+      To successfully complete the task and achieve maximum flight distance:
+      - **Study the terrain in advance** using a satellite map and plan your route to the target
+      - **Build a route that avoids the fiber coming into contact with fire and rivers**
+
+      The accompanying image shows a grassy field with power line towers and a red zone (danger area) with a yellow route arrow.
+
+      ### Crossing water obstacles (bottom section)
+      - When you need to cross a river, find the **narrowest part of the riverbed** with vegetation along the shoreline
+      - While flying over water, try to **"hang" the fiber on trees** so it doesn't touch the water
+      - There's a pointer to **page 20** for more details on overcoming water obstacles
+
+      The bottom image illustrates a river with a yellow route staying on land/trees rather than crossing directly over the water.
+
+      ### Power lines (right section)
+      - When flying through power lines (ЛЭП = power transmission lines), **lay the fiber *under* the wires**
+      - **Warning:** If you lay the fiber *along* the wires, the risk of **bends and tearing increases**
+
+      ---
+
+      Would you like me to:
+      - Translate any specific section into another language?
+      - Explain any of these rules in more detail?
+      - Help with something related to this manual?

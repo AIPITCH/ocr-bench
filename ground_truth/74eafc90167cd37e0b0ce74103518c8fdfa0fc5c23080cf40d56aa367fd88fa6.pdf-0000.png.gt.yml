@@ -1,0 +1,281 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: 74eafc90167cd37e0b0ce74103518c8fdfa0fc5c23080cf40d56aa367fd88fa6.pdf-0000.png
+sha256: fdaa7e0dc1f26391d5e0cfae2ac215dd62d4aa2bf983641c97b4873923164545
+prompts:
+  json-bboxes:
+    items:
+    - text: 'Сценарій використання додатка Кропива та її інструменти:'
+      bbox: [118, 165, 793, 188]
+      polygon: [[118, 165], [793, 165], [793, 188], [118, 188]]
+    - text: 1. Планування місії
+      bbox: [118, 200, 375, 225]
+      polygon: [[118, 200], [375, 200], [375, 225], [118, 225]]
+    - text: Внесення пріоритетних і додаткових цілей на сцену.
+      bbox: [185, 228, 665, 248]
+      polygon: [[185, 228], [665, 228], [665, 248], [185, 248]]
+    - text: 'Внесення на сцену завад типу:'
+      bbox: [185, 250, 478, 270]
+      polygon: [[185, 250], [478, 250], [478, 270], [185, 270]]
+    - text: свої позиції (над якими неможна лірати)
+      bbox: [238, 272, 605, 292]
+      polygon: [[238, 272], [605, 272], [605, 292], [238, 292]]
+    - text: чужі позиції (де можуть збить завчасно)
+      bbox: [238, 294, 595, 314]
+      polygon: [[238, 294], [595, 294], [595, 314], [238, 314]]
+    - text: зони дії стаціонарного РЕБ, діючі ЛЕП.
+      bbox: [238, 316, 578, 336]
+      polygon: [[238, 316], [578, 316], [578, 336], [238, 336]]
+    - text: Розрахунок максимальної дистанції для досягнення цілей з наявними
+      bbox: [185, 338, 918, 358]
+      polygon: [[185, 338], [918, 338], [918, 358], [185, 358]]
+    - text: акумуляторами, корисною вагою, антепами.
+      bbox: [238, 360, 615, 380]
+      polygon: [[238, 360], [615, 360], [615, 380], [238, 380]]
+    - text: Виявлення зручих позицій для зльоту.
+      bbox: [185, 382, 560, 402]
+      polygon: [[185, 382], [560, 382], [560, 402], [185, 402]]
+    - text: Прокладання льотного маршруту до основних та додаткових цілей.
+      bbox: [185, 404, 822, 424]
+      polygon: [[185, 404], [822, 404], [822, 424], [185, 424]]
+    - text: 'Радіо-маскування, відмітка точок маршруту де має бути:'
+      bbox: [185, 426, 715, 446]
+      polygon: [[185, 426], [715, 426], [715, 446], [185, 446]]
+    - text: зміна потужності VTx
+      bbox: [238, 448, 438, 468]
+      polygon: [[238, 448], [438, 448], [438, 468], [238, 468]]
+    - text: зміна висоти польоту
+      bbox: [238, 470, 450, 490]
+      polygon: [[238, 470], [450, 470], [450, 490], [238, 490]]
+    - text: зміна напрямку антени ретранслятора чи наземки
+      bbox: [238, 492, 695, 512]
+      polygon: [[238, 492], [695, 492], [695, 512], [238, 512]]
+    - text: Знаходження зручих наземних маршрутів для прибуття та евакуації.
+      bbox: [185, 514, 835, 534]
+      polygon: [[185, 514], [835, 514], [835, 534], [185, 534]]
+    - text: 2. Проведення місії.
+      bbox: [118, 540, 385, 565]
+      polygon: [[118, 540], [385, 540], [385, 565], [118, 565]]
+    - text: домовленість із суміжниками та РЕБвцями про час вильоту, частоти.
+      bbox: [185, 568, 818, 588]
+      polygon: [[185, 568], [818, 568], [818, 588], [185, 588]]
+    - text: штурман веде пілота по узгодженому маршруту.
+      bbox: [185, 590, 628, 610]
+      polygon: [[185, 590], [628, 590], [628, 610], [185, 610]]
+    - text: виконання запланованого радіо-маскування.
+      bbox: [185, 612, 600, 632]
+      polygon: [[185, 612], [600, 612], [600, 632], [185, 632]]
+    - text: можливе переключення на додаткову або більш пріоритетну ціль.
+      bbox: [185, 634, 790, 654]
+      polygon: [[185, 634], [790, 634], [790, 654], [185, 654]]
+    - text: фікація місця та обставин незапланованої втрати борта.
+      bbox: [185, 656, 748, 676]
+      polygon: [[185, 656], [748, 656], [748, 676], [185, 676]]
+    - text: 'дорозвідка:'
+      bbox: [185, 678, 310, 698]
+      polygon: [[185, 678], [310, 678], [310, 698], [185, 698]]
+    - text: підтвердження попередних вражень.
+      bbox: [238, 700, 540, 720]
+      polygon: [[238, 700], [540, 700], [540, 720], [238, 720]]
+    - text: внесення нових цілей та зон дії РЕБ.
+      bbox: [238, 722, 545, 742]
+      polygon: [[238, 722], [545, 722], [545, 742], [238, 742]]
+    - text: відмітка нових оріентирів, якого немає на картах, але добре видно візуально
+      bbox: [238, 744, 925, 764]
+      polygon: [[238, 744], [925, 744], [925, 764], [238, 764]]
+    - text: під час польоту.
+      bbox: [238, 766, 395, 786]
+      polygon: [[238, 766], [395, 766], [395, 786], [238, 786]]
+    - text: 3. Розповсюдження інформації про місцевість і ворога.
+      bbox: [118, 790, 795, 815]
+      polygon: [[118, 790], [795, 790], [795, 815], [118, 815]]
+    - text: обміни сценами між екіпажами та суміжними підрозділами.
+      bbox: [185, 818, 730, 838]
+      polygon: [[185, 818], [730, 818], [730, 838], [185, 838]]
+    - text: поширення сцени в реальному часі через ТенетаГруп.
+      bbox: [185, 840, 685, 860]
+      polygon: [[185, 840], [685, 840], [685, 860], [185, 860]]
+  plain-text-ocr:
+    text: |-
+      Сценарій використання додатка Кропива та її інструменти:
+
+      1. Планування місії
+      ➢ Внесення пріоритетних і додаткових цілей на сцену.
+      ➢ Внесення на сцену завад типу:
+      • свої позиції (над якими неможна ліяти)
+      • чужі позиції (де можуть збити завчасно)
+      • зони дії стacionарного РЕБ, діючі ЛЕП.
+      ➢ Розрахунок максимальної дистанції для досягнення цілей з наявними акумуляторами, корисною вагою, антенами.
+      ➢ Виявлення зручих позицій для зльоту.
+      ➢ Прокладання льотного маршруту до основних та додаткових цілей.
+      ➢ Радіо-маскування, відмітка точок маршруту де має бути:
+      • зміна потужності VTx
+      • зміна висоти польоту
+      • зміна напрямку антени ретранслятора чи наземки
+      ➢ Знаходження зручих наземних маршрутів для прибуття та евакуації.
+
+      2. Проведення місії.
+      ➢ домовленість із суміжниками та РЕБвцями про час вильоту, частоти.
+      ➢ штурман веде пілота по узгодженому маршруту.
+      ➢ виконання запланованого радіо-маскування.
+      ➢ можливе перключення на додаткову або більш пріоритетну ціль.
+      ➢ фіксація місца та обставин незапанованої втрати бorta.
+      ➢ дорозвідка:
+      • підтвердження попередніх вражень.
+      • внесення нових цілей та зон дії РЕБ.
+      • відмітка нових орієирів, які немає на картах, але видно візуально під час польоту.
+
+      3. Розповсюдження інформації про місцевість і ворога.
+      ➢ обмі сценами між екіпами та суміжними підрозділами.
+      ➢ поширення сцени в реальному часі через ТенетаГруп.
+
+      [WATERMARK] REGINI
+      [WATERMARK] REGINI
+      [WATERMARK] REGINI
+      [WATERMARK] BEREG
+      [WATERMARK] BEREG
+      [WATERMARK] BEREG
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a document page in Ukrainian, formatted as an outlined scenario describing the use of an application called "Кропива" (Kropyva) and its tools. The page has a decorative header with a shield emblem and is overlaid with a large diagonal watermark reading "REGINI BEREGINI" repeatedly.
+
+      ## Content
+
+      **Header/Title:**
+      Сценарій використання додатка Кропива та її інструменти:
+
+      **1. Планування місії** (Mission Planning)
+      - Внесення пріоритетних і додаткових цілей на сцену.
+      - Внесення на сцену завад типу:
+        - свої позиції (над якими неможна летати)
+        - чужі позиції (де можуть збити завчасно)
+        - зони дії стаціонарного РЕБ, діючі ЛЕП.
+      - Розрахунок максимальної дистанції для досягнення цілей з наявними акумуляторами, корисною вагою, антенями.
+      - Виявлення зручних позицій для зльоту.
+      - Прокладання льотного маршруту до основних і додаткових цілей.
+      - Радіо-маскування, відмітка точок маршруту де має бути:
+        - зміна потужності VTx
+        - зміна висоти польоту
+        - зміна напрямку антурети ретранслятора чи наземки
+      - Знаходження зручних наземних маршрутів для прибуття та евакуації.
+
+      **2. Проведення місії.** (Mission Execution)
+      - домовленість із суміжниками та РЕБвцями про час вильоту, частоти.
+      - штурман веде пилота по узгодженому маршруту.
+      - виконання запланованого радіо-маскування.
+      - можливе перемикання на додаткову або більш пріоритетну ціль.
+      - фіксація місця і обставин незапланованої втрати борта.
+      - дорозвідка:
+        - підтвердження попередніх вражень.
+        - внесення нових цілей і зон діі РЕБ.
+        - відмітка нових орієнтирів, яких немає на картах, але добре видно візуально під час польоту.
+
+      **3. Розповсюдження інформації про місцевість і ворога.** (Dissemination of information about the terrain and the enemy)
+      - обмін сценами між екіпажами і суміжними підрозділами.
+      - поширення сцени в реальному часі через ТенетаГруп.
+
+      ## Notes on legibility
+
+      A few terms contain possible spelling quirks or abbreviations as written in the source (e.g., "VTx," "РЕБ," "ЛЕП," "ТенетаГруп"), which have been transcribed exactly as they appear. The watermark text "REGINI BEREGINI" partially obscures portions of the body text but the content remains readable.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] logo | location | top-center'
+    - '[OBJECT] logo | shape | shield'
+    - '[OBJECT] header line | location | top'
+    - '[OBJECT] header line | color | yellow and gray'
+    - '[SETTING] document | background | white'
+    - '[TEXT] title | content | Сценарій використання додатка Кропива та її інструменти:'
+    - '[TEXT] section 1 | content | 1.'
+    - '[TEXT] section 1 heading | content | Планування місії'
+    - '[TEXT] bullet 1 | content | Внесення пріоритетних і додаткових цілей на сцену.'
+    - '[TEXT] bullet 2 | content | Внесення на сцену завад типу:'
+    - '[TEXT] sub-bullet 1 | content | свої позиції (над якими неможна лірати)'
+    - '[TEXT] sub-bullet 2 | content | чужі позиції (де можуть збити завчасно)'
+    - '[TEXT] sub-bullet 3 | content | зони дії стacionарного РЕБ, дічні ЛЕП.'
+    - '[TEXT] bullet 3 | content | Розрахунок максимальної дистанції для досягнення цілей з наявними акумуляторами, корисною
+      вагою, антенами.'
+    - '[TEXT] bullet 4 | content | Виявлення зручних позицій для зльоту.'
+    - '[TEXT] bullet 5 | content | Прокладання льотного маршруту до основних та додаткових цілей.'
+    - '[TEXT] bullet 6 | content | Радіо-маскування, відмітка точок маршруту де має бути:'
+    - '[TEXT] sub-bullet 4 | content | зміна потужності VTx'
+    - '[TEXT] sub-bullet 5 | content | зміна висоти польоту'
+    - '[TEXT] sub-bullet 6 | content | зміна напрямку ансени ретранслятора чи наземки'
+    - '[TEXT] bullet 7 | content | Знаходження зручних наземних маршрутів для прибуття та евакуації.'
+    - '[TEXT] section 2 | content | 2.'
+    - '[TEXT] section 2 heading | content | Проведення місії.'
+    - '[TEXT] bullet 8 | content | домовленість із суміжниками і РЕБвцями про час вильоту, частоти.'
+    - '[TEXT] bullet 9 | content | штурман веде пілота по узгодженому маршруту.'
+    - '[TEXT] bullet 10 | content | виконання запланованого радіо-маскування.'
+    - '[TEXT] bullet 11 | content | можливе переключення на додаткову або більш пріоритетну ціль.'
+    - '[TEXT] bullet 12 | content | фіксація місця та обставин незапланованої втрати борта.'
+    - '[TEXT] bullet 13 | content | дорозвідка:'
+    - '[TEXT] sub-bullet 7 | content | підтвердження попередніх вражень.'
+    - '[TEXT] sub-bullet 8 | content | внесення нових цілей та зон діі РЕБ.'
+    - '[TEXT] sub-bullet 9 | content | відмітка нових орієнтирів, яких немає на картах, але добре видно візуально під час
+      польоту.'
+    - '[TEXT] section 3 | content | 3.'
+    - '[TEXT] section 3 heading | content | Розповсюдження інформації про місцевість і ворога.'
+    - '[TEXT] bullet 14 | content | обмін сенами між екіпажами і суміжними підрозділами.'
+    - '[TEXT] bullet 15 | content | поширення сцени в реальному часі через ТенетаГруп.'
+    - '[WATERMARK] watermark | content | BEREGINI'
+    - '[COUNT] watermark | number | 3'
+    - '[POSITION] watermark | location | diagonal across page'
+    - '[POSITION] logo | relative position | above title'
+    - '[POSITION] header line | relative position | above watermark'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] document | color | white'
+    - '[OBJECT] logo | color | black and yellow'
+    - '[COUNT] watermark | number | 6 (estimated)'
+    - '[POSITION] logo | location | top-center'
+    - '[POSITION] title | location | top-center'
+    - '[TEXT] title | content | Сценарій використання додатка Кропива та її инструменти:'
+    - '[TEXT] section 1 | content | 1. Планування місіі'
+    - '[TEXT] section 2 | content | 2. Проведення місіі.'
+    - '[TEXT] section 3 | content | 3. Розпововсюждження інформаціі про місцевість і ворога.'
+    - '[TEXT] section 1 | body text | Внесняя пріоритетних і додаткових цілей насцену.'
+    - '[WATERMARK] watermark 1 | content | BEREGINI'
+  empty:
+    text: |-
+      This is a document describing the usage scenario for the **Кропива (Kropyva)** application and its tools. Kropyva is a well-known Ukrainian open-source military drone application. Here's an overview of what the document covers:
+
+      ## Structure
+
+      The document is organized into three main phases:
+
+      **1. Плування місії (Mission Planning)**
+      - Adding primary and additional targets to the map
+      - Adding obstacles: own positions (where you can't fly), enemy positions (where you might be shot down), EW zones and power lines
+      - Calculating maximum distance to targets based on batteries, payload, and antennas
+      - Finding launch positions, plotting routes, radio-masking points, and ground routes for arrival/evacuation
+
+      **2. Проведення місії (Mission Execution)**
+      - Coordination with neighbors and EW (РЕБ) units about launch time and frequencies
+      - Navigator guiding the pilot along the agreed route
+      - Radio-masking execution
+      - Switching to additional/higher-priority targets
+      - Recording any unplanned loss of the drone
+      - Re-scouting: confirming hits, adding new targets/EW zones, marking new landmarks
+
+      **3. Розповсюдження інформації (Information Dissemination)**
+      - Sharing scenarios between crews and neighboring units
+      - Real-time scenario sharing via ТенетаГруп (TenetaGroup)
+
+      ---
+
+      I notice the document has **"BEREGINI"** watermarks throughout.
+
+      Is there something specific you'd like help with? For example, I could:
+      - Translate the full text to another language
+      - Explain any of the technical concepts (radio-masking, EW coordination, etc.)
+      - Help format or reorganize this content
+
+      What would be useful for you?

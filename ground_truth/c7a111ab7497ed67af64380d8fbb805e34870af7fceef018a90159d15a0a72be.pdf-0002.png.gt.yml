@@ -1,0 +1,301 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0002.png
+sha256: 2d1ba38d5b628e012885b9bf5f965809e54528c17fca96ba9be41d783ee90be7
+prompts:
+  json-bboxes:
+    items:
+    - text: '3'
+      bbox: [588, 50, 598, 65]
+      polygon: [588, 50, 598, 50, 598, 65, 588, 65]
+    - text: По состоянию на начало марта 2025 г. на территории Украине применялись
+      bbox: [168, 83, 947, 103]
+      polygon: [168, 83, 947, 83, 947, 103, 168, 103]
+    - text: 'БЛА типа «Герань-2» с боевыми частями следующих видов:'
+      bbox: [109, 104, 775, 125]
+      polygon: [109, 104, 775, 104, 775, 125, 109, 125]
+    - text: '- проникающая фугасная боевая часть;'
+      bbox: [151, 126, 563, 146]
+      polygon: [151, 126, 563, 126, 563, 146, 151, 146]
+    - text: '- тандемная боевая часть (проникающая основная БЖД и кумулятивный'
+      bbox: [151, 147, 947, 168]
+      polygon: [151, 147, 947, 147, 947, 168, 151, 168]
+    - text: предзаряд перед ней);
+      bbox: [109, 168, 335, 189]
+      polygon: [109, 168, 335, 168, 335, 189, 109, 189]
+    - text: '- фугасно-зажигательная боевая часть «БСТ-52»;'
+      bbox: [151, 189, 667, 210]
+      polygon: [151, 189, 667, 189, 667, 210, 151, 210]
+    - text: '- осколочно-фугасно-зажигательная боевая часть «БСФ»;'
+      bbox: [151, 210, 750, 231]
+      polygon: [151, 210, 750, 210, 750, 231, 151, 231]
+    - text: '- осколочно-фугасно-зажигательная боевая часть «ОФБЧ-50»;'
+      bbox: [151, 231, 815, 252]
+      polygon: [151, 231, 815, 231, 815, 252, 151, 252]
+    - text: '- одтактниая осколочно-термобарическая боевая часть «ТББЧ-50М»;'
+      bbox: [151, 252, 889, 273]
+      polygon: [151, 252, 889, 252, 889, 273, 151, 273]
+    - text: '- одтактниая осколочно-термобарическая боевая часть повышенной'
+      bbox: [151, 273, 947, 294]
+      polygon: [151, 273, 947, 273, 947, 294, 151, 294]
+    - text: мощности.
+      bbox: [109, 294, 217, 315]
+      polygon: [109, 294, 217, 294, 217, 315, 109, 315]
+    - text: СТРОЕНИЕ БОЕВЫХ ЧАСТЕЙ
+      bbox: [394, 324, 734, 345]
+      polygon: [394, 324, 734, 324, 734, 345, 394, 345]
+    - text: Проникающая фугасная боевая часть(см. изображение 8, 9) состоит из
+      bbox: [151, 346, 947, 367]
+      polygon: [151, 346, 947, 346, 947, 367, 151, 367]
+    - text: корпуса с крышкой, разрывного заряда и зажигательного стакана с детонатором.
+      bbox: [109, 367, 947, 388]
+      polygon: [109, 367, 947, 367, 947, 388, 109, 388]
+    - text: Корпус и крыша изготовлены из стали, зажигательный стакан из алюминия.
+      bbox: [109, 388, 947, 409]
+      polygon: [109, 388, 947, 388, 947, 409, 109, 409]
+    - text: Зажигательный стакан вкручен в резьбовое отверстие крышки корпуса БЖ.
+      bbox: [109, 409, 947, 430]
+      polygon: [109, 409, 947, 409, 947, 430, 109, 430]
+    - text: Крышка прикручена к корпусу на 8 тайных винтов.
+      bbox: [109, 430, 636, 451]
+      polygon: [109, 430, 636, 430, 636, 451, 109, 451]
+    - text: '2'
+      bbox: [648, 472, 661, 488]
+      polygon: [648, 472, 661, 472, 661, 488, 648, 488]
+    - text: '1'
+      bbox: [648, 591, 661, 607]
+      polygon: [648, 591, 661, 591, 661, 607, 648, 607]
+    - text: Изображение 8, 9. Проникающая фугасная боевая часть.
+      bbox: [350, 621, 861, 642]
+      polygon: [350, 621, 861, 621, 861, 642, 350, 642]
+    - text: 1-воспитательный стакан, 2-один из восьми винтов, которому крышка при кручена к корпусу боевой
+      bbox: [109, 642, 936, 663]
+      polygon: [109, 642, 936, 642, 936, 663, 109, 663]
+    - text: части.
+      bbox: [469, 663, 545, 684]
+      polygon: [469, 663, 545, 663, 545, 684, 469, 684]
+    - text: Диаметр боевой части 260 мм, длина – 535 мм.
+      bbox: [172, 705, 648, 726]
+      polygon: [172, 705, 648, 705, 648, 726, 172, 726]
+    - text: Масса боевой части 50 кг, масса разрывного заряда – 25,5 кг.
+      bbox: [172, 726, 791, 747]
+      polygon: [172, 726, 791, 726, 791, 747, 172, 747]
+    - text: Боевая часть данного типа снаряжается зарядом
+      bbox: [172, 747, 775, 768]
+      polygon: [172, 747, 775, 747, 775, 768, 172, 768]
+    - text: пластизольнаябризантное взрывчатое вещество на основе гексгена
+      bbox: [267, 768, 947, 789]
+      polygon: [267, 768, 947, 768, 947, 789, 267, 789]
+    - text: и алюминия.
+      bbox: [109, 789, 237, 810]
+      polygon: [109, 789, 237, 789, 237, 810, 109, 810]
+    - text: Детонатор – цилиндрическая шашка гексгена (сплошная или
+      bbox: [172, 810, 947, 831]
+      polygon: [172, 810, 947, 810, 947, 831, 172, 831]
+    - text: сопоставленная из двух шашек по 34 г и одной шашки массой 16 г) массой 84 г.
+      bbox: [109, 831, 928, 852]
+      polygon: [109, 831, 928, 831, 928, 852, 109, 852]
+    - text: Для окончательного снаряжения данной БЖД применяется донный
+      bbox: [172, 852, 947, 873]
+      polygon: [172, 852, 947, 852, 947, 873, 172, 873]
+    - text: взрыватель электромеханического типа.
+      bbox: [109, 873, 523, 894]
+      polygon: [109, 873, 523, 873, 523, 894, 109, 894]
+    - text: Кумулятивный предзаряд тандемной боевой части (см. изображение 10-
+      bbox: [172, 894, 947, 915]
+      polygon: [172, 894, 947, 894, 947, 915, 172, 915]
+    - text: 12) состоит из корпуса с крышкой, разрывного заряда и облицовки кумулятивной
+      bbox: [109, 915, 947, 936]
+      polygon: [109, 915, 947, 915, 947, 936, 109, 936]
+    - text: выемки. Корпус изготовлен из пластмассы, крышка – из алюминия, облицовка
+      bbox: [109, 936, 947, 957]
+      polygon: [109, 936, 947, 936, 947, 957, 109, 957]
+    - text: выемки – из меди. Крышка вставлена в корпус и прикручена
+      bbox: [109, 957, 947, 978]
+      polygon: [109, 957, 947, 957, 947, 978, 109, 978]
+    - text: t.me/skaz_engineera
+      bbox: [109, 972, 357, 989]
+      polygon: [109, 972, 357, 972, 357, 989, 109, 989]
+    - text: t.me/combate_engineer
+      bbox: [661, 972, 947, 989]
+      polygon: [661, 972, 947, 972, 947, 989, 661, 989]
+  plain-text-ocr:
+    text: |-
+      3
+
+      По состоянию на начало марта 2025 г. на территории Украины применялись
+      БПЛА типа «Герань-2» с боевыми частями следующих видов:
+      - проникающая фугасная боевая часть;
+      - тандемная боевая часть (проникающая основная БЖД и кумулятивный
+      предзаряд перед ней);
+      - фугасно-зажигательная боевая часть «БСТ-52»;
+      - осколочно-фугасно-зажигательная боевая часть «БСФ»;
+      - осколочно-фугасно-зажигательная боевая часть «ОФЗБЧ-50»;
+      - однотактная осколочно-термобарическая боевая часть «ТББЧ-50М»;
+      - однотактная осколочно-термобарическая боевая часть повышенной
+      мощности.
+
+      СТРОЕНИЕ БОЕВЫХ ЧАСТЕЙ
+      Проникающая фугасная боевая часть (см. изображение 8, 9) состоит из
+      корпуса с крышкой, разрывного заряда и зажигательного стакана с детонатором.
+      Корпус и крышка изготовлены из стали, зажигательный стакан из алюминия.
+      Зажигательный стакан вкручен в резьбовое отверстие крышки корпуса БЖ.
+      Крышка прикручена к корпусу на 8 тайных винтов.
+
+      Изображение 8, 9. Проникающая фугасная боевая часть.
+      1-воспитательный стакан, 2-один из восьми винтов, которым крышка прикручена к корпусу боевой
+      части.
+
+      Диаметр боевой части 260 мм, длина – 535 мм.
+      Масса боевой части 50 кг, масса разрывного заряда – 25,5 кг.
+      Боевая часть данного типа снаряжается зарядом
+      пластизольнаябризантное взрывчатое вещество на основе гексгена
+      и алюминия.
+      Детонатор – цилиндрическая шашка гексгена (сплошная или
+      сопоставленная из двух шашек по 34 г и одной шашки массой 16 г) массой 84 г.
+      Для окончательного снаряжения данной БЖД применяется донный
+      взрыватель электромеханического типа.
+      Кумулятивный предзаряд тандемной боевой части (см. изображение 10-
+      12) состоит из корпуса с крышкой, разрывного заряда и облицовки кумулятивной
+      выемки. Корпус изготовлен из пластмассы, крышка – из алюминия, облицовка
+      кумулятивной выемки – из меди. Крышка вставлена в корпус и прикручена
+      [WATERMARK] t.me/skaz_engineera
+      [WATERMARK] t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned or photocopied document page (numbered "3" at the top center), written in Russian. It appears to be a military-technical reference describing the warheads (боевые части) used on "Gerani-2" (Герань-2) type UAVs. The page combines a bulleted list, descriptive body text, two embedded photographs with a caption and legend, technical specifications, and a footer with two Telegram links.
+
+      ## Content (transcribed in reading order)
+
+      **Introductory paragraph and list:**
+
+      > По состоянию на начало марта 2025 г. на территории Украины применялись БПЛА типа «Герань-2» с боевыми частями следующих видов:
+      > - проникающая фугасная боевая часть;
+      > - тандемная боевая часть (проникающая основная БЖД и кумулявный предзаряд перед ней);
+      > - фугасно-зажигательная боевая часть «БСТ-52»;
+      > - осколочно-фугасно-зажигательная боевая часть «БСФ»;
+      > - осколочно-фугасно-зажигательная боевая часть «ОФБЧ-50»;
+      > - одтактная осколочно-термобарическая боевая часть «ТББЧ-50М»;
+      > - одтактная осколочно-термобарическая боевая часть повышенной мощности.
+
+      **Heading:** **СТРОЕНИЕ БОЕВЫCH ЧАСТЕЙ**
+
+      **Body paragraph (penetrating fragmentation warhead):**
+
+      > Проникающая фугасная боевая часть (см. изображение 8, 9) состоит из корпуса с крышкой, разрывного заряда и зажигательного стакана с детонатором. Корпус и крышка изготовлены из стали, зажигательный стакан из алюминия. Зажигательный стакан вкручен в резьбовое отверстие крышки корпуса БЖ. Крышка прикручена к корпусу на 8 тайных винтов.
+
+      **Photographs (side by side):**
+
+      - **Left (Image 8):** A greenish-grey metallic warhead with a pointed conical nose, lying on a snowy/gravelly surface. A small yellow rectangular label is visible on its side, and a white scale ruler lies along the bottom edge.
+      - **Right (Image 9):** A top-down view of the warhead's base — a dark circular plate with a central circular opening. Two red arrows point to labeled features: arrow **1** points toward the central opening/ignition cup, and arrow **2** points to a point on the rim.
+
+      **Caption and legend:**
+
+      > Изображение 8, 9. Проникающая фугасная боевая часть.
+      > 1-воспитательный стакан, 2- один из восьми винтов, которым крышка прикручена к корпусу боевой части.
+
+      **Specifications and further description:**
+
+      > Диаметр боевой части 260 мм, длина – 535 мм.
+      > Масса боевой части 50 кг, масса разрывного заряда – 25,5 кг.
+      > Боевая часть данного типа снаряжается зарядом
+      > пластизольнаябризантное взрывное вещество на основе гексгена и алюминия.
+      > Детонатор – цилиндрическая шашка гексгена (сплошная или сопоставленная из двух шашек по 34 г и одной шашки массой 16 г) массой 84 г.
+      > Для окончательного снаряжения данной БЖД применяется донный взыватель электромеханического типа.
+      > Кумулявный предзаряд тандемной боевой части (см. изображение 10-12) состоит из корпуса с крышкой, разрывного заряда и облицовки кумулятивной выемки. Корпус изготовлен из пластмассы, крышка – из алюминия, облицовка кумулятивной выемки – из меди. Крышка вставлена в корпус и прикручена
+
+      **Footer:** Two faint pink/URL-style text strings — `t.me/skaz_engineera` (bottom left) and `t.me/combate_engineer` (bottom right).
+
+      ## Notes on text quality
+
+      A few apparent OCR/typographical errors are preserved exactly as printed: "одтактная" (likely "однотактная"), "взыватель" (likely "взрыватель"), the merged phrase "пластизольнаябриантное," and "воспитательный стакан" in the legend (likely "зажигательный стакан"). The paper shows minor tonal unevenness and faint smudging, consistent with a photocopy.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] photograph 1 | subject | conical warhead'
+    - '[OBJECT] photograph 2 | subject | circular warhead end'
+    - '[OBJECT] arrow 1 | color | red'
+    - '[OBJECT] arrow 2 | color | red'
+    - '[COUNT] photograph | number | 2'
+    - '[POSITION] photograph 1 | location | center'
+    - '[POSITION] photograph 2 | location | center-right'
+    - '[POSITION] arrow 1 | location | bottom-left of photograph 2'
+    - '[POSITION] arrow 2 | location | top-left of photograph 2'
+    - '[SETTING] scene | location type | document page'
+    - '[TEXT] page number | content | 3'
+    - '[TEXT] figure caption | content | Изображение 8, 9. Проникающая фугасная боевая часть.'
+    - '[TEXT] figure caption | content | 1-воспитательный стакан, 2-один из восьми винтов, которым крышка приручена к корпусу
+      боевой части.'
+    - '[DATA] specification | value | Диаметр боевой части 260 мм, длина – 535 мм.'
+    - '[DATA] specification | value | Масса боевой части 50 кг, масса разрывного заряда – 25,5 кг.'
+    - '[DATA] specification | value | Гексоген'
+    - '[DATA] specification | value | алюминий'
+    - '[DATA] specification | value | 84 г'
+    - '[DATA] specification | value | 34 г'
+    - '[DATA] specification | value | 16 г'
+    - '[WATERMARK] watermark | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark | content | t.me/combat_engineer'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] warhead image 1 | color | dark green'
+    - '[OBJECT] warhead image 2 | color | dark gray'
+    - '[COUNT] warhead | number | 2'
+    - '[COUNT] red arrow | number | 2'
+    - '[POSITION] page number | location | top-center'
+    - '[POSITION] opening line | location | top-center'
+    - '[POSITION] heading | location | center'
+    - '[POSITION] warhead image 1 | location | center-left'
+    - '[POSITION] warhead image 2 | location | center-right'
+    - '[POSITION] image caption | location | center'
+    - '[TEXT] page number | content | 3'
+    - '[TEXT] opening line | content | По станоя на началоа марта 2025 г. на территори Украина применялись'
+    - '[TEXT] heading | content | СТРоение БоеВых ЧаСТей'
+    - '[TEXT] image caption | content | изсображение 8, 9. Проникая фыгасная боевя частеь.'
+    - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+    - '[DATA] warhead diameter | value | 260 мм'
+    - '[DATA] warhead length | value | 535 мм'
+    - '[DATA] warhead mass | value | 50 кг'
+    - '[DATA] charge mass | value | 25,5 кг'
+    - '[DATA] detonator mass | value | 84 г'
+  empty:
+    text: |-
+      This appears to be a page from a Russian military technical/intelligence document describing the warheads used in "Geran-2" (Shahed-type) loitering munitions. There's no explicit question, so let me know what you'd like me to do with it.
+
+      In the meantime, here's an overview of what the document covers:
+
+      ## Types of warheads (as of early March 2025)
+      The document lists six warhead variants used on the Geran-2 drone:
+      - Penetrating fuze warhead
+      - Tandem warhead (penetrating main charge with shaped-charge precursor)
+      - "BST-52" fuze-ignition warhead
+      - "BSF" fragmentation-fuze-ignition warhead
+      - "OZFBC-50" fragmentation-fuze-ignition warhead
+      - Single-actuation fragmentation-thermobaric warhead "TBBC-50M"
+      - Single-actuation high-power fragmentation-thermobaric warhead
+
+      ## Construction details (penetrating fuze warhead)
+      - **Components:** body with lid, breaking charge, and ignition cup with detonator
+      - **Materials:** body and lid are steel; ignition cup is aluminum
+      - **Assembly:** lid fastened to body with 8 hidden screws
+      - **Dimensions:** 260 mm diameter, 535 mm length
+      - **Mass:** 50 kg total; 25.5 kg charge
+      - **Explosive:** plasticized hexogen-aluminum brisant explosive
+      - **Detonator:** cylindrical hexogen charge (84 g total)
+      - **Final fuze:** electromechanical bottom fuze
+
+      ---
+
+      **How can I help?** For example, I can:
+      - Provide a full English translation of the text
+      - Summarize or explain specific technical details
+      - Translate the remaining portion (the tandem warhead section at the bottom)
+
+      Just let me know what you need.

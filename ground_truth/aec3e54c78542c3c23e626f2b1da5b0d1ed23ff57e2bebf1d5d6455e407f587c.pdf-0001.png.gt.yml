@@ -1,0 +1,55 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0001.png
+sha256: 246431bc3d0d8d0c267ff67214e04785182d409cdfd53cacd47bee9a29764c47
+prompts:
+  json-bboxes:
+    items:
+    - text: '2'
+      bbox: [23, 945, 38, 960]
+      polygon: [[23, 945], [38, 945], [38, 960], [23, 960]]
+  plain-text-ocr:
+    text: '2'
+  image-description:
+    text: |-
+      This image shows what appears to be a nearly blank page, likely from a document or book.
+
+      **Overview**
+      The page is almost entirely empty white space. The only visible content is the page number "2," positioned in the bottom-left corner in a small, black, serif font.
+
+      **Details**
+      - The page is otherwise unmarked, with no text, images, graphics, or other content visible in the large central and upper areas.
+      - The single visible character, "2," suggests this is the second page of a document, though the content that would normally accompany this page is absent.
+
+      **Note on limitations**
+      The near-total absence of content could indicate a blank page in the source document, or it may reflect an issue with how the image was captured or scanned (for example, text that failed to render). Only what is visible has been described; no additional content can be inferred from the image.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] page | color | white'
+    - '[OBJECT] page | state | blank'
+    - '[TEXT] page number | content | 2'
+    - '[POSITION] page number | location | bottom-left'
+    - '[COUNT] page | number | 1'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] page | color | white'
+    - '[TEXT] number | content | 2'
+    - '[POSITION] number | location | bottom-left'
+  empty:
+    text: |-
+      The image you've shared appears to be almost entirely blank—it's a white page with just the number "2" in the bottom-left corner, which suggests it might be a page from a document or book.
+
+      I don't see any other visible content, text, images, or formatting on the page.
+
+      Is there something specific you'd like help with? For example:
+      - Were you expecting different content to appear on this page?
+      - Do you have a related image or document you meant to share?
+      - Is there something I should be looking for more closely?
+
+      Let me know how I can assist!

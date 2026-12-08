@@ -1,0 +1,320 @@
+# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
+schema_version: 1
+file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0031.png
+sha256: 05015b943e320f09895732c11c54eb6e8efac2110434649b3fc40daedcb306fd
+prompts:
+  json-bboxes:
+    items:
+    - text: '32'
+      bbox: [470, 48, 502, 66]
+      polygon: [[470, 48], [502, 48], [502, 66], [470, 66]]
+    - text: петарда усилителя. Форс огня петарды усилителя инициирует заряд пиротехнического
+      bbox: [84, 77, 942, 94]
+      polygon: [[84, 77], [942, 77], [942, 94], [84, 94]]
+    - text: сторра движка детонаторного устройства и заряд в чашечке ударного механизма,
+      bbox: [84, 97, 942, 114]
+      polygon: [[84, 97], [942, 97], [942, 114], [84, 114]]
+    - text: обеспечивая таким образом возведение взрывателя.
+      bbox: [84, 119, 587, 136]
+      polygon: [[84, 119], [587, 119], [587, 136], [84, 136]]
+    - text: Самовидатор (см. изображение 101) представляет собой втулку, с
+      bbox: [125, 140, 942, 157]
+      polygon: [[125, 140], [942, 140], [942, 157], [125, 157]]
+    - text: запрессованным в ней вышибный зарядом, который сверху закрыт фольговой
+      bbox: [84, 161, 942, 178]
+      polygon: [[84, 161], [942, 161], [942, 178], [84, 178]]
+    - text: мемраной. Втулка самовидатора предназначена для выбивания каркасной шайбы.
+      bbox: [84, 182, 942, 199]
+      polygon: [[84, 182], [942, 182], [942, 199], [84, 199]]
+    - text: Шайба каркаса предназначена для удара по жалу ударного механизма при
+      bbox: [84, 203, 942, 220]
+      polygon: [[84, 203], [942, 203], [942, 220], [84, 220]]
+    - text: самовидации взрывателя. Каркас прилежит к корпусу электропиротехнического
+      bbox: [84, 224, 942, 241]
+      polygon: [[84, 224], [942, 224], [942, 241], [84, 241]]
+    - text: устройства дальнего взвода и самовидации, шайба закреплена в каркасе кернением.
+      bbox: [84, 245, 942, 262]
+      polygon: [[84, 245], [942, 245], [942, 262], [84, 262]]
+    - text: В центре корпуса электропиротехнического устройства расположена втулка, в канале
+      bbox: [84, 266, 942, 283]
+      polygon: [[84, 266], [942, 266], [942, 283], [84, 283]]
+    - text: которой размещается чашечка со ствоком ударного механизма.
+      bbox: [84, 287, 623, 304]
+      polygon: [[84, 287], [623, 287], [623, 304], [84, 304]]
+    - text: '2'
+      bbox: [133, 315, 145, 332]
+      polygon: [[133, 315], [145, 315], [145, 332], [133, 332]]
+    - text: '1'
+      bbox: [133, 408, 145, 425]
+      polygon: [[133, 408], [145, 408], [145, 425], [133, 425]]
+    - text: '3'
+      bbox: [333, 408, 345, 425]
+      polygon: [[333, 408], [345, 408], [345, 425], [333, 425]]
+    - text: '2'
+      bbox: [815, 315, 827, 332]
+      polygon: [[815, 315], [827, 315], [827, 332], [815, 332]]
+    - text: '1'
+      bbox: [623, 398, 635, 415]
+      polygon: [[623, 398], [635, 398], [635, 415], [623, 415]]
+    - text: '3'
+      bbox: [815, 383, 827, 400]
+      polygon: [[815, 383], [827, 383], [827, 400], [815, 400]]
+    - text: Изображение 99, 100. Электропиротехническое
+      bbox: [109, 441, 535, 458]
+      polygon: [[109, 441], [535, 441], [535, 458], [109, 458]]
+    - text: устройство(вид с двух сторон, крыка снята, каркас
+      bbox: [109, 461, 535, 478]
+      polygon: [[109, 461], [535, 461], [535, 478], [109, 478]]
+    - text: отделен, отделена втулка самовидатора,
+      bbox: [109, 480, 535, 497]
+      polygon: [[109, 480], [535, 480], [535, 497], [109, 497]]
+    - text: элементы электрической цепи очищены от герметика).
+      bbox: [109, 500, 535, 517]
+      polygon: [[109, 500], [535, 500], [535, 517], [109, 517]]
+    - text: 1-тулка замедлителя, 2-тровочное отверстие
+      bbox: [109, 520, 535, 537]
+      polygon: [[109, 520], [535, 520], [535, 537], [109, 537]]
+    - text: от электроподжигателя электрической цепи
+      bbox: [109, 540, 535, 557]
+      polygon: [[109, 540], [535, 540], [535, 557], [109, 557]]
+    - text: дального взвода, 3-электропламенитель
+      bbox: [109, 560, 535, 577]
+      polygon: [[109, 560], [535, 560], [535, 577], [109, 577]]
+    - text: электрической цепи самовидации.
+      bbox: [109, 580, 535, 597]
+      polygon: [[109, 580], [535, 580], [535, 597], [109, 597]]
+    - text: Изображение 101. Самовидатор.
+      bbox: [629, 441, 921, 458]
+      polygon: [[629, 441], [921, 441], [921, 458], [629, 458]]
+    - text: 1-тулка, 2-фольгрузка мемрана,
+      bbox: [629, 461, 921, 478]
+      polygon: [[629, 461], [921, 461], [921, 478], [629, 478]]
+    - text: 3-вышибный заряд самовидатора.
+      bbox: [629, 480, 921, 497]
+      polygon: [[629, 480], [921, 480], [921, 497], [629, 497]]
+    - text: Ударный механизм (см. Изображение 102) складывается из стержня с
+      bbox: [109, 601, 962, 618]
+      polygon: [[109, 601], [962, 601], [962, 618], [109, 618]]
+    - text: площадкой, ударника, ствока, чашечки, жала и контрпредохранинительной пружины.
+      bbox: [84, 622, 942, 639]
+      polygon: [[84, 622], [942, 622], [942, 639], [84, 639]]
+    - text: '2'
+      bbox: [123, 660, 135, 677]
+      polygon: [[123, 660], [135, 660], [135, 677], [123, 677]]
+    - text: '1'
+      bbox: [123, 788, 135, 805]
+      polygon: [[123, 788], [135, 788], [135, 805], [123, 805]]
+    - text: '4'
+      bbox: [343, 660, 355, 677]
+      polygon: [[343, 660], [355, 660], [355, 677], [343, 677]]
+    - text: '5'
+      bbox: [443, 673, 455, 690]
+      polygon: [[443, 673], [455, 673], [455, 690], [443, 690]]
+    - text: '6'
+      bbox: [543, 673, 555, 690]
+      polygon: [[543, 673], [555, 673], [555, 690], [543, 690]]
+    - text: '7'
+      bbox: [643, 660, 655, 677]
+      polygon: [[643, 660], [655, 660], [655, 677], [643, 677]]
+    - text: '8'
+      bbox: [753, 673, 765, 690]
+      polygon: [[753, 673], [765, 673], [765, 690], [753, 690]]
+    - text: '3'
+      bbox: [363, 783, 375, 800]
+      polygon: [[363, 783], [375, 783], [375, 800], [363, 800]]
+    - text: '9'
+      bbox: [663, 783, 675, 800]
+      polygon: [[663, 783], [675, 783], [675, 800], [663, 800]]
+    - text: 102. Крыка корпусовзрывателя и элементы ударного механизма.
+      bbox: [199, 811, 799, 828]
+      polygon: [[199, 811], [799, 811], [799, 828], [199, 828]]
+    - text: 1-площадка, 2-стержень, 3-крыка корпуса взрывателя, 4-ударник, 5-сток, 6-чашечка, 7-
+      bbox: [129, 831, 962, 848]
+      polygon: [[129, 831], [962, 831], [962, 848], [129, 848]]
+    - text: жала, 8-контрпредохранинительная пружина, 9-отверстие в стенке чашечки.
+      bbox: [149, 851, 962, 868]
+      polygon: [[149, 851], [962, 851], [962, 868], [149, 868]]
+    - text: В полость чашечкипрессован пиротехнический заряд, в упирающийся сток.
+      bbox: [99, 872, 942, 889]
+      polygon: [[99, 872], [942, 872], [942, 889], [99, 889]]
+    - text: Иницирование пиротехнического заряда в чашечке осуществляется
+      bbox: [84, 892, 762, 909]
+      polygon: [[84, 892], [762, 892], [762, 909], [84, 909]]
+    - text: '[WATERMARK] t.me/skaz_engineerа'
+      bbox: [109, 964, 343, 986]
+      polygon: [[109, 964], [343, 964], [343, 986], [109, 986]]
+    - text: '[WATERMARK] t.me/combat_engineer'
+      bbox: [639, 964, 872, 986]
+      polygon: [[639, 964], [872, 964], [872, 986], [639, 986]]
+  plain-text-ocr:
+    text: |-
+      32
+
+      петарда усилителя. Форс огня петарды усилителя инициирует заряд пиротехнического стопора движка детонаторного устройства и заряд в чашечке ударного механизма, обеспечив таким образом возление взывателя.
+
+      Самоликвидатор (см. изображение 101) представляет собой втулку, с запрессованным в нее вышибный зарядом, который сверху закрыт фольговой мембраной. Втулка самоликвидатора предназначена для выбивания каркасной шайбы. Шайба каркаса предназначена для удара по жалу ударного механизма при самоликвидации взывателя. Каркас прилеен к корпусу электропиротехнического устройства дальнего взвода и самоликвидации, шайба закреплена в каркасе кернением. В центре корпусу электропиротехнического устройства расположена втулка, в канале которой размещается чашечка со штоком ударного механизма.
+
+      Изображение 99, 100. Электропиротехническое устройство(вид с двух сторон, крыка снята, каркас отделен, отделена втулка самоликвидатора, элементы электрической очищены от герметика). 1-тука замедлителя, 2-травочное отверстие от электроподжигателя электрической цепи дальнего взвода, 3-электровоспламенитель электрической цепи самоликвидации.
+
+      Изображение 101. Самоликвидатор. 1-тулка, 2-фольговая мембрана, 3-вышибный заряд самоликвидатора.
+
+      Ударный механизм (см. Изображение 102) складывается из стержня с площадкой, ударника, штока, чашечки, жала и контрпредохранительной пружины.
+
+      102. Крышка корпуса взывателя и элементы ударного механизма. 1-площадка, 2-стержень, 3-крышка корпусовзрывателя, 4-ударник, 5-сток, 6-чашечка, 7-жало, 8-контрпредохранительная пружина, 9-отверстие в стенке чашечки.
+
+      В полость чашечки прессован пиротехнический заряд, в упирающийся сток. Инициирование пиротехнического заряда в чашечке осуществляется
+
+      t.me/skaz_engineera
+      t.me/combate_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a scanned page (page 32) of a Russian-language technical document, likely a manual or reference on explosive/pyrotechnic fuzing systems. The page combines explanatory text with three labeled photographs (images 99–101) and one exploded-view diagram (image 102) illustrating components: an electro-rotechnic device, a self-destruct mechanism ("самоликвидатор"), and an impact/detonator assembly. A watermark logo appears in the top-right corner, and two Telegram URLs are printed along the bottom margin.
+
+      ## Text (transcribed)
+
+      **Page number:** 32
+
+      **First paragraph:**
+      «петарда усилителя. Форс огня петарды усилителя инициирует заряд пиротехнического стопора движка детонаторного устройства и заряд в чашечке ударного механизма, обеспечив таким образом возведение взывателя.»
+
+      **Second paragraph:**
+      «Самоликвидатор (см. изображение 101) представляет собой втулку, с прессованным в нее вышибным зарядом, который сверху закрыт фольговой мембраной. Втулка самоликвидатора предназначена для выбивания каркасной шайбы. Шайба каркаса предназначена для удара по жалу ударного механизма при самоликвидации взывателя. Каркас приклеен к корпусу электропиротехнического устройства дального взвода и самоликвидации, шайба закреплена в каркасе кернением. В центре корпуса электропиротехнического устройства расположена втулка, в канале которой размещается чашечка со штоком ударного механизма.»
+
+      **Captions for images 99 and 100:**
+      «Изображение 99, 100. Электропиротехническое устройство (вид с двух сторон, крыка снята, каркас отделен, отделена втулка самоликвидатора, элементы электрической очищены от герметика). 1-тука замедлителя, 2-травочное отверстие от электроподжигателя электрической цепи дального взвода, 3-электровоспламенитель электрической цепи самоликвидации.»
+
+      **Caption for image 101:**
+      «Изображение 101. Самоликвидатор. 1-тука, 2-фольговая мембрана, 3-вышибный заряд самоликвидатора.»
+
+      **Paragraph before image 102:**
+      «Ударный механизм (см. Изображение 102) складывается из стержня с площадкой, ударника, стока, чашечки, жала и контрпредохранительной пружины.»
+
+      **Caption for image 102:**
+      «102. Крышка корпуса взывателя и элементы ударного механизма. 1-плоадка, 2-стержень, 3-крышка корпус взывателя, 4-ударник, 5-сток, 6-чашечка, 7-жала, 8-контрпредохранительная пружина, 9-отверстие в стенке чашечки.»
+
+      **Final sentence (truncated at bottom of page):**
+      «В полость чашечки прессован пиротехнический заряд, в упирающийся сток. Иницирование пиротехнического заряда в чашечке осуществляется»
+
+      **Footer:** `t.me/skaz_engineera` (left) · `t.me/combat_engineer` (right)
+
+      ## Images and callouts
+
+      **Images 99 & 100 (left pair):** Two photographs of the same electro-rotechnic device shown from opposite sides—lid removed, frame separated, self-destruct sleeve extracted, and circuit elements cleaned of sealant. Red numbered callpoints: **1** (a dark recessed area), **2** (upper interior), **3** (a small component/cavity).
+
+      **Image 101 (right):** A close-up of the self-destruct mechanism—a cylindrical metal sleeve with a pink central charge covered by a foil membrane—positioned above a yellow metric ruler for scale. Callpoints: **1** = sleeve (тулка), **2** = foil membrane, **3** = self-destruct propellant charge.
+
+      **Image 102 (bottom):** An exploded linear arrangement of the detonator cap and impact-mechanism parts, labeled 1–9: **1** = pad/footing, **2** = rod, **3** = detonator cap, **4** = striker, **5** = plunger (stok), **6** = cup (чашечка), **7** = needle/stinger (жало), **8** = counter-safety spring, **9** = hole in the cup wall. The parts are laid out left to right in disassembled order against a light background.
+
+      Note: A few caption words are slightly blurred or partially cut off (e.g., "тука," "травочное," "сток," "плоадка," "прилен/приклеен"); these appear to be minor OCR/typographic artifacts in the original rather than clearly legible text, so I have transcribed them as they appear.
+  image-facts:
+    facts:
+    - '[TYPE] image | kind | scanned document'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color | color'
+    - '[COUNT] photograph | number | 4'
+    - '[POSITION] photograph 1 | location | top-left'
+    - '[POSITION] photograph 2 | location | top-center'
+    - '[POSITION] photograph 3 | location | top-right'
+    - '[POSITION] photograph 4 | location | bottom-center'
+    - '[POSITION] paragraph 1 | location | top'
+    - '[POSITION] paragraph 2 | location | upper-middle'
+    - '[POSITION] caption 99,100 | location | below photograph 1'
+    - '[POSITION] caption 101 | location | below photograph 3'
+    - '[POSITION] paragraph 3 | location | center'
+    - '[POSITION] caption 102 | location | below photograph 4'
+    - '[POSITION] paragraph 4 | location | bottom'
+    - '[POSITION] watermark 1 | location | bottom-left'
+    - '[POSITION] watermark 2 | location | bottom-right'
+    - '[OBJECT] ruler 1 | color | yellow'
+    - '[OBJECT] ruler 1 | position | bottom of photograph 3'
+    - '[OBJECT] cap 3 | color | brass'
+    - '[OBJECT] label | color | red'
+    - '[TEXT] page number | content | 32'
+    - '[TEXT] paragraph 1 | content | петарда усилителя. Форс огня петарды усилита инициирует заряд пиротехнического стопора
+      движка детонаторного устройства и заряд в чашечке ударного механизма, обеспечивая таким образом возжение взрывателя.'
+    - '[TEXT] paragraph 2 | content | Самоликвидатор (см. изображение 101) представляет собой втулку, с запрессованным в нее
+      вышивным зарядом, который сверху закрыт фольовой мембраной. Втулка самовидиатора предназначена для выбивания каркашной
+      шайбы. Шайба каркаса предназначена для удара по жалу ударного механизма при самовидиации взрывателя. Каркас прилежен
+      к корпусу электропиротехнического устройства дального взвода и самовидиации, шайба закреплена в каркасе kerнением. В
+      центре корпуса электропиротехнического устройства расположена втулка, в канале которой размещается чашечка со штоком
+      ударного механизма.'
+    - '[TEXT] caption 99, 100 | content | Изображение 99, 100. Электропиротехническое устройство(вид с двух сторон, крышка
+      снята, каркас отделен, отделена втулка самовидиатора, элементы электрической очищены от герметика). 1-тука замедителя,
+      2-твачное отверстие от электроподжигателя электриической цеп дального взвода, 3-электровоспламенитель электриической
+      цепи самовидиации.'
+    - '[TEXT] caption 101 | content | Изображение 101. Самовидиатор. 1-тука, 2-фоковая мембрана, 3-вышивный заряд самовидиатора.'
+    - '[TEXT] paragraph 3 | content | Ударный механизм (см. Изображение 102) складывается из стержня с площадкой, ударника,
+      штока, чашечки,жала и контрпредохранительной пружины.'
+    - '[TEXT] caption 102 | content | 102. Крышка корпус взрывателя и элементы ударного механизма. 1-площадка, 2-стержень,
+      3-крышка корпус взрывателя, 4-ударник, 5-ток, 6-чашечка, 7-жало, 8-контрпредохранительная пружина, 9-отверстие в стенке
+      чашечки.'
+    - '[TEXT] paragraph 4 | content | В полость чашечкипрессован пиротехнический заряд, в упирающийся stk. Ицирование пиротехнического
+      заряда в чашечке осуществляется'
+    - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+  image-facts-json:
+    facts:
+    - '[TYPE] image | kind | photograph'
+    - '[TYPE] image | orientation | landscape'
+    - '[TYPE] image | color | color'
+    - '[OBJECT] page | background | white'
+    - '[OBJECT] figure 1 | content | two views of a circular electropyrotechnic device'
+    - '[OBJECT] figure 2 | content | circular self-destruct device with a pink center'
+    - '[OBJECT] figure 3 | content | disassembled metallic mechanism components including a spring'
+    - '[COUNT] figure | number | 3'
+    - '[COUNT] watermark | number | 2'
+    - '[POSITION] figure 1 | location | top-left'
+    - '[POSITION] figure 2 | location | top-right'
+    - '[POSITION] figure 3 | location | bottom-center'
+    - '[POSITION] page number | location | top-center'
+    - '[POSITION] watermarks | location | bottom'
+    - '[TEXT] page number | content | 32'
+    - '[TEXT] paragraph 1 | content | петарда усилителя. Форс огонь петарды усилителя инициирует заряд пиротехнического стопора
+      движка детонаторного устройства и заряд в чашечке ударного механизма, обеспечив таким образом возведение взрывателя.'
+    - '[TEXT] paragraph 2 | content | Самоликвидатор (см. изображение 101) представляет собой втулку, с запрессованным в ней
+      вышибный зарядом, который сверху закрыт фольговой мембраной. Втулка самоликвидатора предназначена для выбивания каркашной
+      шайбы. Шайба каркаса предназначена для удара по жалу ударного механизма при самоликвидации взрывателя. Каркас прилежен
+      корпусу электропиротехнического устройства дальнего взвода и самоликвидации, шайба закреплена в каркасе кернением. В
+      центре корпусу электропиротехнического устройства расположена втулка, в канале которой размещается чашечка со штоком
+      ударного механизма.'
+    - '[TEXT] caption 99 100 | content | Изображение 99, 100. Электропиротехническое устройство(вид с двух сторон, крышка
+      снята, каркас отделен, отделена втулка самоликвидатора, элементы электрической цепи очищены от герметика). 1-тука замедителя,
+      2-затрачное отверстие от электроподжигателя электрической цепи дальнего взвода, 3-электровоспламенитель электрической
+      цепи самоликвидации.'
+    - '[TEXT] caption 101 | content | Изображение 101. Самоликвидатор. 1-тука, 2-фольровая мембрана, 3-вышибный заряд самоликвидатора.'
+    - '[TEXT] paragraph 3 | content | Ударный механизм (см. Изображение 102) складывается из стержня с площадкой, ударника,
+      штока, чашечки, жала и контрпредохранительной пружины.'
+    - '[TEXT] caption 102 | content | 102. Крышка корпуса взрывателя и элементы ударного механизма. 1-площадка, 2-стержень,
+      3-крышка корпуса взрывателя, 4-ударник, 5-сток, 6-чашечка, 7-жало, 8-контрпредохранительная пружина, 9-отверстие в стенке
+      чашечки.'
+    - '[TEXT] paragraph 4 | content | В полость чашечки записован пиротехнический заряд, в упирающийся сток. Иницирование
+      пиротехнического заряда в чашечке осуществляется'
+    - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
+    - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+  empty:
+    text: |-
+      It looks like you've shared a page (page 32) from what appears to be a technical or forensic document in Russian describing the components of an explosive detonator device with a self-destruct mechanism. Since you didn't include a specific question, here's a translation and summary of the content:
+
+      ## Overview
+
+      This page describes three main components:
+
+      **1. Booster / Arming sequence**
+      The booster petard's fire jet initiates the pyrotechnic stopper charge of the detonator's mechanism and the charge in the impact-mechanism cup, thereby arming the detonator.
+
+      **2. Self-destruct mechanism (Соликвадор — Image 101)**
+      A bushing with a punch charge pressed into it, sealed on top with a foil membrane. It's designed to knock out the frame washer, which in turn strikes the piercing point (жало) of the impact mechanism during self-destruction. The frame is attached to the electropyrotechnic body for far-arming and self-destruction.
+
+      **3. Impact mechanism (ударный механизм — Image 102)**
+      Consists of: a rod with a pad, striker, stem, cup, piercing point, and counter-safety spring. A pyrotechnic charge is pressed into the cup cavity.
+
+      ## Numbered components
+      - **Image 99/100:** Electropyrotechnic device (viewed from two sides) — showing the delay bushing, ignition hole for the far-arming circuit, and electric igniter for the self-destruct circuit.
+      - **Image 101:** Self-destruct unit — bushing, foil membrane, punch charge.
+      - **Image 102:** Detonator cap and impact-mechanism parts (pad, rod, cap, striker, stem, cup, piercing point, safety spring, cup-wall hole).
+
+      ---
+
+      Is there something specific you'd like help with — for example, a fuller translation of a particular section, clarification of terminology, or the context of the document? Let me know and I can tailor the response.

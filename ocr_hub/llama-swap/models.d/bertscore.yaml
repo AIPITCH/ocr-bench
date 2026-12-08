@@ -1,0 +1,14 @@
+# BERTScore (token-level semantic alignment, /v1/compare), used by ocr-bench's compare.py.
+models:
+  "bertscore":
+    name: "BERTScore (text comparison)"
+    description: "Candidate / reference texts -> precision, recall, F1 on /v1/compare (compare.py metric bertscore)"
+    cmd: |
+      ${hub}/models/bertscore/.venv/bin/ocrserve
+      --app-dir ${hub}/models/bertscore --backend backend:BERTScoreBackend
+      ${ocrserve_args}
+      --opt model_type=xlm-roberta-large
+    env: ["TOKENIZERS_PARALLELISM=false"]   # GPU when available; add --opt device=cpu to force CPU
+    # ocr_hub capability (llama-swap's capabilities.in only knows text/audio/image/video):
+    # reported by ollama_api.py in /api/tags, skipped by run.py, only for compare.py
+    metadata: { capabilities: [comparison] }
