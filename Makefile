@@ -27,6 +27,7 @@ clean_ocr_hub:
 	@rm -Rf ocr_hub/core/src/ocrserve/__pycache__
 	@rm -Rf ocr_eval/metrics/__pycache__
 	@rm -Rf ocr_eval/__pycache__
+	@rm -Rf ocr_eval/plugins/__pycache__
 
 clean_llama-swap:
 	@rm -f ocr_hub/llama-swap/llama-swap
