@@ -145,7 +145,7 @@ All three are in the `gpu` group.
 
 [EmbeddingGemma 2](https://huggingface.co/google/embeddinggemma-2) in its own env, on the
 OpenAI `/v1/embeddings` route. ocr-bench's `compare.py` uses it for its `embeddinggemma2`
-metric (see ../COMPARE.md). It is `unlisted`: callable by id, but hidden from `/v1/models`
+and `embeddinggemma2_facts` metrics (see ../COMPARE.md). It is `unlisted`: callable by id, but hidden from `/v1/models`
 and `/api/tags`, so only `compare.py` sees it and `run.py` does not offer it.
 
 ```bash

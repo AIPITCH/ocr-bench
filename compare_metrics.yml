@@ -9,12 +9,22 @@ metrics:
     prompt_name: STS          # "task: sentence similarity | query: " (symmetric similarity)
     truncate_dim: null        # 512 / 256 / 128 for faster, slightly less precise embeddings
     batch_size: 8
+    rescale_with_baseline: true     # (cosine - baseline) / (1 - baseline): unrelated texts ~0, identical 1
+    baseline: 0.76                  # mean cosine of unrelated texts (this model, STS prompt, 768 dims)
+  embeddinggemma2_facts:      # same ocr_hub module: facts matched one-to-one in embedding space
+    hub_url: http://127.0.0.1:8080
+    model: embeddinggemma2
+    prompt_name: STS
+    batch_size: 8
+    rescale_with_baseline: true
+    baseline: 0.76
+    threshold: 0.5                  # rescaled cosine for a predicted fact to match a ground-truth fact
   bertscore:                  # computed by ocr_hub's bertscore module (must be running)
     hub_url: http://127.0.0.1:8080   # model_type / num_layers / device / dtype: see
     model: bertscore                 # ocr_hub/llama-swap/models.d/bertscore.yaml
     idf: false
-    rescale_with_baseline: false    # needs lang (en, fr, de, ...): spreads scores over [0, 1]
-    lang: null
+    rescale_with_baseline: true     # raw scores of unrelated texts are ~0.85: rescaled to ~0
+    lang: en                        # baseline language (en, fr, de, ...; others within 0.03, no ru)
     long_text: window               # window = whole page via sliding windows, truncate = bert_score
     window_overlap: 128
     batch_size: 16

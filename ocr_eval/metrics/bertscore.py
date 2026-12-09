@@ -9,6 +9,14 @@ the reference (cosine of contextual embeddings) and vice-versa:
   (is the ground truth fully covered?)
 * F1        = harmonic mean (primary value)
 
+Raw scores are compressed near the top: two unrelated sentences already get
+about 0.83-0.85 with xlm-roberta-large (bert_score's baselines), a garbage
+answer ("***") against a page about 0.73. Scores are therefore rescaled with
+bert_score's baseline by default (``rescale_with_baseline``, ``lang: en``;
+the baselines of the other available languages are within 0.03):
+``(score - baseline) / (1 - baseline)``, so that unrelated texts score about 0
+(can go below) and identical texts 1.
+
 The model does not run in this process: it is the ``bertscore`` module of
 ocr_hub (``ocr_hub/models/bertscore``, its own environment), reached on
 ``/upstream/bertscore/v1/compare``. It has the ocr_hub ``comparison`` capability,
@@ -43,8 +51,8 @@ class BERTScore(Metric):
         "hub_url": "http://127.0.0.1:8080",   # ocr_hub (llama-swap, or ollama_api.py on :11435)
         "model": "bertscore",                 # hub model id
         "idf": False,                  # idf weights computed on the ground-truth references
-        "rescale_with_baseline": False,
-        "lang": None,                  # needed by rescale_with_baseline (e.g. "en", "fr", "de")
+        "rescale_with_baseline": True, # raw scores of unrelated texts are ~0.85 (xlm-roberta-large): rescale to ~0
+        "lang": "en",                  # baseline of rescale_with_baseline (e.g. "en", "fr", "de"; no "ru")
         "baseline_path": None,         # path on the ocr_hub machine
         "long_text": "window",         # "window" (sliding windows) or "truncate" (= bert_score)
         "window_overlap": 128,         # tokens shared by two consecutive windows

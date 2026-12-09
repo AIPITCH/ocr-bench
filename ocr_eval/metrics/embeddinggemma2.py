@@ -12,15 +12,38 @@ ocr_hub (``ocr_hub/models/embeddinggemma2``, its own environment), reached on
 settings (model id, device, dtype, max_seq_length) are set on the hub side, in
 ``ocr_hub/llama-swap/models.d/embeddinggemma2.yaml``.
 
-Note: embedding cosines are anisotropic: unrelated texts usually still score
-well above 0 (often 0.6-0.8 with this model), so compare models against each
-other rather than reading the value as a percentage.
+Embedding cosines are anisotropic: unrelated texts still score well above 0
+(0.73-0.78 on average with this model, depending on the prompt; "***"
+against a page description scores 0.68). Like BERTScore's ``rescale_with_baseline``, the cosine
+is therefore rescaled by default: ``(cosine - baseline) / (1 - baseline)``, so
+that unrelated texts score about 0 (can go below), identical texts 1. The
+default baseline (BASELINE) is the mean cosine between the ground-truth
+references of different images of the same prompt (ocr-bench ground truth,
+6 prompts, about 100 images each, google/embeddinggemma-2, STS prompt, 768
+dims); re-measure it when changing model, prompt_name or truncate_dim.
+
+``embeddinggemma2_facts`` (scene-level precision / recall in embedding space):
+a single cosine hides missing information, so both texts are split into facts
+(lines of fact-line / JSON-fact answers; lines, sentences and clauses of free
+text), every fact is embedded, and predicted facts are matched one-to-one,
+greedily by similarity, to ground-truth facts (match = rescaled cosine >=
+threshold):
+
+* precision = matched facts / predicted facts (is what the model said true?)
+* recall    = matched facts / ground-truth facts (is the scene fully covered?)
+* F1        = harmonic mean (primary value)
+
+GT "Two pedestrians crossing a street while a white bus waits." = facts
+{two pedestrians, crossing street, white bus waiting}, prediction "People
+crossing the road." = {people crossing road}: precision 1.0, recall 0.33,
+F1 0.5.
 """
 
 from __future__ import annotations
 
 import json
 import os
+import re
 import urllib.error
 import urllib.request
 
@@ -28,6 +51,11 @@ from . import register_metric
 from .base import Metric
 
 TIMEOUT = 1800   # seconds; the first request starts the hub module (and may download the weights)
+BASELINE = 0.76  # mean cosine of unrelated texts (google/embeddinggemma-2, STS prompt, 768 dims)
+# facts of free text: lines, sentences, clauses (; and "while" / "whereas")
+FACT_SPLIT = (r"\n+|(?:(?<=\w{3}[.!?])|" r'(?<=[)"»*][.!?]))\s+(?=\W*[A-Z\u0400-\u042f\d])'   # not after Dr. / г.
+              r"|\s*;\s*|,?\s+(?:while|whereas)\s+")
+FACT_FORMATS = ("fact_lines", "fact_json")   # answers already made of one fact per line
 
 
 @register_metric
@@ -44,6 +72,8 @@ class EmbeddingGemma2Similarity(Metric):
         "prompt_name": "STS",        # symmetric similarity prompt; None = no task prefix
         "batch_size": 8,
         "truncate_dim": None,       # Matryoshka: 512, 256 or 128 for faster / smaller
+        "rescale_with_baseline": True,   # (cosine - baseline) / (1 - baseline): unrelated texts ~0
+        "baseline": BASELINE,
     }
 
     def empty_values(self, pair):
@@ -81,10 +111,17 @@ class EmbeddingGemma2Similarity(Metric):
         self._runtime = info
         return [d["embedding"] for d in sorted(res["data"], key=lambda d: d["index"])]
 
-    def compute(self, pairs):
+    def _rescale(self, cos):
+        if not self.config["rescale_with_baseline"]:
+            return cos
+        b = float(self.config["baseline"])
+        return (cos - b) / (1 - b)
+
+    def _embed_texts(self, texts):
+        """Distinct texts -> (normalised embeddings [n, d], {text: row})."""
         import numpy as np
 
-        texts = sorted({t for p in pairs for t in (p.candidate_text, p.reference_text)}, key=len, reverse=True)
+        texts = sorted(set(texts), key=len, reverse=True)
         self._truncated, n = 0, int(self.config["batch_size"])
         emb = [v for i in range(0, len(texts), n) for v in self._embed(texts[i:i + n])]
         if self._truncated:
@@ -92,6 +129,59 @@ class EmbeddingGemma2Similarity(Metric):
                 self.name, self._truncated, self._runtime.get("max_seq_length")))
         emb = np.asarray(emb, dtype=np.float32)
         emb /= np.clip(np.linalg.norm(emb, axis=1, keepdims=True), 1e-12, None)
-        index = {t: i for i, t in enumerate(texts)}
-        return [{"cosine": float(np.dot(emb[index[p.candidate_text]], emb[index[p.reference_text]]))}
+        return emb, {t: i for i, t in enumerate(texts)}
+
+    def compute(self, pairs):
+        import numpy as np
+
+        emb, index = self._embed_texts(t for p in pairs for t in (p.candidate_text, p.reference_text))
+        return [{"cosine": self._rescale(float(np.dot(emb[index[p.candidate_text]], emb[index[p.reference_text]])))}
                 for p in pairs]
+
+
+def split_facts(text, pattern):
+    facts = []
+    for f in re.split(pattern, text):
+        f = re.sub(r"^\s*(?:[-*+>#|]+|\d+[.)])\s*", "", f).strip(" \t*_.,:|")   # bullets, headings, numbering
+        if re.search(r"\w", f):
+            facts.append(f)
+    return facts
+
+
+@register_metric
+class EmbeddingGemma2Facts(EmbeddingGemma2Similarity):
+    name = "embeddinggemma2_facts"
+    label = "EmbeddingGemma2 facts"
+    description = "EmbeddingGemma 2 fact matching (scene-level semantic precision / recall)"
+    primary = "f1"
+    values = ("f1", "precision", "recall")
+    value_range = (0.0, 1.0)
+    default_config = {
+        **EmbeddingGemma2Similarity.default_config,
+        "threshold": 0.5,           # rescaled cosine (raw cosine if rescale_with_baseline is false) to match
+        "split": FACT_SPLIT,        # regex splitting free text into facts
+    }
+    empty_values = Metric.empty_values
+
+    def _facts(self, pair, text):
+        return split_facts(text, r"\n+" if pair.meta.get("format") in FACT_FORMATS else self.config["split"])
+
+    def compute(self, pairs):
+        import numpy as np
+
+        facts = [(self._facts(p, p.candidate_text), self._facts(p, p.reference_text)) for p in pairs]
+        emb, index = self._embed_texts(f for c, r in facts for f in c + r)
+        out = []
+        for c, r in facts:
+            if not c or not r:   # e.g. "***": no fact
+                out.append({k: float(not c and not r) for k in self.values})
+                continue
+            sim = self._rescale(emb[[index[f] for f in c]] @ emb[[index[f] for f in r]].T)
+            matched = 0
+            while sim.max() >= float(self.config["threshold"]):   # greedy one-to-one matching
+                i, j = np.unravel_index(sim.argmax(), sim.shape)
+                sim[i, :], sim[:, j] = -np.inf, -np.inf
+                matched += 1
+            prec, rec = matched / len(c), matched / len(r)
+            out.append({"f1": 2 * prec * rec / (prec + rec) if matched else 0.0, "precision": prec, "recall": rec})
+        return out

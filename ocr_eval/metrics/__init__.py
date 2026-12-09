@@ -20,7 +20,7 @@ from .base import Metric, Pair
 METRICS: dict[str, type[Metric]] = {}
 
 #: metrics run when none is selected explicitly
-DEFAULT_METRICS = ("embeddinggemma2", "bertscore", "spice")
+DEFAULT_METRICS = ("embeddinggemma2", "embeddinggemma2_facts", "bertscore", "spice")
 
 
 def register_metric(cls: type[Metric]) -> type[Metric]:

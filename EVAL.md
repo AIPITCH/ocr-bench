@@ -117,7 +117,7 @@ $ ./sum_result.py -f run_results/1764686400_run_results.json
 ## Comparison with a ground truth
 
 Run reports can be scored against reference answers (EmbeddingGemma 2 cosine
-similarity, BERTScore and SPICE, computed by ocr_hub's `embeddinggemma2`,
+similarity and fact-level precision / recall, BERTScore and SPICE, computed by ocr_hub's `embeddinggemma2`,
 `bertscore` and `spice` modules, pluggable metrics) with `./compare.py`, which
 can also convert a run report into a ground truth (`report-to-gt`): see
 [COMPARE.md](COMPARE.md) for usage and [GROUND_TRUTH.md](GROUND_TRUTH.md) for
