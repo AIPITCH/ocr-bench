@@ -1,0 +1,16 @@
+[project]
+name = "model-unlimited-ocr"
+version = "0.1.0"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "ocrserve[pdf]",
+    "torch==2.10.0", "torchvision==0.25.0", "transformers==4.57.1",
+    "matplotlib", "pymupdf", "psutil",
+    "einops==0.8.2", "addict==2.4.0", "easydict==1.13",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+ocrserve = { path = "../../core", editable = true }
