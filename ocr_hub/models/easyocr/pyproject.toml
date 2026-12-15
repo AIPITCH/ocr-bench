@@ -1,0 +1,16 @@
+[project]
+name = "model-easyocr"
+version = "0.1.0"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "ocrserve[pdf]",
+    "easyocr>=1.7",       # CRAFT detector + CRNN recognizer, weights downloaded on first use
+    "torch>=2.4",
+    "torchvision",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+ocrserve = { path = "../../core", editable = true }
