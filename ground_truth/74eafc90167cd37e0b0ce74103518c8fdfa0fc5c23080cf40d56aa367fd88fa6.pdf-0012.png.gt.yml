@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 74eafc90167cd37e0b0ce74103518c8fdfa0fc5c23080cf40d56aa367fd88fa6.pdf-0012.png
 sha256: 9d6d56ee955674347ba7c1d71da0766c2cbca4234ecedc6d220b9320dc60e929
@@ -375,3 +374,44 @@ prompts:
       - **Describe** specific UI elements in more detail
 
       Just let me know what you need.
+  image-facts-unstructured:
+    text: |-
+      The image is a document containing embedded screenshots.
+      The image is in color.
+      The image is in portrait orientation.
+      A watermark is repeated diagonally across the image.
+      The watermark reads "REGISTERED BEG...".
+      A shield logo containing an eye symbol is at the top-center of the image.
+      The heading reads "8. Аналіз кута розкриття власних антен.".
+      The heading is below the logo.
+      A paragraph of Ukrainian text is below the heading.
+      The body text mentions the menu "Арта/Розвідка/Сектор".
+      Three interface screenshots are below the text.
+      Interface 1 is in the upper-left of the image.
+      Interface 2 is in the upper-right of the image.
+      Interface 3 is in the lower part of the image.
+      Interface 1 shows a menu titled "ФУНКЦІЇ КАРТА ТОПО".
+      Interface 1 contains a button labeled "Розвідка".
+      Interface 1 contains a button labeled "Сектор".
+      Interface 1 contains a section labeled "Зона видимості".
+      Interface 2 shows a map with colored sectors.
+      Interface 2 contains a panel labeled "Сектор".
+      The panel shows "Назва Сектор 1".
+      The panel shows "Мінімальна відстань 1000".
+      The panel shows "Макс. відстань 6000".
+      The panel shows "Аон 0.00".
+      The panel shows "Кут сектора 20.00".
+      The panel shows "Створено: 07.07.2024 13:36:16".
+      The panel shows "X: 56-92636".
+      The panel shows "Y: 56-67747".
+      The panel shows "h: 159 м".
+      Interface 3 shows a map with multiple colored sectors.
+      Interface 3 contains a label "Сцена 2".
+      Interface 3 shows "Ближня антенa 04-12 тыс. 180°".
+      Interface 3 shows "на ціль 1 04-12 тыс. 20°".
+      Interface 3 shows "на ціль 2 01-12 тыс. 20°".
+      Interface 3 shows "на ціль 3 06-45 тыс. 20°".
+      The bottom of interface 3 shows "x: 56-95907 y: 56-68973 h: 156".
+      Red boxes highlight certain buttons in interface 1.
+      Red arrows connect interface 1 to interface 2.
+      Red boxes highlight the "Аон" and "Кут сектора" fields in interface 2.

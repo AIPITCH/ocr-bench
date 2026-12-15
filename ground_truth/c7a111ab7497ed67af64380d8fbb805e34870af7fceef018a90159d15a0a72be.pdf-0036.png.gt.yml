@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0036.png
 sha256: 6b321a58a865341c9883933c62474b90d7082851178d2f4d8ee5a4665370e289
@@ -286,3 +285,29 @@ prompts:
       \ technical analysis, academic research, or understanding a document you've received—I'm happy to help. \n\nWhat would\
       \ you like to do with this page? For example, I could:\n- Provide a more complete line-by-line translation\n- Explain\
       \ any specific technical concepts\n- Discuss the broader context of the document\n\nJust let me know what you need."
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document page.
+      The image is in color.
+      The page is numbered 37.
+      The number 37 is at the top center of the page.
+      The page contains Russian-language body text in the upper half.
+      There is a photograph in the lower half of the page.
+      The photograph shows an electronic detonator device.
+      The device has a circular silver component on the left.
+      The device has a rectangular white component on the right.
+      A black cable connects the two components.
+      There is a yellow ruler at the bottom of the photograph.
+      The photograph has 6 red numbered labels with arrows.
+      Label 1 points to the bottom-left of the circular component.
+      Label 2 points to the middle of the circular component.
+      Label 3 points to the upper-center of the circular component.
+      Label 4 points to the cable on the upper-left.
+      Label 5 points to the cable on the upper-right.
+      Label 6 points to the bottom-right of the rectangular component.
+      The circular component has the text "НУ-17" printed on it.
+      The circular component has the text "3-21.19" printed on it.
+      The caption below the photograph reads "Изображение 113. Электронный взрыватель с предупредительно-исполнительным механизмом НУ-17."
+      The caption lists the numbered parts of the device.
+      The text "t.me/skaz_engineera" is at the bottom-left of the page.
+      The text "t.me/combat_engineer" is at the bottom-right of the page.

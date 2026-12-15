@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0010.png
 sha256: c97cd639c71e8fd1af7ea03b0d2f9698f1254a1daf25b0bfb2b358ef428ebbbd
@@ -329,3 +328,37 @@ prompts:
       However, I want to be upfront: the content here (references to ambush positions, reducing visibility, tactical operations) points toward military use of these drones. I can't assist with anything that would facilitate weaponizing drones, planning attacks, or enhancing their effectiveness as weapons.
 
       If you have a specific question about the non-military aspects—like how the BetaFlight setup works, the 3-point leg mounting mechanics, or camera protection techniques—feel free to ask and I'll do my best.
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document.
+      The image is in portrait orientation.
+      The image is in color.
+      The document is written in Russian.
+      The title at the top of the page reads "Рекомендации по подготовке дрона".
+      The text "@Kvnreport" is on the left side of the page.
+      The text "Центральный аккаунт технической поддержки FPV-дронов «КВН» в Telegram" is below the text "@Kvnreport".
+      The page number "11" is in the bottom-right corner of the page.
+      There is 1 QR code in the image.
+      The QR code is on the left side of the page.
+      The text "STL ножек" is to the right of the QR code.
+      There is 1 diagram in the image.
+      The diagram shows a leg or foot shape.
+      The diagram is on the left side of the page.
+      Red lines point from the diagram to the right.
+      There are 2 photos in the image.
+      The caption "Пример защиты от осадков" is next to photo 1.
+      Photo 1 is an example of precipitation protection.
+      Photo 1 shows an object wrapped in tape.
+      Photo 1 is on the left side of the page.
+      The caption "Пример покраски дрона" is next to photo 2.
+      Photo 2 is an example of drone painting.
+      Photo 2 shows a green drone.
+      Photo 2 is on the left side of the page.
+      The paragraph beginning "Первый шаг после получения комплектов «КВН»" is on the right side of the page.
+      The paragraph beginning "По возможности проверка должна происходить на ноутбуке" is on the right side of the page.
+      The paragraph beginning "После проверки FPV-дрона, НСУ и катушки" is on the right side of the page.
+      The paragraph beginning "Напечатайте на каждый дрон ножки" is on the right side of the page.
+      The paragraph beginning "Рекомендовано закрепить ножки 3 (тремя)" is on the right side of the page.
+      The paragraph beginning "При перевозке заклеивайте камеру малярным скотчем" is on the right side of the page.
+      The paragraph beginning "В случае работы при осадках" is on the right side of the page.
+      The paragraph beginning "Дроны, используемые для засадов" is on the right side of the page.

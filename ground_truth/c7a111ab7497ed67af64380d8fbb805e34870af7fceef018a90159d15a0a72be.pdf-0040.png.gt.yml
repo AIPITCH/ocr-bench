@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0040.png
 sha256: 631b04f0e3616bc1d12483858af21a93ceefef0b977cc44877ddcecb3f740a41
@@ -264,3 +263,35 @@ prompts:
       - Discuss the historical/technical background of the NU-17 device
 
       Just let me know what you're looking for.
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number is 41.
+      The document contains Russian text.
+      The document contains an embedded photograph.
+      The photograph is centered on the page.
+      The photograph shows two circular objects.
+      The photograph shows a yellow ruler.
+      Object 1 is a circular mechanism.
+      Object 1 has a cream-colored top.
+      Object 1 has a red rim.
+      Object 1 is on the left side of the photograph.
+      Object 1 reads "НУ-17".
+      Object 1 reads "4-24-19".
+      Object 2 is a circular mechanism.
+      Object 2 has a cream-colored top.
+      Object 2 has a red rim.
+      Object 2 is on the right side of the photograph.
+      Object 2 reads "НУ-17".
+      Object 2 reads "5-24-19".
+      Object 1 is to the left of object 2.
+      The ruler is yellow.
+      The ruler has black markings.
+      The ruler shows centimeter measurements.
+      The ruler shows the numbers 1 through 9.
+      The ruler is below the two circular objects.
+      The caption below the photograph reads "Изображение 124. Вид несводимого (слева) и взведенного предупрежительно-исполнительного механизма НУ-17."
+      The footer on the left reads "t.me/skaz_engineera".
+      The footer on the right reads "t.me/combat_engineer".

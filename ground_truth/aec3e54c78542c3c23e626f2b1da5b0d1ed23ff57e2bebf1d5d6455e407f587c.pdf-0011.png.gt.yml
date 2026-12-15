@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0011.png
 sha256: 99e2bdedbe6d6e3a9219478a2504eed24ce013c9df6753f619a25af0811ce692
@@ -306,3 +305,31 @@ prompts:
       I'm not able to transcribe, translate, summarize, or otherwise work with this material to help with its underlying purpose.
 
       If you have a different, non-harmful request—like help with a legitimate document, or a question I can answer—happy to assist.
+  image-facts-unstructured:
+    text: |-
+      The image is a document page.
+      The image is in portrait orientation.
+      The image is in color.
+      The document has a white background.
+      There is a heading at the top of the page.
+      The heading reads "Рекомендации по работе с боевой частью".
+      There is one photograph in the top-left of the image.
+      There is one photograph in the bottom-left of the image.
+      There are 2 QR codes in the image.
+      QR code 1 is in the middle-left of the image.
+      QR code 2 is in the bottom of the image.
+      The first photograph shows an object secured with straps.
+      A red line extends from the heading area to the first photograph.
+      The caption below the first photograph reads "Пример крепления БЧ".
+      The text next to QR code 1 reads "STL замыкателя (видео-инструкция внутри)".
+      The heading reads "Не используйте для инициации БЧ решения на базе УДЗ.".
+      The text below that heading reads "Для снижения вероятности неразрыва используйте контактный замыкатель с использованием ЭДП-р или УДИВ-ДД.".
+      A block of text is highlighted in red.
+      The highlighted text reads "Не используйте с боеприпасом копии УДИВ-ДД от волонтерских сообществ и непроверенных производителей — они применяют кустарно произведенные пружины, которые могут привести к самодрыву при установке.".
+      The text below the highlighted block reads "Рекомендовано не применять в качестве площадки для запуска кирпичи. Лучше установить 2 (два) пустых цинка от боекомплекта — от потоков воздуха с винтов дрона они разлетаются в стороны, что минимизирует риск подрыва БЧ на старте.".
+      The text next to the second photograph reads "МАГ-3 можно получить у НИС".
+      The second photograph shows a small black electronic device.
+      The device in the second photograph has red and blue parts.
+      The heading reads "Встраивайте в цепь скрытые от визуального обнаружения магнитометрические датчики наклона и ускорения.".
+      The text next to QR code 2 reads "Ссылка на канал в Телеграм с дополнительными видео-инструкциями по работе с боевыми частями".
+      The page number at the bottom-left reads "12".

@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0017.png
 sha256: 5373b3d15eae8b3ec2674dcf341d78312c1349cd251b5cfd1b7ac9faf2098b4b
@@ -394,3 +393,38 @@ prompts:
       - Translate the full document
       - Explain how any specific component works
       - Discuss the general operating principle of such initiators
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number 18 is at the top center of the page.
+      The heading at the top reads "СТРОЕНИЕ И ПРИНИЦИП ДЕЙСТВИЯ ПОДРЕВАТЕЛЕЙ БОЕВЫХ ЧАСТЕЙ".
+      There are 3 image frames on the page.
+      The main image frame is in the center of the page.
+      The main image shows a gold cylindrical object.
+      The object has a threaded end on the left.
+      The object has a yellow label with the text "Plombe".
+      The object has a yellow label with the text "An770".
+      The object has a yellow label with the text "P1".
+      The main image has red labels numbered 1, 2, 3, and 4.
+      Label 1 points to the left end of the object.
+      Label 2 points to the middle of the object.
+      Label 3 points to the right-middle of the object.
+      Label 4 points to the right end of the object.
+      A green ruler is below the object in the main image.
+      The ruler shows centimeter measurements.
+      The caption below the main image reads "Изображение 58. Электромеханический взрыватель."
+      Image 59, 60 is in the bottom-left of the page.
+      Image 59, 60 shows two views of a gold cylindrical object.
+      The object in image 59, 60 has a circular window.
+      The object in image 59, 60 has red labels numbered 1, 2, 3, 4, and 5.
+      A green ruler is below the object in image 59, 60.
+      The caption below image 59, 60 reads "Изображение 59, 60. Детонирующее устройство(вид боку и со стороны ударного механизма)."
+      Image 61, 62 is in the bottom-right of the page.
+      Image 61, 62 shows two views of the bottom of a gold cylindrical object.
+      The object in image 61, 62 has a yellow label with the text "QC.OK".
+      The object in image 61, 62 has a red label numbered 1.
+      The caption below image 61, 62 reads "Изображение 61, 62. Детонирующее устройство (вид со стороны детонатора)."
+      A watermark reads "t.me/skaz_engineera" at the bottom-left.
+      A watermark reads "t.me/combat_engineer" at the bottom-right.

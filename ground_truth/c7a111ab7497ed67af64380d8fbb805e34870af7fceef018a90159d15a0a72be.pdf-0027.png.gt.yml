@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0027.png
 sha256: 859119fa42207a531ec8c571aacb1df59b9b68026cdf8bd303b08b7f46dee2a7
@@ -251,3 +250,30 @@ prompts:
       I can tell this is documentation for an explosive initiation and self-destruct (самоликвидатор) mechanism.
 
       What would you like to know about this? I'm happy to help with general context — for example, the historical or technical background of such mechanisms, how these documents fit into weapons systems, or the general engineering principles of pyrotechnic initiation. Just let me know what you're actually looking for.
+  image-facts-unstructured:
+    text: |-
+      The image is a technical illustration.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number 28 appears at the top of the page.
+      There are four rectangular sub-images arranged vertically.
+      Red arrows point to numbered components in the sub-images.
+      The first sub-image shows an assembled metal component with parts 1, 2 and 3.
+      A yellow ruler with black markings appears below the first sub-image.
+      The second sub-image shows disassembled parts 4, 5, 1 and 6.
+      A yellow ruler with black markings appears below the second sub-image.
+      Part 4 is a small cylindrical cap.
+      Part 5 is a coil spring.
+      Part 6 is a small fixator.
+      The caption below the second sub-image reads "Изображение 89, 90. Двигатель."
+      The explanatory text reads "1-гнездо для штока кнопки, 2-капсуль-детонатор лучевого действия, 3-отверстие для штока солоноида, 4-колпачок пружины движка, 5-пружина движка, 6-фиксатор движка."
+      The third sub-image shows a metal block seated in a channel.
+      The caption below the third sub-image reads "91. Положение движка в каналe каркаса взведенного взрывателя."
+      The fourth sub-image shows a channel frame with parts 1, 2, 3, 4 and 5.
+      The caption below the fourth sub-image reads "92. Вид канала каркаса при обособленном движке."
+      The explanatory text reads "1-сток пиротехнического стопора, 2-стоки кнопки, 3-запрессовка пиротехнического усилителя самоликвидатора, 4-канал с электроподжигателем EA2, 5-сток солоноида."
+      A faint cat watermark appears in the top-right corner of the page.
+      A watermark in the bottom-left reads "t.me/skaz_engineera".
+      A watermark in the bottom-right reads "t.me/combat_engineer".
+      The components have a metallic silver appearance.
+      The image has a white background.

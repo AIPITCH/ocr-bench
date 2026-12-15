@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0016.png
 sha256: dca99cee48caca5ee9f5be81f6ac163065117dfe9e8d7a255cbebbb7cbf0660a
@@ -260,3 +259,31 @@ prompts:
       - Discuss the significance of the components mentioned
 
       Just let me know!
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document page.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number 17 appears at the top of the page.
+      The photograph labeled 56 is in the upper portion of the page.
+      There are 5 metallic spheres in the photograph labeled 56.
+      The spheres are silver in color.
+      The spheres are arranged in a horizontal row.
+      The spheres are shiny and reflective.
+      A yellow ruler with black markings is below the spheres in the photograph.
+      The caption under the photograph labeled 56 reads "56. Готовые впечатляющие элементы."
+      The caption is located below the photograph labeled 56.
+      There are several paragraphs of Russian text below the first photograph.
+      The text mentions the term ТББЧ-50М.
+      The text mentions the term ЛД-70.
+      The text mentions the term НУ-17.
+      The text mentions the term «Герань-2».
+      The photograph labeled 57 is in the lower portion of the page.
+      A wooden cylindrical object is on the left in the photograph labeled 57.
+      The wooden object is brown and layered.
+      A light blue cylindrical object is on the right in the photograph labeled 57.
+      The light blue object has a white band near its top.
+      The two objects rest on a ground surface with small patches of snow.
+      The caption under the photograph labeled 57 reads "57. Фанерный имитатор боевой рядом с ТББЧ-50М."
+      The watermark t.me/skaz_engineera is at the bottom-left of the page.
+      The watermark t.me/combat_engineer is at the bottom-right of the page.

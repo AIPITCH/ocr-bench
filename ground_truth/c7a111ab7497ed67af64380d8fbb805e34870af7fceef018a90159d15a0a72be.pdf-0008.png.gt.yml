@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0008.png
 sha256: 2d98986605457dbbc1ed5dbb544fa3e4cbb956e352b25a404158c0bc21d0b913
@@ -283,3 +282,29 @@ prompts:
       - Discuss the source/context of this document
 
       Just let me know what you're looking for.
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number is 9.
+      The document contains Russian text.
+      The text is printed in black ink.
+      There are 3 photographs in the image.
+      The photographs show a metallic cylindrical object.
+      The left photograph shows the side of the cylindrical object.
+      The middle photograph shows the top of the cylindrical object.
+      The right photograph shows the bottom of the cylindrical object.
+      Each photograph contains a yellow ruler.
+      The ruler in the left photograph shows the numbers 4, 5, and 6.
+      The ruler in the middle photograph shows the numbers 4, 5, and 6.
+      The ruler in the right photograph shows the numbers 4, 5, and 6.
+      The middle photograph shows engraved markings on the object.
+      The engraved markings read "ГЭ30М".
+      The engraved markings read "58723".
+      The caption reads "Изображение 26-28. Гермоэлемент ГЭ30М.".
+      The caption is below the photographs.
+      A watermark reads "t.me/skaz_engineer".
+      A watermark reads "t.me/combat_engineer".
+      The watermark "t.me/skaz_engineer" is at the bottom-left of the page.
+      The watermark "t.me/combat_engineer" is at the bottom-right of the page.

@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 48b1a7a41d45ff48b735b39afb9ce977437bad7ebea9ee0a6015820182673330.pdf-0005.png
 sha256: 89355d62f4be12631744c0a58b6dd58583c22ecb0a91e138e88ec31a28b4556f
@@ -181,3 +180,28 @@ prompts:
       This is the kind of security guidance commonly circulated in conflict zones to reduce the risk of soldiers' deaths caused by exposed positions.
 
       Is there something specific you'd like to know about this — the translation, the context, or something else?
+  image-facts-unstructured:
+    text: |-
+      The image is a designed graphic.
+      The image is in portrait orientation.
+      The image is in color.
+      The dominant colors are blue and white.
+      There is text at the top of the image that reads "Вижу БПЛА! Что делать?".
+      The text at the top of the image is in dark blue.
+      There is large text in the upper-middle of the image that reads "НИЧЕГО НЕ СНИМАЕМ!".
+      The large text in the upper-middle of the image is in light blue.
+      There is a logo in the top-right corner of the image.
+      The logo is a black circle containing a rainbow-colored letter M.
+      The logo has two small white dots that resemble eyes.
+      There is a line of body text in the center of the image that reads "*Если уж так вышло, что вы всё-таки снимаете, не допускайте на кадрах никакой "привязки"."
+      The body text in the center of the image is in dark blue.
+      The body text in the center of the image is in Russian.
+      There is a woman at the bottom of the image.
+      The woman is shown from behind.
+      The woman is rendered in blue.
+      The woman has her hair in a ponytail.
+      The woman is wearing sunglasses.
+      The woman is holding a phone with both hands.
+      The woman appears to be taking a photo.
+      The word "mashroom" is at the bottom of the image.
+      The word "mashroom" is in light blue.

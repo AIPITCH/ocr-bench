@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 74eafc90167cd37e0b0ce74103518c8fdfa0fc5c23080cf40d56aa367fd88fa6.pdf-0010.png
 sha256: a3283ba8bb7847aaa98fa4abe63355dee8741e71c1e5df5054b08c13c49544d8
@@ -319,3 +318,40 @@ prompts:
       - Something else entirely
 
       Just let me know how I can assist.
+  image-facts-unstructured:
+    text: |-
+      The image is a screenshot or document.
+      The image is in portrait orientation.
+      The image is in color.
+      A gray watermark with diagonal text covers the image.
+      The watermark text appears to read "Bereg" (uncertain).
+      Ukrainian text appears at the top of the image.
+      The header contains a shield-shaped logo.
+      The header has a yellow horizontal underline.
+      A paragraph of Ukrainian text is below the header.
+      A second paragraph of Ukrainian text is below the first paragraph.
+      A game interface occupies the lower half of the image.
+      The interface has a black top bar.
+      The top bar contains the text "Сцена 2".
+      The top bar contains the text "ФУНКЦІЇ КАРТА ТОПО".
+      The interface shows a green terrain map with a grid.
+      A brown polygon is drawn on the map.
+      A red circle marker is on the map.
+      The right side of the interface has a panel that reads "Зона видимості".
+      The panel reads "Назва Зона видимості 1".
+      The panel reads "Колір Чорний".
+      The panel reads "Прозорість 10%".
+      The panel reads "Висота спостерідача 10.0 м".
+      The panel reads "Радіус спостережень 8000,0 м".
+      The panel reads "Створено: 06.07.2024 10:54:18".
+      The panel reads "Координати".
+      The coordinates read "X: 56-98749".
+      The coordinates read "Y: 56-68126".
+      The height reads "h: 170 м".
+      The panel reads "Пересилання".
+      The bottom-left of the map reads "x: 56-95997 y: 56-69337 h: 168".
+      A scale bar reads "1 km".
+      The map contains the label "Край н.п. Захід".
+      The map contains the label "Дамба".
+      The map contains the label "КСП".
+      There are 3 visible бронотехніка labels on the map.

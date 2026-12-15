@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0010.png
 sha256: e7f0074dd2c59102ea899c5cab31bf074ead09dfac640d2bf2cb78cfb624cc28
@@ -232,3 +231,34 @@ prompts:
       ---
 
       Is there something specific you'd like me to do with this — a full line-by-line translation, an explanation of any part, or context about what type of drone/system this belongs to?
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document page.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number 11 is at the top center of the page.
+      The text on the page is in Russian.
+      There are three photographs on the page.
+      Photograph 1 is at the top-left of the page.
+      Photograph 1 shows the inside of a cylindrical metal container.
+      Photograph 1 shows a central cylindrical protrusion.
+      Photograph 1 shows notches along the inner wall.
+      Photograph 2 is at the top-right of the page.
+      Photograph 2 shows a close-up of notches on a curved metal surface.
+      Photograph 3 is at the bottom-center of the page.
+      Photograph 3 shows a horizontal cylindrical metal tube.
+      Photograph 3 shows a yellow ruler below the tube.
+      The caption below photograph 1 reads "34. Насечки заданного разрушения на внутренней поверхности боковой стенке корпуса (вариант 1)."
+      The caption below photograph 2 reads "35. Насечки заданного разрушения на внутренней поверхности боковой стенке корпуса (вариант 2)."
+      The caption below photograph 3 reads "Изображение 36. Гермоэлемент боевой части ОФЗБЧ-50."
+      The text at the top of the page reads "Корпус и крышки корпуса изготовлены из стали."
+      The text in the middle of the page reads "Гермоэлемент (см. 36, 37) состоит из корпуса с крышками и зажигательного заряда."
+      The text in the middle of the page reads "Масса снаряженного гермоэлемента 182,5 г."
+      The text near the bottom of the page reads "ОФЗБЧ-50."
+      The text near the bottom of the page reads "ОП10".
+      The text near the bottom of the page reads "ОП13".
+      The text near the bottom of the page reads "ОП15".
+      The text near the bottom of the page reads "ОП8".
+      The text near the bottom of the page reads "ОП1".
+      A watermark at the bottom-left of the page reads "t.me/skaz_engineera".
+      A watermark at the bottom-right of the page reads "t.me/combat_engineer".

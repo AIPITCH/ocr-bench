@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0004.png
 sha256: 933d00e1a7ad5ad2426f13964d38bf03392d6e6cd9e9ac3f771dc594a5c822c6
@@ -524,3 +523,71 @@ prompts:
       ---
 
       Is there something specific you'd like help with — for example, translating a section, troubleshooting a connection step, or understanding the telemetry readings?
+  image-facts-unstructured:
+    text: |-
+      The image is a technical diagram.
+      The image is in color.
+      The image is in portrait orientation.
+      The document is in Russian.
+      The heading at the top of the page reads "Подключение НСУ и FPV-дрона к ПК".
+      There are 2 drones in the image.
+      Drone 1 is in the top-right of the image.
+      Drone 1 has 4 propellers.
+      Drone 1 is shown from below.
+      Drone 2 is in the bottom-left of the image.
+      Drone 2 has 4 propellers.
+      Drone 2 has numbers 1, 2, 3, and 4 on its propellers.
+      Drone 2 has curved arrows showing propeller rotation.
+      There is 1 laptop in the image.
+      The laptop is in the center of the image.
+      The laptop screen shows a flight data interface.
+      There is 1 remote control in the image.
+      The remote control is in the bottom-right of the image.
+      The instruction numbered 1 reads "1. Перед подключением коннектора к НСУ открутите заглушку с красным колпачком".
+      The instruction numbered 2 reads "2. Подключите коннекор катушки к НСУ. Соблюдайте соосность паза на коннекторе с выемкой на оптичес розетке НСУ. Рифленую контр-гайку коннектора нужно закрутить до упора.".
+      The instruction numbered 3 reads "3. Подключите АКБ к НСУ в разъем ХТ-60".
+      The instruction numbered 4 reads "4. Подключите НСУ к компьютеру через витую пару".
+      The instruction numbered 5 reads "5. Подключите пульт управления к компьютеру и выберите тип подключения «USB Joystick»".
+      The battery label reads "АКБ 4S или 6S".
+      The red warning text reads "Не вытягивайте больше 2 м. оптоволокна на позиции без необходимости и не более 10 см при проверке работы катушки!".
+      The label reads "Соблюдайте соосность!".
+      The label reads "ethernet НСУ".
+      The label reads "Оптическая розетка".
+      The label reads "XT-60".
+      The label reads "Коннектор".
+      The label reads "ethernet компьютера".
+      The label reads "Напряжение всей АКБ".
+      The label reads "Напряжение ячейки".
+      The label reads "Режим полета".
+      The label reads "Время в полете".
+      The label reads "Высота от точки взлета".
+      The label reads "Уровень сигнала связи (RX)".
+      The label reads "Потребление тока".
+      The label reads "Израсходованный заряд АКБ".
+      The label reads "Остаток АКБ в %".
+      The label reads "Серийный номер".
+      The label reads "Количество кадров в секунду".
+      The label reads "USB-вход компьютера".
+      The label reads "Type-C вход пульта".
+      The text reads "Устанавливайте пропеллеры строго в соответствии со схемой".
+      The screen reads "ACRO*".
+      The screen reads "00:00".
+      The screen reads "1.1 alt m".
+      The screen reads "26.9V".
+      The screen reads "4.48V".
+      The screen reads "link-ok".
+      The screen reads "rx: -3.642".
+      The screen reads "tx: -0.074".
+      The screen reads "FW: 2.18".
+      The screen reads "FPS: 30".
+      The screen reads "0.5 A".
+      The screen reads "14 mAh".
+      The screen reads "99 %".
+      The screen reads "raz: 0 %".
+      The screen reads "pitch: 2.2".
+      The screen reads "SN: 12345678".
+      The joystick menu reads "Select mode".
+      The joystick menu reads "USB Joystick (HID)".
+      The joystick menu reads "USB Storage (SD)".
+      The joystick menu reads "USB Serial (VCP)".
+      The page number reads "5".

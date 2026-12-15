@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0032.png
 sha256: e7808ab1bb33383b23e9ad2847165a0f180091e94f590860a3ee32f061c39612
@@ -310,3 +309,26 @@ prompts:
       - It describes the **internal safety/arming sequencing** of an existing manufactured firing mechanism.
 
       Is there something specific you'd like me to explain — for example, the mechanical sequencing, the terminology, or how the safety interlock works?
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document page.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number 33 is at the top center of the page.
+      The page contains Russian text.
+      There are 6 photographs on the page.
+      The upper section contains 4 photographs.
+      The lower section contains 2 photographs.
+      The photographs show a detonating device and its parts.
+      Red arrows point to labeled parts in the photographs.
+      Red numbers label the parts in the photographs.
+      The red labels in the upper section are numbered 1 through 11.
+      The red labels in the lower section are numbered 1, 2, and 3.
+      The caption below the upper photographs reads "Изображение 103-106. Детонирующее устройство и его элементы."
+      The caption below the lower photographs reads "Изображение 107, 108. Положение движка в корпусе детонирующего устройства несводимого (слева) и взведенного взрывателя."
+      A caption lists the parts of the detonating device with numbers 1 to 11.
+      A caption lists part 1 of the lower photographs as the hole for the striking mechanism punch.
+      A caption lists part 2 of the lower photographs as the guide rod.
+      A caption lists part 3 of the lower photographs as the capsule-detoner.
+      A watermark in the bottom-left corner reads "t.me/skaz_engineera"
+      A watermark in the bottom-right corner reads "t.me/combat_engineer"

@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796720431_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0003.png
 sha256: e89b59790a865417231572625c380d385c74a22370c6ecea0f0d4298a3c21411
@@ -8,41 +7,222 @@ prompts:
     - '[TYPE] image | kind | scanned document'
     - '[TYPE] image | orientation | portrait'
     - '[TYPE] image | color | color'
-    - '[OBJECT] component 1 | color | cream'
-    - '[OBJECT] component 1 | shape | cylindrical'
-    - '[OBJECT] component interior | color | copper'
+    - '[OBJECT] page | size relative to image | full frame'
+    - '[OBJECT] photograph 1 | location | center'
+    - '[OBJECT] photograph 2 | location | bottom-left'
+    - '[OBJECT] photograph 3 | location | bottom-right'
+    - '[OBJECT] device 1 | shape | cylindrical'
+    - '[OBJECT] device 1 | color | cream'
+    - '[OBJECT] device 1 | state | assembled'
     - '[OBJECT] ruler 1 | color | yellow'
-    - '[OBJECT] ruler 2 | color | yellow'
-    - '[OBJECT] ruler 3 | color | yellow'
-    - '[OBJECT] label 1 | color | yellow'
-    - '[OBJECT] label 2 | color | yellow'
-    - '[OBJECT] arrow 1 | color | red'
-    - '[OBJECT] number 1 | color | red'
-    - '[OBJECT] photograph 1 | subject | side view of component'
-    - '[OBJECT] photograph 2 | subject | top view of component'
-    - '[OBJECT] photograph 3 | subject | interior view of component'
+    - '[OBJECT] ruler 1 | location | bottom of photograph 1'
+    - '[OBJECT] yellow label 1 | color | yellow'
+    - '[OBJECT] yellow label 1 | location | on side of device 1'
+    - '[OBJECT] photograph 3 | color | copper'
+    - '[OBJECT] red arrow 1 | color | red'
+    - '[OBJECT] red arrow 1 | location | photograph 2'
+    - '[OBJECT] yellow sticker 1 | color | yellow'
+    - '[OBJECT] yellow sticker 1 | location | photograph 2'
     - '[COUNT] photograph | number | 3'
     - '[COUNT] ruler | number | 3'
-    - '[POSITION] page number | location | top-center'
-    - '[POSITION] text block 1 | location | top of page'
-    - '[POSITION] photograph 1 | location | center'
-    - '[POSITION] photograph 2 | location | bottom-left'
-    - '[POSITION] photograph 3 | location | bottom-right'
-    - '[POSITION] caption 1 | location | below photographs'
-    - '[POSITION] text block 2 | location | bottom of page'
-    - '[POSITION] watermark 1 | location | bottom-left'
-    - '[POSITION] watermark 2 | location | bottom-right'
-    - '[DATA] label 1 | content | ASW105AA1103'
-    - '[DATA] label 2 | content | 1568'
-    - '[TEXT] top paragraph | content | винтами через отверстия в боковой стенке корпуса.'
-    - '[TEXT] caption 1 | content | Изображение 10-12. Предзаряд тандемной боевой части.'
-    - '[TEXT] caption 2 | content | 1-воспитательный стакан'
-    - '[DATA] dimension | diameter | 135 мм'
-    - '[DATA] dimension | length | 98 мм'
-    - '[DATA] weight | pre-charge | 3,5 кг'
-    - '[DATA] weight | explosive | 2,5 кг'
-    - '[TEXT] watermark 1 | content | t.me/skaz_engineera'
-    - '[TEXT] watermark 2 | content | t.me/combat_engineer'
+    - '[POSITION] photograph 1 | relative position | above photograph 2'
+    - '[POSITION] photograph 1 | relative position | above photograph 3'
+    - '[POSITION] photograph 2 | relative position | left of photograph 3'
+    - '[POSITION] photograph 2 | relative position | below photograph 1'
+    - '[POSITION] photograph 3 | relative position | below photograph 1'
+    - '[TEXT] page number | content | 4'
+    - '[TEXT] paragraph | content | винтами через отверстия в боковой стенке корпуса.'
+    - '[TEXT] paragraph | content | Зажигательный стакан является частью крышки и имеет резьбу для вкручивания взывателя.'
+    - '[TEXT] paragraph | content | Детонатор представляет собой цилиндрическую шашку гексогена диаметром 25 мм, высотой 10
+      мм массой 8 г и снаряжается в полость воспалительного стакана и взывателя.'
+    - '[TEXT] paragraph | content | Кумулятивная выемка имеет форму конуса.'
+    - '[TEXT] paragraph | content | Облицовка кумулятивной выемки имеет диаметр 127 мм, высоту 55 мм.'
+    - '[TEXT] yellow label | content | ASW105AA1100'
+    - '[TEXT] yellow sticker | content | 1568'
+    - '[TEXT] caption | content | Изображение 10-12. Предзаряд тандемной боевой части.'
+    - '[TEXT] caption | content | 1-воспалительный стакан.'
+    - '[TEXT] bottom paragraph | content | Диаметр предзаряда по нижней основе (со стороны кумулятивной выемки) – 135 мм,
+      длина – 98 мм.'
+    - '[TEXT] bottom paragraph | content | Масса предзаряда 3,5 кг, масса ВР – 2,5 кг.'
+    - '[DATA] detonator | diameter | 25 мм'
+    - '[DATA] detonator | height | 10 мм'
+    - '[DATA] detonator | mass | 8 г'
+    - '[DATA] cumulative cavity | lining diameter | 127 мм'
+    - '[DATA] cumulative cavity | lining height | 55 мм'
+    - '[DATA] pre-charge | diameter | 135 мм'
+    - '[DATA] pre-charge | length | 98 мм'
+    - '[DATA] pre-charge | mass | 3,5 кг'
+    - '[WATERMARK] bottom-left | content | t.me/skaz_engineera'
+    - '[WATERMARK] bottom-right | content | t.me/combat_engineer'
   image-facts-json:
     facts:
     - '[TYPE] image | kind | photograph'
+  json-bboxes:
+    items:
+    - text: '4'
+      bbox: [476, 46, 496, 68]
+      polygon: [476, 46, 496, 46, 496, 68, 476, 68]
+    - text: винтами через отверстия в боковой стенке корпуса. Зажигательный стакан
+      bbox: [115, 74, 947, 92]
+      polygon: [115, 74, 947, 74, 947, 92, 115, 92]
+    - text: является частью крышки и имеет резьбу для вкручивания взывателя. Детонатор
+      bbox: [115, 94, 947, 112]
+      polygon: [115, 94, 947, 94, 947, 112, 115, 112]
+    - text: представляет собой цилиндрическую шашку гексогена диаметром 25 мм, высотой
+      bbox: [115, 115, 947, 133]
+      polygon: [115, 115, 947, 115, 947, 133, 115, 133]
+    - text: 10 мм массой 8 г и заряжается в полость воспалительного стакана и взывателя.
+      bbox: [115, 136, 947, 154]
+      polygon: [115, 136, 947, 136, 947, 154, 115, 154]
+    - text: Кумулятивная выемка имеет форму конуса. Облицовка кумулятивной выемки
+      bbox: [115, 157, 947, 175]
+      polygon: [115, 157, 947, 157, 947, 175, 115, 175]
+    - text: имеет диаметр 127 мм, высоту 55 мм.
+      bbox: [115, 178, 496, 196]
+      polygon: [115, 178, 496, 178, 496, 196, 115, 196]
+    - text: '[WATERMARK] ASW105AA1100'
+      bbox: [558, 310, 685, 358]
+      polygon: [558, 310, 685, 310, 685, 358, 558, 358]
+    - text: '1568'
+      bbox: [266, 704, 311, 722]
+      polygon: [266, 704, 311, 704, 311, 722, 266, 722]
+    - text: Изображение 10-12. Предзаряд тандемной боевой части.
+      bbox: [247, 783, 758, 801]
+      polygon: [247, 783, 758, 783, 758, 801, 247, 801]
+    - text: 1-воспитательный стакан.
+      bbox: [401, 804, 603, 820]
+      polygon: [401, 804, 603, 804, 603, 820, 401, 820]
+    - text: Диаметр предзаряда по нижней основе (со стороны кумулятивной выемки) – 135
+      bbox: [115, 841, 944, 859]
+      polygon: [115, 841, 944, 841, 944, 859, 115, 859]
+    - text: мм, длина – 98 мм.
+      bbox: [71, 862, 271, 878]
+      polygon: [71, 862, 271, 862, 271, 878, 71, 878]
+    - text: Масса предзаряда 3,5 кг, масса ВР – 2,5 кг.
+      bbox: [115, 881, 564, 899]
+      polygon: [115, 881, 564, 881, 564, 899, 115, 899]
+    - text: t.me/skaz_engineera
+      bbox: [115, 966, 340, 986]
+      polygon: [115, 966, 340, 966, 340, 986, 115, 986]
+    - text: t.me/combat_engineer
+      bbox: [633, 966, 879, 986]
+      polygon: [633, 966, 879, 966, 879, 986, 633, 986]
+  plain-text-ocr:
+    text: |-
+      4
+      винтами через отверстия в боковой стенке корпуса. Зажигательный стакан
+      является частью крышки и имеет резьбу для вкручивания взывателя. Детонатор
+      представляет собой цилиндрическую шашку гексогена диаметром 25 мм, высотой
+      10 мм массой 8 г и заряжается в полость воспалительного стакана и взывателя.
+      Кумулятивная выемка имеет форму конуса. Облицовка кумулятивной выемки
+      имеет диаметр 127 мм, высоту 55 мм.
+      ASW105AA1100
+      1
+      1568
+      Изображение 10-12. Предзаряд тандемной боевой части.
+      1-воспалительный стакан.
+      Диаметр предзаряда по нижней основе (со стороны кумулятивной выемки) – 135
+      мм, длина – 98 мм.
+      Масса предзаряда 3,5 кг, масса ВР – 2,5 кг.
+      t.me/skaz_engineera
+      t.me/combat_engineer
+  image-description:
+    text: |-
+      ## Overview
+
+      This is page 4 of a Russian-language technical document describing the components and dimensions of a **tandem warhead pre-charge** (предзаряд тандемной боевой части). The page combines three photographs of the device with explanatory text, a caption, and dimensional/mass specifications.
+
+      ## Text (top paragraph)
+
+      The introductory paragraph reads:
+
+      > винтами через отверстия в боковой стенке корпуса. Зажигательный стакан является частью крышки и имеет резьбу для вкручивания взрывателя. Детонатор представляет собой цилиндрическую шашку гексогена диаметром 25 мм, высотой 10 мм массой 8 г и снаряжается в полость воспалительного стакана и взрывателя. Кумулятивная выемка имеет форму конуса. Облицовка кумулятивной выемки имеет диаметр 127 мм, высоту 55 мм.
+
+      ## Photographs
+
+      Three images of the same cylindrical device, each placed on a speckled gray surface with a yellow metric ruler for scale:
+
+      1. **Top image** — The full cylindrical body, made of a cream/off-white plastic-like material. It has a horizontal band around the middle with a latch/clip mechanism protruding on the left, and a yellow rectangular label reading **"ASW105AA110..."** (the ending is worn/obscured). A crack is visible near the top rim.
+
+      2. **Bottom-left image** — The base of the device viewed from below, showing concentric rings and a central depression. A **red arrow labeled "1"** points to the central area, and a small yellow sticker reads **"1568."**
+
+      3. **Bottom-right image** — The interior of the device, revealing a polished **copper-colored conical cavity** (the cumulative cavity).
+
+      ## Caption
+
+      > Изображение 10-12. Предзаряд тандемной боевой части.
+      > 1-воспалительный стакан.
+
+      *(Figure 10-12. Tandem warhead pre-charge. 1 — igniter cup.)*
+
+      ## Text (below caption)
+
+      > Диаметр предзаряда по нижней основе (со стороны кумулятивной выемки) – 135 мм, длина – 98 мм.
+      > Масса предзаряда 3,5 кг, масса ВР – 2,5 кг.
+
+      *(Diameter of the pre-charge at the base (cumulative cavity side) is 135 mm, length 98 mm. Mass of pre-charge 3.5 kg, explosive charge mass 2.5 kg.)*
+
+      ## Other elements
+
+      Two faint pink watermark URLs appear along the bottom margin: **t.me/skaz_engineera** and **t.me/combat_engineer**.
+  empty:
+    text: |-
+      This appears to be a page from a technical analysis document (likely from the Telegram channel "combat_engineer") describing the **precharge (предзаряд) of a tandem warhead** — a component typically found in anti-tank guided missiles or similar weapons designed to defeat reactive armor.
+
+      ## What the document describes
+
+      **Structure and components:**
+      - **Primer cup (зажигательный стакан):** Part of the cap, with external threads for screwing in the detonator
+      - **Detonator:** A cylindrical hexogen (HMX-based explosive) charge, 25mm diameter × 10mm high, weighing 8g, seated in the primer cup and detonator cavity
+      - **Shaped charge cavity (кумулятивная выемка):** Conical in form
+      - **Liner facing:** 127mm diameter, 55mm high
+
+      **Overall precharge dimensions:**
+      - Diameter at the base (shaped-charge side): **135 mm**
+      - Length: **98 mm**
+      - Total mass: **3.5 kg**
+      - Explosive (BP) mass: **2.5 kg**
+
+      ## Key observations from the images
+
+      - The top photo shows the cylindrical housing with a yellow identification label **"ASW105AA110..."** (the tail digits are worn)
+      - The bottom-left image shows the base/assembly end with a red arrow pointing to the primer cup (labeled "1")
+      - The bottom-right image reveals the **copper liner** inside the conical shaped-charge cavity — this copper liner collapses inward upon detonation to form the penetrator jet
+
+      ## Context
+
+      This is the **precharge stage** of a tandem-charge warhead. In such designs, the smaller precharge detonates first to trigger/explode reactive (explosive reactive armor, ERA) panels, and then the main charge follows to penetrate the base armor underneath. This tandem configuration is standard in modern anti-tank weapons.
+
+      The identification code "ASW" prefix is consistent with US-made munitions (ASW = Anti-Submarine Warfare designation family), which suggests this may be analysis of captured or recovered Western-supplied munitions.
+
+      Is there a specific aspect you'd like me to explain further — the tandem-charge concept, the shaping of the charge, or the identification markings?
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document page.
+      The image is in portrait orientation.
+      The image is in color.
+      There are 3 photographs in the document.
+      The photographs show a cylindrical military component.
+      The top photograph is in the upper-center of the image.
+      The bottom-left photograph is in the bottom-left of the image.
+      The bottom-right photograph is in the bottom-right of the image.
+      The top photograph shows the cylindrical object from the side.
+      The cylindrical object is beige.
+      The top photograph has a yellow ruler below the object.
+      The bottom-left photograph is a top view of the object.
+      The bottom-left photograph has a yellow ruler below the object.
+      The bottom-right photograph shows the inside of the object.
+      The inside of the object is copper-colored.
+      The bottom-right photograph has a yellow ruler below the object.
+      There are 3 yellow rulers in the image.
+      A red arrow in the bottom-left photograph points to the center of the object.
+      The page number at the top reads "4".
+      The paragraph below the page number reads "винтами через отверстия в боковой стенке корпуса. Зажигательный стакан является частью крышки и имеет резьбу для вкручивания взывателя. Детонор представляет собой циклиндрическую шашку гексогена диаметром 25 мм, высотой 10 мм массой 8 г и снаряжается в полость воспалительного стакана и взывателя. Кумулятивная выемка имеет форму конуса. Облицовка кумулятивной выемки имеет диаметр 127 мм, высоту 55 мм."
+      The yellow label on the top photograph reads "ASW105AA1103".
+      The small yellow label in the bottom-left photograph reads "1568".
+      The caption below the photographs reads "Изображение 10-12. Предзаряд тандемной боевой части."
+      The caption below reads "1-воспалительный стакан."
+      The text below reads "Диаметр предзаряда по нижней основе (со стороны кумулятивной выемки) – 135 мм, длина – 98 мм."
+      The text below reads "Масса предзаряда 3,5 кг, масса ВР – 2,5 кг."
+      The watermark in the bottom-left reads "t.me/skaz_engineera".
+      The watermark in the bottom-right reads "t.me/combat_engineer".

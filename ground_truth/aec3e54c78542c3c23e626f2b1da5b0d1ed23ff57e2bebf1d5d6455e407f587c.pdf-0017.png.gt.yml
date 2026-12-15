@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0017.png
 sha256: e154e84f7374c4c4993e97384978dd4c7301fd1b7f69c6c86eb58c0aca0f9b51
@@ -238,3 +237,42 @@ prompts:
       - Translate any specific section into another language?
       - Explain any of these rules in more detail?
       - Help with something related to this manual?
+  image-facts-unstructured:
+    text: |-
+      The image is a document page.
+      The image is in portrait orientation.
+      The image is in color.
+      The title at the top of the page reads "Правила построения маршрута".
+      The title text is black.
+      The title is positioned in the top-left of the image.
+      There are two 3D illustrations in the image.
+      The first illustration is in the upper-right of the image.
+      The second illustration is in the lower part of the image.
+      The first illustration shows a grassy rectangular plot of land.
+      The grass on the first illustration is yellowish-brown.
+      The first illustration contains power line poles.
+      One pole stands at the left of the first illustration.
+      Two poles stand at the right of the first illustration.
+      A red semi-transparent plane is suspended between the poles.
+      A yellow arrow lies on the grass of the first illustration.
+      The yellow arrow on the first illustration points from the lower-right to the upper-left.
+      A paragraph of text is on the left side of the image below the title.
+      The paragraph reads "Для успешного выполнения задачи и совершения полета на максимально возможную дистанцию необходимо:".
+      The paragraph continues with "Заранее изучить местность по спутниковой карте и продумать маршрут движения до цели;".
+      A line of red text reads "Стройте маршрут, избегая попадания волокна в огонь и реки.".
+      The red text is on the left side of the image.
+      A water icon is in the center of the image.
+      The water icon consists of three black wavy lines.
+      The text below the water icon reads "Подробнее про преодоление водных преград на 20 стр.".
+      A paragraph of text is to the right of the water icon.
+      The paragraph reads "При необходимости полета через ЛЭП прокладывайте волокно под проводами. Если проложить волокно по проводам, повышается риск перегибов и разрыва.".
+      A line of red text reads "Если проложить волокно по проводам, повышается риск перегибов и разрыва.".
+      A paragraph of text is on the left beside the second illustration.
+      The paragraph reads "При необходимости пересечения реки постарайтесь найти наиболее узкую часть русла с растительностью по краям береговой линии. Пролетая над водой, постарайтесь «повесить» волокно на деревья, чтобы оно не касалось воды.".
+      The second illustration shows a landscape with sandy terrain.
+      The second illustration contains a red river path.
+      The red river winds through the second illustration.
+      The second illustration has green trees on the left side.
+      A yellow curved arrow lies over the second illustration.
+      The yellow arrow curves over the red river.
+      The page number 18 is in the bottom-left of the image.

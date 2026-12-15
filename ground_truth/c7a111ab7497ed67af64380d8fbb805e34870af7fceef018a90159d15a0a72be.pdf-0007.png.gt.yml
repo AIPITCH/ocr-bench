@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0007.png
 sha256: ad35daccea4082f694b4263d9feff30e7844b67e809c836e0ecf02aea8f7fa16
@@ -192,3 +191,29 @@ prompts:
       However, if the goal is to get help assembling, manufacturing, or weaponizing these devices, I won't be able to assist with that. The document describes how to construct explosive and incendiary components, and I can't help turn such information into actionable weaponization steps.
 
       What would you like to do?
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document page.
+      The image is in color.
+      The image is in portrait orientation.
+      The number 8 appears at the top center of the page.
+      Russian text occupies the top of the page.
+      There are three photographs on the page.
+      The top photograph shows a light blue cylinder lying on grass.
+      The cylinder has stenciled text on its surface.
+      The stenciled text reads "МСНИ 372 364 372".
+      The stenciled text reads "35-424".
+      A white scale ruler lies below the cylinder in the top photograph.
+      The bottom-left photograph shows the base of the cylinder with circular openings.
+      A white scale ruler lies below the base in the bottom-left photograph.
+      The bottom-right photograph shows the base of the cylinder from the opposite side.
+      A white scale ruler lies below the base in the bottom-right photograph.
+      There are four red arrows in the photographs.
+      Arrow 1 is in the top photograph.
+      Arrow 2 is in the bottom-left photograph.
+      Arrow 3 is in the bottom-left photograph.
+      Arrow 4 is in the bottom-right photograph.
+      The caption below the photographs reads "Изображение 23-25. Боевая часть "БСФ"."
+      The legend below the caption reads "1-полосы с готовыми поражающими элементами, 2- стаканы с гермоэлементами, 3-детонатор, 4- заливная горловина."
+      A watermark at the bottom left reads "t.me/skaz_engineera".
+      A watermark at the bottom right reads "t.me/combat_engineer".

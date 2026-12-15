@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0011.png
 sha256: dc0ca80a141cf48396ca57c1811cab126ff425541af28995c59df690c23af6fd
@@ -213,3 +212,35 @@ prompts:
       - Something else
 
       Let me know what you're looking for.
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document page.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number 12 is at the top of the page.
+      There are three photographs in the image.
+      The top photograph is in the upper part of the page.
+      A metal cylinder is in the top photograph.
+      The metal cylinder is silver in color.
+      The metal cylinder is at the top of the top photograph.
+      A pile of black material is in the top photograph.
+      The pile of black material is in the center of the top photograph.
+      A round metal disc is in the top photograph.
+      The round metal disc is to the right of the pile of black material.
+      A yellow ruler is at the bottom of the top photograph.
+      The caption below the top photograph reads "37. Корпус, крышка и зажигательный заряд гермоэлемента."
+      The first paragraph reads "Шесть гермоэлементов установлены в алюминиевый каркас (2 алюминиеых пластины с отверстиями, соединены тремя штоками) и размещены в полости корпуса БЧ, в массе разрывного заряда."
+      The second paragraph reads "Разрывной заряд – бризантное взрывчатое вещество ТГФ-35П2 массой 16 кг. Вид разрывного заряда со стороны донной крышки приведен на изображении 38, вид разрывного заряда, гермоэлементов и каркаса в полости корпуса со стороны главной крышки приведен на изображении 39 (часть разрывного заряда извлечена, крышка одного гермоэлемента снята, вырезана часть)."
+      The bottom-left photograph is in the lower-left part of the page.
+      The bottom-left photograph shows a circular container filled with a yellowish substance.
+      A yellow ruler is at the bottom of the bottom-left photograph.
+      The bottom-right photograph is in the lower-right part of the page.
+      The bottom-right photograph shows a circular metallic object.
+      The bottom-right photograph contains reddish-brown fragmented material.
+      The bottom-right photograph contains several metal cylinders.
+      A red arrow points to a part of the object in the bottom-right photograph.
+      The caption below the bottom photographs reads "Изображение 38, 39. Вид разрывного заряда и гермоэлементов в корпусе боевой части ОФБЧ-50(объяснение в тексте, стрелкой обозначена одна из пластин каркаса)."
+      The line below the captions reads "Боевая часть ОФБЧ-50 снаряжается главным взрывателем У3."
+      The footer link on the bottom-left reads "t.me/skaz_engineera".
+      The footer link on the bottom-right reads "t.me/combat_engineer".
+      There is a faint cat watermark in the top-right corner of the page.

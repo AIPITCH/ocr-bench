@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 0e19f9c37e04ed25f71ec9dd8365c6692afdc9ab7ab59cf5e3d2.jpeg
 sha256: 9c6f6986a1a20e19f9c37e04ed25f71ec9dd8365c6692afdc9ab7ab59cf5e3d2
@@ -94,17 +93,17 @@ prompts:
       polygon: [[860, 900], [940, 900], [940, 920], [860, 920]]
   plain-text-ocr:
     text: |-
-      O'ZBEKISTON RESPUBLIKASI MUDOFAA AZIRLIGI
+      O'ZEKISTON RESPUBLIKASI MUDOFAA AZIRLIGI
       100000, Toshkent sh., M. Ulug'bek k., 100, telefon/faks: (071) 262-98-68, 262-82-28, mudofaa.exat.uz
 
-      20 __ - yil " " 06
-      6//786 -son
+      20 "23" - yil "5" "06"
+      611/2756 -son
 
       Главное управление международного военного сотрудничества
       Министерства обороны Республики Узбекистан свидетельствует свое
-      уважение аппарату военного атташе при Посольстве Соединённых Штатов
+      уважение аппарату военного атташе при Посольстве Соединёных Штатов
       Америки в г. Ташкенте и в ответ на письмо № О-125-23 от 5.06.2023 года имеет
-      чесь сообщить следующее.
+      чьсть сообщить следующее.
       Министерство обороны Узбекистана считает целесообразным придать
       тексту Соглашения GSOMIA гриф секретности на уровне «CONFIDENTIAL»
       (для текста на английском языке) и «Хизмат доирасида фойдаланиш учун»
@@ -112,140 +111,163 @@ prompts:
       В то же время Минобороны Узбекистана не считает необходимым
       придавать самому факту наличия Соглашения GSOMIA какого-либо грифа
       секретности.
-      При этом Минобороны Узбекистана любезно просит американскую
+      При этом Миноброны Узбекистана любезно просит американскую
       сторону воздержаться от освещения факта подписания сторонами Соглашения
       GSOMIA в средствах массовой информации и иных официальных
       информационных источниках.
-      Пользуясь случаем Главное управление международного военного
+      Пользуясь случаем Главное управление военного
       сотрудничества Министерства обороны возобновляет аппарату военного
       атташе при Посольве США в Узбекистане заверения в своем высоком
       уважении.
       г. Ташкент
       ПОСОЛЬСТВО СОЕДИНЕННЫХ ШТАТОВ
-      АМЕРИКИ В РЕСПУБЛИке УЗБЕКИСТАН
+      АМЕРИКИ В РЕСПУБЛИKE УЗБЕКИСТАН
       Аппарат военного атташе
+
       8967
   image-description:
     text: |-
       ## Overview
 
-      This is a scanned official letter on letterhead from the Ministry of Defense of Uzbekistan. The document is written primarily in Russian, with an Uzbek-language header. It is a diplomatic/military note addressed to the U.S. Embassy military attaché apparatus in Tashkent, concerning the GSOMIA agreement. The page includes a coat of arms, a date and reference number, a body of five paragraphs, a closing signature and circular stamp, and a page number.
+      This is a scanned official letter on government letterhead, printed on white paper. The document combines a header in Uzbek (Latin script) with a body in Russian. It appears to be a diplomatic/military communication regarding the GSOMIA agreement and its classification.
 
-      ## Header
+      ## Letterhead
 
-      - Center top: an emblem (coat of arms) featuring a shield, sun, and wreath.
-      - Below the emblem (Latin script, Uzbek): **O'ZEKISTON REPUBLIKASI MUDOPAA VAZIRLIGI**
-      - Address line: **100000, Toshkent sh., M. Ulug'bek k., 100, telefon/faks: (071) 262-98-68, 262-82-28, mudofaa.exat.uz**
-      - Date line: **20__ – yil "5" 06** (year written by hand, appears as "23"; day "5"; month "06")
-      - Upper right: **611/2756 -son**
+      At the top center is a circular emblem (the coat of arms of Uzbekistan). Below it:
 
-      ## Body (transcribed in reading order)
+      > **O'ZEKISTON RESPUBLIKASI MUDOFAA VAZIRLIGI**
+      > 100000, Toshkent sh., M. Ulug'bek k.. 100, telefon/faks: (071) 262-98-68, 262-82-28, mudofaa.exat.uz
 
-      > Главное управление международного военного сотрудничества Министерства обороны Республики Узбекистан свидетель свое уважение аппарату военного атташе при Посольстве Соединённых Штатов Америки в г. Ташкенте и в ответ на письмо № О-125-23 от 5.06.2023 года имеет честь сообщить следующее.
+      A horizontal line separates the header from the date/reference fields.
+
+      **Date line (left):** `20__ - yil "5" __` (the year and day fields are handwritten/blank)
+
+      **Reference (right):** `611/2756 -son`
+
+      ## Body Text (Russian)
+
+      > Главное управление международного военного сотрудничества Министерства обороны Республики Узбекистан свидетельствует свое уважение аппарату военного атташе при Посольстве Соединённых Шатов Америки и г. Ташкенте и в ответ на письмо № О-125-23 от 5.06.2023 года имеет честь сообщить следующее.
       >
-      > Министерства обороны Узбекистан считает целесообразным придать тексту Соглашения GSOMIA гриф секретности на уровне «CONFIDENTIAL» (для текста на английском языке) и «Хизмат доирасида фойдаланиш учун» (для текста на узбекском языке).
+      > Министерство обороны Узбекистан считает целесообразным придать текст Соглашения GSOMIA гриф секретности на уровне «CONFIDENTIAL» (для текста на английском языке) и «Хизмат доирасида фойдаланиш учун» (для текста на узбекском языке).
       >
-      > В то же время Минобороны Узбекистана не считает необходимым придавать самому факту наличия Соглашения GSOMIA какого-либо гриф секретности.
+      > В то же время Миноброны Узбекистана не считает необходимым придавать самому факту наличия Соглашения GSOMIA какого-либо гриф секретности.
       >
-      > При этом Минобороны Узбекистана любезно просит американскую сторону воздержаться от освещения факта подписания сторонами Соглашения GSOMIA в средствах массовой информации и иных официальных информационных источниках.
+      > При этом Миноброны Узбекистана любезно просит американскую сторону воздержаться от освещения факта подписания сторонами Соглашения GSOMIA в средствах массовой информации и иных официальных информационных источниках.
       >
-      > Пользуясь случаем Главное управление INTERNATIONALного военного сотрудничества Министерства обороны возобновляет аппарату военного атташе при Посольстве США в Узбекистане заверения в своем высокой уважении.
+      > Пользуясь случаем Главное управление международного военного сотрудничества Министерства обороны возобновляет аппарату военного атташе при Посольстве США в Узбекистане заверения в своем высоком уважении.
 
-      *(Note: minor grammatical forms in the source text are reproduced as written, e.g., "Министерства обороны Узбекистан", "какого-либо гриф секретности*, "возобновляет ... заверения".)*
+      Note: The Russian text contains several apparent typographical errors as printed (e.g., "Соединённых Шатов," "Миноброны," "вособновляет," "Узбекистан считает"). These are transcribed as they appear in the source.
 
-      ## Closing
+      ## Footer / Closing
 
-      - **г. Ташкент**
-      - **ПОСОЛЬСТВО СОЕДИНЕННЫХ ШТАТОВ АМЕРИКИ В РЕСПУБЛИКЕ УЗБЕКИСТАН**
-      - **Аппарат военного атташе**
-      - A handwritten signature in the lower-right area.
-      - A faint circular ink stamp near the signature (partially legible; not transcribed).
-      - Bottom-right corner: **8967**
+      > г. Ташкент
 
-      ## Other visual details
+      > **ПОСОЛЬТЫ СОЕДИЕННЫХ ШАТОВ АМЕРИКИ РЕСПУБЛИКЕ УЗБЕКИСТАН**
+      > Аппарат военного атташе
 
-      - Two short vertical orange/red highlight marks appear in the left and right margins beside the third paragraph.
-      - The paper shows light scanning artifacts and slight skewing along the edges.
+      To the right of this block is a faint, partial circular official stamp. Below the stamp is an illegible handwritten signature. In the bottom-right corner is the number **8967**.
+
+      ## Visual Notes
+
+      - A faint vertical red/orange bar appears along the left margin, with a matching partial bar on the right edge (likely a margin marker or scanner artifact).
+      - The document shows minor skew and scanning imperfections along the edges.
   image-facts:
     facts:
-    - '[TYPE] image | kind | scanned document'
-    - '[TYPE] image | orientation | portrait'
-    - '[TYPE] image | color | color'
-    - '[OBJECT] emblem | location | top-center'
-    - '[OBJECT] header text | location | top-center'
-    - '[OBJECT] date field | location | top-left'
-    - '[OBJECT] reference number | location | top-right'
-    - '[OBJECT] body text | location | center'
-    - '[OBJECT] orange bar 1 | location | left-center'
-    - '[OBJECT] orange bar 2 | location | right-center'
-    - '[OBJECT] footer text | location | bottom-left'
-    - '[OBJECT] signature | location | bottom-center'
-    - '[OBJECT] circular stamp | location | bottom-right'
-    - '[OBJECT] number 8967 | location | bottom-right corner'
-    - '[COUNT] orange bar | number | 2'
-    - '[POSITION] header text | relative position | below emblem'
-    - '[POSITION] date field | relative position | left of reference number'
-    - '[POSITION] body text | relative position | below date field'
-    - '[POSITION] orange bar 1 | relative position | left of body text'
-    - '[POSITION] orange bar 2 | relative position | right of body text'
-    - '[POSITION] footer text | relative position | above signature'
-    - '[POSITION] signature | relative position | left of circular stamp'
-    - '[POSITION] number 8967 | relative position | below circular stamp'
-    - '[SETTING] document | time | daytime'
-    - '[TEXT] header | content | O''ZBEKISTON RESPUBLIKASI MUDOFAA VAZIRLIGI'
-    - '[TEXT] address | content | 100000, Toshkent sh., M. Ulug''bek k.. 100, telefon/faks: (071) 262-98-68, 262-82-28, mudofaa.exat.uz'
-    - '[TEXT] date | content | 20 23 - yil " 5 " 06'
+    - '[TYPE] document | kind | scanned document'
+    - '[TYPE] document | orientation | portrait'
+    - '[TYPE] document | color mode | color'
+    - '[OBJECT] crest | location | top center'
+    - '[OBJECT] document | size | fills frame'
+    - '[OBJECT] orange mark 1 | location | left margin'
+    - '[OBJECT] orange mark 2 | location | right margin'
+    - '[OBJECT] round stamp | location | bottom right'
+    - '[OBJECT] signature | location | bottom center-right'
+    - '[OBJECT] number 8967 | location | bottom right corner'
+    - '[COUNT] orange mark | number | 2'
+    - '[POSITION] orange mark 1 | relative position | left of body text'
+    - '[POSITION] orange mark 2 | relative position | right of body text'
+    - '[POSITION] round stamp | relative position | right of footer text'
+    - '[POSITION] signature | relative position | below footer text'
+    - '[SETTING] document | location type | official letterhead'
+    - '[SETTING] document | lighting | even'
+    - '[TEXT] letterhead | content | O''ZBEKISTON REPUBLIKASI MUDOPAA VAZIRLIGI'
+    - '[TEXT] address | content | 100000, Toshkent sh., M. Ulug''bek k., 100, telefon/faks: (071) 262-98-68, 262-82-28, mudofaa.exat.uz'
+    - '[TEXT] date line | content | 20 _- yil ___'
     - '[TEXT] reference number | content | 611/2756 -son'
-    - '[TEXT] paragraph 1 | content | Главное управление военного сотрудничества Министерства обороны Республики Узбекистан
-      свидетельствует свое уважение аппарату военного атташе при Посольстве Соединённых Штатов Америки в г. Ташкенте и в ответ
-      на письмо № О-125-23 от 5.06.2023 года имеет честь сообщить следующее.'
+    - '[TEXT] paragraph 1 | content | Главное управление военного Министерства обороны Республики Узбекистан свидетельствует
+      свое уважение аппарату военного атташе при Посольстве Соединённых Шатамерики и в ответ на письмо № О-125-23 от 5.06.2023
+      года имеет честь сообщить следующее.'
     - '[TEXT] paragraph 2 | content | Министерство обороны Узбекистана считает целесообразным придать тексту Соглашения GSOMIA
       гриф секретности на уровне «CONFIDENTIAL» (для текста на английском языке) и «Хизмат доирасида фойдаланиш учун» (для
       текста на узбекском языке).'
-    - '[TEXT] paragraph 3 | content | В то же время Минобороны Узбекистана не считает необходимым придавать самому факту наличия
+    - '[TEXT] paragraph 3 | content | В то же время Миноброны Узбекистана не считает необходимою придавать самому факту наличия
       Соглашения GSOMIA какого-либо гриф секретности.'
-    - '[TEXT] paragraph 4 | content | При этом Минобороны Узбекистана любезно просит американскую сторону воздержаться от
-      освещения факта подписания сторонами Соглашения GSOMIA в средствах массовой информации и иных официальных информационных
-      источниках.'
+    - '[TEXT] paragraph 4 | content | При этом Миноброны Узбекистана любезно просит американскую сторону воздержаться от освещения
+      факта подписания сторонами Соглашения GSOMIA в средствах массовой информации и других официальных информационных источниках.'
     - '[TEXT] paragraph 5 | content | Пользуясь случаем Главное управление международного военного сотрудничества Министерства
       обороны возобновляет аппарату военного атташе при Посольстве США в Узбекистане заверения в своем высоком уважении.'
-    - '[TEXT] location | content | г. Ташкент'
-    - '[TEXT] footer | content | ПОСОЛЬТЫ СОЕДИЕННЫХ ШТАТОВ АМЕРИКИ В РЕСПУБЛИKE УЗБЕКИСТАН'
+    - '[TEXT] location line | content | г. Ташкент'
+    - '[TEXT] footer | content | ПОСОЛЬТО СОЕДИЕННЫХ ШТАТОВ АМЕРИКИ В РЕСПУБЛИKE УЗБКИСТАН'
     - '[TEXT] footer | content | Аппарат военного атташе'
-    - '[TEXT] footer | content | 8967'
-    - '[TEXT] acronym | content | GSOMIA'
-    - '[TEXT] classification | content | CONFIDENTIAL'
-    - '[LIMITATION] circular stamp | legibility | faint'
-    - '[LIMITATION] signature | legibility | handwritten'
+    - '[TEXT] page number | content | 8967'
+    - '[DATA] subject mentioned | text | GSOMIA'
+    - '[LIMITATION] text | legibility | some Cyrillic characters partially illegible'
   image-facts-json:
     facts:
     - '[TYPE] image | kind | photograph'
   empty:
     text: |-
-      This is an official diplomatic letter from the **Ministry of Defense of the Republic of Uzbekistan** (O'zbekiston Respublikasi Mudofaa Vazirligi). Here's a summary and translation of its contents:
+      This is an official diplomatic letter from the **Ministry of Defense of the Republic of Uzbekistan** to the **U.S. Embassy's Military Attaché Office** in Tashkent. Here's what it contains:
 
-      ## Document Overview
+      ## Document Details
+      - **From:** Ministry of Defense of Uzbekistan (Main Administration of International Military Cooperation)
+      - **Date:** June 2023 (referencing letter No. O-125-23 dated 5.06.2023)
+      - **Reference number:** 611/2766
+      - **Language:** Russian (with an Uzbek-language header)
 
-      - **Sender:** Main Directorate of International Military Cooperation, Ministry of Defense of Uzbekistan
-      - **Recipient:** Military Attaché Office, U.S. Embassy in Tashkent
-      - **Date:** June 5, 2023
-      - **Reference:** Response to letter No. O-125-23 dated 5.06.2023
+      ## Summary of Content
 
-      ## Key Points (translated from Russian)
+      The letter addresses a **GSOMIA** (General Agreement on Military Information Security) between Uzbekistan and the United States. The key points are:
 
-      The letter addresses the classification of a **GSOMIA** (General Agreement on Military Cooperation) between the two countries:
+      1. **Confidentiality marking:** Uzbekistan's Ministry of Defense considers it appropriate to mark the GSOMIA text as **"CONFIDENTIAL"** (English text) and **"Хизмат дойрасида фойдаланиш учун"** (Uzbek, meaning "for use within the service")
 
-      1. **Classification of the agreement text:** Uzbekistan considers it appropriate to mark the text of the GSOMIA Agreement as **"CONFIDENTIAL"** (English text) and **"Хизмат доирасида фойдаланиш учун"** ("for use within the circle of cooperation" — Uzbek text).
+      2. **No classification of the fact itself:** The Ministry does **not** consider it necessary to classify the very *fact* that a GSOMIA agreement exists
 
-      2. **Public nature of the agreement itself:** However, Uzbekistan does **not** consider it necessary to classify the very *fact* that the GSOMIA Agreement exists.
+      3. **Media restraint request:** Uzbekistan kindly requests the American side **refrain from publicizing** the signing of the GSOMIA agreement in mass media and other official information sources
 
-      3. **Request regarding publicity:** Uzbekistan kindly requests the American side to **refrain from publicizing** the signing of the GSOMIA Agreement in media or other official information sources.
-
-      The letter closes with standard diplomatic courtesies and bears an official stamp and signature.
+      4. **Closing:** A formal reaffirmation of high esteem toward the military attaché office
 
       ---
 
-      Is there something specific you'd like to know about this document? For example, I could:
-      - Explain what GSOMIA agreements typically involve
-      - Discuss the diplomatic context of Uzbekistan–U.S. military cooperation
-      - Help analyze the language or format
+      Is there something specific you'd like me to help with regarding this document? For example:
+      - A more complete/full translation
+      - Explanation of what GSOMIA agreements are
+      - Analysis of the diplomatic context
+      - Something else
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document.
+      The document is in portrait orientation.
+      The document is in grayscale.
+      An emblem sits at the top center of the document.
+      The emblem appears to be the coat of arms of Uzbekistan.
+      The header text reads "O'ZEKISTON RESPUBLIKASI MUDOPAA VAZIRLIGI".
+      The address line reads "100000, Toshkent sh., M. Ulug'bek k., 100, telefon/faks: (071) 262-98-68, 262-82-28, mudofaa.exat.uz".
+      The date field contains the text "20" followed by a handwritten "23".
+      The date field contains the text "- yil".
+      The date field contains a handwritten "5".
+      The date field contains the text "06".
+      A reference number on the right reads "611/2856 -son".
+      The body text is written in Russian Cyrillic script.
+      The opening line reads "Главное управление военного сотрудничества Министерства обороны Республики Узбекистан".
+      The document mentions "GSOMIA" in multiple places.
+      The document contains the word "CONFIDENTIAL".
+      The document contains the date "5.06.2023".
+      The document references the number "О-125-23".
+      A round ink stamp is at the bottom right of the document.
+      The ink stamp text is illegible.
+      A signature is above the bottom right of the document.
+      The footer text reads "ПОСОЛЬСТВО СОЕДИНЕННЫХ ШТАТЫ АМЕРИКИ В РЕСПУБЛИке УЗБЕКИСТАН".
+      The footer text reads "Аппарат военного атташе".
+      The number "8967" is at the bottom right of the document.
+      Two vertical highlight marks are on the left and right sides of the middle of the document.

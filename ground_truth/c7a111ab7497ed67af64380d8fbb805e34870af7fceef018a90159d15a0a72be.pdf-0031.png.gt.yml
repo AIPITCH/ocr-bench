@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0031.png
 sha256: 05015b943e320f09895732c11c54eb6e8efac2110434649b3fc40daedcb306fd
@@ -318,3 +317,28 @@ prompts:
       ---
 
       Is there something specific you'd like help with — for example, a fuller translation of a particular section, clarification of terminology, or the context of the document? Let me know and I can tailor the response.
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document page.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number is 32.
+      The text on the page is in Russian.
+      There are three figures on the page.
+      Figure 99 is on the left side of the page.
+      Figure 100 is to the right of figure 99.
+      Figure 101 is on the right side of the page.
+      Figure 102 is at the bottom of the page.
+      Figure 99 shows an electro-pyrotechnic device.
+      Figure 101 shows a self-destruct device.
+      Figure 102 shows the cap of an explosive body and impact mechanism elements.
+      Red arrows label parts in figure 99.
+      Red arrows label parts in figure 101.
+      Red arrows label parts in figure 102.
+      Figure 101 contains a ruler at the bottom.
+      The caption below figure 99 reads "Изображение 99, 100."
+      The caption below figure 101 reads "Изображение 101."
+      The caption below figure 101 reads "Самоликвидатор."
+      The caption below figure 102 reads "102. Крышка корпусовзывателя и элементы ударного механизма."
+      The watermark "t.me/skaz_engineera" is in the bottom-left corner.
+      The watermark "t.me/combat_engineer" is in the bottom-right corner.

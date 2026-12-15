@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0016.png
 sha256: 8dd94c1c507d04b446fae7baa4582c74c5b9cf86d54aef12fc13d08e6c8fa05e
@@ -253,3 +252,34 @@ prompts:
       - Help with something else
 
       Just let me know your goal.
+  image-facts-unstructured:
+    text: |-
+      The image is a document.
+      The image is in portrait orientation.
+      The image is in color.
+      The text is in Cyrillic script.
+      There are 2 QR codes in the image.
+      QR code 1 is in the left-middle of the image.
+      QR code 2 is in the bottom-left of the image.
+      The title at the top of the page reads "Подготовка к вылету и анализ применения".
+      The title is on two lines.
+      A subtitle reads "Проверка RX на OSD перед вылетом".
+      The number -24...-10 is red.
+      The number -10 is red.
+      The number -6 is green.
+      The number -5...-1 is green.
+      There is a horizontal bar below the numbers.
+      The left part of the bar is red.
+      The right part of the bar is green.
+      The bar ends in an arrowhead on the right.
+      The text under the red range reads "Низкий уровень сигнала — взлет запрещен до выявления причины и исправления неполадок."
+      The text under the middle range reads "Есть небольшое затухание сигнала, возможно неправильно подключен коннектор к НСУ."
+      The text under the green range reads "Хороший уровень сигнала, можно взлетать."
+      A bold paragraph reads "Регулярно проверяйте в группе «Тех-поддержка КВН» наличие обновлений прошивки и исправлений багов."
+      The label next to QR code 1 reads "Ссылка на .apk «Alpine Quest»".
+      A paragraph reads "Перед вылетом заранее прокладывайте маршрут в приложении «AlpineQuest» или аналогичных совместно с напарником, который знает или изучил местность в целях минимизации обрывов оптоволокна."
+      A paragraph reads "Просматривай видео неудачных полётов. Рисуйте и просчитывайте дистанцию пути в «AlpineQuest» на основании видеозаписи, затем измеряйте рефлектометром дистанцию до обрыва — так вы поймете где произошел обрыв и, возможно, выявите дополнительные логистические маршруты противника."
+      A bold paragraph reads "Инструкция по использованию рефлектометра доступна в группе «Тех-поддержка КВН» в подтеме «Техническая информация», сообщение от 04 января 2025 г."
+      The label next to QR code 2 reads "Ссылка на «Медиа-проигрыватель VLC»".
+      A paragraph reads "Если видео боевого вылета при проигрывании не записалось до конца — необходимо установить видеоплеер «Медиапроигрыватель VLC». Откройте видеозапись в данном проигравателе, отмотайте видео до конца и после окончания тайминга недостающая части видеозаписи будет проигрываться до самого конца."
+      The page number 17 is in the bottom-right corner of the page.

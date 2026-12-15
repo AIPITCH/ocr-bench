@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0024.png
 sha256: 0eb2ed4a8cf365994ad15d4ca4e7825a1d0c81ae0d0d8bdb67123278c740e47c
@@ -263,3 +262,30 @@ prompts:
       ---
 
       Note: The text cuts off at the end of the page. If you need the continuation, I'd be happy to help with a subsequent page. Let me know if you have a specific question about this content.
+  image-facts-unstructured:
+    text: |-
+      The image is a photograph of a document page.
+      The image is in color.
+      The image is in portrait orientation.
+      The page number 25 is at the top of the page.
+      The page has a white background.
+      The page contains Russian text.
+      An embedded photograph is in the center of the page.
+      The embedded photograph contains a gold cylindrical component.
+      The gold cylindrical component is in the center of the embedded photograph.
+      Orange wires are on the left of the embedded photograph.
+      Black wires are on the left of the embedded photograph.
+      A white connector joins the wires to the gold component.
+      Thin transparent wires extend from the right end of the gold component.
+      A ruler is along the bottom of the embedded photograph.
+      There are 3 red arrows in the embedded photograph.
+      Arrow 1 is in the lower-left of the embedded photograph.
+      Arrow 2 is in the upper-left of the embedded photograph.
+      Arrow 3 is on the right of the embedded photograph.
+      Arrow 1 points to wires.
+      Arrow 2 points to wires.
+      Arrow 3 points to thin transparent wires.
+      The caption below the photograph reads "Изображение 82. Электропиротехнический переключатель."
+      The sub-caption below the photograph reads "1-провота второй пары, 2-провота первой пары, 3-провота электроподжигателя."
+      A watermark in the bottom-left reads "t.me/skaz_engineera".
+      A watermark in the bottom-right reads "t.me/combat_engineer".

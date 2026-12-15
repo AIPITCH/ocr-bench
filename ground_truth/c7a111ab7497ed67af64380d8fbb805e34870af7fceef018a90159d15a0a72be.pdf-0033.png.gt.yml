@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0033.png
 sha256: 913fbc5b24d7c0d931d1b49609635e2e4003744846d52755ab16458adbc47feb
@@ -227,3 +226,24 @@ prompts:
       - ❓ **Answer questions** you have about it
 
       Just let me know what you need.
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number 34 is at the top of the page.
+      A heading near the top of the page reads "Принцип действия взывателя".
+      There are two photographs in the middle of the page.
+      Photograph 109 is on the left of the two photographs.
+      Photograph 110 is on the right of the two photographs.
+      Photograph 109 shows a round metallic object with a central component.
+      Photograph 110 shows a round metallic object with a central component.
+      The object in photograph 109 differs slightly in state from the object in photograph 110.
+      A caption below the photographs reads "109, 110. Транспортное (слева) и боевое положение чеки механического предохранителя."
+      There are several paragraphs of Russian text on the page.
+      The paragraphs of text are above the two photographs.
+      The paragraphs of text are below the two photographs.
+      A watermark in the bottom-left reads "t.me/skaz_engineera".
+      A watermark in the bottom-right reads "t.me/combat_engineer".
+      The page number 34 is above the heading.
+      The heading is above the first paragraph of text.

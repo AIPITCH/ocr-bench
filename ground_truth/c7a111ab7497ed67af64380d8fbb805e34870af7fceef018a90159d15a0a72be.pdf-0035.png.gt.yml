@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0035.png
 sha256: a9d36fa70ccaf085c01848131970e729dc321671c771694fd47a78bf01022cf8
@@ -206,3 +205,32 @@ prompts:
       - Clarify any particular section
 
       Just let me know what you need.
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number 36 is at the top of the page.
+      A photograph occupies the upper portion of the page.
+      The photograph has a light blue background.
+      There are 2 cables in the photograph.
+      Cable 1 is black.
+      Cable 2 is black.
+      Cable 1 has a red band around it.
+      There is 1 transparent box in the photograph.
+      The transparent box contains electronic components.
+      There is 1 small transparent rectangular object in the photograph.
+      The small transparent object is in the top-right of the photograph.
+      There is 1 ruler in the photograph.
+      The ruler is at the bottom of the photograph.
+      The ruler shows centimeter markings.
+      There are 2 red arrows in the photograph.
+      Arrow 1 points to a green connector.
+      Arrow 2 points to a metal connector.
+      The caption reads "Изображение 112. Преобразователь напряжения (объяснение в тексте)."
+      The caption reads "1-текер для подключения взрывателя; 2-текер для подключения боровой сети БПЛА."
+      There is body text in Russian below the caption.
+      A watermark reads "t.me/skaz_engineera".
+      The watermark is at the bottom-left of the page.
+      A watermark reads "t.me/combat_engineer".
+      The watermark is at the bottom-right of the page.

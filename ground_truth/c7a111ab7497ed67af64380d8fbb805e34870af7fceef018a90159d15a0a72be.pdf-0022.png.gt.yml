@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0022.png
 sha256: e7f91dcc0b89f781cb8e69da5d9b619a61b9a4b4c9e2fb0124463f0bd33bf6ef
@@ -246,3 +245,25 @@ prompts:
       - **Technical questions** about unrelated engineering, electronics, or mechanics
 
       Let me know what you're actually trying to accomplish and I'll see if there's a way to help.
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number 23 is at the top center of the page.
+      The page contains Russian text.
+      There are two photographs on the page.
+      The left photograph is figure 74.
+      The right photograph is figure 75.
+      The left photograph shows a circular metallic cover viewed from above.
+      The right photograph shows an internal assembly with a green circuit board.
+      The left photograph contains red arrows.
+      There are 2 red arrows in the left photograph.
+      The right photograph contains red arrows.
+      There are 3 red arrows in the right photograph.
+      The caption under the left photograph reads "74. Вид элементов, установленных в крышка корпус взрывателя."
+      The text below the left caption reads "1-резиновый вкладыш, 2-передаточный заряд."
+      The caption under the right photograph reads "75. Каркас с элементами взрывателя."
+      The text below the right caption reads "1-каркас, 2-узел питания, 3-крышка корпус взрывателя."
+      A watermark reads "t.me/skaz_engineera".
+      A watermark reads "t.me/combat_engineer".

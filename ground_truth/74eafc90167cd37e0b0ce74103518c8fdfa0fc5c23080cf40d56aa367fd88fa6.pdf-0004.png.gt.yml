@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 74eafc90167cd37e0b0ce74103518c8fdfa0fc5c23080cf40d56aa367fd88fa6.pdf-0004.png
 sha256: 285cf89603aecea8f040b0f1329d75b01b7bcb3b7628580f5628688a0165cb42
@@ -295,3 +294,58 @@ prompts:
       - **Help** you with something specific related to this application
 
       Just let me know what you need!
+  image-facts-unstructured:
+    text: |-
+      The image is a document that combines text and screenshots.
+      The image is in portrait orientation.
+      The image is in color.
+      A shield-shaped logo with an eye symbol is at the top of the image.
+      The heading at the top reads "3. Додаємо місце зльоту на Сцену (об'єкт КСП)."
+      The instruction text below the heading reads "Таким самим чином через меню ФУНКЦІЙ«Перейти на координати» переходимо до координат КСП і через меню Арта/Бойовий Порядок/КСП додаємо новий об'єкт:"
+      There are 3 screenshots in the image.
+      Screenshot 1 is in the upper-left area.
+      Screenshot 2 is in the upper-right area.
+      Screenshot 3 is at the bottom of the image.
+      The two top screenshots are side by side.
+      Screenshot 1 shows a top menu bar with the label "ФУНКЦІЙ."
+      Screenshot 1 shows a top menu bar with the label "КАРТА."
+      Screenshot 1 shows a top menu bar with the label "ТОПО."
+      Screenshot 1 shows a menu item labeled "Бойовий порядок."
+      Screenshot 1 shows a menu item labeled "Вогневі позиції."
+      Screenshot 1 shows a menu item labeled "КСП."
+      Screenshot 1 shows a menu item labeled "Цілі."
+      Screenshot 1 shows a menu item labeled "Оріентри."
+      Screenshot 1 lists a map feature labeled "цц_BT_1."
+      Screenshot 1 lists a map feature labeled "цц_BT_2."
+      Screenshot 1 lists a map feature labeled "цц_BT_3."
+      The map feature "цц_BT_3" is highlighted with a blue background.
+      Screenshot 1 shows a scale bar labeled "1 км."
+      Red boxes outline the "Бойовий порядок" item and a plus button in screenshot 1.
+      Screenshot 2 shows a top menu bar with the label "ФУНКЦІЙ."
+      Screenshot 2 shows a top menu bar with the label "КАРТА."
+      Screenshot 2 shows a top menu bar with the label "ТОПО."
+      Screenshot 2 shows a menu item labeled "КСП."
+      A red box outlines the "КСП" item in screenshot 2.
+      Screenshot 2 shows a toggle labeled "Змін. позн."
+      Screenshot 2 shows a details panel with the label "Назва ксп."
+      The details panel shows the value "КСП 1."
+      Screenshot 2 shows the label "Колір."
+      The details panel shows the value "Синій."
+      A blue square appears next to the label "Колір."
+      Screenshot 2 shows the text "Створено: 04.07.2024 20:18:33."
+      Screenshot 2 shows a section labeled "Координати."
+      The coordinate panel shows "X: 56-92600."
+      The coordinate panel shows "Y: 56-67909."
+      The coordinate panel shows "h: 147 м."
+      Screenshot 2 shows a checkbox labeled "Малювати кутомірну сітку."
+      Screenshot 2 shows a section labeled "Пересилання."
+      Screenshot 2 shows the label "LT PROF."
+      Screenshot 2 shows a scale bar labeled "1 км."
+      A red arrow points from screenshot 1 to the "КСП" item in screenshot 2.
+      Screenshot 3 shows a map view.
+      Screenshot 3 shows a top bar labeled "Сцена 2."
+      Screenshot 3 shows coordinates "x: 56-95915 y: 56-70362 h: 157" at the bottom.
+      Screenshot 3 shows a scale bar labeled "1 км."
+      A red circle marks a location on the map in screenshot 3.
+      The text below the two top screenshots reads "В результаті має бути така сцена:"
+      A watermark reads "BEREGIN" repeated diagonally across the image.

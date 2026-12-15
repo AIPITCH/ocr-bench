@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 74eafc90167cd37e0b0ce74103518c8fdfa0fc5c23080cf40d56aa367fd88fa6.pdf-0002.png
 sha256: 1e37796a2b74e9403fc968087e4fd4c5198e5c2811dc00f9f2a0851bcf0152be
@@ -319,3 +318,33 @@ prompts:
       - Help summarize or reformat it for training materials
 
       Just let me know what you need.
+  image-facts-unstructured:
+    text: |-
+      The image is a document.
+      The image is in portrait orientation.
+      The image is in color.
+      There are 3 phone screenshots in the image.
+      The 3 phone screenshots are arranged horizontally in the bottom half of the image.
+      A watermark reading "BEREGINI" repeats diagonally across the document.
+      The document contains Ukrainian text.
+      The heading at the top of the document reads "Розглянемо послідовність побудови Сцени в додатку Кропива для здійснення FPV місії."
+      The section heading in the middle of the document reads "1. Створюємо нову Сцену."
+      The label above the left screenshot reads "Перелік усіх сцен".
+      The label above the middle screenshot reads "Створити нову".
+      The text "Сцена 1" appears in the left screenshot.
+      The number "13.8" appears in the left screenshot.
+      The text "Сцени" appears in the middle screenshot.
+      The text "LT PROF" appears in the middle screenshot.
+      The text "тест" appears in the middle screenshot.
+      The text "Сцена 1" appears in the middle screenshot.
+      The text "ФУНКЦІЇ КАРТА ТОПО" appears in the middle screenshot.
+      The text "LT PROF" appears in the right screenshot.
+      The text "тест" appears in the right screenshot.
+      The text "Сцена 1" appears in the right screenshot.
+      The text "Сцена 2" appears in the right screenshot.
+      The text "ФУНКЦІЇ КАРТА ТОПО" appears in the right screenshot.
+      The text "56-98697, 56-70642; 56-99121, 56-68563; 56-98911, 56-72813" appears in the document.
+      The text "56-92600, 56-67909" appears in the document.
+      Black checkmark symbols appear before several lines of text.
+      Red boxes highlight buttons in the screenshots.
+      Red arrows connect the screenshots to each other.

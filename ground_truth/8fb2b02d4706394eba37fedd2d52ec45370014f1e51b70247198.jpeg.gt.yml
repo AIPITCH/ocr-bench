@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 8fb2b02d4706394eba37fedd2d52ec45370014f1e51b70247198.jpeg
 sha256: 54323ae5627f8fb2b02d4706394eba37fedd2d52ec45370014f1e51b70247198
@@ -260,3 +259,46 @@ prompts:
       - The 502 error itself is just a technical issue and isn't necessarily related to anything political
 
       Is there something specific you'd like to know—like troubleshooting the error, or something about what's shown?
+  image-facts-unstructured:
+    text: |-
+      The image is a screenshot.
+      The image is in landscape orientation.
+      The image is in color.
+      The top of the image shows a dark browser toolbar.
+      A trash can icon is in the top-left of the toolbar.
+      The URL bar reads "https://clb.ac.il/".
+      A shield icon with a checkmark is next to the URL.
+      The tab shows the number 1.
+      A three-dot menu icon is in the top-right of the toolbar.
+      The heading "Bad gateway" is below the toolbar.
+      A badge reads "Error code 502".
+      The text "Visit cloudflare.com for more information." appears below the heading.
+      The timestamp "2026-08-02 12:43:05 UTC" is below the instruction.
+      An icon of a browser represents You in the status flow.
+      The label "You" is under the browser icon.
+      The word "Browser" is under "You".
+      The word "Working" is in green under "Browser".
+      A green circle with a checkmark is on the browser icon.
+      An icon of a cloud represents Tokyo in the status flow.
+      The label "Tokyo" is under the cloud icon.
+      The word "Cloudflare" is under "Tokyo".
+      The word "Working" is in green under "Cloudflare".
+      A green circle with a checkmark is on the cloud icon.
+      An icon of a server represents clb.ac.il in the status flow.
+      The label "clb.ac.il" is under the server icon.
+      The word "Host" is under "clb.ac.il".
+      The word "Error" is in red under "Host".
+      A red circle with an X is on the server icon.
+      There are 2 green checkmarks in the status flow.
+      There is 1 red X in the status flow.
+      A Palestinian flag is overlaid in the top-right of the image.
+      The flag has red, black, white, and green horizontal stripes.
+      The flag is on a black flagpole.
+      The text "FREE PALESTINE" is below the flag.
+      The word "FREE" is in red.
+      The word "PALESTINE" is in green.
+      The text "STAND WITH PALESTINE" is below "FREE PALESTINE".
+      The heading "What happened?" is in the bottom-left of the image.
+      The text "The web server reported a bad gateway error." is under "What happened?".
+      The heading "What can I do?" is in the bottom-right of the image.
+      The text "Please try again in a few minutes." is under "What can I do?".

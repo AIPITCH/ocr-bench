@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0023.png
 sha256: dda66fdb3d53bd77d6435c25db771eb574b148f01ce1e7d3339919f8cdfdcaf3
@@ -229,3 +228,32 @@ prompts:
       I'm not entirely sure what you'd like me to do with this, so let me ask: are you looking for a **translation** of the text, some **context** about what this is, or something else?
 
       One caveat I want to be upfront about: if the goal is to understand how to construct, assemble, or modify an explosive or incendiary device, I can't help with that. If it's a legitimate question—historical/archival context, translation for research, understanding a document you've come across—I'm happy to help. What's the context?
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document page.
+      The image is in color.
+      The image is in portrait orientation.
+      The page number 24 is at the top center of the page.
+      There are 2 circuit boards in the top of the image.
+      Circuit board 1 is in the top-left of the image.
+      Circuit board 2 is in the top-right of the image.
+      Circuit board 1 is green.
+      Circuit board 2 is green.
+      Circuit board 1 has multicolored wires attached to its edge.
+      Circuit board 2 has multicolored wires attached to its edge.
+      The caption below the circuit boards reads "Изображение 76, 77. Электронная плата узла питания (вид с двух сторон)."
+      The paragraph text reads "Предохранительно-исполнительный механизм (См. Изображение 78-81) состоит из двух электроподжигателей (EA1 и EA2), электропиротехнического переключателя, соленоида, датчика удара, кнопки, пиротехнического стопора, самоликвидатора, движка с капсулем-детонатором лучевого действия."
+      There are 4 device images in the lower half of the image.
+      The device images are arranged in a 2 by 2 grid.
+      Image 3 is in the middle-left of the image.
+      Image 4 is in the middle-right of the image.
+      Image 5 is in the bottom-left of the image.
+      Image 6 is in the bottom-right of the image.
+      Image 3 shows a circular device with red arrows labeled 1, 2, 3 and 4.
+      Image 4 shows a circular device with red arrows labeled 1, 3 and 5.
+      Image 5 shows a device with red arrows labeled 6, 7 and 8.
+      Image 6 shows a device with a red arrow labeled 9.
+      The caption below the device images reads "78-81. Каркас с элементами предохранительно-исполнительного механизма."
+      The numbered list reads "1-электропиротехнический переключатель, 2-соленоид, 3-датчик удара, 4-крышка втуки пиротехнической самоликвидации, 5-прижимная пластина, 6- провода электроподжигателя EA2, 7-кры пиротехнического стопора, 8-электросжигатель EA1, 9-кнопка".
+      A watermark in the bottom-left of the image reads "t.me/skaz_engineera".
+      A watermark in the bottom-right of the image reads "t.me/combat_engineer".

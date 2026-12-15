@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 74eafc90167cd37e0b0ce74103518c8fdfa0fc5c23080cf40d56aa367fd88fa6.pdf-0013.png
 sha256: 7b9bc215e479531e4e7fec7e4f042fad1777df787861a7d229b5a5fe6feb0530
@@ -267,3 +266,35 @@ prompts:
       - **Оформити** текст для документації (наприклад, у форматі Markdown чи HTML)
 
       Скажіть, будь ласка, що саме вам потрібно. 📋
+  image-facts-unstructured:
+    text: |-
+      The image is a screenshot.
+      The image is in portrait orientation.
+      The image is in color.
+      A watermark with the text "BEREGINI" repeats across the document.
+      A heading near the top reads "9. Робота інструментом ФУНКЦІЇ/Трекінг."
+      A paragraph of Ukrainian text sits below the heading.
+      Three mobile interface screenshots are arranged horizontally in the lower half of the image.
+      The leftmost screenshot shows a menu with the header "ФУНКЦІЇ КАРТА ТОПО".
+      The leftmost screenshot contains the label "Треки".
+      The leftmost screenshot contains the label "Моя позиція".
+      The leftmost screenshot contains the label "Трек".
+      The leftmost screenshot contains the label "Збережені треки".
+      The leftmost screenshot contains the label "Немає треків".
+      A red box outlines the "ФУНКЦІЇ" button in the leftmost screenshot.
+      A red box outlines the "Треки" button in the leftmost screenshot.
+      A red box outlines a plus icon in the leftmost screenshot.
+      The center screenshot shows a green map with a brown outlined area.
+      The center screenshot shows a blue triangle marker at the bottom.
+      The center screenshot contains a scale bar labeled "1 km".
+      The rightmost screenshot shows a panel with the label "Трек1".
+      The rightmost screenshot contains the label "Назва треку Трек1".
+      The rightmost screenshot contains the label "Колір треку".
+      The rightmost screenshot contains the label "Товщина ліії треку 2".
+      The rightmost screenshot contains the label "Кількість точок: 6".
+      The rightmost screenshot contains the label "Довжина треку: 7987 м".
+      A red box outlines a save icon in the rightmost screenshot.
+      Red arrows connect the leftmost screenshot to the center and rightmost screenshots.
+      Red boxes annotate buttons across the three screenshots.
+      The top of the document has a yellow and grey horizontal banner with a shield logo.
+      The text is written in Ukrainian.

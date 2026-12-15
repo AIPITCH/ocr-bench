@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0041.png
 sha256: 9b1cfa0e364bc64f4b5bb8484e5baf688809425bb1e27b53f7cf78b0eda86cb2
@@ -293,3 +292,23 @@ prompts:
       - Clarify the technical terminology
 
       Note: this looks like it may be sourced from a Telegram channel (per the watermarks), which could be a military manual. Let me know what you're looking for.
+  image-facts-unstructured:
+    text: |-
+      The image is a photograph of a document page.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number 42 is at the top of the page.
+      The main text is in Russian.
+      The text is arranged in seven paragraphs.
+      The text discusses procedures for destroying and handling warheads.
+      The text mentions the term "НУ-17".
+      The text mentions the term "БСТ-52".
+      The text mentions the term "БСФ".
+      The text mentions the term "ОФЗБЧ-50".
+      The text contains the value 800 грамм.
+      The text contains the value 200 грамм.
+      The text contains the value 30 мин.
+      There is a bold heading near the bottom that reads "УВТС НПУ".
+      There are two lines of pink text at the bottom of the page.
+      The pink text at the bottom left reads "t.me/skaz_engineera".
+      The pink text at the bottom right reads "t.me/combat_engineer".

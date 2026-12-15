@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0006.png
 sha256: bf0d53fa1af20b0b8c2f242ddd0a61d0622af4ef93bc17534f1b33ab19539780
@@ -323,3 +322,39 @@ prompts:
       - **Explain** any specific tool or its purpose
       - **Organize** this into a shopping checklist
       - Something else?
+  image-facts-unstructured:
+    text: |-
+      The image is a document page.
+      The image is in portrait orientation.
+      The image is in color.
+      The title at the top reads "Рекомендуемый набор оборудования для работы с оптоволоконными FPV-дронами".
+      The title is at the top of the image.
+      A red highlighted text below the title reads "Указанные позиции в комплекте с дронами не идут — приобретайте их на маркетплейсах."
+      The red highlighted text is below the title.
+      There are 8 QR codes in the image.
+      QR code 1 is in the top-left of the image.
+      QR code 2 is in the top-center of the image.
+      QR code 3 is in the top-right of the image.
+      QR code 4 is in the middle-left of the image.
+      QR code 5 is in the middle-center of the image.
+      QR code 6 is in the middle-right of the image.
+      QR code 7 is in the bottom-left of the image.
+      QR code 8 is in the bottom-center of the image.
+      Each QR code is a black and white square.
+      The text below QR code 1 reads "Ремнабор оптоволокона со стриппером и скалы-вателем."
+      The text below QR code 2 reads "Тестер сетевого кабеля RJ-45, RJ-11/12."
+      The text below QR code 3 reads "Рефлектометр 980REV Mini Pro OTDR UPC."
+      The text below QR code 4 reads "Набор отверток, шести-гранников и ключей."
+      The text below QR code 5 reads "Зарядное устройство ToolkitRC M6DAC."
+      The text below QR code 6 reads "Кримпер для обжима витой пары."
+      The text below QR code 7 reads "Бесклеевые оптоволоконные коннекторы типа FC/UPC SM."
+      The text below QR code 8 reads "Жесткий диск объёмом от 1 ТБ и выше для хранения видеозаписей."
+      A large number 6 is in the lower-right of the image.
+      The text below number 6 reads "Скотч по 2 шт. каждого: малярный, армированный и двусторонний."
+      A large number 1 is in the bottom-left of the image.
+      The text below the first number 1 reads "Ноутбук с минимальными системными требованиями: процессор i5, 8 ГБ ОЗУ, SSD 500 ГБ и выше, Ethernet порт."
+      A large number 1 is in the bottom-center of the image.
+      The text below the second number 1 reads "Витая пара STP с коннекторами RJ-45 длиной 1 (один) м и набор коннекторов RJ-45."
+      A large number 36 is in the bottom-right of the image.
+      The text below number 36 reads "Печатные ножки из расчёта 2 (две) ножки на 1 (один) дрон."
+      The page number 7 is in the bottom-right corner of the image.

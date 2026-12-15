@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0038.png
 sha256: 0a88c7cb4638d5990e376b1de7abf664e10b4273064b5c406fac2c0e596a5612
@@ -288,3 +287,41 @@ prompts:
       If you have a legitimate interest in this area—such as academic study of engineering principles, historical analysis of technology, or understanding this from a defensive/security perspective—there may be other ways I can help. But I won't provide a detailed technical walkthrough of weapons/explosive system construction.
 
       Is there something else I can assist you with?
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document page.
+      The image is in color.
+      The image is in portrait orientation.
+      The page number 39 appears at the top of the page.
+      A circuit diagram is drawn in the upper portion of the page.
+      The circuit diagram is drawn in blue ink on graph paper.
+      The circuit diagram shows a resistor labeled R1 on the left side.
+      The circuit diagram shows a resistor labeled R2.
+      The circuit diagram shows a capacitor labeled C at the bottom.
+      The circuit diagram shows contacts numbered 1 through 4 at the top.
+      The text below the circuit diagram reads "119. Электронная схема предохранительно-исполнительного механизма НУ-17."
+      The caption describes resistor R1 as having resistance 1,5 кОм.
+      The caption describes resistor R2 as having resistance 8 Ом.
+      The caption describes capacitor C as a tantalum capacitor with capacitance 100 мкф.
+      The caption states the voltage is 16 в.
+      The caption describes electrode detonator ЭД as having resistance in cold state 7 Ом.
+      The text in the middle of the page reads "Узел питания."
+      The middle text references Изображение 120.
+      A photograph of an electronic assembly is in the lower portion of the page.
+      A black cylindrical connector is on the left side of the photograph.
+      A white plastic case is in the upper portion of the photograph.
+      A green circuit board is in the lower portion of the photograph.
+      The green circuit board is placed inside the white case.
+      Three red arrows point to components in the photograph.
+      Arrow 1 points to a connector on the right side of the circuit board.
+      Arrow 2 points to a connector on the right side of the circuit board.
+      Arrow 3 points to the black cylindrical connector.
+      A yellow ruler is below the circuit board in the photograph.
+      The caption below the photograph reads "Изображение 120. Узел питания."
+      The caption describes connectors 1 and 2 as connections to the drone power supply.
+      The caption describes connector 3 as a connection to the НУ-17 mechanism.
+      The text at the bottom of the page reads "Дополнительный детонатор."
+      The bottom text references Изображение 121 and 122.
+      A watermark in the bottom-left reads "t.me/skaz_engineera."
+      A watermark in the bottom-right reads "t.me/combat_engineer."
+      A faint image appears in the top-right corner of the page.

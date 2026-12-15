@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0020.png
 sha256: cfa39c8370335f9dd638d715e5180a255eebdaef06637efe6ce8e206928e81df
@@ -468,3 +467,65 @@ prompts:
       - Discuss the technology or general principles
 
       Just let me know what you're looking for.
+  image-facts-unstructured:
+    text: |-
+      The image is a document page.
+      The image is in portrait orientation.
+      The image is in color.
+      The heading at the top of the page reads "Боевой вылет на засаду".
+      There are 2 screenshots in the image.
+      The first screenshot is in the top-left of the image.
+      The first screenshot shows a road during sunset.
+      The first screenshot reads "ACRO" in the top-left corner.
+      The first screenshot reads "10:48" under "ACRO".
+      The first screenshot reads "0 alt m" under "10:48".
+      The first screenshot reads "21.5 V 3.58 V" at the top center.
+      The first screenshot reads "НАРОДНЫЙ ФРОНТ" in the top-right corner.
+      The first screenshot contains a green box that reads "Места посадки".
+      The first screenshot contains a red triangle marker.
+      The first screenshot contains white oval markers.
+      The first screenshot reads "link-ok" in the bottom-left.
+      The first screenshot reads "RX:-0.635" under "link-ok".
+      The first screenshot reads "TX:2.185" under "RX:-0.635".
+      The first screenshot reads "FW:1.3" under "TX:2.185".
+      The first screenshot reads "FPS: 30" at the bottom center.
+      The first screenshot reads "45 %" in the bottom-right.
+      The first screenshot reads "8173 mAh" under "45 %".
+      The first screenshot reads "45.3 A" under "8173 mAh".
+      The first screenshot reads "roll: 4.4" under "45.3 A".
+      The first screenshot reads "pitch: 6.4" under "roll: 4.4".
+      The first screenshot reads "SN: 97933774" under "pitch: 6.4".
+      The three paragraphs below the first screenshot are written in Russian.
+      The first paragraph below the first screenshot begins with "При выборе места для минной засады".
+      The second paragraph below the first screenshot begins with "Во-первых, нужно подлетать".
+      The third paragraph below the first screenshot begins with "Во-вторых, садиться на дорогу".
+      The diagram of a remote controller is on the right side of the image.
+      A red circle highlights a switch at the top of the controller.
+      The switch reads "ВКЛ." on the top position.
+      The switch reads "ВЫКЛ." on the bottom position.
+      The controller has a button that reads "Disarm".
+      The caption below the diagram reads "Производите дизарм двигателей после посадки дрона".
+      The second screenshot is in the bottom-left of the image.
+      The second screenshot shows a road lined with trees during sunset.
+      The second screenshot reads "ACRO" in the top-left corner.
+      The second screenshot reads "11:52" under "ACRO".
+      The second screenshot reads "0 alt m" under "11:52".
+      The second screenshot reads "21.1 V 3.52 V" at the top center.
+      The second screenshot reads "НАРОДНЫЙ ФРОНТ" in the top-right corner.
+      The second screenshot contains a green box that reads "Обочина".
+      The second screenshot contains a green box that reads "Места посадки".
+      The second screenshot contains a green box that reads "Пораженная техника".
+      The second screenshot contains a green box that reads "Узкий просвет".
+      The second screenshot reads "оптоволокно" with a directional arrow.
+      The second screenshot reads "RX:-0.788" under "link-ok".
+      The second screenshot reads "39 %" in the bottom-right.
+      The second screenshot reads "9073 mAh" under "39 %".
+      The second screenshot reads "56.3 A" under "9073 mAh".
+      The second screenshot reads "roll: -2.2" under "56.3 A".
+      The second screenshot reads "pitch: 1.2" under "roll: -2.2".
+      The second screenshot reads "SN: 97933774" under "pitch: 1.2".
+      The second screenshot reads "FPS: 30" at the bottom center.
+      The two paragraphs on the right side are written in Russian.
+      The first paragraph on the right begins with "Не рекомендовано взлетать с позиции под углом".
+      The second paragraph on the right begins with "Всегда имейте несколько готовых к вылету".
+      The page number at the bottom-right reads "21".

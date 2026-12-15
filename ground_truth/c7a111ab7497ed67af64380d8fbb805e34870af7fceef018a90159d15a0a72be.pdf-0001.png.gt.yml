@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0001.png
 sha256: 2a497528770354b2710906390dfa8923c8c4459f74ccf517340e608174a53f22
@@ -217,3 +216,30 @@ prompts:
       - Explain any of the technical terms (tandem warhead, penetrator, cumulative charge, etc.)?
       - Describe the physical components shown in the images in more detail?
       - Provide the full text in a different format?
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document page.
+      The image is in landscape orientation.
+      The image is in color.
+      The page number 2 is at the top center of the page.
+      There are 5 photographs on the page.
+      The top-left photograph shows a metallic component with bolts resting on dry grass.
+      The top-left component has a central circular part with a small white label.
+      The top-right photograph shows a metallic component with an iridescent surface.
+      The top-right component has a central circular opening.
+      A wire is attached to the top-right component.
+      The bottom-left upper photograph shows a dark circular plate with a gold-colored center piece.
+      A black and white scale bar rests on the bottom-left upper plate.
+      The bottom-left lower photograph shows a dark circular plate with a copper-colored center piece.
+      The text 0351 is written vertically on the bottom-left lower plate.
+      A black and white scale bar rests on the bottom-left lower plate.
+      The bottom-right photograph shows the interior of a dark cylindrical structure.
+      A circular component is at the far end of the cylinder.
+      The cylinder in the bottom-right photograph sits in grass and water.
+      The top caption reads "3, 4. Варианты конструкции шпангоута, на котором закрепляется боевая часть в фюзеляже."
+      The body text below the top photographs is written in Russian.
+      The body text reads "В варианте тандемной боевой части (проникающая основная БЧ и кумулятивный предзаряд перед ней) предзаряд крепится к полимерному шпангоуту в обтекателе (см. 5-7). В таком варианте боевой части доступ к взывателю предзаряда осуществляется из полости обтекателя со основной боевой части."
+      The bottom caption reads "Изображение 5-7. Полимерный шпангоут с предзарядом и его положение обтекатели."
+      The URL t.me/skaz_engineera is in the bottom-left of the page.
+      The URL t.me/combat_engineer is in the bottom-right of the page.
+      A faint logo is in the top-right corner of the page.

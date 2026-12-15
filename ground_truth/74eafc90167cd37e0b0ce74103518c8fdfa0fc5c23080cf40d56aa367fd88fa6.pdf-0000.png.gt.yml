@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 74eafc90167cd37e0b0ce74103518c8fdfa0fc5c23080cf40d56aa367fd88fa6.pdf-0000.png
 sha256: fdaa7e0dc1f26391d5e0cfae2ac215dd62d4aa2bf983641c97b4873923164545
@@ -279,3 +278,28 @@ prompts:
       - Help format or reorganize this content
 
       What would be useful for you?
+  image-facts-unstructured:
+    text: |-
+      The image is a document.
+      The image is in portrait orientation.
+      The image is in color.
+      There is a watermark in the image.
+      The watermark reads "BEREGINI".
+      The watermark is repeated diagonally across the document.
+      There is a logo at the top center of the image.
+      The logo is a shield shape.
+      The document contains Ukrainian text.
+      There are 3 numbered sections in the document.
+      The title at the top reads "Сценарій використання додатка Кропива та її інstrumentи:".
+      Section 1 is titled "Планування місії".
+      Section 2 is titled "Проведення місії."
+      Section 3 is titled "Розповсюдження інформації про місцевість і ворога."
+      There are yellow and gray horizontal lines in the header.
+      The header is above section 1.
+      Section 1 is above section 2.
+      Section 2 is above section 3.
+      There are bullet points in section 1.
+      There are sub-bullet points under section 1.
+      There are bullet points in section 2.
+      There are sub-bullet points under section 2.
+      There are bullet points in section 3.

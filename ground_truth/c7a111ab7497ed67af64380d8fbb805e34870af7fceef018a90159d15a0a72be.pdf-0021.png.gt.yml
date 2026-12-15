@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0021.png
 sha256: c9cf819548b141995f5281b28817c1852f2b38d8aac01a7430929464672ab639
@@ -252,3 +251,38 @@ prompts:
       - Translate another section?
 
       Just let me know what you're after.
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document page.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number 22 is at the top center of the page.
+      The page contains Russian text.
+      The text describes the detonator «493М».
+      There are three photographs at the bottom of the page.
+      The three photographs show a detonator.
+      The detonator is labeled «493М».
+      The caption below the photographs reads "Изображение 71-73. Детонатор «493М»."
+      There are red arrows in the photographs.
+      The red arrows point to parts of the detonator.
+      The numbers in the photographs range from 1 to 8.
+      Each photograph has a yellow ruler at the bottom.
+      The first photograph is on the left.
+      The second photograph is in the center.
+      The third photograph is on the right.
+      The first photograph shows the detonator from the side.
+      Number 1 points to the cover on the left end of the detonator.
+      Number 2 points to the body of the detonator.
+      Number 3 points to the connector on the right end of the detonator.
+      Number 8 points to the grounding terminal on the body.
+      The second photograph shows the top of the detonator.
+      The top of the detonator has the text "493M Ø 6-24".
+      The top of the detonator has the text "366".
+      The third photograph shows the bottom of the detonator.
+      Number 4 points to the cover in the third photograph.
+      Number 5 points to the screws in the third photograph.
+      Number 6 points to the holes in the third photograph.
+      Number 7 points to the plug in the third photograph.
+      A caption lists the numbered parts of the detonator.
+      The watermark t.me/skaz_engineera is at the bottom left of the page.
+      The watermark t.me/combate_engineer is at the bottom right of the page.

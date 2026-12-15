@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 48b1a7a41d45ff48b735b39afb9ce977437bad7ebea9ee0a6015820182673330.pdf-0002.png
 sha256: 9e8d1d57eca0b1650b9617d971db7bcad0e2c163b7f50238be0dd485973ee872
@@ -231,3 +230,43 @@ prompts:
       This poster has the look of a **meme or satirical take** on official emergency guidance rather than an authoritative source. The advice (like hiding in the bathroom) is a common folk recommendation, but for genuine safety information about drones or air threats, it's worth checking official government/emergency services guidance.
 
       Would you like a more literal word-for-word translation, or is there a specific part you'd like me to explain?
+  image-facts-unstructured:
+    text: |-
+      The image is a designed poster.
+      The poster is in portrait orientation.
+      The poster is in color.
+      The dominant color of the poster is blue.
+      The poster has a light off-white background.
+      The text on the poster is in Russian.
+      The text at the top of the poster reads "Вижу БПЛА! Что делать?".
+      The heading near the top of the poster reads "ЛЕТИТ НА МЕНЯ!".
+      The text below the heading reads "ЧТО ДЕЛАТЬ?".
+      The text in the upper-middle of the poster reads "Внимание! Запоминаем!".
+      The text reads "Если вы дома:".
+      The text reads "Прячемся за вторую стену от окна или в ванную/туалет.".
+      The text reads "Если в машине:".
+      The text reads "Выбираемся из авто и бежим подальше, чтобы не рвануло.".
+      The text reads "На улице:".
+      The text reads "Прячемся за любое укрытие или падаем на землю, прикрывая голову руками.".
+      There is a logo in the top-right of the poster.
+      The logo is a black circle.
+      The logo contains a rainbow-colored letter M.
+      The logo has two white dots that resemble eyes.
+      There is a bathtub in the center of the poster.
+      The bathtub is blue.
+      There is a car in the bottom-left of the poster.
+      The car door is open.
+      There are 5 people in the image.
+      Person 1 is a man standing next to the car.
+      Person 1 is in the bottom-left of the image.
+      Person 1 wears a striped shirt.
+      Person 2 is a faint translucent face in the background.
+      Person 2 is in the center of the image.
+      Person 3 is a person curled up inside the bathtub.
+      Person 3 is in the center of the image.
+      Person 4 is a person crouching at the bottom of the image.
+      Person 4 covers their head with their hands.
+      Person 5 is a person at the bottom-right of the image.
+      Person 5 covers their head with their hands.
+      Partially legible letters appear at the bottom of the poster.
+      The partially legible letters read [unclear].

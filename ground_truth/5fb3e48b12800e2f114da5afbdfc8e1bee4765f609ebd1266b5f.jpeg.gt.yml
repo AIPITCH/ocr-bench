@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 5fb3e48b12800e2f114da5afbdfc8e1bee4765f609ebd1266b5f.jpeg
 sha256: 01b31b4fd33f5fb3e48b12800e2f114da5afbdfc8e1bee4765f609ebd1266b5f
@@ -64,33 +63,32 @@ prompts:
       polygon: [742, 335, 790, 337, 788, 365, 744, 363]
   plain-text-ocr:
     text: |-
-      БАТАРЕЯ РАЗЕЛОНОВАНА
-      Серийный номер: 4DFR8GE147S
+      **Left panel (screen):**
+
+      БАТАРЕЯ РАЗЯРЖЕНА
+      Серийный номер: 4DP4835A147S
+      Циклы заряда: 85
       Дата выпуска: 04.11.2022
-      Циклы зарядки: 85
-      Температура: +20 C
+      Температура: -23 C
       Напряжение: 17.30 V
-      Ёмкость: 6000 mAh
+      Емкость: 6000 mAh
       Здоровье батареи: 80%
       Вольтаж ячейки 1: 4320 mV
       Вольтаж ячейки 2: 4324 mV
       Вольтаж ячейки 3: 4325 mV
       Вольтаж ячейки 4: 4326 mV
-      ЧИП БАТАРЕИ ОРИГИНАЛЬНЫЙ
+      ЧИП БАТЕРЕИ ОРИГИНАЛЬНЫЙ
       ОБНОВИТЬ
-      ЗАКРЫТЬ
-      [WATERMARK] 4DFR8GE147S
+      ЭКРАТЬ
 
-      Настройка нового аккумулятора
-      Выберите тип аккумулятора:
-      18650
-      7750
-      8500
-      Кад
-      КИП БАТАРЕИ ОРИГИНАЛЬНЫЙ
-      ВОССТАНОВИТЬ
-      ЗАКРЫТЬ
-      Обновить аккумулятор для бот биоробот
+      **Right panel (screen):**
+
+      Отчеты
+      Зарядно-разрядный для батарей BMS
+      Название модели: Модель X-прод
+      Ток разряда: 10A
+      Ток заряда: 10A
+      Напряжение: 17.30 V
   image-description:
     text: |-
       ## Overview
@@ -248,3 +246,40 @@ prompts:
       ---
 
       Is this your project? I'd be happy to help explain how the tool works, or if you have a specific question about it, feel free to ask!
+  image-facts-unstructured:
+    text: |-
+      The image is a composite of two photographs.
+      The image is in color.
+      The image shows two views of a black electronic device.
+      Device 1 is in the left half of the image.
+      Device 2 is in the right half of the image.
+      Device 1 has a black 3D-printed case.
+      Device 1 has visible layer lines on its case.
+      Device 1 has a rectangular screen.
+      Device 1 has a black connector attached to its bottom.
+      Device 2 has a black 3D-printed case.
+      Device 2 has visible layer lines on its case.
+      Device 2 has a rectangular screen.
+      Device 2 has a round button on its lower-right corner.
+      Device 1 rests on a wooden table.
+      Device 2 rests on a wooden table.
+      The screen of device 1 displays battery information in Cyrillic.
+      The screen of device 1 reads "Серийный номер: 4DR48BEA147S".
+      The screen of device 1 reads "Циклы зарядки: 85".
+      The screen of device 1 reads "Дата выпуска: 04.11.2022".
+      The screen of device 1 reads "Температура: 23 C".
+      The screen of device 1 reads "Напряжение: 17.30 V".
+      The screen of device 1 reads "Емкость: 6000 mAh".
+      The screen of device 1 reads "Здоровье батареи: 80%".
+      The screen of device 1 reads "Волаг ячейки 4: 4326 mV".
+      The screen of device 1 reads "ЧИП БАТЕРЕЯ ОРИГИНАЛЬНЫЙ".
+      The screen of device 1 shows a button labeled "ОБНОВИТЬ".
+      The screen of device 1 shows a button labeled "ЗАКРЫТЬ".
+      The screen of device 1 has a bright reflection near its top.
+      The screen of device 2 shows a battery level interface.
+      The screen of device 2 shows the number "8500".
+      The screen of device 2 shows the number "141".
+      The screen of device 2 shows a button labeled "ОЧИСТИТЬ".
+      The screen of device 2 shows a button labeled "УДАЛИТЬ".
+      A stack of papers lies in the top-right of the image.
+      The scene takes place indoors.

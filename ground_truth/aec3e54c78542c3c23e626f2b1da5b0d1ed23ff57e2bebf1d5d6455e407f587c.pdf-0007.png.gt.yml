@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0007.png
 sha256: 54660e0fed01b3d8d6b89341197aa19f1ecc498428b2ac6710fc44a31875561e
@@ -306,3 +305,55 @@ prompts:
       ---
 
       Is there something specific you'd like help with — for example, a full translation into another language, an explanation of how this kind of drone works, or something about the design of the page?
+  image-facts-unstructured:
+    text: |-
+      The image is an infographic.
+      The image is in portrait orientation.
+      The image is in color.
+      There are 7 drone illustrations in the image.
+      Drone 1 is a red side view of a drone.
+      Drone 1 is in the top-center of the image.
+      A red arrow points down toward drone 1.
+      Drone 2 is a green side view of a drone.
+      Drone 2 is in the top-right of the image.
+      A green arrow points down toward drone 2.
+      Drone 3 is a red top view of a drone.
+      Drone 3 is in the middle-left of the image.
+      A curved red arrow shows a tight turn near drone 3.
+      Drone 4 is a green top view of a drone.
+      Drone 4 is in the middle-right of the image.
+      A curved green arrow shows a wide turn near drone 4.
+      Drone 5 is a green drone carrying a payload underneath.
+      Drone 5 is in the bottom-left of the image.
+      Drone 6 is a red drone carrying a payload underneath.
+      Drone 6 is in the bottom-right of the image.
+      Drone 7 is a red side view of a drone.
+      Drone 7 is in the bottom-right of the image.
+      The heading at the top of the image reads "Правила успешного полёта".
+      The heading text is black.
+      The text below drone 1 reads "Избегайте резкого снижения и движения назад. Особенно при посадке для засады или минирования."
+      The text below drone 1 is red.
+      The text below drone 2 reads "Все движения должны идти плавно вперед — так волокна лежит ровно, не перегнется и не запутается в винтах дрона."
+      The text to the left of drone 3 reads "Избегайте резких поворотов."
+      The text to the left of drone 3 is red.
+      The text to the right of drone 4 reads "Закладывайте большой радиус для поворотов, чтобы на изгибе волокна не было затухания сигнала."
+      The text to the left of drone 5 reads "При высоте полета ниже 4 м воздействие ветра на оптоволокно минимально и с меньшей вероятностью приведет к затуханию сигнала."
+      The text below the wind icon reads "При полете в сильный ветер снижайте высоту до 1-2 м."
+      The wind icon is a set of swirls.
+      The wind icon is at the bottom-center of the image.
+      The text to the left of drone 6 reads "На высоте более 4 м воздействия ветра может привести к затуханию сигнала".
+      The text to the left of drone 6 is red.
+      The text "<4 м" appears near drone 5 in green.
+      The text ">4 м" appears near drone 6 in red.
+      A green double-headed arrow shows the height near drone 5.
+      A red double-headed arrow shows the height near drone 6.
+      The text in the lower part of the image reads "Во время полёта старайтесь не укладывать оптовоконно на поверхности, которые могут его сломать при усилении ветра (деревья, ЛЭП), либо по которым может двигаться транспорт и животные (дороги, пастбища, населённые пункты)."
+      The lower text is red.
+      A water waves icon is at the bottom-left.
+      A cow icon is at the bottom-left.
+      An electricity pylon icon is at the bottom-left.
+      A fire icon is at the bottom-center.
+      A tree icon is at the bottom-center.
+      A car icon is at the bottom-right.
+      The bottom icons are connected by a line.
+      The number "8" is in the bottom-left corner of the image.

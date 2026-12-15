@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 74eafc90167cd37e0b0ce74103518c8fdfa0fc5c23080cf40d56aa367fd88fa6.pdf-0003.png
 sha256: 345a9821cecf3a3db093df682cdfed7ac4d9dd6fd1961c1b87bae26c10a521ce
@@ -461,3 +460,52 @@ prompts:
       - Help with something specific related to this application
 
       What would you like?
+  image-facts-unstructured:
+    text: |-
+      The image is a mixed document combining text and screenshots.
+      The image is in portrait orientation.
+      The image is in color.
+      A watermark with diagonal text repeats across the image.
+      The watermark reads "BEREHIN".
+      A shield logo with an eye is at the top center of the image.
+      The title at the top reads "2. Додаємо Цілі на Сцену."
+      A paragraph of Ukrainian text is below the title.
+      A second paragraph of Ukrainian text is below the middle of the image.
+      A coordinates panel is on the left of the middle of the image.
+      The coordinates panel has the heading "Координати".
+      The coordinates panel shows "X: 56-98697".
+      The coordinates panel shows "Y: 56-70642".
+      The coordinates panel shows "h: 160 м".
+      A red box surrounds the target icon in the coordinates panel.
+      A green box surrounds the clipboard icon in the coordinates panel.
+      The text "ВЗЯТИ З КУРСОРА" is red.
+      The text "ВЗЯТИ З КУРСОРА" is to the right of the coordinates panel.
+      The text "взяти скопійовані" is green.
+      The text "взяти скопійовані" is below the text "ВЗЯТИ З КУРСОРА".
+      A large app screenshot is on the right of the middle of the image.
+      The large app screenshot has a top bar with "ФУНСЦІЇ", "КАРТА", "ТОПО".
+      A red box surrounds "ФУНСЦІЇ" in the large app screenshot.
+      A red box surrounds the heading "Координати" in the large app screenshot.
+      The large app screenshot shows "Y: 56".
+      A red box surrounds the button "Перейти" in the large app screenshot.
+      The large app screenshot shows "WGS84 (десяткові)".
+      The large app screenshot shows "WGS84 (град, хв, сек)".
+      The large app screenshot shows "UTM".
+      A red box surrounds the text "Пошук" in the large app screenshot.
+      The large app screenshot shows "56-98697, 56-70642".
+      A red box surrounds the button "Пошук" in the large app screenshot.
+      Red arrows connect elements in the large app screenshot.
+      There are 3 app screenshots at the bottom of the image.
+      Screenshot 1 is at the bottom-left of the image.
+      Screenshot 1 has the heading "Бойовий порядок".
+      A red box surrounds "Бойовий порядок" in screenshot 1.
+      Screenshot 2 is at the bottom-center of the image.
+      Screenshot 2 shows a green map.
+      Screenshot 2 has the heading "Ціль".
+      A red box surrounds "Ціль" in screenshot 2.
+      Screenshot 2 shows "Номер цц_BT_1".
+      Screenshot 3 is at the bottom-right of the image.
+      Screenshot 3 shows "цц_BT_1".
+      Screenshot 3 shows "цц_BT_2".
+      Screenshot 3 shows "цц_BT_3".
+      A red box surrounds the target list in screenshot 3.

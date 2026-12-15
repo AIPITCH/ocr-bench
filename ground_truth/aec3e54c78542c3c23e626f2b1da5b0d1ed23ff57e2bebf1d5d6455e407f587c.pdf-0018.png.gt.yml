@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0018.png
 sha256: 7b1b866ed7c52020d961bafa2f290b996d2aa3bea63b38aff579a0974140797b
@@ -244,3 +243,33 @@ prompts:
       This is essentially defensive/operational guidance about protecting your own drone's control line — essentially "how not to break your equipment and lose the drone."
 
       Is there something specific you'd like me to explain, or are you working with this manual for a particular purpose?
+  image-facts-unstructured:
+    text: |-
+      The image is a document page.
+      The image is in portrait orientation.
+      The image is in color.
+      The heading at the top of the page reads "Правила построения маршрута".
+      The heading text is black.
+      The heading is in the top-left of the page.
+      The red paragraph reads "Не прокладывайте волокно по дорогам, на возможно передвижение союзной или вражской техники, личного состава противника, животных. Проезд техники поволокну с высокой вероятностью поврит его и приведёт к утрате дрона."
+      The red paragraph is below the heading.
+      The black paragraph reads "Полностью перекрывать дорогу нельзя. Пролетая над дорогой, расположите волокно так, чтобы оно не касалось дорожного полотна и техника с высоким профилем не смогла порвать висящее волокно во время движения."
+      The black paragraph is in the bottom-left of the page.
+      The red paragraph on the right reads "Избегайте мест, подверженных артиллерийским обстрелам — осколки снарядов и тлеющие места прилетов обордут волокно".
+      The red paragraph on the right is in the bottom-right of the page.
+      The page number 19 is in the bottom-right corner of the page.
+      The illustration is in the center of the page.
+      The red road is in the center of the illustration.
+      The road is red.
+      The road is straight.
+      The tank is on the road.
+      The tank is red.
+      The tank is in the center of the illustration.
+      The trees are green.
+      The trees surround the road.
+      The tower is on the right side of the illustration.
+      The tower is a metal power line tower.
+      The yellow line is above the trees.
+      The yellow line curves over the trees.
+      The road sign is at the bottom of the road.
+      The road sign is a small triangle.

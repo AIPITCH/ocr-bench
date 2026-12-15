@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0001.png
 sha256: 246431bc3d0d8d0c267ff67214e04785182d409cdfd53cacd47bee9a29764c47
@@ -53,3 +52,12 @@ prompts:
       - Is there something I should be looking for more closely?
 
       Let me know how I can assist!
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document.
+      The image is in portrait orientation.
+      The image is in color.
+      There is 1 visible character in the image.
+      The number 2 is black.
+      The number 2 is in the bottom-left corner of the image.
+      The page is mostly blank.

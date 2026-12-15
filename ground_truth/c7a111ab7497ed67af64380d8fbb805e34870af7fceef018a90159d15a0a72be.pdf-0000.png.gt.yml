@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0000.png
 sha256: 63dd0780a1471f958aec1083e784cb7520a9ad48b0ea92e8e09196caeb195356
@@ -223,3 +222,29 @@ prompts:
       ⚠️ **Safety note:** This document is essentially an EOD (explosive ordnance disposal) reference. Handling, disarming, or disposing of explosive ordnance should only be performed by trained professionals using proper protective equipment. If you encounter an unexploded device, the correct action is to **evacuate the area and contact bomb disposal authorities** — not to attempt disassembly yourself.
 
       Would you like me to explain any specific technical detail, or translate another portion of the document?
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document.
+      The image is in portrait orientation.
+      The image is in color.
+      The document contains Russian text.
+      The document contains two embedded photographs.
+      The heading at the top reads "Боевые части БПЛА типа «Герань-2»".
+      The subheading below the heading reads "(описание конструкции и рекомендации по обезреживанию)".
+      A faint circular emblem is in the top-right corner of the page.
+      Photograph 1 is in the center of the document.
+      Photograph 2 is below photograph 1.
+      Photograph 1 shows a black delta-wing drone lying on the ground.
+      The drone in photograph 1 has a triangular shape.
+      Red arrows point to parts of the drone in photograph 1.
+      The red number 2 is near the nose of the drone in photograph 1.
+      The red number 3 is on the right edge of photograph 1.
+      A small cylindrical object lies to the right of the drone in photograph 1.
+      Yellow text reading "НЕ БРАТЬСЯ" appears on the wings of the drone.
+      The caption below photograph 1 reads "Изображение 1. Общий вид БПЛА типа Герань-2."
+      The caption below photograph 1 reads "1-местo размещения боевой части, 2-крышка, 3-боевая часть."
+      Photograph 2 shows a close-up of a hatch.
+      White handwritten text appears on the hatch in photograph 2.
+      The caption below photograph 2 reads "Изображение 2. Крышка 2 фюзяжа БПЛА."
+      The text "t.me/skaz_engineera" is in the bottom-left corner.
+      The text "t.me/combat_engineer" is in the bottom-right corner.

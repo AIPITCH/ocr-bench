@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0000.png
 sha256: 71236e782bee03847eb7dc9fe9dbc00844ede234dcbf24a4f184d7f467c5631e
@@ -116,3 +115,23 @@ prompts:
       - **Discussing** the broader technical or humanitarian dimensions at a level that doesn't provide operational detail
 
       Let me know which direction you're after, and I'll be glad to help.
+  image-facts-unstructured:
+    text: |-
+      The image is a digital design.
+      The image is in portrait orientation.
+      The image is in color.
+      There is one drone in the image.
+      Drone 1 is a black silhouette.
+      Drone 1 has a halftone dot texture.
+      Drone 1 is in the center of the image.
+      Drone 1 has four arms.
+      Drone 1 is below the heading text.
+      The background is dark green.
+      The background has a pattern of small crosses.
+      There is a white rectangular border around the content.
+      The text "версия 2.0" is at the top of the image.
+      The heading "ИНСТРУКЦИЯ" is in the upper part of the image.
+      The text "ДЛЯ FPV-ДРОНА" is below the heading.
+      The text "«КНЯЗЬ ВАНДАЛ" is below that text.
+      The text "НОВГОРОДСКИЙ»" is below that text.
+      The text "Москва, 2025 г." is at the bottom of the image.

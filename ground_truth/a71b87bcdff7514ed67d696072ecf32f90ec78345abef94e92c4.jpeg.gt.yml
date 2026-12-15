@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: a71b87bcdff7514ed67d696072ecf32f90ec78345abef94e92c4.jpeg
 sha256: 40c2fc39e113a71b87bcdff7514ed67d696072ecf32f90ec78345abef94e92c4
@@ -279,3 +278,25 @@ prompts:
       - Help identify the source or context of this document?
 
       Just let me know what would be most useful.
+  image-facts-unstructured:
+    text: |-
+      The image is a screenshot.
+      The image is in color.
+      The image is in landscape orientation.
+      A blue geometric pattern runs along the top edge of the image.
+      The blue geometric pattern is made of triangles.
+      A speech bubble icon is in the top-left corner of the image.
+      The text is written in Ukrainian.
+      The document has a heading near the top of the page.
+      The heading reads "Актуальні теми у прокремлівських Telegram-каналах".
+      The document has a subheading below the heading.
+      The subheading reads "Знання вагнерівца про страту українських дітей зроблені під тиском".
+      The document contains multiple paragraphs of text.
+      The document contains several bold section headings.
+      One section heading reads "Бойі в Бхімунті".
+      Some words in the text are colored blue.
+      The blue words appear to be hyperlinks.
+      A watermark is in the center of the image.
+      The watermark reads "t.me/JokerDPR".
+      The watermark is light purple.
+      The watermark overlaps the text below it.

@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0013.png
 sha256: 77c60d905a2650139cb59a602fb217615661d65297bb9157b6bb0bd51228dfb7
@@ -241,3 +240,27 @@ prompts:
       - **Help analyze** the document for a particular purpose
 
       Let me know what you need.
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document page.
+      The image is in color.
+      The page number is 14.
+      The page contains embedded photographs and Russian text.
+      There are 3 embedded images on the page.
+      Image 44 shows 4 dark spheres.
+      The spheres are arranged in a horizontal row.
+      A yellow ruler is below the spheres in image 44.
+      The ruler shows measurements from 3 to 7 centimeters.
+      Image 44 is in the top-left of the page.
+      Image 45 is in the top-right of the page.
+      Image 45 shows a thermobaric charge inside a metal container.
+      A metal tool is resting on the charge in image 45.
+      Image 46 is in the center of the page.
+      Image 46 shows a large cylindrical object with pink ends.
+      The cylindrical object in image 46 is tan or beige in color.
+      A ruler is below the cylindrical object in image 46.
+      The text below image 44 reads "44. Готовые впечатляющие элементы боевой части «ТБЧ-50М»."
+      The text below image 45 reads "45. Термобарический заряд в корпусе боевой части «ТБЧ-50М»."
+      The text below image 46 reads "46. Основной детонатор боевой части «ТБЧ-50М»."
+      The bottom-left watermark reads "t.me/skaz_engineera".
+      The bottom-right watermark reads "t.me/combat_engineer".

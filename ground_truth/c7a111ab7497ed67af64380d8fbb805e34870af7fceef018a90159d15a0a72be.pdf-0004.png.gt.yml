@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0004.png
 sha256: 349882d4a8074e394906705287619f77550a616118f7c316b9b6653f09b96983
@@ -235,3 +234,21 @@ prompts:
       - Help with the structure or terminology
 
       Just let me know what you need.
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document page.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number 5 is at the top center of the page.
+      The page contains Russian text.
+      There are 2 photographs on the page.
+      Photograph 1 is on the left side of the page.
+      Photograph 1 shows a circular object containing brown explosive material.
+      Photograph 1 is set against a gridded background.
+      Photograph 2 is on the right side of the page.
+      Photograph 2 shows a circular object with a gray surface.
+      A hand holds photograph 2 on the left side.
+      The caption reads "13, 14. Вид взрывчатого вещества предзаряда тандемной боевой части."
+      The caption is below the two photographs.
+      The watermark t.me/skaz_engineera is in the bottom-left of the page.
+      The watermark t.me/combat_engineer is in the bottom-right of the page.

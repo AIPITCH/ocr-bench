@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0009.png
 sha256: 15d4d24888857cace82876d0f9fa2b13936e0c1845f1586ceab54a58fa3f2702
@@ -299,3 +298,42 @@ prompts:
       - **Describe** any specific part in more detail
 
       Just let me know what you're looking for.
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number 10 is at the top center of the page.
+      The page contains Russian text.
+      The page contains five embedded photographs.
+      There are 2 spheres in the top-left photograph.
+      The spheres in the top-left photograph are dark and metallic.
+      The top-left photograph contains a yellow ruler below the spheres.
+      The top-right photograph contains a woven textile fragment.
+      The top-right photograph contains a yellow ruler below the textile fragment.
+      The charge in the bottom-left photograph is cylindrical.
+      The charge in the bottom-left photograph is gray-blue.
+      The charge rests on a wooden surface.
+      The charge in the bottom-left photograph has stamped markings.
+      The markings on the charge read "ОФБЧ-50".
+      The markings on the charge read "192".
+      The markings on the charge read "47,5".
+      The markings on the charge read "314.302.00.00".
+      The markings on the charge read "ОП-10".
+      The markings on the charge read "24".
+      The markings on the charge read "ТГФ-35П2".
+      A white ruler stands to the right of the charge.
+      Red arrow 1 points to the bottom of the charge.
+      Red arrow 2 points to the top rim of the charge.
+      The top-right-bottom photograph contains a circular metal lid viewed from above.
+      Red arrow 1 points to the edge of the circular lid.
+      Red arrow 3 points to the center of the circular lid.
+      The bottom-right photograph contains a circular metal piece with holes around its rim.
+      The caption below the top photographs reads "Изображение 29, 30. Готовые поражающие элементы и фрагмент полосы с готовыми поражающими элементами."
+      Text reads "Боевая часть «БСФ» снаряжается донным электронным взрывателем "493М"."
+      The bold heading reads "Осколочно-фугасно-зажигательная боевая часть «ОФБЧ-50»".
+      Text reads "изображение 31-33) состоит из корпуса с двумя крышками, разрывного заряда, шести гермоэлементов с каркасом, разрывного заряда и детонатора."
+      The caption below the bottom photographs reads "Изображение 31-33. Боевая часть «ОФБЧ-50» (вид сбоку, главная крышка и донная крышка)."
+      The legend reads "1-головная крышка, 2- донная крышка, 3- зажигательный стакан."
+      The text at the bottom left reads "t.me/skaz_engineera".
+      The text at the bottom right reads "t.me/combat_engineer".

@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 7637c57cc67e62a4c10218b3d346e97abc3d4c6dc1eec12605f2.png
 sha256: f232dbd8d72f7637c57cc67e62a4c10218b3d346e97abc3d4c6dc1eec12605f2
@@ -1554,3 +1553,68 @@ prompts:
       - Base32 character warning note
       - Responsive grid layouts that collapse on mobile
       - Monospace font for the example address and pricing values
+  image-facts-unstructured:
+    text: |-
+      The image is a screenshot.
+      The image is in portrait orientation.
+      The image is in color.
+      The webpage has a dark background.
+      Purple is the dominant accent color.
+
+      A pill-shaped element at the top reads "Tor v3 · Ed25519 · mkp224o".
+      The main heading reads "Your unique .onion address".
+      The word ".onion" in the heading is purple.
+      The subtitle reads "Vanity addresses for the dark web with the prefix of your choice."
+      The subtitle continues with "Anonymous Bitcoin payment. Private keys included."
+      A purple button reads "Choose a plan".
+      The text "How it works" appears to the right of the purple button.
+      An input box contains the text "market" followed by "xz7q2p4nf8rkdu3abcde5gh6j.onion".
+      There are 4 statistics in a row.
+      The first statistic reads "500+ Addresses Issued".
+      The second statistic reads "GPU GPU generation".
+      The third statistic reads "100% Anonymity".
+      The fourth statistic reads "BTC Payment".
+      The heading "Choose prefix length" appears below the statistics.
+      The text "The longer the prefix, the longer the generation. 4 characters — free." appears below the heading.
+      There are 6 prefix length cards in a row.
+      The first card shows "4 chars" and "Free" with a green button reading "Get for free".
+      The second card shows "5 chars" and "$1" with an "Order" button.
+      The third card shows "6 chars" with a "Popular" badge and an "Order" button.
+      The fourth card shows "7 chars" and "$10" with an "Order" button.
+      The fifth card shows "8 chars" and "$30" with an "Order" button.
+      The sixth card shows "9 chars" and "$100" with an "Order" button.
+      The text "Base32 characters only: a-z and 2-7. Characters 0, 1, 8, 9 are not allowed." appears below the cards.
+      The heading "Bulk Order" appears in the middle of the page.
+      The text "10% discount for every 10 URLs · max 80% off" appears below the heading.
+      The bulk order form has a field labeled "PREFIX LENGTH" with "market" and "[...]onion".
+      The bulk order form has a field labeled "NUMBER OF URLs" with the value "10".
+      The bulk order form shows "PER URL" as "$5.00".
+      The bulk order form shows "DISCOUNT" as "0%".
+      The bulk order form shows "TOTAL" as "$50.00".
+      A purple button reads "Order 10 URLs".
+      The text "Need a large quantity? Contact us: sale@bro-mail.xyz" appears below the button.
+      The heading "How it works" appears below the bulk order section.
+      Step 01 is labeled "Choose length and prefix".
+      Step 02 is labeled "Confirm your email".
+      Step 03 is labeled "Pay (if needed)".
+      Step 04 is labeled "Receive your keys".
+      The heading "Frequently asked questions" appears near the bottom.
+      There are 6 FAQ items in a list.
+      The first FAQ reads "Why is 4 characters free?".
+      The second FAQ reads "How much longer does a 9-character address take?".
+      The third FAQ reads "What characters can I use in the prefix?".
+      The fourth FAQ reads "Is it safe to outsource generation?".
+      The fifth FAQ reads "How will I receive my address?".
+      The sixth FAQ reads "Is a refund possible?".
+      Each FAQ item has a plus symbol on the right.
+      The heading "Ready to get your address?" appears near the bottom.
+      The text "4 characters — free right now" appears below the heading.
+      A purple button reads "Get for free".
+      The text "Anonymous payments · Tor compatible · Your privacy is our priority · bro-generator@bro-mail.xyz" appears near the footer.
+      The footer contains the text "BRO NETWORK".
+      The footer contains the text "CLEARNET" and "DARKNET".
+      An overlay reads "Pricing" across the prefix cards.
+      An overlay reads "Bulk" across the prefix cards.
+      An overlay reads "How it works" across the prefix cards.
+      An overlay reads "FAQ" across the prefix cards.
+      An overlay reads "EN" on the right of the prefix cards.

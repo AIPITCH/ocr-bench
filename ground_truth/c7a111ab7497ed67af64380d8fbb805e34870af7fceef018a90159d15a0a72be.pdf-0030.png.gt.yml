@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0030.png
 sha256: ef50eef7eead8778db03db2db9c0b0311cce789286a73c403375bdef51862faf
@@ -356,3 +355,35 @@ prompts:
       - Provide a **full verbatim translation** of the entire page?
       - Explain any specific technical concept in more detail?
       - Help with something else related to this document?
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number 31 is at the top center of the page.
+      The page contains Russian text in black font.
+      The text is arranged in paragraphs.
+      There are three photographs in the lower portion of the page.
+      The three photographs are in a horizontal row.
+      The photographs show an electrical pyrotechnic device.
+      There are 9 red labels in the photographs.
+      Label 1 is in the left photograph.
+      Label 2 is in the left photograph.
+      Label 3 is in the left photograph.
+      Label 4 is in the left photograph.
+      Label 5 is in the middle photograph.
+      Label 6 is in the right photograph.
+      Label 7 is in the right photograph.
+      Label 8 is in the right photograph.
+      Label 9 appears in both the left photograph and the middle photograph.
+      The left photograph shows a cylindrical device.
+      The cylindrical device has a copper-colored body.
+      The cylindrical device has a gray braided cable.
+      The cable ends in a gold-colored connector.
+      The middle photograph shows a silver circular part with a central hole.
+      The middle photograph has four small holes around the central hole.
+      The right photograph shows a dark circular part.
+      The caption under the photographs reads "Изображение 96-98. Электропиротехническое устройство".
+      The caption lists the labeled parts of the device.
+      A watermark in the bottom-left reads "t.me/skaz_engineera".
+      A watermark in the bottom-right reads "t.me/combate_engineer".

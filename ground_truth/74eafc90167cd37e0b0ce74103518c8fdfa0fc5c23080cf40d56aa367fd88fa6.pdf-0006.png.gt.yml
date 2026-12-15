@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 74eafc90167cd37e0b0ce74103518c8fdfa0fc5c23080cf40d56aa367fd88fa6.pdf-0006.png
 sha256: 6634a3725f97cd0694137238b92180854d469c4e143e241b027fcbbd44a09835
@@ -283,3 +282,35 @@ prompts:
       - **Describe** a specific element in more detail
 
       Just let me know, and I can respond in Ukrainian or English depending on your preference.
+  image-facts-unstructured:
+    text: |-
+      The image is a screenshot.
+      The image is in portrait orientation.
+      The image is in color.
+      A chart window is in the upper portion of the image.
+      A dialog box is in the lower portion of the image.
+      A "BEREGINI" watermark is repeated diagonally across the image.
+      The chart window has a dark header bar.
+      The header bar contains the text "Сцена 2".
+      The header bar contains the text "ФУНКЦІЇ КАРТА ТОПО".
+      The chart title reads "Зріз висот".
+      A text label above the chart reads "Дальність 6 716 м, максимальна висота рельфу 184 м".
+      The chart displays a blue filled terrain profile.
+      The chart has a purple line.
+      The chart has a yellow line.
+      The chart legend contains the text "Рельєф".
+      The chart legend contains the text "Пряма видимість".
+      The chart legend contains the text "Межі зрізу".
+      A selected position label reads "Обрана позиція: дальність 1 650 м, висота 149 м".
+      A green instruction line reads "натисніть на зрізі висот і на кнопку, щоб перейти до цього місця на карті".
+      The dialog box title reads "Розрахунок прямої видимості".
+      A line in the dialog box reads "Пряма видимість IЧУЄ, якщо:".
+      A line in the dialog box reads "підняти початкову позицію на 3,0 м".
+      A line in the dialog box reads "підняти цільову позицію на 21,4 м".
+      The dialog box contains the text "Підняти початкову позицію".
+      The dialog box contains the value "0 м".
+      The dialog box contains the text "Підняти цільову позицію".
+      The dialog box contains a button that reads "Розрахувати".
+      A red arrow points from a calculator button to the dialog box.
+      A green arrow points from the chart to a control in the dialog box.
+      The image has thin black borders at the top and bottom.

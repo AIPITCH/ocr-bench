@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796720431_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0003.png
 sha256: 018600d1937fb698734e13268233d90697d20369d24ba61b916debd3ecdafbfb
@@ -6,96 +5,70 @@ prompts:
   image-facts:
     facts:
     - '[TYPE] image | kind | diagram'
-    - '[TYPE] image | orientation | landscape'
-    - '[TYPE] image | color | grayscale'
-    - '[OBJECT] drone 1 | color | gray'
-    - '[OBJECT] drone 2 | color | gray'
-    - '[OBJECT] drone 3 | color | gray'
-    - '[OBJECT] drone 4 | color | gray'
-    - '[OBJECT] drone 5 | color | gray'
-    - '[OBJECT] drone 1 | shape | boxy frame'
-    - '[OBJECT] drone 2 | shape | pointed nose'
-    - '[OBJECT] drone 3 | shape | pointed nose'
-    - '[OBJECT] drone 4 | shape | pointed nose'
-    - '[OBJECT] drone 5 | shape | pointed nose'
-    - '[OBJECT] drone 1 | state | two views shown'
-    - '[OBJECT] drone 2 | state | two views shown'
-    - '[OBJECT] drone 3 | state | two views shown'
-    - '[OBJECT] drone 4 | state | two views shown'
-    - '[OBJECT] drone 5 | state | two views shown'
-    - '[OBJECT] text block 1 | size | large'
-    - '[OBJECT] text block 2 | size | large'
-    - '[OBJECT] gray box 1 | color | gray'
-    - '[OBJECT] gray box 1 | size | large'
-    - '[COUNT] drone illustration | number | 5'
-    - '[COUNT] text block | number | 17'
-    - '[POSITION] title | location | top-left'
+    - '[TYPE] image | orientation | portrait'
+    - '[TYPE] image | color type | color'
+    - '[OBJECT] drone 1 | color | gray-green'
+    - '[OBJECT] drone 2 | color | gray-green'
+    - '[OBJECT] drone 3 | color | gray-green'
+    - '[OBJECT] drone 4 | color | gray-green'
+    - '[OBJECT] drone 5 | color | gray-green'
+    - '[OBJECT] text box | color | gray-green'
+    - '[COUNT] drone | number | 5'
     - '[POSITION] drone 1 | location | top-left'
     - '[POSITION] drone 2 | location | top-center'
     - '[POSITION] drone 3 | location | top-right'
     - '[POSITION] drone 4 | location | bottom-left'
     - '[POSITION] drone 5 | location | bottom-center'
-    - '[POSITION] drone 4 | relative position | below drone 1'
-    - '[POSITION] drone 5 | relative position | below drone 2'
-    - '[POSITION] gray box 1 | location | bottom-right'
-    - '[POSITION] gray box 1 | relative position | right of drone 5'
-    - '[POSITION] page number | location | bottom-left'
-    - '[SETTING] image | background | white'
+    - '[POSITION] text box | location | bottom-right'
+    - '[POSITION] drone 4 | relative position | left of drone 5'
+    - '[POSITION] drone 1 | relative position | above drone 4'
     - '[TEXT] title | content | Виды и характеристики FPV-дронов «КВН»'
-    - '[TEXT] drone 1 heading | content | 5 дюймов'
-    - '[TEXT] drone 1 subtitle | content | катушка 7 км'
-    - '[TEXT] drone 1 body | content | Штатный аккумулятор LiHV 7500 мАч 6S обеспечивает полет 7 мин. с макс. грузопъемностью
-      1,5 кг. Длина катушки 7 км. Изображение с камеры Full HD 1920×1080.'
-    - '[TEXT] drone 2 heading | content | 10 дюймов'
-    - '[TEXT] drone 2 subtitle | content | катушка 16 км'
-    - '[TEXT] drone 2 body | content | Штатный аккумулятор 2 шт. LiHV 7500 мАч 6S обеспечивает полет 16 мин. с макс. грузопъемностью
+    - '[TEXT] drone 1 | heading | 5 дюймов катушка 7 км'
+    - '[TEXT] drone 1 | body | Штатный аккумулятор LiHV 7500 мАч 6S обеспечивает полет 7 мин. с макс. грузопъемностью 1,5
+      кг. Длина катушки 7 км. Изображение с камеры Full HD 1920×1080.'
+    - '[TEXT] drone 2 | heading | 10 дюймов катушка 16 км'
+    - '[TEXT] drone 2 | body | Штатный аккумулятор 2 шт. LiHV 7500 мАч 6S обеспечивает полет 16 мин. с макс. грузопъемностью
       2 кг. Длина катушки 16 км. Изображение с камеры Full HD 1920×1080.'
-    - '[TEXT] drone 3 heading | content | 10 дюймов'
-    - '[TEXT] drone 3 subtitle | content | катушка 23 км'
-    - '[TEXT] drone 3 body | content | Штатный аккумулятор 3 шт. LiHV 7500 мАч 6S обеспечивает полет 23 мин. с макс. грузопъемностью
+    - '[TEXT] drone 3 | heading | 10 дюймов катушка 23 км'
+    - '[TEXT] drone 3 | body | Штатный аккумулятор 3 шт. LiHV 7500 мАч 6S обеспечивает полет 23 мин. с макс. грузопъемностью
       1,5 кг. Длина катушки 23 км. Изображение с камеры Full HD 1920×1080.'
-    - '[TEXT] drone 4 heading | content | 10 дюймов'
-    - '[TEXT] drone 4 subtitle | content | катушка 16 км тепловизионный'
-    - '[TEXT] drone 4 body | content | Штатный аккумулятор 2 шт. LiHV 7500 мАч 6S обеспечивает полет 16 мин. с макс. грузопъемностью
-      2 кг. Длина катушки 16 км. Изображение с камеры Full HD 1920×1080. Тепловизор 640x512 50 Гц 12 μ.'
-    - '[TEXT] drone 5 heading | content | 10 дюймов'
-    - '[TEXT] drone 5 subtitle | content | катушка 23 км тепловизионный'
-    - '[TEXT] drone 5 body | content | Штатный аккумулятор 3 шт. LiHV 7500 мАч 6S обеспечивает полет 23 мин. с макс. грузопъемностью
-      1,5 кг. Длина катушки 23 км. Изображение с камеры Full HD 1920×1080. Тепловизор 640x512 50 Гц 12 μ.'
-    - '[TEXT] gray box heading | content | 1 комплект дронов «КВН» 10 дюймов'
-    - '[TEXT] gray box line 1 | content | 6 шт. FPV-дрон «КВН» 10''⁺;'
-    - '[TEXT] gray box line 2 | content | 6 шт. катушка для дрона;'
-    - '[TEXT] gray box line 3 | content | 12 АКБ (16 км) / 18 АКБ (23 км);'
-    - '[TEXT] gray box line 4 | content | 12 шт. винт CW 10''⁺;'
-    - '[TEXT] gray box line 5 | content | 12 шт. винт CCW 10''⁺;'
-    - '[TEXT] gray box line 6 | content | 100 шт. стяжка 8×700 мм;'
-    - '[TEXT] gray box line 7 | content | 100 шт. стяжка 3,5×150 мм;'
-    - '[TEXT] gray box line 8 | content | 1 шт. гаечный ключ 8 мм;'
-    - '[TEXT] gray box line 9 | content | 10 шт. запасные гайки М5;'
-    - '[TEXT] gray box line 10 | content | 1 шт. скотч армированный 50 м;'
-    - '[TEXT] gray box line 11 | content | 2 шт. коннектор FC/UCP.'
-    - '[TEXT] page number | content | 4'
-    - '[DATA] drone 1 | battery | LiHV 7500 мАч 6S'
-    - '[DATA] drone 1 | flight time | 7 мин'
-    - '[DATA] drone 1 | max payload | 1,5 кг'
-    - '[DATA] drone 1 | reel length | 7 км'
-    - '[DATA] drone 1 | camera | Full HD 1920×1080'
-    - '[DATA] drone 2 | number of batteries | 2 шт.'
-    - '[DATA] drone 2 | flight time | 16 мин'
-    - '[DATA] drone 2 | max payload | 2 кг'
-    - '[DATA] drone 2 | reel length | 16 км'
-    - '[DATA] drone 3 | number of batteries | 3 шт.'
-    - '[DATA] drone 3 | flight time | 23 мин'
-    - '[DATA] drone 3 | max payload | 1,5 кг'
-    - '[DATA] drone 3 | reel length | 23 км'
-    - '[DATA] drone 4 | number of batteries | 2 шт.'
-    - '[DATA] drone 4 | flight time | 16 мин'
-    - '[DATA] drone 4 | max payload | 2 кг'
-    - '[DATA] drone 4 | thermal camera | 640x512 50 Гц 12 μ'
-    - '[DATA] drone 5 | number of batteries | 3 шт.'
-    - '[DATA] drone 5 | flight time | 23 мин'
-    - '[DATA] drone 5 | max payload | 1,5 кг'
-    - '[DATA] drone 5 | thermal camera | 640x512 50 Гц 12 μ'
+    - '[TEXT] drone 4 | heading | 10 дюймов катушка 16 км тепловизионный'
+    - '[TEXT] drone 4 | body | Штатный аккумулятор 2 шт. LiHV 7500 мАч 6S обеспечивает полет 16 мин. с макс. грузопъемностью
+      2 кг. Длина катушки 16 км. Изображение с камеры Full HD 1920×1080. Тепловизор 640х512 50 Гц 12 м.'
+    - '[TEXT] drone 5 | heading | 10 дюймов катушка 23 км тепловизионный'
+    - '[TEXT] drone 5 | body | Штатный аккумулятор 3 шт. LiHV 7500 мАч 6S обеспечивает полет 23 мин. с макс. грузопъемностью
+      1,5 кг. Длина катушки 23 км. Изображение с камеры Full HD 1920×1080. Тепловизор 640х512 50 Гц 12 м.'
+    - '[TEXT] box | title | 1 комплект дронов «КВН» 10 дюймов'
+    - '[TEXT] box | line 1 | 6 шт. FPV-дрон «КВН» 10''；'
+    - '[TEXT] box | line 2 | 6 шт. катушка для дрона；'
+    - '[TEXT] box | line 3 | 12 АКБ (16 км) / 18 АКБ (23 км)；'
+    - '[TEXT] box | line 4 | 12 шт. винт CW 10''；'
+    - '[TEXT] box | line 5 | 12 шт. винт CCW 10''；'
+    - '[TEXT] box | line 6 | 100 шт. стяжка 8×700 мм；'
+    - '[TEXT] box | line 7 | 100 шт. стяжка 3,5×150 мм；'
+    - '[TEXT] box | line 8 | 1 шт. гаечный ключ 8 мм；'
+    - '[TEXT] box | line 9 | 10 шт. запасные гайки М5；'
+    - '[TEXT] box | line 10 | 1 шт. скотч армированный 50 м；'
+    - '[TEXT] box | line 11 | 2 шт. коннектор FC/UCP.'
+    - '[TEXT] page | number | 4'
+    - '[DATA] camera resolution | value | Full HD 1920×1080'
+    - '[DATA] battery | value | LiHV 7500 мАч 6S'
+    - '[DATA] drone 1 flight time | value | 7 мин'
+    - '[DATA] drone 2 flight time | value | 16 мин'
+    - '[DATA] drone 3 flight time | value | 23 мин'
+    - '[DATA] drone 1 payload | value | 1,5 кг'
+    - '[DATA] drone 2 payload | value | 2 кг'
+    - '[DATA] drone 3 payload | value | 1,5 кг'
+    - '[DATA] drone 1 cable length | value | 7 км'
+    - '[DATA] drone 2 cable length | value | 16 км'
+    - '[DATA] drone 3 cable length | value | 23 км'
+    - '[DATA] thermal camera resolution | value | 640×512'
+    - '[DATA] thermal camera frequency | value | 50 Гц'
+    - '[DATA] thermal camera wavelength | value | 12 м'
+    - '[DATA] drone 1 set contents | value | 6 шт. FPV-дрон «КВН» 10'''
+    - '[DATA] drone 1 set contents | value | 12 АКБ (16 км) / 18 АКБ (23 км)'
+    - '[DATA] drone 1 set contents | value | 100 шт. стяжка 8×700 мм'
+    - '[DATA] drone 1 set contents | value | 1 шт. скотч армированный 50 м'
   image-facts-json:
     facts:
     - '[TYPE] image | kind | infographic'
@@ -150,3 +123,402 @@ prompts:
       2 шт. коннектор FC/UCP.
     - '[TEXT] page number | content | 4'
     - '[STYLE] image | dominant colors | gray, black, white'
+  json-bboxes:
+    items:
+    - text: Виды и характеристики
+      bbox: [30, 28, 510, 68]
+      polygon: [[30, 28], [510, 28], [510, 68], [30, 68]]
+    - text: FPV-дронов «КВН»
+      bbox: [30, 68, 400, 108]
+      polygon: [[30, 68], [400, 68], [400, 108], [30, 108]]
+    - text: 5 дюймов
+      bbox: [30, 305, 200, 345]
+      polygon: [[30, 305], [200, 305], [200, 345], [30, 345]]
+    - text: катушка 7 км
+      bbox: [30, 345, 250, 385]
+      polygon: [[30, 345], [250, 345], [250, 385], [30, 385]]
+    - text: Шатный аккумулятор LiHV 7500
+      bbox: [30, 395, 255, 413]
+      polygon: [[30, 395], [255, 395], [255, 413], [30, 413]]
+    - text: мАч 6S обеспечивает полет
+      bbox: [30, 413, 255, 431]
+      polygon: [[30, 413], [255, 413], [255, 431], [30, 431]]
+    - text: 7 мин. с макс. грузопъемно-
+      bbox: [30, 431, 255, 449]
+      polygon: [[30, 431], [255, 431], [255, 449], [30, 449]]
+    - text: стью 1,5 кг. Длина катушки 7 км.
+      bbox: [30, 449, 255, 467]
+      polygon: [[30, 449], [255, 449], [255, 467], [30, 467]]
+    - text: Изображение с камеры Full HD
+      bbox: [30, 467, 255, 485]
+      polygon: [[30, 467], [255, 467], [255, 485], [30, 485]]
+    - text: 1920×1080.
+      bbox: [30, 485, 120, 503]
+      polygon: [[30, 485], [120, 485], [120, 503], [30, 503]]
+    - text: 10 дюймов
+      bbox: [310, 305, 500, 345]
+      polygon: [[310, 305], [500, 305], [500, 345], [310, 345]]
+    - text: катушка 16 км
+      bbox: [310, 345, 545, 385]
+      polygon: [[310, 345], [545, 345], [545, 385], [310, 385]]
+    - text: Шатный аккумулятор 2 шт. LiHV
+      bbox: [310, 395, 545, 413]
+      polygon: [[310, 395], [545, 395], [545, 413], [310, 413]]
+    - text: 7500 мАч 6S обеспечивает полет
+      bbox: [310, 413, 545, 431]
+      polygon: [[310, 413], [545, 413], [545, 431], [310, 431]]
+    - text: 16 мин. с макс. грузопъемно-
+      bbox: [310, 431, 545, 449]
+      polygon: [[310, 431], [545, 431], [545, 449], [310, 449]]
+    - text: стью 2 кг. length катушки 16 км.
+      bbox: [310, 449, 545, 467]
+      polygon: [[310, 449], [545, 449], [545, 467], [310, 467]]
+    - text: Изображение с камеры Full HD
+      bbox: [310, 467, 545, 485]
+      polygon: [[310, 467], [545, 467], [545, 485], [310, 485]]
+    - text: 1920×1080.
+      bbox: [310, 485, 400, 503]
+      polygon: [[310, 485], [400, 485], [400, 503], [310, 503]]
+    - text: 10 дюймов
+      bbox: [600, 305, 790, 345]
+      polygon: [[600, 305], [790, 305], [790, 345], [600, 345]]
+    - text: катушка 23 км
+      bbox: [600, 345, 835, 385]
+      polygon: [[600, 345], [835, 345], [835, 385], [600, 385]]
+    - text: Шатный аккумулятор 3 шт. LiHV
+      bbox: [600, 395, 835, 413]
+      polygon: [[600, 395], [835, 395], [835, 413], [600, 413]]
+    - text: 7500 мАч 6S обеспечивает полет
+      bbox: [600, 413, 835, 431]
+      polygon: [[600, 413], [835, 413], [835, 431], [600, 431]]
+    - text: 23 мин. с макс. грузопъемно-
+      bbox: [600, 431, 835, 449]
+      polygon: [[600, 431], [835, 431], [835, 449], [600, 449]]
+    - text: стью 1,5 кг. length катушки 23 км.
+      bbox: [600, 449, 835, 467]
+      polygon: [[600, 449], [835, 449], [835, 467], [600, 467]]
+    - text: Изображение с камеры Full HD
+      bbox: [600, 467, 835, 485]
+      polygon: [[600, 467], [835, 467], [835, 485], [600, 485]]
+    - text: 1920×1080.
+      bbox: [600, 485, 690, 503]
+      polygon: [[600, 485], [690, 485], [690, 503], [600, 503]]
+    - text: 10 дюймов
+      bbox: [30, 665, 200, 705]
+      polygon: [[30, 665], [200, 665], [200, 705], [30, 705]]
+    - text: катушка 16 км
+      bbox: [30, 705, 250, 745]
+      polygon: [[30, 705], [250, 705], [250, 745], [30, 745]]
+    - text: тепловизионный
+      bbox: [30, 745, 280, 785]
+      polygon: [[30, 745], [280, 745], [280, 785], [30, 785]]
+    - text: Шатный аккумулятор 2 шт. LiHV
+      bbox: [30, 800, 255, 818]
+      polygon: [[30, 800], [255, 800], [255, 818], [30, 818]]
+    - text: 7500 мАч 6S обеспечивает полет
+      bbox: [30, 818, 255, 836]
+      polygon: [[30, 818], [255, 818], [255, 836], [30, 836]]
+    - text: 16 мин. с макс. грузопъемно-
+      bbox: [30, 836, 255, 854]
+      polygon: [[30, 836], [255, 836], [255, 854], [30, 854]]
+    - text: стью 2 кг. length катушки 16 км.
+      bbox: [30, 854, 255, 872]
+      polygon: [[30, 854], [255, 854], [255, 872], [30, 872]]
+    - text: Изображение с камеры Full HD
+      bbox: [30, 872, 255, 890]
+      polygon: [[30, 872], [255, 872], [255, 890], [30, 890]]
+    - text: 1920×1080. Тепловизор 640×512
+      bbox: [30, 890, 255, 908]
+      polygon: [[30, 890], [255, 890], [255, 908], [30, 908]]
+    - text: 50 Гц 12 μ.
+      bbox: [30, 908, 130, 926]
+      polygon: [[30, 908], [130, 908], [130, 926], [30, 926]]
+    - text: 10 дюймов
+      bbox: [310, 665, 500, 705]
+      polygon: [[310, 665], [500, 665], [500, 705], [310, 705]]
+    - text: катушка 23 км
+      bbox: [310, 705, 545, 745]
+      polygon: [[310, 705], [545, 705], [545, 745], [310, 745]]
+    - text: тепловизионный
+      bbox: [310, 745, 560, 785]
+      polygon: [[310, 745], [560, 745], [560, 785], [310, 785]]
+    - text: Шатный аккумулятор 3 шт. LiHV
+      bbox: [310, 800, 545, 818]
+      polygon: [[310, 800], [545, 800], [545, 818], [310, 818]]
+    - text: 7500 мАч 6S обеспечивает полет
+      bbox: [310, 818, 545, 836]
+      polygon: [[310, 818], [545, 818], [545, 836], [310, 836]]
+    - text: 23 мин. с макс. грузопъемно-
+      bbox: [310, 836, 545, 854]
+      polygon: [[310, 836], [545, 836], [545, 854], [310, 854]]
+    - text: стью 1,5 кг. length катушки 23 км.
+      bbox: [310, 854, 545, 872]
+      polygon: [[310, 854], [545, 854], [545, 872], [310, 872]]
+    - text: Изображение с камеры Full HD
+      bbox: [310, 872, 545, 890]
+      polygon: [[310, 872], [545, 872], [545, 890], [310, 890]]
+    - text: 1920×1080. Тепловизор 640×512
+      bbox: [310, 890, 545, 908]
+      polygon: [[310, 890], [545, 890], [545, 908], [310, 908]]
+    - text: 50 Гц 12 μ.
+      bbox: [310, 908, 410, 926]
+      polygon: [[310, 908], [410, 908], [410, 926], [310, 926]]
+    - text: 1 комплект
+      bbox: [610, 515, 760, 550]
+      polygon: [[610, 515], [760, 515], [760, 550], [610, 550]]
+    - text: дронов «КВН»
+      bbox: [610, 550, 790, 585]
+      polygon: [[610, 550], [790, 550], [790, 585], [610, 585]]
+    - text: 10 дюймов
+      bbox: [610, 585, 760, 620]
+      polygon: [[610, 585], [760, 585], [760, 620], [610, 620]]
+    - text: 6 шт. FPV-дрон «КВН» 10';
+      bbox: [610, 630, 770, 648]
+      polygon: [[610, 630], [770, 630], [770, 648], [610, 648]]
+    - text: 6 шт. катушка для дрона;
+      bbox: [610, 655, 770, 673]
+      polygon: [[610, 655], [770, 655], [770, 673], [610, 673]]
+    - text: 12 АКБ (16 км) / 18 АКБ (23 км);
+      bbox: [610, 680, 810, 698]
+      polygon: [[610, 680], [810, 680], [810, 698], [610, 698]]
+    - text: 12 шт. винт CW 10';
+      bbox: [610, 705, 770, 723]
+      polygon: [[610, 705], [770, 705], [770, 723], [610, 723]]
+    - text: 12 шт. винт CCW 10';
+      bbox: [610, 730, 770, 748]
+      polygon: [[610, 730], [770, 730], [770, 748], [610, 748]]
+    - text: 100 шт. стяжка 8×700 мм;
+      bbox: [610, 755, 780, 773]
+      polygon: [[610, 755], [780, 755], [780, 773], [610, 773]]
+    - text: 100 шт. стяжка 3,5×150 мм;
+      bbox: [610, 780, 790, 798]
+      polygon: [[610, 780], [790, 780], [790, 798], [610, 798]]
+    - text: 1 шт. гаечный ключ 8 мм;
+      bbox: [610, 805, 770, 823]
+      polygon: [[610, 805], [770, 805], [770, 823], [610, 823]]
+    - text: 10 шт. запасные гайки M5;
+      bbox: [610, 830, 780, 848]
+      polygon: [[610, 830], [780, 830], [780, 848], [610, 848]]
+    - text: 1 шт. скотч армированный 50 м;
+      bbox: [610, 855, 810, 873]
+      polygon: [[610, 855], [810, 855], [810, 873], [610, 873]]
+    - text: 2 шт. коннектор FC/UCP.
+      bbox: [610, 880, 780, 898]
+      polygon: [[610, 880], [780, 880], [780, 898], [610, 898]]
+    - text: '4'
+      bbox: [30, 935, 50, 955]
+      polygon: [[30, 935], [50, 935], [50, 955], [30, 955]]
+  plain-text-ocr:
+    text: |-
+      Виды и характеристики
+      FPV-дронов «КВН»
+
+      5 дюймов
+      катушка 7 км
+
+      Шатный аккумулятор LiHV 7500
+      мАч 6S обеспечивает полет
+      7 мин. с макс. грузоподъемно-
+      стью 1,5 кг. Длина катушки 7 км.
+      Изображение с камеры Full HD
+      1920×1080.
+
+      10 дюймов
+      катушка 16 км
+
+      Штатный аккумулятор 2 шт. LiHV
+      7500 мАч 6S обеспечивает полет
+      16 мин. с макс. грузоподъемно-
+      стью 2 кг. Длина катушки 16 км.
+      Изображение с камеры Full HD
+      1920×1080.
+
+      10 дюймов
+      катушка 23 км
+
+      Штатный аккумулятор 3 шт. LiHV
+      7500 мАч 6S обеспечивает полет
+      23 мин. с макс. грузоподъемно-
+      стью 1,5 кг. Длина катушки 23 км.
+      Изображение с камеры Full HD
+      1920×1080.
+
+      10 дюймов
+      катушка 16 км
+      теповизионный
+
+      Штатный аккумулятор 2 шт. LiHV
+      7500 мАч 6S обеспечивает полет
+      16 мин. с макс. грузоподъемно-
+      стью 2 кг. Длина катушки 16 км.
+      Изображение с камеры Full HD
+      1920×1080. Тепловизор 640×512
+      50 Гц 12 μ.
+
+      10 дюймов
+      катушка 23 км
+      теповизионный
+
+      Штатный аккумулятор 3 шт. LiHV
+      7500 мАч 6S обеспечивает полет
+      23 мин. с макс. грузоподъемно-
+      стью 1,5 кг. Длина катушки 23 км.
+      Изображение с камеры Full HD
+      1920×1080. Тепловизор 640×512
+      50 Гц 12 μ.
+
+      1 комплект
+      дронов «КВН»
+      10 дюймов
+
+      6 шт. FPV-дрон «КВН» 10';
+      6 шт. катушка для дрона;
+      12 АКБ (16 км) / 18 АКБ (23 км);
+      12 шт. винт CW 10';
+      12 шт. винт CCW 10';
+      100 шт. стяжка 8×700 мм;
+      100 шт. стяжка 3,5×150 мм;
+      1 шт. гаечный ключ 8 мм;
+      10 шт. запасные гайки M5;
+      1 шт. скотч армированный 50 м;
+      2 шт. коннектор FC/UCP.
+
+      4
+  image-description:
+    text: |-
+      ## Overview
+
+      This is a page (page 4) from what appears to be a technical datasheet or catalog, presented as an infographic in Russian. It describes five FPV (first-person-view) drone configurations from the «КВН» (KVB) line, showing simplified gray silhouette illustrations of each drone alongside their specifications. A gray box on the right lists the contents of a complete 10-inch drone set.
+
+      ## Layout
+
+      The drones are arranged in two rows of three (the bottom row has only two, with the gray contents box filling the third position). Each drone is shown in two views — a top-down view and a front/side view — revealing propellers, a streamlined body, and a sensor pod mounted underneath.
+
+      ## Drone configurations (top row, left to right)
+
+      **5 дюймов катушка 7 км** (5 inches, coil 7 km)
+      - Штатный аккумулятор LiHV 7500 мАч 6S обеспечивает полет 7 мин. с макс. грузопъемностью 1,5 кг. Длина катушки 7 км. Изображение с камеры Full HD 1920×1080.
+
+      **10 дюймов катушка 16 км** (10 inches, coil 16 km)
+      - Штатный аккумулятор 2 шт. LiHV 7500 мАч 6S обеспечивает полет 16 мин. с макс. грузопъемностью 2 кг. Длина катушки 16 км. Изображение с камеры Full HD 1920×1080.
+
+      **10 дюймов катушка 23 км** (10 inches, coil 23 km)
+      - Штатный аккумулятор 3 шт. LiHV 7500 мАч 6S обеспечивает полет 23 мин. с макс. грузопъемностью 1,5 кг. Длина катушки 23 км. Изображение с камеры Full HD 1920×1080.
+
+      ## Drone configurations (bottom row, left to right)
+
+      **10 дюймов катушка 16 км тепловизионный** (10 inches, coil 16 km, thermal)
+      - Штатный аккумулятор 2 шт. LiHV 7500 мАч 6S обеспечивает полет 16 мин. с макс. грузопъемностью 2 кг. Длина катушки 16 км. Изображение с камеры Full HD 1920×1080. Тепловизор 640x512 50 Гц 12 м.
+
+      **10 дюймов катушка 23 км тепловизионный** (10 inches, coil 23 km, thermal)
+      - Штатный аккумулятор 3 шт. LiHV 7500 мАч 6S обеспечивает полет 23 мин. с макс. грузопъемностью 1,5 кг. Длина катушки 23 км. Изображение с камеры Full HD 1920×1080. Тепловизор 640x512 50 Гц 12 м.
+
+      ## Contents list (gray box, right)
+
+      **1 комплект дронов «КВН» 10 дюймов** (1 set of «KVB» drones, 10 inches):
+      - 6 шт. FPV-дрон «КВН» 10';
+      - 6 шт. катушка для дрона;
+      - 12 АКБ (16 км) / 18 АКБ (23 км);
+      - 12 шт. винт CW 10';
+      - 12 шт. винт CCW 10';
+      - 100 шт. стяжка 8×700 мм;
+      - 100 шт. стяжка 3,5×150 мм;
+      - 1 шт. гаечный ключ 8 мм;
+      - 10 шт. запасные гайки M5;
+      - 1 шт. скотч армированный 50 м;
+      - 2 шт. коннектор FC/UCP.
+
+      ## Notes
+
+      - The page number "4" appears in the bottom-left corner.
+      - Drone variants differ by propeller size (5 or 10 inches), coil range (7, 16, or 23 km), number of batteries (1, 2, or 3), and whether they include a thermal imager (тепловизионный).
+      - All text is clearly legible; no illegible or obscured passages were present.
+  empty:
+    text: |-
+      This is a page from a technical catalog for FPV drones branded «КВН» (KVN). It's in Russian and outlines different drone configurations. Here's a summary of what's shown:
+
+      ## Drone Configurations
+
+      **5 дюймов — катушка 7 км** (5 inches, 7 km reel)
+      - Battery: 1× LiHV 7500 мАч 6S
+      - Flight time: 7 min, max payload 1.5 kg
+      - Cable reel length: 7 km
+      - Camera: Full HD 1920×1080
+
+      **10 дюймов — катушка 16 км** (10 inches, 16 km reel)
+      - Battery: 2× LiHV 7500 мАч 6S
+      - Flight time: 16 min, max payload 2 kg
+      - Cable reel length: 16 km
+      - Camera: Full HD 1920×1080
+
+      **10 дюймов — катушка 23 км** (10 inches, 23 km reel)
+      - Battery: 3× LiHV 7500 мАч 6S
+      - Flight time: 23 min, max payload 1.5 kg
+      - Cable reel length: 23 km
+      - Camera: Full HD 1920×1080
+
+      **10 дюймов — катушка 16 км тепловизионный** (thermal version)
+      - Battery: 2× LiHV 7500 мАч 6S
+      - Flight time: 16 min, max payload 2 kg
+      - Thermal imager: 640×512, 50 Hz, 12 µm
+
+      **10 дюймов — катушка 23 км тепловизионный** (thermal version)
+      - Battery: 3× LiHV 7500 мАч 6S
+      - Flight time: 23 min, max payload 1.5 kg
+      - Thermal imager: 640×512, 50 Hz, 12 µm
+
+      ## 1 комплект дронов «КВН» 10 дюймов (Complete set)
+      - 6× FPV drone «KVN» 10″
+      - 6× cable reels
+      - 12 AKB (16 km) / 18 AKB (23 km)
+      - 12× CW propellers, 12× CCW propellers
+      - 100× cable ties 8×700 mm, 100× 3.5×150 mm
+      - 1× 8 mm wrench, 10× spare M5 nuts
+      - 1× reinforced tape 50 m, 2× FC/UCP connectors
+
+      ---
+
+      Is there something specific you'd like me to help with — translate the text, compare the models, or explain a particular aspect?
+  image-facts-unstructured:
+    text: |-
+      The image is a diagram.
+      The image is in portrait orientation.
+      The image is in color.
+      The heading at the top of the image reads "Виды и характеристики FPV-дронов «КВН»".
+      There are 5 drone illustrations in the image.
+      Drone 1 is in the top-left of the image.
+      Drone 2 is in the top-center of the image.
+      Drone 3 is in the top-right of the image.
+      Drone 4 is in the bottom-left of the image.
+      Drone 5 is in the bottom-center of the image.
+      Each drone illustration shows a top view and a bottom view.
+      The drone illustrations are gray.
+      Drone 1 is smaller than drone 2.
+      Drone 1 is smaller than drone 3.
+      Drone 1 is smaller than drone 4.
+      Drone 1 is smaller than drone 5.
+      The text below drone 1 reads "5 дюймов катушка 7 км".
+      The description below drone 1 reads "Штатный аккумулятор LiHV 7500 мАч 6S обеспечивает полет 7 мин. с макс. грузоподъемностью 1,5 кг. Длина катушки 7 км. Изображение с камеры Full HD 1920×1080."
+      The text below drone 2 reads "10 дюймов катушка 16 км".
+      The description below drone 2 reads "Штатный аккумулятор 2 шт. LiHV 7500 мАч 6S обеспечивает полет 16 мин. с макс. грузоподъемностью 2 кг. Длина катушки 16 км. Изображение с камеры Full HD 1920×1080."
+      The text below drone 3 reads "10 дюймов катушка 23 км".
+      The description below drone 3 reads "Штатный аккумулятор 3 шт. LiHV 7500 мАч 6S обеспечивает полет 23 мин. с макс. грузоподъемностью 1,5 кг. Длина катушки 23 км. Изображение с камеры Full HD 1920×1080."
+      The text below drone 4 reads "10 дюймов катушка 16 км тепловизионный".
+      The description below drone 4 reads "Штатный аккумулятор 2 шт. LiHV 7500 мАч 6S обеспечивает полет 16 мин. с макс. грузоподъемностью 2 кг. Длина катушки 16 км. Изображение с камеры Full HD 1920×1080. Тепловизор 640x512 50 Гц 12 μ."
+      The text below drone 5 reads "10 дюймов катушка 23 км тепловизионный".
+      The description below drone 5 reads "Штатный аккумулятор 3 шт. LiHV 7500 мАч 6S обеспечивает полет 23 мин. с макс. грузоподъемностью 1,5 кг. Длина катушки 23 км. Изображение с камеры Full HD 1920×1080. Тепловизор 640x512 50 Гц 12 μ."
+      The gray box is in the right part of the image.
+      The gray box has rounded corners.
+      The heading of the gray box reads "1 комплект дронов «КВН» 10 дюймов".
+      The gray box contains the text "6 шт. FPV-дрон «КВН» 10';".
+      The gray box contains the text "6 шт. катушка для дрона;".
+      The gray box contains the text "12 АКБ (16 км) / 18 АКБ (23 км);".
+      The gray box contains the text "12 шт. винт CW 10';".
+      The gray box contains the text "12 шт. винт CCW 10';".
+      The gray box contains the text "100 шт. стяжка 8×700 мм;".
+      The gray box contains the text "100 шт. стяжка 3,5×150 мм;".
+      The gray box contains the text "1 шт. гаечный ключ 8 мм;".
+      The gray box contains the text "10 шт. запасные гайки М5;".
+      The gray box contains the text "1 шт. скотч армированный 50 м;".
+      The gray box contains the text "2 шт. коннектор FC/UCP.".
+      The number 4 is in the bottom-left corner of the image.

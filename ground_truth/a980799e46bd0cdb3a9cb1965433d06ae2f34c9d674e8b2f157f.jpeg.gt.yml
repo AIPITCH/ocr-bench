@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: a980799e46bd0cdb3a9cb1965433d06ae2f34c9d674e8b2f157f.jpeg
 sha256: 8419819d41eda980799e46bd0cdb3a9cb1965433d06ae2f34c9d674e8b2f157f
@@ -322,3 +321,37 @@ prompts:
       - Конкретные цифры (135 единиц, суммы в грн) требуют проверки первоисточниками.
 
       Хотите, чтобы я подробнее разобрал конкретную часть — например, перевёл текст документа или проанализировал маршрут на карте?
+  image-facts-unstructured:
+    text: |-
+      The image is a digital infographic.
+      The image is in color.
+      The image is in landscape orientation.
+      The infographic has a dark blue background.
+      The header at the top of the image reads "ПОСТАВКИ АЗЕРБАЙДЖАНСКИХ ЗУ-23-2 ИЗ АЗЕРБАЙДЖАНА НА УКРАИНУ В 2022 ГОДУ".
+      The header has an orange gradient background.
+      A QR code is in the top-left corner of the image.
+      The text "@RYBAR" is below the QR code.
+      The @RYBAR text is next to a blue circular icon.
+      A legal document with Ukrainian text is on the left side of the image.
+      The legal document has several paragraphs highlighted in yellow.
+      The text at the bottom of the document reads "Решение хозяйственного суда г. Киев от 12 декабря 2023 года".
+      There are 3 numbered hexagons on the right side of the image.
+      Hexagon 1 shows the number 1.
+      Hexagon 1 is connected to the text "Доказательство закупки и поставки оружия у Азербайджана".
+      Hexagon 2 shows the number 2.
+      Hexagon 2 is connected to the text "Доказательство поставок по морю 135 единиц ЗУ-23-2 в декабре 2022 года".
+      Hexagon 3 shows the number 3.
+      Hexagon 3 is connected to the text "Доказательство разборки ЗУ-23-2 и поставки через третьи страны".
+      A photograph of a military anti-aircraft gun is on the right side of the image.
+      The photograph shows soldiers operating the gun.
+      The text below the photograph reads "Советская зенutная установка ЗУ-23-2 на вооружении ВСУ".
+      A map is at the bottom-right of the image.
+      The map shows Ukraine labeled "УКРАИНА".
+      The map shows the Russian Federation labeled "РОССИЙСКАЯ ФЕДЕРАЦИЯ".
+      The map shows Azerbaijan labeled "АЗЕРБАЙДЖАН".
+      Azerbaijan is colored green on the map.
+      The map shows Turkey labeled "ТУРЦИЯ".
+      The map shows the Black Sea labeled "Чёрное море".
+      The text "Возможный маршрут поставок" appears on the map.
+      White arrows on the map indicate a shipping route.
+      A faint watermark reading "RYBAR" is in the center of the image.

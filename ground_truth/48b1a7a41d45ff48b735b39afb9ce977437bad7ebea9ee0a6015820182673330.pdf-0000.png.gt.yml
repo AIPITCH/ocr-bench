@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 48b1a7a41d45ff48b735b39afb9ce977437bad7ebea9ee0a6015820182673330.pdf-0000.png
 sha256: 7eca42bb8797d8c4d898aa39f169fdfa64badaa8267a0fbde1e79a606d6af414
@@ -132,3 +131,27 @@ prompts:
       5. **Следуйте официальным предупреждениям** о воздушной тревоге.
 
       Если вам нужна помощь с **переводом**, **описанием содержания плаката** или **поиском полного руководства** — уточните, пожалуйста, что именно вас интересует. 😊
+  image-facts-unstructured:
+    text: |-
+      The image is a designed graphic.
+      The image is in portrait orientation.
+      The image is in color.
+      The dominant color of the image is blue.
+      The text "ВИЖУ БПЛА!" is in the top-left of the image.
+      The text "ВИЖУ БПЛА!" is white.
+      The text "ЧТО ДЕЛАТЬ?" is below the text "ВИЖУ БПЛА!".
+      The text "ЧТО ДЕЛАТЬ?" is white.
+      There is 1 drone in the image.
+      The drone is in the center of the image.
+      The drone is labeled "UJ-22 AIRBORNE".
+      The drone has a propeller at the front.
+      There is 1 person in the image.
+      The person is in the lower part of the image.
+      The person holds binoculars.
+      The person holds the binoculars to their eyes.
+      The person has facial hair.
+      A logo is in the top-right corner of the image.
+      The logo is a black circle.
+      The logo contains a rainbow-colored letter M.
+      The text "mashroom" is in the bottom of the image.
+      The text "mashroom" is white.

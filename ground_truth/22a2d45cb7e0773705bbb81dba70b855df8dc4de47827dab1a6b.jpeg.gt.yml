@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 22a2d45cb7e0773705bbb81dba70b855df8dc4de47827dab1a6b.jpeg
 sha256: f03cd57019f422a2d45cb7e0773705bbb81dba70b855df8dc4de47827dab1a6b
@@ -31,75 +30,90 @@ prompts:
       polygon: [530, 955, 830, 958, 828, 980, 530, 977]
   plain-text-ocr:
     text: |-
-      Красти - це гріх,
-      ви ж християни!
-      (Vorsicht, Elektrozaun!)
-
       POLIZEINACHRICHTEN.DE
 
       Эссен, Северный Рейн-Вестфалия: трое
       украинцев украли до 300 килограммов
       кормовой кукурузы.
 
-      14.08.26 от РЕДАКЦИЯ POLICE.NEWS
+      Красти - це гріх,
+      ви ж християни!
+      (Vorsicht, Elektrozaun!)
+
+      14.08.26 от РЕДАКЦИЯ POLICE.NEHS
   image-description:
     text: |-
       ## Overview
 
-      This is a side-by-side composite of two images relating to corn/maize theft in Germany. The left panel is a photograph of a sign posted at the edge of a cornfield; the right panel is a screenshot of a German-language police-news website (with Russian text) reporting a theft, including a photo of a car trunk full of corn.
+      This is a composite image divided vertically into two panels. The left panel is a photograph of a sign posted in front of a cornfield. The right panel is a screenshot of a German-language police news webpage (POLIZEINACHRICHTEN.DE) containing a Russian-language news story with an accompanying photo of a car trunk full of corn. Together, the panels suggest a news item about corn theft.
 
-      ## Left panel — cornfield sign
+      ## Left Panel — The Sign
 
-      A tall, green cornfield fills the upper portion of the frame. In the foreground, a white rectangular sign is attached to a metal post that is part of an electric fence (a thin wire runs horizontally across the bottom). The sign bears three lines of text:
+      A white rectangular sign is attached by its top edge to a thin wire fence, standing before a dense stand of green corn stalks. The sign reads:
 
-      - **Ukrainian:** "Красти - це гріх, ви ж християни!" (roughly: "Stealing is a sin, you are Christians!")
-      - **German (in parentheses):** "(Vorsicht, Elektrozaun!)" (roughly: "Careful, electric fence!")
+      > **Красти - це гріх,**
+      > **ви ж християни!**
+      > **(Vorsicht, Elektrozaun!)**
 
-      The sign is secured with metal grommets and ties.
+      The first two lines are Ukrainian, translating to "To steal is a sin, you are Christians!" The parenthetical line is German for "(Careful, electric fence!)." The sign shows signs of weathering, with a slightly crumpled surface.
 
-      ## Right panel — news website screenshot
+      ## Right Panel — The News Screenshot
 
-      The screenshot shows a webpage with the header **"POLIZEINACHRICHEN.DE"** (featuring an orange bar and a small German flag motif, plus a hamburger menu icon).
+      At the top is the website header **POLIZEINACHRICHTEN.DE**, with a horizontal stripe in the colors of the German flag (black, red, gold) and a hamburger menu icon on the right.
 
-      Below the header is a headline in Russian:
-      > "Эссен, Северный Рейн-Вестфалия: трое украинцев украли до 300 килограммов кормовой кукурузы."
+      The article headline, in Russian, reads:
 
-      Below the headline is a photo taken at night, illuminated by a flashlight, showing the open trunk of a car packed with freshly harvested corn cobs, still in their green husks. A dark piece of clothing or cloth lies on the right side of the trunk.
+      > **Эссен, Северный Рейн-Вестфалия: трое украинцев украли до 300 килограммов кормовой кукурузы.**
 
-      At the very bottom of the screenshot is a caption line:
-      > "14.08.26 ОТ РЕДАКЦИЯ POLICE.NEWS"
+      This translates to: "Essen, North Rhine-Westphalia: three Ukrainians stole up to 300 kilograms of feed corn."
 
-      ## Note on context
+      Below the headline is a photograph taken at night, showing the open trunk of a car packed with harvested corn cobs still in their green husks. A dark piece of clothing or fabric lies on top of the pile.
 
-      The image combines a warning sign (in Ukrainian and German) aimed at would-be thieves with a police-news report describing three Ukrainians allegedly stealing up to 300 kg of feed corn near Essen, North Rhine-Westphalia. The date "14.08.26" in the caption is rendered as shown; its format and year are ambiguous as displayed.
+      At the bottom, a caption line reads:
+
+      > **14.08.26 от РЕДАКЦИЯ POLICE.NEWS**
+
+      This appears to be a date (14.08.26) and a source attribution ("from the POLICE.NEWS editorial office").
   image-facts:
     facts:
     - '[TYPE] image | kind | mixed'
     - '[TYPE] image | orientation | landscape'
-    - '[TYPE] image | color | color'
-    - '[OBJECT] corn 1 | color | green'
+    - '[TYPE] image | color mode | color'
+    - '[OBJECT] cornfield 1 | color | green'
     - '[OBJECT] sign 1 | color | white'
-    - '[OBJECT] sign 1 | text color | black'
-    - '[OBJECT] fence post 1 | color | white'
-    - '[OBJECT] car trunk 1 | color | dark'
-    - '[OBJECT] corn cob 1 | color | green'
-    - '[OBJECT] glove 1 | color | black'
-    - '[COUNT] corn cob | number | many (estimated)'
-    - '[POSITION] corn 1 | location | left'
-    - '[POSITION] sign 1 | location | lower-left'
-    - '[POSITION] sign 1 | relative position | in front of corn 1'
-    - '[POSITION] car trunk 1 | location | right'
-    - '[POSITION] glove 1 | relative position | on top of corn cob 1'
-    - '[POSITION] car trunk 1 | relative position | right of sign 1'
-    - '[SETTING] scene 1 | location | outdoors'
-    - '[SETTING] scene 1 | time of day | daytime'
-    - '[SETTING] scene 2 | lighting | dark'
-    - '[TEXT] sign | content | Красти - це гріх,'
-    - '[TEXT] sign | content | ви ж християни!'
-    - '[TEXT] sign | content | (Vorsicht, Elektrozaun!)'
+    - '[OBJECT] post 1 | color | white'
+    - '[OBJECT] wire 1 | color | silver'
+    - '[OBJECT] article 1 | color | white'
+    - '[OBJECT] trunk 1 | color | dark'
+    - '[OBJECT] trunk 1 | state | open'
+    - '[OBJECT] corn 1 | color | green'
+    - '[OBJECT] cloth 1 | color | black'
+    - '[COUNT] cornfield | number | 1'
+    - '[COUNT] sign | number | 1'
+    - '[COUNT] trunk | number | 1'
+    - '[COUNT] article | number | 1'
+    - '[POSITION] cornfield 1 | location | left'
+    - '[POSITION] sign 1 | location | bottom-left'
+    - '[POSITION] sign 1 | relative position | in front of cornfield 1'
+    - '[POSITION] post 1 | location | right of sign 1'
+    - '[POSITION] wire 1 | relative position | below sign 1'
+    - '[POSITION] article 1 | location | top-right'
+    - '[POSITION] photo 1 | location | bottom-right'
+    - '[POSITION] trunk 1 | relative position | inside photo 1'
+    - '[POSITION] corn 1 | relative position | inside trunk 1'
+    - '[POSITION] cloth 1 | relative position | right of corn 1'
+    - '[SETTING] cornfield 1 | location type | outdoor field'
+    - '[SETTING] photo 1 | lighting | flash'
+    - '[TEXT] sign 1 | location | bottom-left'
+    - '[TEXT] sign 1 | content | Красти - це гріх,'
+    - '[TEXT] sign 1 | content | ви ж християни!'
+    - '[TEXT] sign 1 | content | (Vorsicht, Elektrozaun!)'
+    - '[TEXT] website header | location | top-right'
     - '[TEXT] website header | content | POLIZEINACHRICHTEN.DE'
-    - '[TEXT] headline | content | Эссен, Северный Рейн-Вестфалия: трое украинцев украли до 300 килограммов кормовой кукурузы.'
-    - '[TEXT] footer | content | 14.08.26 ОТ РЕДАКЦИЯ POLICE.NEWS'
+    - '[TEXT] article body | location | top-right'
+    - '[TEXT] article body | content | Эссен, Северный Рейн-Вестфалия: трое украинцев украли до 300 килограммов кормовой кукурузы.'
+    - '[TEXT] caption | location | bottom-right'
+    - '[TEXT] caption | content | 14.08.26 ОТ РЕДАКЦИЯ POLICE.NEWS'
   image-facts-json:
     facts:
     - '[TYPE] image | kind | photograph'
@@ -125,16 +139,50 @@ prompts:
     - '[SETTING] website | location | digital screenshot'
   empty:
     text: |-
-      This image is a two-panel meme. Here's what each part shows:
+      This is a composite image combining two different photos, likely as a piece of political commentary or satire. Let me break down what's shown:
 
-      **Left panel:** A sign posted at the edge of a cornfield, attached to what appears to be an electric fence (visible wire at the bottom). The text is in Ukrainian and German:
-      - Ukrainian: *"Красти – це гріх, ви ж християни!"* = "Stealing is a sin, you are Christians!"
-      - German: *"(Vorsicht, Elektrozaun!)"* = "(Caution, electric fence!)"
+      ## Left side
+      A sign attached to an electric fence in a cornfield. The text is in **Ukrainian** with a German warning:
 
-      **Right panel:** A screenshot of a German-language site (POLIZEINACHRICHTEN.DE) with a Russian headline:
-      - *"Эссен, Северный Рейн-Вестфалия: трое украинцев украли до 300 килограммов кормовой кукурузы."* = "Essen, North Rhine-Westphalia: three Ukrainians stole up to 300 kg of feed corn."
-      - Below it, a car trunk stuffed with harvested corn.
+      - **"Красти - це гріх, ви ж христяни!"** → "Stealing is a sin, you are Christians!"
+      - **"(Vorsicht, Elektrozaun!)"** → German for "Caution, electric fence!"
 
-      **The intended joke:** The humor relies on irony—the sign warns (in Ukrainian, presumably aimed at Ukrainian migrant workers) that stealing is a sin, yet the "news" item claims three Ukrainians stole corn anyway. The punchline rests on the coincidence that the warning was in Ukrainian.
+      This appears to be a sign from Ukraine (or a Ukrainian-speaking context) discouraging theft by appealing to religious/moral values.
 
-      **A note of caution:** This meme is built on an ethnic stereotype—specifically the trope that Ukrainian migrants are thieves. The "coincidence" of the Ukrainian-language sign and a story about Ukrainian suspects is what makes it land for its author, but that's precisely the prejudiced framing. It's worth remembering that crime figures don't support blaming an entire ethnic or national group, and such stereotypes are often used to fuel hostility toward migrant workers. So while I can explain what it's doing, I wouldn't endorse the message it's promoting.
+      ## Right side
+      A screenshot from **POLIZEINACHRICHTEN.DE**, a German police-news site. The **Russian** caption reads:
+
+      - **"Эссен, Северный Рейн-Вестфалия: трое украинцев украли до 300 килограммов кормовой кукурузы."**
+      - Translation: *"Essen, North Rhine-Westphalia: three Ukrainians stole up to 300 kilograms of feed corn."*
+
+      Below it is a photo of a car trunk packed with corn cobs, illuminated by a flashlight.
+
+      ## Apparent intent
+      The two images are placed side by side to create a pointed contrast: a sign urging people not to steal (on moral/religious grounds) juxtaposed with a police report allegedly showing Ukrainians stealing corn in Germany. The creator is clearly drawing an ironic or critical comparison.
+
+      A note on interpretation: the framing presents a selective narrative. Such image pairings are often used to reinforce a stereotype, and the sign on the left could equally be read as being *about* people stealing corn (which connects thematically to the theft described on the right) rather than being a general moral statement aimed at the subjects in the news clip. The "14.08.26" date at the bottom also looks unusual, so verifying the source and context of the police report would be worthwhile before treating it as factual.
+
+      Is there a specific aspect you'd like me to clarify—like the translation, the source, or the context?
+  image-facts-unstructured:
+    text: |-
+      The image is a mixed image combining a photograph and a screenshot.
+      The image is in landscape orientation.
+      The image is in color.
+      The left section shows a cornfield.
+      The corn stalks are green.
+      A white sign is attached to a fence.
+      The sign is in the left half of the image.
+      The sign has black text.
+      The sign reads "Красти - це гріх, ви ж християни!".
+      The sign reads "(Vorsicht, Elektrozaun!)".
+      The right section is a screenshot of a website.
+      The header of the website reads "POLIZEINACHRICHTEN.DE".
+      The header contains a German flag graphic.
+      The headline reads "Эссен, Северный Рейн-Вестфалия: трое украинцев украли до 300 килограммов кормовой кукурузы.".
+      The headline is below the header.
+      A photo shows the open trunk of a car.
+      The photo of the car trunk is below the headline.
+      The car trunk is filled with corn.
+      A dark cloth rests on the corn in the trunk.
+      The footer reads "14.08.26 ОТ РЕДАКЦИЯ POLICE.NEWS".
+      The footer is at the bottom of the right section.

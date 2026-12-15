@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0015.png
 sha256: b79ffda0970cda4c62552a41e29faea236840dd2bae7e2a4fb799a7cfeea71a0
@@ -303,3 +302,28 @@ prompts:
       - проверить или отредактировать текст.
 
       Уточните, что именно вам нужно.
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document page.
+      The image is in portrait orientation.
+      The image is in color.
+      The document text is in Russian.
+      The title at the top of the page reads "Подготовка расходных материалов".
+      The first paragraph is located below the title on the left side of the page.
+      There are 2 QR codes in the image.
+      The first QR code is in the upper-right area of the page.
+      The text next to the first QR code reads "Power Bank 100 000 мАч".
+      The heading in the middle of the page reads "1 (одна) минута видео с FPV-дрона «КВН» занимает объём хранилища от 460 до 700 МБ".
+      The second QR code is in the middle-right area of the page.
+      The text next to the second QR code reads "SSD емкостью 1 ТБ".
+      There is 1 photograph in the image.
+      The photograph is in the lower-left area of the page.
+      The photograph shows a charging device screen with a blue display.
+      The photograph screen shows the value 24.8V.
+      The photograph screen shows the value 7.8A.
+      The caption below the photograph reads "Фотография корректных настроек зарядного устройства".
+      The settings block to the right of the photograph reads "Настройки для зарядки штатного АКБ: тип аккумулятора LiHV, количество ячеек 6S, ток 10A, напряжение 4,45В."
+      The final paragraph is in the lower-right area of the page.
+      The page number at the bottom-left corner reads "16".
+      The page has a white background.
+      The text is printed in black ink.

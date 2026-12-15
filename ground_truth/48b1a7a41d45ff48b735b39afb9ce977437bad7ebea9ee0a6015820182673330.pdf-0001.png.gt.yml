@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 48b1a7a41d45ff48b735b39afb9ce977437bad7ebea9ee0a6015820182673330.pdf-0001.png
 sha256: 567167a121a729858e834c56d9b57d6ed86ab2265ead3e1d1cec9506b28d1a95
@@ -150,3 +149,27 @@ prompts:
       - Do you need help **recreating or analyzing** this design?
 
       Just let me know!
+  image-facts-unstructured:
+    text: |-
+      The image is a designed graphic poster.
+      The image is in color.
+      The image is in portrait orientation.
+      The dominant colors are blue and cream.
+      There is 1 woman in the image.
+      Woman 1 has long dark hair.
+      Woman 1 wears a dark short-sleeved top.
+      Woman 1 wears jeans.
+      Woman 1 is sitting.
+      Woman 1 holds a pillow against her chest.
+      Woman 1 covers her mouth with both hands.
+      Woman 1 is in the lower-left of the image.
+      There is 1 logo in the image.
+      The logo is a rainbow M on a black circle.
+      The logo is in the top-right of the image.
+      The text at the top reads "Вижу БПЛА! Что делать?".
+      The large blue text reads "БЕЗ ПАНИКИ!".
+      The large blue text is below the top text.
+      The body text reads "Мы хотим, чтобы вы были целы и здоровы. Прочтите пару раз и запомните эти правила, чтобы не паниковать, если такое (недай Бог) произойдёт.".
+      The body text is below the large blue text.
+      The text at the bottom reads "m a s h r o o m".
+      The background has a crumpled paper texture.

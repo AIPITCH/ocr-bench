@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 9e29d2cbc073b00dc7c66d897be25b1c063fac5c3c101ccc831a.jpeg
 sha256: 25e7eb18687e9e29d2cbc073b00dc7c66d897be25b1c063fac5c3c101ccc831a
@@ -248,3 +247,50 @@ prompts:
       - Troubleshooting the high max latency
       - Understanding how the tool works
       - Something else entirely?
+  image-facts-unstructured:
+    text: |-
+      The image is a screenshot.
+      The image is in portrait orientation.
+      The image is in color.
+      There is 1 eagle in the image.
+      The eagle is golden in color.
+      The eagle is in the center of the image.
+      The eagle's head faces the right edge of the image.
+      The eagle's wings are spread.
+      There is 1 ANVIL logo.
+      The ANVIL logo is blue.
+      The ANVIL logo is at the top of the image.
+      The title at the top reads "ANVIL".
+      The version label reads "v1.0".
+      The version label is to the right of the ANVIL logo.
+      The URL reads "github.com/zblack57/anvil".
+      The URL is below the ANVIL logo.
+      There is 1 green box.
+      The green box is in the upper-center of the image.
+      The box reads "[OK] LOAD TEST COMPLETED".
+      The box reads "Total Requests : 626".
+      The box reads "Successful : 626 (100.0%)".
+      The box reads "Failed : 0".
+      The box reads "Transient Errors : 0".
+      The box reads "Avg Latency : 1.763359386s".
+      The box reads "Min / Max : 433.382189ms / 14.730199842s".
+      The press prompt reads "Press [q] to exit".
+      The press prompt is below the green box.
+      The status bar is at the top of the image.
+      The status bar reads "21:05".
+      The battery percentage reads "90".
+      The network indicator reads "5G".
+      There is 1 virtual keyboard at the bottom of the image.
+      The keyboard has an ESC key.
+      The keyboard has a CTRL key.
+      The keyboard has an ALT key.
+      The keyboard has an INS key.
+      The keyboard has an END key.
+      The keyboard has a SHIFT key.
+      The keyboard has arrow keys.
+      The keyboard has a minus key.
+      The keyboard has a colon key.
+      There is 1 navigation bar at the very bottom of the image.
+      The navigation bar has a square icon.
+      The navigation bar has a circle icon.
+      The navigation bar has a triangle icon.

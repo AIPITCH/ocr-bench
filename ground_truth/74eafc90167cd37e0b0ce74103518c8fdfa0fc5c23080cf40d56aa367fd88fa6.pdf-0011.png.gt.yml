@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 74eafc90167cd37e0b0ce74103518c8fdfa0fc5c23080cf40d56aa367fd88fa6.pdf-0011.png
 sha256: 856ee33df16232d89d1d629b20ad59f658444cc1a673690ec78803567abc4fe8
@@ -271,3 +270,31 @@ prompts:
       - Help with something related to this software?
 
       Just let me know what you need!
+  image-facts-unstructured:
+    text: |-
+      The image is a screenshot.
+      The image is in portrait orientation.
+      The image is in color.
+      The image contains Ukrainian text.
+      A shield logo is at the top of the image.
+      A yellow line runs below the shield logo.
+      There are two map interfaces in the image.
+      The first map is in the upper portion of the image.
+      The second map is in the lower-right portion of the image.
+      A blue circle is on the first map.
+      A pink circle is on the first map.
+      The blue circle overlaps the pink circle.
+      The watermark reads "BEREHNII".
+      The watermark is repeated diagonally across the image.
+      Coordinate text is at the bottom of the first map.
+      The coordinate text reads "x: 55-42767 y: 63-51636 h: 175".
+      The first map has a toolbar at the top.
+      The toolbar text reads "Сцена 1".
+      The toolbar text reads "ФУНКЦІІ КАРТА ТОПО".
+      A paragraph of text is below the first map.
+      A paragraph of text is to the left of the second map.
+      The second map has a side panel on the right.
+      The side panel contains toggle switches.
+      The side panel text reads "Показувати зони видимості".
+      A red circle highlights a button on the second map.
+      A red arrow points from a button to the side panel.

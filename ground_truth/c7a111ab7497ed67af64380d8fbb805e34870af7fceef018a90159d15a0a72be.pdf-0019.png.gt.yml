@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0019.png
 sha256: 1f0022f57b1a28c6e0454ed720ddb108f45c5853b6cd8df82f52b7704dd55e88
@@ -280,3 +279,34 @@ prompts:
       ---
 
       Is there something specific you'd like me to help with — a full translation of a particular section, explanation of the mechanism, or something else? Let me know.
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number 20 is at the top of the page.
+      There are 4 figures in the image.
+      Figure 65 is in the top-left of the page.
+      Figure 66 is in the top-right of the page.
+      Figure 67 is in the bottom-left of the page.
+      Figure 68 is in the bottom-right of the page.
+      The paragraph at the top of the page reads "В полость муфты устанавливается ударник с жалом, контрпредохранительная пружина и втулка продольного перемещения в которую, в свою очередь, по резьбе вкручивается резьбовая втулка, установленная на вал редуктора электромотора. Резбовая втулка зафиксирована неподвижно на валу редуктора винтом. Соединяющая муфта имеет 3 канавки на внутренней поверхности корпуса, а втулка продольного перемещения имеет на боковой поверхности 3 выступа. В собранном подрывателе выступы втулки продольного перемещения находятся в канавках соединяющей муфты за счет чего втулка продольного перемещения не может вращаться вокруг своей оси и может двигаться только вдоль подрывателя, в пределах канавок соединяющей муфты (см. рис. 67, 69)."
+      The caption below figure 65 reads "Положение втулки продольного перемещения в соединительной муфте."
+      The caption below figure 65 reads "1-соединяющая муфта, 2-тулка продольного перемещения, 3-торцевая части ударника."
+      Figure 65 contains a brass threaded component.
+      Figure 65 has red arrows labeled 1, 2 and 3.
+      The caption below figure 66 reads "Резбовая втулка и корпус узла взвода."
+      The caption below figure 66 reads "1-винты крепления редуктора с электромотором к корпусу узла взведения, 2-резбовая втулка, 3- корпус узла взведения."
+      Figure 66 contains a brass threaded component with a cap.
+      Figure 66 has red arrows labeled 1, 2 and 3.
+      The metal cap in figure 66 reads "АТ-16664".
+      The paragraph in the middle of the page reads "Электромотор с редуктором размещен в корпусе узла взвода и закрыт крышкой. Крышка узла ввода имеет отверстие с прижимной пластиной для вывода и фиксации проводов электромотора и гнездо под шестигранник 8 мм в центре торцевой крышки (гнездо под шестигранник предположительно предназначено для вкручивания взрывателя в запальный стакан боевой части)."
+      The caption below figure 67 reads "Крышка корпуса узла взвода и электромотор с редуктором."
+      The caption below figure 67 reads "1-электромотор, 2-редуктор, 3-вал редуктора."
+      Figure 67 contains an electric motor and a reducer.
+      Figure 67 has red arrows labeled 1, 2 and 3.
+      A yellow ruler is below the object in figure 67.
+      Figure 68 contains a brass cap.
+      Figure 68 has no red arrows.
+      A watermark at the bottom-left of the page reads "t.me/skaz_engineera".
+      A watermark at the bottom-right of the page reads "t.me/combat_engineer".

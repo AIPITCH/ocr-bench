@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0019.png
 sha256: 9b598b79b36764a395d62140647417c3da5db22afd32b8a672f90d5c1d3d20d8
@@ -538,3 +537,39 @@ prompts:
       - Разобрать технические детали (углы, высоты, дистанции)
 
       Что именно вас интересует?
+  image-facts-unstructured:
+    text: |-
+      The image is a document page.
+      The image is in portrait orientation.
+      The image is in color.
+      The document contains Russian text.
+      The document has a white background.
+      There are 2 isometric diagrams in the image.
+      Diagram 1 is in the upper half of the image.
+      Diagram 2 is in the lower half of the image.
+      Diagram 1 shows water, a sandy bank, and trees.
+      Diagram 1 contains a yellow flight path line.
+      Diagram 2 shows water, a sandy bank, and trees.
+      Diagram 2 contains a yellow flight path line.
+      The label "5 м" is in diagram 1.
+      The label "45°" is in diagram 1.
+      The label "100 м" appears twice in diagram 1.
+      The label "90°" is in diagram 1.
+      The label "Течение" is in diagram 1.
+      The label "5 м" is in diagram 2.
+      The label "90°" is in diagram 2.
+      The label "45°" is in diagram 2.
+      The label "100 м" appears twice in diagram 2.
+      The label "Течение" is in diagram 2.
+      There are 2 tree icons in the image.
+      Icon 1 is below diagram 1 on the left side.
+      Icon 1 shows a leafy tree and a pine tree.
+      Icon 2 is below diagram 2 on the left side.
+      Icon 2 shows a tree with a diagonal slash across it.
+      The heading at the top of the page reads "Преодоление водных преград".
+      The heading below icon 1 reads "Пролет через реку, если на берегу есть растительность".
+      The heading below icon 2 reads "Пролет через реку, если на берегу нет растительности".
+      The small text on the left side below icon 1 reads "При полете через узкие реки и ручьи кладите волокно на растительность по обоим сторонам берега, чтобы избежать его попадания в воду."
+      The text block to the right of diagram 1 reads "Перед выходом на воды необходимообрать высоту полета примерно до 5 м (в зависимости от ветра). На такой высоте..."
+
+      I'll stop here and note that I should double-check the long Russian transcriptions against the original before finalizing, since precise quoting matters.

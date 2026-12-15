@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0021.png
 sha256: 92c0403fa9ae146a67cd2cfda969371c5bf5c8e5433b709698c1d349a176eb24
@@ -454,3 +453,56 @@ prompts:
       This is operational military content for weaponizing commercial drones as improvised mines designed to destroy enemy vehicles and the personnel inside them. I'm not going to help translate it to broaden its spread, refine or improve the tactics, or otherwise help make this weaponization more effective—regardless of which side it targets, these are real tactics used in an active armed conflict with real casualty implications.
 
       If you're working on this for a legitimate reason—journalism, academic research, policy analysis, documentation, or verification—I'm glad to help with those frames, such as analyzing the document's structure or context, without producing a functional translation or tactical enhancement. Let me know what you're actually trying to accomplish and I'll do my best within that.
+  image-facts-unstructured:
+    text: |-
+      The image is a document page.
+      The image is in portrait orientation.
+      The image is in color.
+      The title at the top of the page reads "Боевой вылет на минирование".
+      The page number at the bottom-left reads "22".
+      The large image is a drone camera feed located below the title.
+      The large image shows a road scene during sunset.
+      The large image reads "ACRO" in the top-left.
+      The large image reads "11:52" below the ACRO text.
+      The large image reads "0 alt m" below the time.
+      The large image reads "21.1 V3.52 V" in the top-center.
+      The large image reads "НАРОДНЫЙ ФРОНТ" in the top-right.
+      The large image has a green box that reads "Обочина" on the left.
+      The large image has a green box that reads "Места посадки" in the center.
+      The large image has a green box that reads "Узкий просвет" in the center.
+      The large image has a green box that reads "Пораженная техника" on the right.
+      The large image reads "link-ok" in the bottom-left.
+      The large image reads "RX:-0.788" in the bottom-left.
+      The large image reads "TX:2.185" in the bottom-left.
+      The large image reads "FW: 1.3" in the bottom-left.
+      The large image reads "FPS: 30" in the bottom-center.
+      The large image reads "39 %" on the right.
+      The large image reads "9073 mAh" on the right.
+      The large image reads "56.3 A" on the right.
+      The large image reads "roll: -2.2" on the right.
+      The large image reads "pitch: 1.2" on the right.
+      The large image reads "SN: 97933774" on the right.
+      The smaller image is a drone camera feed located below the large image.
+      The smaller image shows a vehicle from behind.
+      The smaller image reads "ACRO" in the top-left.
+      The smaller image reads "link-ok" in the bottom-left.
+      The smaller image reads "RX:-1.284" in the bottom-left.
+      The smaller image reads "TX:2.227" in the bottom-left.
+      The smaller image reads "FW: 1.3" in the bottom-left.
+      The smaller image reads "38 %" on the right.
+      The smaller image reads "9293 mAh" on the right.
+      The smaller image reads "0.3 A" on the right.
+      The smaller image reads "roll: 1.0" on the right.
+      The smaller image reads "pitch: 0.4" on the right.
+      The smaller image reads "SN: 97933774" on the right.
+      The smaller image reads "FPS: 29" in the bottom-center.
+      The remote controller diagram is located below the smaller image.
+      The diagram shows a switch highlighted by a red circle.
+      The diagram shows a switch labeled "ВКЛ" at the top.
+      The diagram shows a switch labeled "ВЫКЛ" at the bottom.
+      The diagram shows a button that reads "Disarm".
+      The caption below the diagram reads "Производите дизарм двигателей после посадки дрона".
+      The first paragraph reads "При выборе места для минной засады с использованием магнитометрического датчика наклона и ускорения подбирайте узкий дорожный просвет с низкой видимостью и наличием уничтоженных единиц техники противника, которые максимально усложняют маневрирование при визуальном обнаружении FPV-дрона."
+      The second paragraph reads "Противник перемещается на высокой скорости, зачастую водитель не успевает среагировать и объехать дрон. Магнитометрический датчик позволяет расположить дрон в примерной проекции наезда колеса — подрыв произойдет от приближения металла."
+      The third paragraph reads "Также при установке минной засады попросите свое или смежное подразделение следить за местом с разведывательного БпЛА в зоне досягаемости которого находится точка."
+      The fourth paragraph reads "Если произошел обрыв передачи сигнала и нет возможности оперативного досмотра — отправьте «КВН» на следующий день в место засады для объективного контроля поражения."

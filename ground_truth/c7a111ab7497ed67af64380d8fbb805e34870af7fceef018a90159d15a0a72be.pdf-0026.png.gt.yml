@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0026.png
 sha256: ecd5a6b5766b953219c347f5209efe7bb2b365cb92af29374c86d8b6d2dee666
@@ -231,3 +230,26 @@ prompts:
       ---
 
       Is there something specific you'd like me to help with — for example, a fuller translation, clarification of terminology, or context about this document? If you have a particular question, let me know.
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document.
+      The image is in color.
+      The image is in portrait orientation.
+      The page number 27 is at the top of the page.
+      The first photograph is labeled Image 87.
+      The first photograph shows a rectangular metal housing.
+      The first photograph contains a red arrow labeled 1.
+      The caption below the first photograph reads "Изображение 87. Гнездо каркаса с движком невозводимого взрывателя."
+      The caption below the first photograph reads "1-шток пиротехнического стопора".
+      The second photograph is labeled Image 88.
+      The second photograph shows several mechanical components.
+      The second photograph contains red arrows labeled 1, 2, 3, 4, 5, and 6.
+      Component 1 is a circular metal housing on the left of the second photograph.
+      Component 1 has wires attached to it.
+      Component 5 is a tan circular disc with holes.
+      Component 6 is an orange translucent disc.
+      Component 4 is a metal ring on the right of the second photograph.
+      The caption below the second photograph reads "Изображение 88. Каркас с обособленным самоликвидатором."
+      There is red text at the bottom-left of the page that reads "t.me/skaz_engineera".
+      There is red text at the bottom-right of the page that reads "t.me/combat_engineer".
+      The page contains multiple paragraphs of Russian text.

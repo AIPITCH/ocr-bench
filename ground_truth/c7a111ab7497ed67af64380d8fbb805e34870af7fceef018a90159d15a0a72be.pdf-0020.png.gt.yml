@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0020.png
 sha256: be6d5d84627bdc731fdc4af97387d31948355ff7446226dee56cc393a28e5a35
@@ -264,3 +263,26 @@ prompts:
       - Discuss the technical concepts
 
       Just let me know what you're looking for.
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number 21 is at the top of the page.
+      The heading "Принцип действия взрывателя" is below the page number.
+      There are 2 photographs on the page.
+      Photograph 1 is near the top of the page.
+      Photograph 2 is in the lower half of the page.
+      Photograph 1 shows a cutaway of a brass mechanical device.
+      Photograph 2 shows a cutaway of a brass mechanical device.
+      The two photographs show the same type of device.
+      The text "69. Положение деталей ударного механизма и узла взведенияневзведенногоовзрывателя." is below photograph 1.
+      The word "невзведенного" appears in green in caption 69.
+      The text "70. Положение деталей ударного механизма и узла взведения взведенного взрывателя." is below photograph 2.
+      The word "взведенного" appears in red in caption 70.
+      A faint circular emblem is in the top-right corner of the page.
+      The URL "t.me/skaz_engineera" is in the bottom-left of the page.
+      The URL "t.me/combate_engineer" is in the bottom-right of the page.
+      Extensive Russian text appears above caption 69.
+      Extensive Russian text appears between the two captions.
+      Extensive Russian text appears below caption 70.

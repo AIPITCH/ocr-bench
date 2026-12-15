@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 48b1a7a41d45ff48b735b39afb9ce977437bad7ebea9ee0a6015820182673330.pdf-0004.png
 sha256: d229a0615b246ab97eed409dadcbdeb10e17613904bd36bc0e4b1a941cc47370
@@ -215,3 +214,31 @@ prompts:
       This kind of campaign is common in **Ukraine** given ongoing drone activity — it's a reminder to channel concern into concrete, useful reports to emergency services rather than viral content.
 
       Would you like me to explain any part in more detail, or help with something related to this?
+  image-facts-unstructured:
+    text: |-
+      The image is a poster or infographic.
+      The image is in portrait orientation.
+      The image is in color.
+      The dominant color of the image is blue.
+      The image is in Russian.
+      A logo is in the top-right corner of the image.
+      The logo is a black circle.
+      The logo contains a rainbow-colored letter M.
+      The logo contains two white eyes.
+      There is one man in the image.
+      The man is sitting at a desk.
+      The man faces the left of the image.
+      The man wears a dark jacket.
+      The text "СЛУЖБА 112" is printed on the back of the man's jacket.
+      There are 3 computer monitors visible.
+      The monitors are on the desk.
+      The man's hand is on a mouse.
+      A keyboard is on the desk.
+      The heading at the top of the image reads "Вижу БПЛА! Что делать?".
+      The large blue text reads "СООБЩИ!".
+      The large blue text reads "ЧЕГО СТОИШЬ?".
+      The body text instructs the reader to call 112 if they hear or see a drone.
+      The body text contains the number 112.
+      The body text contains the placeholder words written in asterisks.
+      The text at the bottom of the image reads "ashroom".
+      The letters of the bottom text are spaced apart.

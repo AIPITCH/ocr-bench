@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 48b1a7a41d45ff48b735b39afb9ce977437bad7ebea9ee0a6015820182673330.pdf-0003.png
 sha256: 9aae29d4d5f776662e04138e812fbac8cdf905d1b719ec212a1d7987e857eac1
@@ -177,3 +176,31 @@ prompts:
       The muted blue color palette and images of stressed people on phones reinforce the tense mood, while the reassuring closing line softens the message.
 
       Would you like me to provide a full literal translation, discuss the context further, or something else?
+  image-facts-unstructured:
+    text: |-
+      The image is a designed graphic.
+      The image is in portrait orientation.
+      The image is in color.
+      The dominant colors are blue and cream.
+      There are 3 people in the image.
+      Person 1 is a woman on the left of the image.
+      Person 1 holds a phone to her ear.
+      Person 1 looks to the right.
+      Person 1 wears dark clothing.
+      Person 2 is a man on the right of the image.
+      Person 2 holds a phone to his ear with his right hand.
+      Person 2 holds his head with his left hand.
+      Person 2 wears a jacket.
+      Person 2 wears a ring on his left hand.
+      Person 3 is a faded figure in the center background.
+      Person 3 wears a hooded garment.
+      Person 3 is behind person 1.
+      Person 3 is behind person 2.
+      There is a logo in the top-right of the image.
+      The logo is a rainbow letter M on a black circle.
+      The text at the top reads "Вижу БПЛА! Что делать?".
+      The large blue text reads "НЕ СЕЙТЕ ПАНИКУ".
+      The body text reads "Одна из целей этих атак – посеять панику. Мы понимаем, что противостоять ей может быть сложно, но помните, что она играет на руку отправившим эти БПЛА. Поэтому старайтесь не поддаваться панике и не сеять её вокруг себя."
+      The text reads "Берегите себя! Вы восхительны!".
+      The text at the bottom reads "mashroom".
+      The text at the bottom is spaced out letter by letter.

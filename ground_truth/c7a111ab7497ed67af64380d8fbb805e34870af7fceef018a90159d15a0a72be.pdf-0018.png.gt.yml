@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0018.png
 sha256: 0012a9d5e58cf88185efabd133645b3e52a55a84136a5b4d70a06d605c8782da
@@ -293,3 +292,30 @@ prompts:
       - **Help finding authoritative sources** (e.g., demining manuals, official technical specifications, academic or journalistic materials)
 
       If this relates to your work (demining, security, journalism, research, etc.), let me know the context and I'll do what I reasonably can within safe bounds.
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned document page.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number 19 is at the top of the page.
+      The page contains Russian text.
+      There are 2 embedded images on the page.
+      Image 63 is in the middle of the page.
+      Image 64 is at the bottom of the page.
+      Image 63 shows a transfer charge.
+      Image 63 contains a copper-colored cylindrical object.
+      Image 63 contains a yellow ruler below the object.
+      The caption below image 63 reads "Изображение 63. Передаточный заряд."
+      Image 64 shows a partially disassembled mechanism.
+      Image 64 contains brass-colored mechanical components.
+      Image 64 contains a yellow ruler below the components.
+      The caption below image 64 reads "64. Ударный механизм и узел взведения в частично разобранном состоянии."
+      The numbered label 1 points to the leftmost component.
+      The numbered label 2 points to a spring.
+      The numbered label 3 points to a cylindrical component.
+      The numbered label 4 points to a cylindrical component.
+      The numbered label 5 points to a cylindrical component.
+      The numbered label 6 points to the rightmost component.
+      The legend below image 64 reads "1-соединяющая муфта с направляющими канавками, 2-контрпредохранительная пружина, 3-ударник с жалом, 4-втулка продольного перемещения, 5-резбовая втулка, 6-электромотор."
+      A watermark at the bottom-left reads "t.me/skaz_engineera".
+      A watermark at the bottom-right reads "t.me/combat_engineer".

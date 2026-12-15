@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: c7a111ab7497ed67af64380d8fbb805e34870af7fceef018a90159d15a0a72be.pdf-0037.png
 sha256: f5f99c25f0fbd9707f426f9268080bc9cc6999c6dd22a04cc363acab98cca7a3
@@ -262,3 +261,25 @@ prompts:
       - Translate the watermark/credits (t.me/skaz_engineer, t.me/combat_engineer)
 
       Just let me know.
+  image-facts-unstructured:
+    text: |-
+      The image is a scanned page from a book.
+      The image is in portrait orientation.
+      The image is in color.
+      The page number 38 is at the top center of the page.
+      The text at the top of the page is in Russian.
+      There are 5 photographs in the image.
+      Three photographs are arranged in a row in the middle of the page.
+      Two photographs are arranged in a row below the three photographs.
+      A yellow ruler is in the left photograph.
+      A yellow ruler is in the middle photograph.
+      A yellow ruler is in the right photograph.
+      The round object in the left photograph reads "НУ-17 4-24-19".
+      The right photograph shows a cylindrical component with a pink ring.
+      The caption below the three photographs reads "Изображение 114-116. Предохранительно-исполнительный механизм НУ-17."
+      The left photograph below has red numbered callouts.
+      The right photograph below has red numbered callouts.
+      The caption below the two photographs reads "117, 118. Элементы предупрежительно-исполнительного механизма НУ-17."
+      The legend reads "1-вижок, 2-электросжигатель, 3-контакты выключателя дальнего взвода, 4-шток пиротехнического стопора, 5-датчик удара, 6, 7-резисторы, 8-электродетонатор, 9-пиротехнический стопор, 10-конденсатор."
+      A watermark reads "t.me/skaz_engineera".
+      A watermark reads "t.me/combat_engineer".

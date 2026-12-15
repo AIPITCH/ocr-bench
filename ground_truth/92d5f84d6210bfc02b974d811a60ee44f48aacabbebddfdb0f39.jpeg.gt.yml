@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 92d5f84d6210bfc02b974d811a60ee44f48aacabbebddfdb0f39.jpeg
 sha256: c4d6c843a78692d5f84d6210bfc02b974d811a60ee44f48aacabbebddfdb0f39
@@ -324,3 +323,79 @@ prompts:
       - **If you witnessed an attack** — how to report it to the site operator or relevant authorities.
 
       What's the context here? I'm happy to go deeper on any of these.
+  image-facts-unstructured:
+    text: |-
+      The image is a screenshot.
+      The image is in portrait orientation.
+      The image is in color.
+      A window is centered in the image.
+      The top of the window reads "Check website https://en.idi.org.il/".
+      The window shows the text "Permanent link".
+      The window shows the text "Share".
+      There are 9 cities listed in the window.
+      Tirana is the first city at the top of the list.
+      Tirana has a red flag icon.
+      Tirana has the status ERR_CANCELED.
+      The Tirana bar is red.
+      Sydney is the second city in the list.
+      Sydney has an Australia flag icon.
+      Sydney has a yellow bar.
+      Sydney reads MIN 5283.0.
+      Sydney reads AVG 5452.9.
+      Sydney reads MAX 5884.0.
+      Sydney shows 503 NON-200 21/60.
+      Novi Travnik is the third city in the list.
+      Novi Travnik has a Bosnia flag icon.
+      Novi Travnik has a yellow bar.
+      Novi Travnik reads MIN 5083.0.
+      Novi Travnik reads AVG 5134.4.
+      Novi Travnik reads MAX 5262.0.
+      Novi Travnik shows 503 NON-200 21/60.
+      Sofia is the fourth city in the list.
+      Sofia has a Bulgaria flag icon.
+      Sofia has a yellow bar.
+      Sofia reads MIN 5075.0.
+      Sofia reads AVG 5124.5.
+      Sofia reads MAX 5246.0.
+      Sofia shows 503 NON-200 21/60.
+      São Paulo is the fifth city in the list.
+      São Paulo has a Brazil flag icon.
+      São Paulo has a yellow bar.
+      São Paulo reads MIN 5210.0.
+      São Paulo reads AVG 5337.4.
+      São Paulo reads MAX 5675.0.
+      São Paulo shows 503 NON-200 21/60.
+      Montreal is the sixth city in the list.
+      Montreal has a Canada flag icon.
+      Montreal has a yellow bar.
+      Montreal reads MIN 5144.0.
+      Montreal reads AVG 5231.0.
+      Montreal reads MAX 5446.0.
+      Montreal shows 503 NON-200 21/60.
+      Bern is the seventh city in the list.
+      Bern has a Switzerland flag icon.
+      Bern has a yellow bar.
+      Bern reads MIN 5063.0.
+      Bern reads AVG 5103.1.
+      Bern reads MAX 5202.0.
+      Bern shows 503 NON-200 21/60.
+      Zurich is the eighth city in the list.
+      Zurich has a Switzerland flag icon.
+      Zurich has a yellow bar.
+      Zurich reads MIN 5061.0.
+      Zurich reads AVG 5107.0.
+      Zurich reads MAX 5230.0.
+      Zurich shows 503 NON-200 21/60.
+      Santiago is the ninth city in the list.
+      Santiago has a Chile flag icon.
+      Santiago has a yellow bar.
+      Santiago has one red segment in its bar.
+      Santiago reads MIN 5239.0.
+      Santiago reads AVG 5410.4.
+      Santiago reads MAX 5727.0.
+      Santiago shows 503 OK 0/21.
+      The background behind the window is dark.
+      The left side of the background repeats the text "[MegaMedusa] = Request timed out".
+      The right side of the background shows partial text including "not standa" and "ATWG URL A".
+      The bottom of the image shows a logo.
+      The logo reads "RIPPPERSEC".

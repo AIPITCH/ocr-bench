@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: 74eafc90167cd37e0b0ce74103518c8fdfa0fc5c23080cf40d56aa367fd88fa6.pdf-0005.png
 sha256: 3ff972964742df9eb362a241594f0f47e7de77888cb95c5dac6ba3e49f5e5c3d
@@ -286,3 +285,39 @@ prompts:
       - Something else?
 
       Just let me know!
+  image-facts-unstructured:
+    text: |-
+      The image is a document page.
+      The image is in portrait orientation.
+      The image is in color.
+      The page contains Ukrainian text.
+      The heading at the top of the page reads "4. Аналізуємо радіо-горизонт до цілі."
+      A paragraph of text sits below the heading.
+      There is a screenshot of a map interface in the center of the page.
+      The screenshot is surrounded by explanatory text.
+      The colored labels sit above the screenshot.
+      The label "ЦИРКУЛЬ" is red.
+      The label "Зріз Висот" is orange.
+      The label "зміри Цркула для поточної позиції курсора" is green.
+      The label "Лінійка Цркуля" is purple.
+      The screenshot has a black header bar.
+      The header bar contains the text "Сцена 2".
+      The header bar contains the text "ФУНКЦІЇ".
+      The header bar contains the text "КАРТА".
+      The header bar contains the text "ТОПО".
+      The map in the screenshot has a light green background.
+      The map shows brown shaded areas.
+      The map shows purple lines.
+      The map shows blue dashed lines.
+      The screenshot contains a measurement box.
+      The measurement box contains the text "Магн. азимут: 18°36'10" (04-22 тис.)".
+      The measurement box contains the text "Дальність: 6758 м".
+      The measurement box contains the text "Δ висот: 5 м".
+      The measurement box contains the text "Кут місця: 00-01 тис.".
+      The measurement box contains the text "Δ: tПн 6110, -> Cx 2888".
+      The screenshot contains a coordinate line reading "x: 56-98736 y: 56-70608 h: 165".
+      The screenshot contains a scale bar in the bottom-right corner.
+      The scale bar reads "1 km".
+      A watermark repeats diagonally across the page.
+      The watermark reads "REGLIN_BEREGi".
+      The text below the screenshot describes the CIRCLE tool.

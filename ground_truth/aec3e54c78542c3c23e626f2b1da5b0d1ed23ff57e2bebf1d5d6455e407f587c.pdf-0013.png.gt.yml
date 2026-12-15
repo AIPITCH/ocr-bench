@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0013.png
 sha256: 0f979521a63f80d72caa3876c318b7f94d955bf451ff8d6e12f9a0c59e64d135
@@ -426,3 +425,41 @@ prompts:
       This document is an operational manual for an initiation board designed to remotely detonate drone-delivered explosive warheads, with the stated purpose of maximizing casualties against enemy infantry. I can't assist with interpreting, explaining, or working with this kind of content regardless of the specific request.
 
       If you have a different need—like help with a legitimate technical document, translation work on non-weapons material, or something else—I'm glad to help.
+  image-facts-unstructured:
+    text: |-
+      The image is a document page.
+      The image is in portrait orientation.
+      The image is in color.
+      The text in the document is in Russian.
+      The title at the top of the page reads "Инструкция по работе с платой инициации (ПИ)".
+      A paragraph near the top reads "Плата инициации (ПИ) является составной частью дрона, которая напрямую подключена к полетному контроллеру и упрощает процесс установки боевой части."
+      A paragraph reads "ПИ позволяет дистанционно инициировать боеприпас, что открывает возможности по воздушному подриву осколочно-фугасных БЧ для кратного повышения наносимого ущерба пехоте противника."
+      A heading reads "При получении дронов с ПИ, каждому пилоту необходимо проверить работы платы без детонатора и БЧ".
+      A paragraph reads "Проверьте работы тумблера дистанционного подрива на пульте. Проверьте отображение индикаторов на OSD и их корректную работу. Последовательно проследуйте по шагам подключения замыкателя и детонатора к плате."
+      A red text box above the remote control reads "Команда «Подрыв»: переключение тумблера из положения В или Н в положение С".
+      A diagram of a remote control is in the upper-right of the image.
+      The remote control has switches labeled B, C, and H.
+      A red circle highlights the switches on the remote control.
+      A red circle highlights a channel display on the remote control.
+      The channel display shows labels CH1 through CH8.
+      A paragraph below the remote control reads "Функция дистанционного подрива находится на 8 канале пульта ДУ".
+      A diagram of connectors is in the lower-left of the image.
+      A red text box reads "Клемы подключения ЭДПр, вид спереди".
+      A red text box reads "Синий диод — индикатор накопителя заряда, не совершайте никаких действий с платой пока диод горит — ПОДРЫВ".
+      A diagram of a gray board is below the connectors.
+      A text near the board reads "Горит зеленый диод — предохранитель работает".
+      A green diode is on the board.
+      A blue diode is on the board.
+      A red text box below the board reads "Предохранительная чека".
+      A vertical connector labeled ЭДПр is in the middle of the lower section.
+      A red text box reads "Клемы подключения ЭДПр".
+      A vertical component labeled Замыкатель is to the right of the ЭДПр connector.
+      A red text box reads "Провода для подключения контакты замыкателя".
+      A heading reads "Порядок подключения боевой части к плате".
+      Step 1 reads "1. Подключите контактный датчик цели."
+      Step 2 reads "2. Проверьте на OSD отсутствие замыкания датчика."
+      Step 3 reads "3. Проверьте тумблер подрива на пульте ДУ — он должен быть в положении В или Н."
+      Step 4 reads "4. Проверьте, что синий диод на чеке не горит."
+      Step 5 reads "5. Подключите провода ЭДПр в клемы платы."
+      The page number 14 is in the bottom-left corner of the image.
+      There are 6 red text boxes in the image.

@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0023.png
 sha256: 9650c6be6e2563433ec8856157a1ba96baa7eaed29408751f01464e360b3edf5
@@ -118,3 +117,26 @@ prompts:
       **Context worth noting:** These elements together form Russian wartime propaganda. The "Всё для победы!" slogan and the combination of military symbols are used to promote support for Russia's war against Ukraine. The "Народный фронт" organization is a state-aligned group that has supported the war effort.
 
       If you have a specific question about the image — such as what it's for, how the QR code works, or something else — let me know and I can help further.
+  image-facts-unstructured:
+    text: |-
+      The image is a designed graphic.
+      The image is in portrait orientation.
+      The image is in color.
+      The background is a solid dark gray-green color.
+      Logo 1 is a white abstract mark in the top-left of the image.
+      Logo 1 has a stylized H shape.
+      The coat of arms is in the top-right of the image.
+      The coat of arms has a two-headed eagle.
+      The two-headed eagle holds a sword.
+      The coat of arms has a crown at the top.
+      The coat of arms has a red shield in the center.
+      The shield shows a knight on a horse.
+      The text "НАРОДНЫЙ ФРОНТ" is in white.
+      The text "НАРОДНЫЙ ФРОНТ" is below logo 1.
+      The text "Всё для победы!" is in white script.
+      The text "Всё для победы!" is over a red brushstroke.
+      The text "Всё для победы!" is in the center-right of the image.
+      The text "↓ прямая связь с авторами ↓" is in white.
+      The text "↓ прямая связь с авторами ↓" is in the lower part of the image.
+      There is one QR code in the image.
+      The QR code is at the bottom of the image.

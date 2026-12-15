@@ -1,4 +1,3 @@
-# ocr-bench ground truth (schema v1), generated from 1796282994_run_results.json with answers of ornith-1.5:35b as drafts.
 schema_version: 1
 file: aec3e54c78542c3c23e626f2b1da5b0d1ed23ff57e2bebf1d5d6455e407f587c.pdf-0012.png
 sha256: 1bdccf7ae36f653311b9d5f4d0d78fe98efefdf491898ffb0cd2d7509044c200
@@ -522,3 +521,49 @@ prompts:
       I don't assist with creating or improving weapons, explosive devices, or IEDs, or with instructions aimed at causing harm, regardless of how the content is framed.
 
       If you're interested in the topic for legitimate reasons—such as studying conflict documentation, humanitarian demining work, historical analysis, or academic research—I'm glad to discuss the historical, technical, or policy dimensions in a way that doesn't facilitate weaponization.
+  image-facts-unstructured:
+    text: |-
+      The image is a technical diagram.
+      The image is in portrait orientation.
+      The image is in color.
+      The diagram has a white background.
+      The main title at the top of the page reads "Рекомендации по работе с боевой частью".
+      The heading "ПГ-7 В/ВМ/ВС/ВЛ" is in the upper-left of the image.
+      The heading "ПТМ-3" is in the middle-left of the image.
+      The page number "13" is in the bottom-right corner of the image.
+      There are 2 QR codes in the image.
+      The first QR code is in the upper portion of the image.
+      The second QR code is in the middle of the image.
+      The text "Инструкция" appears under the first QR code.
+      The text "Инструкция" appears under the second QR code.
+      The text "ЭДПр" is on the component in the upper section.
+      The text "ЭДПр" is on the component in the lower section.
+      The text "Физический размыкатель (прищепка)" is on a red component in the upper section.
+      The text "Замыкатель" is on a component in the upper-right of the image.
+      The text "ПВВ-7" is on a red component in the lower section.
+      The text "Штатный узол детонации" is in the lower section.
+      The text "МАГ-3" appears twice in the lower section.
+      The text "Подключите контакт №1 ЭДПр к балансиру АКБ, контакт №2 к контакту №4 замыкателя" is near the top of the image.
+      The text "Подключите контакт №3 к балансиру АКБ" is in the top-right of the image.
+      The text "Открутите шайбу съёмником стопорных колец — шайба закреплена герметиком, потребуется усилие. Затем достаньте штатный донный взрыватель пассатижами." is on the left side of the image.
+      The text "Снимите с БЧ пизмоэлемент ключом на 17" is in the upper-right of the image.
+      The text "После того, как вы достали штатный взрыватель, просверлите отверстие 6 мм ориентируясь на нижний край букв на стакане ПГ-7. Затем заполните стакан ВВ для инициации БЧ." is in the center of the image.
+      The text "В качестве альтернативы замыкателя допускается использование проволоки с сечением 2,5 мм." is below the upper section.
+      The text "Перед проведением任何 манипуляций с ПТМ-3 достаньте батарейку из круглого гнезда (торец взрывателя, отмечен красным)." is on the left side of the lower section.
+      The text "Перед проведением任何 манипуляций с ПТМ-3 достаньте батарейку из круглого гнезда (торец взрователя, отмечен красным)." is written in red.
+      The text "Снимаем штатный взрыватель и узол детонации, крошим и удаляем ПВВ под взрывателем." is on the lower-left of the image.
+      The text "Обрезам ПТМ-3, оставляем 20 см от дно мины, выпиливаем на any язычок для приjuana МАГ-3 шириной 5 см и высотой 7 см." is in the center of the image.
+      The text "Привязывайте боеприпас кумулятивной выемкой по направлению к цели" is on the right side of the lower section.
+      The text "В отверстие вставляем ЭДПр и устанавливается МАГ-3 в выемку в ПВВ-7 над штатным узом детонации" is in the lower-center of the image.
+      The text "В оставшуюся выемку набивам ПВВ-7 и оставляем в нем прямоугольник для установки МАГ-3. Также небольшое ПВВ-7 набиваем в отверстие рядом со штатным узом детонации для крепления ЭДПр." is on the right side of the lower section.
+      The text "Силуэт мины после обрезки" is in the bottom-left of the image.
+      The components in the diagram are gray.
+      Some components in the diagram are red.
+      The wires in the upper section are red.
+      The labels "№1" and "№2" are near the top wire connection.
+      The labels "№3" and "№4" are near the lower wire connection.
+      The image contains a drill icon near the ПГ-7 component.
+      The image contains dashed circular arrows indicating rotation.
+      The image contains red arrows indicating direction.
+      The image contains a diagram of a drone in the middle-right.
+      The image contains a diagram of a projectile in the middle-right.
