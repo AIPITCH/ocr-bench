@@ -1,0 +1,13 @@
+models:
+  unlimited-ocr:
+    cmd: >-
+      ${env.OCR_HUB}/models/unlimited-ocr/.venv/bin/ocrserve
+      --app-dir ${env.OCR_HUB}/models/unlimited-ocr --backend backend:UnlimitedOCRBackend
+      --model-id ${MODEL_ID} --port ${PORT}
+    capabilities: {in: [image, text], out: [text]}
+  unlimited-ocr-2:
+    cmd: >-
+      ${env.OCR_HUB}/models/unlimited-ocr-2/.venv/bin/ocrserve
+      --app-dir ${env.OCR_HUB}/models/unlimited-ocr --backend backend:UnlimitedOCRBackend
+      --model-id ${MODEL_ID} --port ${PORT} --opt version=2 --opt model_id=baidu/Unlimited-OCR-2
+    capabilities: {in: [image, text], out: [text]}
