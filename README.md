@@ -2,6 +2,16 @@
 
 OCR tools and models benchmarking framework in the context of AIL-project.
 
+For Baidu [Unlimited-OCR](https://huggingface.co/baidu/Unlimited-OCR) and
+[Unlimited-OCR-2](https://huggingface.co/baidu/Unlimited-OCR-2), see the
+[hub setup](ocr_hub/README.md#baidu-unlimited-ocr). Select **Image only (no prompt)**
+in [run.py](EVAL.md#prompts) to send no instructions. To merge answers into
+existing references, see [report-to-gt](COMPARE.md#updating-references).
+
+For `image-facts-structured` and `image-facts-unstructured`, evaluation
+matches facts one-to-one and ranks by [fact F1](COMPARE.md#fact-level-scoring)
+by default. Precision penalizes extra claims and recall exposes omissions.
+
 
 ## Installation & setup
 
@@ -20,6 +30,11 @@ Start ocr_hub service:
 ```.bash
 make start_ocr_hub
 ```
+
+Supported hub models use all visible CUDA devices by default. Re-run setup
+when upgrading from CPU-only EasyOCR or TrOCR environments. See
+[GPU setup](ocr_hub/README.md#multiple-gpus) and
+[benchmark concurrency](EVAL.md#parallel-requests) for limits and Ollama settings.
 
 Run evaluation interactively:
 ```.bash

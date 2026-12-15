@@ -91,6 +91,8 @@ reference model, or a report whose answers were corrected by hand):
 | `--iteration N` | iteration to take (default: the first successful one) |
 | `--draft` | mark the references `draft: true`, to be reviewed before use |
 | `--prompts`, `--files` | comma-separated filters |
+| `--update-existing` | replace changed references only for existing image/prompt pairs |
+| `--add-new` | add missing image/prompt pairs and any new prompt specifications |
 | `--force` | overwrite existing files |
 
 Each answer is parsed with the format of its prompt and written in the
@@ -101,7 +103,83 @@ are copied from the report, and the result is validated (exit code 1 on
 errors). It differs from `init-gt --from-model`, which always writes drafts
 and also creates empty skeletons for missing answers.
 
+### Updating references
+
+Use either flag or both. For example, to refresh only one prompt, then add
+missing answers from the supplied report:
+
+```bash
+./compare.py report-to-gt -f run_results/1797328387_run_results.json -o ground_truth/ --update-existing --prompts image-facts-unstructured
+./compare.py report-to-gt -f run_results/1797328387_run_results.json -o ground_truth/ --add-new
+```
+
+Both options use the same model, iteration, file and prompt filters as conversion.
+Only successful answers are merged. An update replaces the selected reference
+(including alternatives or a `same_as` link); use `--draft` to mark it for review.
+Missing or failed answers leave old references intact. Neither option can be
+combined with `--force`. Without a merge flag, the original overwrite rules apply.
+
+Use the generated directory layout or a single YAML file. Changed YAML files
+are re-serialized, so comments and formatting may be lost. Conflicting image
+hashes, prompt hashes or formats stop the merge before writing. Give a revised
+prompt a new name if its instructions have changed.
+
 ## Metrics
+
+### Fact-level scoring
+
+For `image-facts-unstructured` and `image-facts-structured`, the default
+ranking is **fact F1**, not whole-answer cosine. Other prompts, including
+`image-facts-json`, retain their previous scoring. Plugins are unchanged.
+
+1. Read each nonblank fact line as one unit. Plain sentences stay intact,
+   including semicolons and “while”. Structured lines are canonicalized as
+   `[CATEGORY] subject | attribute | value` before scoring.
+2. Embed distinct facts in batches with `embeddinggemma2_facts`. Repeated
+   facts share an embedding but still count as separate predictions.
+3. For each answer and reference, take the highest remaining cosine at or
+   above the threshold and remove both facts from consideration. Repeat
+   until no eligible pair remains. The default threshold is 0.5 after
+   rescaling (0.88 raw cosine with baseline 0.76).
+4. Precision is matches divided by predicted facts. Recall is matches
+   divided by reference facts. F1 is their harmonic mean. Two correct
+   predictions out of three reference facts give precision 1, recall 2/3
+   and F1 0.8. Repeating one of those predictions lowers precision to 2/3.
+
+When selected, BERTScore and SPICE use the **same matched pairs**. Sum
+their nonnegative pair precisions over all predictions and divide by the
+number of predictions; do the same for recall over all reference facts.
+Unmatched facts contribute zero. Recompute F1 from these two averages.
+No matches means zero; two empty fact lists score one. A semantic match
+does not guarantee the same number, color or other detail.
+
+`evaluate` always reads `image-facts-unstructured` answers as plain text,
+even if the run or ground truth declares `fact_json`. Reference parsing
+is unchanged. Only `image-facts-json` expects JSON among the facts prompts.
+
+To check coverage scoring, start the hub. Correct the bundled report's
+format in a copy for `report-to-gt`, then evaluate the original report:
+
+```bash
+jq '(.prompts[] | select(.name == "image-facts-unstructured") | .format) = "text"' \
+    run_results/1797328387_run_results.json > check-run.json
+./compare.py report-to-gt -f check-run.json -o check-facts.yml
+./compare.py evaluate -f run_results/1797328387_run_results.json -g check-facts.yml \
+    -o eval_results/ --prompts image-facts-unstructured,image-facts-structured \
+    -M embeddinggemma2_facts -s embeddinggemma2_facts.threshold=0.5
+```
+
+For a real benchmark use independently reviewed references, not the run
+being measured. When a file appears more than once, `report-to-gt` uses
+the first successful answer by default, while evaluation scores every answer.
+
+For these two prompts, selecting `embeddinggemma2` alone also uses the
+fact matcher. Selecting only BERTScore or SPICE adds the matcher automatically.
+Select `embeddinggemma2_facts` explicitly to tune its options. In mixed
+reports the whole-answer cosine column is blank for these two prompts.
+Use `sum_eval.py -f <comparison.json> -a` to see precision and recall too.
+
+### Metric reference
 
 | Metric | Measures | Values | Notes |
 |---|---|---|---|
@@ -145,7 +223,7 @@ Four files in the output directory:
 
 Aggregation: iterations are averaged per image first, then images are averaged
 per (prompt, model), so every image weighs the same whatever the number of
-iterations. Ranks are computed per prompt on the first metric's primary value
+iterations. Ranks are displayed per prompt using the first applicable metric's primary value
 (and stored for every metric in the JSON).
 
 ## Adding a metric

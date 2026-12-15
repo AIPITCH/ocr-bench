@@ -6,12 +6,63 @@ Models come from both Ollama (`ollama_url`, default `http://localhost:11434`) an
 ocr_hub (`ocr_hub_url`, default `http://localhost:11435`, i.e. ocr_hub's
 `ollama_api.py`); both URLs are set at the top of `run.py` and both
 instances must be reachable.
-ocr_hub models show up as `<model>@ocr_hub` (e.g. `teleocr:photo@ocr_hub`). Their
+ocr_hub models show up as `<model>@ocr_hub` (e.g. `teleocr:photo@ocr_hub`,
+`easyocr:json@ocr_hub`). The OCR-only ones (`indra-ocr`, `trocr-*`, `easyocr`) ignore the
+prompt and always answer text or markdown (JSON prompts are stored as text). Their
 VRAM usage is not reported (`null`).
 Text-only ocr_hub models (the `hy-mt3` translation model) are only offered for
 text input, the other ocr_hub models (OCR) only for image input. ocr_hub's
 `embeddinggemma2` module is not listed, and its `bertscore` and `spice` modules have
 the `comparison` capability, which `run.py` skips: all three are only used by `compare.py`.
+
+## Parallel requests
+
+`run.py` still tests one model at a time. For each model it submits independent
+file, prompt and iteration combinations concurrently, keeping the original
+report order. The model's `workers` field records the request limit, not the
+number of GPUs physically used. With parallel requests, individual timings
+overlap; compare throughput using the model's total `run_time_spent`.
+
+Each processing line starts with a random 32-bit ID, e.g. `[task 09fa27bc]`.
+The matching JSON result stores `"task_id": "09fa27bc"` as eight lowercase
+hex digits, including leading zeros. IDs are unique within a run across all models.
+Setup and model summaries have no task ID.
+
+```text
+[task 09fa27bc] Processing page.png with trocr-printed@ocr_hub (prompt: empty, iteration: 1/1)
+[task a73c4e10] Processing scan.png with trocr-printed@ocr_hub (prompt: empty, iteration: 1/1)
+[task 09fa27bc] Time spent on this image: 0:00:02.000456
+[task a73c4e10] Timeout!
+[task a73c4e10] Time spent on this image: 0:04:00.000123
+```
+
+- Hub: use the ready worker count from `/health`, or one for backends
+  that do not report it. See [multiple GPUs](ocr_hub/README.md#multiple-gpus).
+- Ollama: the client uses the local NVIDIA device count, limited by
+  `CUDA_VISIBLE_DEVICES`, or one if NVML is unavailable. Ollama controls
+  placement and parallel execution. For example, on a two-GPU server,
+  start the Ollama service with `OLLAMA_SCHED_SPREAD=1 OLLAMA_NUM_PARALLEL=2
+  ollama serve`. Lower parallelism if memory is tight. See
+  [Ollama server settings](https://github.com/ollama/ollama/blob/main/envconfig/config.go).
+- Use `./run.py --workers 1` for serial requests or `-w N` to cap concurrency.
+  This does not change how many model copies the server loads.
+
+## Inference timeouts
+
+`run.py` limits each Ollama or hub inference request to **240 seconds**
+by default. Partial response data does not restart the deadline. Time in
+the worker queue and model loading are separate (hub loading: 900 seconds).
+The hub proxy gets up to one second less to return a timeout within the
+client deadline. There is no extra client grace period.
+
+Set `OCR_HUB_TIMEOUT` to a positive integer in seconds to override the hub
+limit, e.g. `OCR_HUB_TIMEOUT=600 ./run.py`. Use `unset OCR_HUB_TIMEOUT`
+to restore four minutes if you previously exported a longer timeout.
+
+HTTP 504 is recorded as `timeout`; HTTP 502 remains an error. Tasks are
+not retried. A timeout closes the proxy's upstream request but may not stop
+GPU computation immediately. If a client disconnects early, the proxy
+discards the late response. Direct Ollama requests still use 240 seconds.
 
 ## Input
 
@@ -30,6 +81,12 @@ models and files; `-p|--all-prompts` selects them all (`./run.py -m -f -p` runs
 without any question). Each result records the prompt `name`; `extract_text.py` and
 `draw_bboxes.py` add it to their output file names.
 
+For images, select **Image only (no prompt)** on its own or alongside other
+prompts. The hub receives only an image part; Ollama receives the image with
+empty content. Reports keep the prompt ID `empty` from `prompts.yml`. If no
+blank prompt is configured, image mode adds one automatically. It is included
+once in `-p`. Text mode still uses the configured prompts.
+
 ## ocr-bench dependencies installation
 
 ```.bash
@@ -41,12 +98,10 @@ $ pip install -r requirements.txt
 
 ## ocr_hub setup and starting
 
-Download and untar llama-swap
+Run setup from the hub directory. It also downloads and extracts llama-swap.
 
 ```.bash
 cd ocr_hub
-wget https://github.com/mostlygeek/llama-swap/releases/download/v278/llama-swap_278_linux_amd64.tar.gz
-tar xvzf llama-swap_278_linux_amd64.tar.gz -C llama-swap llama-swap
 ```
 
 Optional, for the `hy-mt3` translation module only: install llama.cpp
@@ -92,6 +147,7 @@ type), or with all configured prompts:
   -m, --all-models      Select all available models
   -f, --all-files       Select all available files
   -p, --all-prompts     Select all available prompts
+  -w, --workers N       Limit concurrent requests per model (default: automatic)
 ```
 
 
@@ -122,3 +178,29 @@ similarity and fact-level precision / recall, BERTScore and SPICE, computed by o
 can also convert a run report into a ground truth (`report-to-gt`): see
 [COMPARE.md](COMPARE.md) for usage and [GROUND_TRUTH.md](GROUND_TRUTH.md) for
 the ground-truth format.
+
+
+## Evaluation summary
+
+`sum_eval.py` summarizes an evaluation report of `compare.py`
+(`eval_results/<id>_comparison.json`) on stdout, like `sum_result.py` does for a run
+report: evaluation overview (date, tool version, run reports, ground truth, failure
+handling, result counts), metrics (primary value, values, direction, range and the
+settings changing the scale: baseline rescaling, threshold, language, hub model),
+one ranking of the models per prompt (rank, samples, OK and format OK rates, mean
+time per image, mean ± std of every metric) and the mean rank of every model over
+the prompts (ranks, not scores, as scores of different prompts are not comparable).
+Ranks and counts are those of the report: filtering models or prompts does not
+recompute them. Ranking follows the first selected metric.
+```.bash
+$ ./sum_eval.py -f eval_results/1796738612_comparison.json
+```
+```
+  -f, --eval-file       Evaluation file to summarize
+  -m, --models          Comma-separated model names to keep (default: all)
+  -p, --prompts         Comma-separated prompt names to keep (default: all)
+  -s, --metrics         Comma-separated metric names to keep (default: all)
+  -a, --all-values      All values of each metric (e.g. precision, recall), not only the primary one
+  -w, --warnings        Also list warnings and failed or badly formatted samples
+  --md                  Markdown tables instead of plain text
+```

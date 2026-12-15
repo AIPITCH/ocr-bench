@@ -96,7 +96,15 @@ surrounding text if needed. Canonical text = item texts joined by line breaks.
 If no valid JSON is found the raw answer is compared and the result is flagged
 `format_ok: false`.
 
-### `fact_lines` (image-facts) and `fact_json` (image-facts-json)
+### One fact per line
+
+`image-facts-unstructured` uses `format: text` and a multiline `text: |`
+reference with one plain sentence per line. Explicit format declarations
+in reports and prompt specs follow the normal precedence rules below.
+`image-facts-structured` uses `format: fact_lines` and the `facts` list below.
+Both use [fact-level scoring](COMPARE.md#fact-level-scoring).
+
+### `fact_lines` (image-facts, image-facts-structured) and `fact_json` (image-facts-json)
 
 Both share the same reference schema, so one reference can serve both prompts
 through `same_as`.
@@ -125,6 +133,7 @@ For a prompt name, the format is the first one found in:
 2. the `format` key of the prompt in `prompts.yml` (copied into every run report),
 3. the built-in table: `json-bboxes: bbox_items`, `plain-text-ocr: text`,
    `image-description: text`, `image-facts: fact_lines`,
+   `image-facts-structured: fact_lines`, `image-facts-unstructured: text`,
    `image-facts-json: fact_json`, `empty: text`,
 4. `text`.
 
@@ -154,6 +163,11 @@ step, convert the run report instead (see COMPARE.md):
 ```bash
 ./compare.py report-to-gt -f run_results/1764686400_run_results.json -o ground_truth/ --model glm-ocr:latest
 ```
+
+To merge model answers without replacing whole files, use
+`report-to-gt --update-existing` for changed answers and/or `--add-new`
+for missing pairs. See [Updating references](COMPARE.md#updating-references).
+The image-only option in `run.py` uses the existing `empty` prompt ID.
 
 Without `--from-model`, `init-gt` writes empty references (and
 `empty: {same_as: plain-text-ocr}`). Existing files are never overwritten
