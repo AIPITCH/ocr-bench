@@ -10,9 +10,10 @@ dry_run:
 
 install: setup_ocr_hub
 
+llama_swap_version=283
 install_llama-swap:
-	@wget https://github.com/mostlygeek/llama-swap/releases/download/v278/llama-swap_278_linux_amd64.tar.gz -O ocr_hub/llama-swap_278_linux_amd64.tar.gz
-	@tar xvzf ocr_hub/llama-swap_278_linux_amd64.tar.gz -C ocr_hub/llama-swap llama-swap
+	@wget https://github.com/mostlygeek/llama-swap/releases/download/v${llama_swap_version}/llama-swap_${llama_swap_version}_linux_amd64.tar.gz -O ocr_hub/llama-swap_${llama_swap_version}_linux_amd64.tar.gz
+	@tar xvzf ocr_hub/llama-swap_${llama_swap_version}_linux_amd64.tar.gz -C ocr_hub/llama-swap llama-swap
 
 setup_ocr_hub:
 	@cd ocr_hub; ./setup.sh
@@ -25,6 +26,7 @@ clean_ocr_hub:
 	@rm -Rf ocr_hub/models/*/.venv
 	@rm -Rf ocr_hub/models/*/__pycache__
 	@rm -Rf ocr_hub/core/src/ocrserve/__pycache__
+	@rm -f ocr_hub/llama-swap/llama-swap ocr_hub/llama-swap*.tar.gz
 	@rm -Rf ocr_eval/metrics/__pycache__
 	@rm -Rf ocr_eval/__pycache__
 	@rm -Rf ocr_eval/plugins/__pycache__

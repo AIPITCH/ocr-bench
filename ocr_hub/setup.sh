@@ -3,15 +3,16 @@
 hub=$(pwd)
 
 pushd models
-for model in $(ls -1 | grep -v ^_); do
+for model in $(ls -1 | grep -v ^_ | grep -v disabled$); do
     pushd ${model}
     uv sync --no-active
     popd
 done
 popd
 
-wget https://github.com/mostlygeek/llama-swap/releases/download/v278/llama-swap_278_linux_amd64.tar.gz -O llama-swap_278_linux_amd64.tar.gz
-tar xvzf llama-swap_278_linux_amd64.tar.gz -C llama-swap llama-swap
+llama_swap_version=283
+wget https://github.com/mostlygeek/llama-swap/releases/download/v${llama_swap_version}/llama-swap_${llama_swap_version}_linux_amd64.tar.gz -O llama-swap_${llama_swap_version}_linux_amd64.tar.gz
+tar xvzf llama-swap_${llama_swap_version}_linux_amd64.tar.gz -C llama-swap llama-swap
 
 echo
 echo "Start the hub and the Ollama-style frontend with:"
