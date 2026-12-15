@@ -188,6 +188,8 @@ class SPICEBackend(Backend):
         import spacy
 
         self.config = {k: self.options.get(k, v) for k, v in self.load_config.items()}
+        if self.options.get("device", "auto") != "cpu" and self.options.get("gpu", True):
+            spacy.prefer_gpu()
         self.nlp = spacy.load(self.config["spacy_model"], exclude=["ner"])
         try:
             from nltk.corpus import wordnet

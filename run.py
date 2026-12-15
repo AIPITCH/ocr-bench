@@ -1,6 +1,11 @@
 #!/usr/bin/env python
 
-from ollama import Client
+from ollama import AsyncClient, Client
+import asyncio
+from concurrent.futures import ThreadPoolExecutor
+from threading import Lock
+import os
+import secrets
 from pathlib import Path
 from pprint import pprint as pp
 import sys
@@ -10,7 +15,7 @@ import datetime
 import itertools
 import requests
 import questionary
-from httpx import TimeoutException
+import httpx
 from hashlib import sha256
 from pynvml import *
 import base64
@@ -35,6 +40,9 @@ ollama_timeout = 240
 ollama_loader_timeout = 120
 
 ocr_hub_url = "http://localhost:11435"
+ocr_hub_timeout = int(os.environ.get("OCR_HUB_TIMEOUT", 240))
+if ocr_hub_timeout < 1:
+    sys.exit("OCR_HUB_TIMEOUT must be a positive number of seconds")
 ocr_hub_loader_timeout = 900  # first start may download weights from Hugging Face
 ocr_hub_suffix = "@ocr_hub"   # appended to ocr_hub model names
 hub_text_only = set()         # hub models with text input only (filled by get_ocr_hub_models)
@@ -121,7 +129,7 @@ def supports_input(model: dict, input_type: str) -> bool:
     return 'completion' in model.get('capabilities', ['completion'])
 
 
-def hub_chat(model_name: str, prompt: str, image: Path):
+async def hub_chat(model_name: str, prompt: str, image: Path):
     content = []
     if image is not None:   # text input: the file content is already in the prompt
         mime = mimetypes.guess_type(str(image))[0] or "image/png"
@@ -129,12 +137,16 @@ def hub_chat(model_name: str, prompt: str, image: Path):
             mime, base64.b64encode(Path(image).read_bytes()).decode())}}]
     if prompt.strip():
         content.append({"type": "text", "text": prompt})
-    response = requests.post(ocr_hub_url + "/v1/chat/completions", timeout = ollama_timeout, json = {
-        "model": hub_id(model_name),
-        "messages": [{"role": "user", "content": content}],
-        "temperature": 0,
-        "seed": 42,
-    })
+    async with httpx.AsyncClient(timeout = httpx.Timeout(ocr_hub_timeout, connect = 10)) as client:
+        response = await client.post(ocr_hub_url + "/v1/chat/completions",
+                                     headers = {"X-OCR-Hub-Timeout": str(max(1, ocr_hub_timeout - 1))}, json = {
+            "model": hub_id(model_name),
+            "messages": [{"role": "user", "content": content}],
+            "temperature": 0,
+            "seed": 42,
+        })
+    if response.status_code == 504:
+        raise requests.Timeout("OCR hub inference timed out")
     response.raise_for_status()
     body = response.json()
     # same shape as the ollama client's response (response.message.content)
@@ -165,9 +177,13 @@ def get_list_of_files(samples_dir: str, extensions: list) -> list:
     return files
 
 
-def get_prompts(prompts_file: str) -> list:
+def get_prompts(prompts_file: str, input_type: str) -> list:
     with open(prompts_file) as f:
         prompts = yaml.safe_load(f) or []
+    if input_type == 'image' and not any(p['prompt'] == "" for p in prompts):
+        if any(p['name'] == 'empty' for p in prompts):
+            sys.exit("The prompt name 'empty' is reserved for image-only input")
+        prompts.append({'name': 'empty', 'format': 'text', 'prompt': ""})
     if len(prompts) < 1:
         print("\nNo prompts available, exiting...")
         sys.exit(1)
@@ -212,17 +228,13 @@ def convert_pdfs(files: list, zoom_factor: int) -> list:
     return files
 
 
-def get_ollama_clients() -> list:
-    return [
-            Client(
-                host = ollama_url,
-                timeout = ollama_timeout
-            ),
-            Client(
-                host = ollama_url,
-                timeout = ollama_loader_timeout
-            )
-    ]
+async def chat(model_name, content, images):
+    if is_hub_model(model_name):
+        return await hub_chat(model_name, content, images[0] if images else None)
+    async with AsyncClient(host = ollama_url, timeout = ollama_timeout) as client:
+        return await client.chat(model = model_name, messages = [
+            {'role': 'user', 'content': content, 'images': images, 'temperature': 0, 'seed': 42}
+        ])
 
 
 def unload_models(model_to_keep: str, loader: Client) -> None:
@@ -241,17 +253,19 @@ def unload_models(model_to_keep: str, loader: Client) -> None:
             already_found = True
 
 
-def load_model(model_name: str, loader: Client) -> (datetime.datetime, int):
+def load_model(model_name: str, loader: Client):
     model_load_begin_time = datetime.datetime.now()
     if is_hub_model(model_name):
         # llama-swap starts the model and answers once its /health is OK
-        requests.get("{}/upstream/{}/health".format(ocr_hub_url, hub_id(model_name)),
-                     timeout = ocr_hub_loader_timeout).raise_for_status()
-        return datetime.datetime.now() - model_load_begin_time, None
+        response = requests.get("{}/upstream/{}/health".format(ocr_hub_url, hub_id(model_name)),
+                                timeout = ocr_hub_loader_timeout)
+        response.raise_for_status()
+        workers = response.json().get('workers', 1) if response.text.lstrip().startswith('{') else 1
+        return datetime.datetime.now() - model_load_begin_time, None, workers
     loader.generate(model = model_name, prompt = "")
     model_load_time_spent = datetime.datetime.now() - model_load_begin_time
     ps = loader.ps()
-    return model_load_time_spent, ps['models'][0].size_vram
+    return model_load_time_spent, ps['models'][0].size_vram, 1
 
 
 def write_results(results: dict) -> None:
@@ -265,8 +279,12 @@ def write_results(results: dict) -> None:
         print("\nNo results to save")
 
 
-def pynvml_init() -> None:
-    nvmlInit()
+def pynvml_init() -> int:
+    try:
+        nvmlInit()
+    except NVMLError as e:
+        print("NVML unavailable: {}".format(e))
+        return 1
     print("Nvidia driver Version: {}".format(nvmlSystemGetDriverVersion()))
     print("Available device(s):")
     deviceCount = nvmlDeviceGetCount()
@@ -275,9 +293,14 @@ def pynvml_init() -> None:
         info = nvmlDeviceGetMemoryInfo(handle)
         print('\tDevice {} : {} /Total mem: {:.2f}GB /Used mem: {:.2f}GB /Free mem: {:.2f}GB'.format(i, nvmlDeviceGetName(handle), info.total/pow(1024,3), info.used/pow(1024,3), info.free/pow(1024,3)))
     print()
+    visible = os.environ.get('CUDA_VISIBLE_DEVICES')
+    if visible is not None:
+        deviceCount = min(deviceCount, len(visible.split(',')))
+    return max(1, deviceCount)
 
 
 parser = argparse.ArgumentParser()
+parser.add_argument("-w", "--workers", type = int, help = "Limit concurrent requests per model (default: automatic)")
 parser.add_argument("-d", "--dry-run", help = "Dry run, only list files & models", action = "store_true")
 parser.add_argument("-m", "--all-models", help = "Select all models", action = "store_true")
 parser.add_argument("-f", "--all-files", help = "Select all files", action = "store_true")
@@ -285,12 +308,14 @@ parser.add_argument("-p", "--all-prompts", help = "Select all prompts", action =
 parser.add_argument("-t", "--input", help = "Input type: image or text (default: asked, image for dry run or -m -f -p)", choices = input_types)
 parser.add_argument("-i", "--iterations", help = "Number of times each model is run (default: 1)", nargs='?', const=1, type=int)
 args = parser.parse_args()
+if args.workers is not None and args.workers < 1:
+    parser.error("--workers must be positive")
 
 iterations = 1
 if args.iterations:
     iterations = args.iterations
 
-chat_client, loader = get_ollama_clients()
+loader = Client(host = ollama_url, timeout = ollama_loader_timeout)
 
 results = {}
 def main() -> int:
@@ -301,13 +326,12 @@ def main() -> int:
     if len(models) < 1:
         print("\nNo models available, exiting...")
         sys.exit(1)
-    prompts = get_prompts(prompts_file)
 
     print("########")
     if ollama_version:
         print("Ollama version: {}".format(ollama_version))
     print("ocr_hub: {}".format(ocr_hub_url))
-    pynvml_init()
+    ollama_workers = pynvml_init()
 
     if args.dry_run:
         print("Dry run mode...\n")
@@ -315,6 +339,7 @@ def main() -> int:
     input_type = args.input
     if not input_type:
         input_type = 'image'
+    prompts = get_prompts(prompts_file, input_type)
 
     models = [model for model in models if supports_input(model, input_type)]
     if len(models) < 1:
@@ -360,7 +385,8 @@ def main() -> int:
     if not args.all_prompts and not args.dry_run:
         selected_prompts = questionary.checkbox(
             "Select prompts:",
-            choices=[prompt['name'] for prompt in prompts],
+            choices=[questionary.Choice("Image only (no prompt)", value=p['name'])
+                     if input_type == 'image' and p['prompt'] == "" else p['name'] for p in prompts],
         ).ask()
         prompts = [prompt for prompt in prompts if prompt['name'] in selected_prompts]
         if len(prompts) < 1:
@@ -381,65 +407,83 @@ def main() -> int:
     results["models"] = models
     results["prompts"] = prompts
     results["results"] = []
+    log_lock = Lock()
+    task_ids = set()
+
+    def new_task_id():
+        task_id = secrets.token_hex(4)
+        while task_id in task_ids:
+            task_id = secrets.token_hex(4)
+        task_ids.add(task_id)
+        return task_id
+
     for model in models:
         model_name = model['model']
         unload_models(model_name, loader)
         sys.stdout.write("\nLoading " + model_name + " ...")
-        model_load_time_spent, vram_usage = load_model(model_name, loader)
+        model_load_time_spent, vram_usage, hub_workers = load_model(model_name, loader)
         sys.stdout.write("done")
         sys.stdout.write("\n{} loaded in {}\n".format(model_name, model_load_time_spent))
         model_begin_time = datetime.datetime.now()
-        for iteration, prompt in itertools.product(range(1, iterations + 1), prompts):
-            for file in files:
-                current_result = {'model': model_name, 'vram_usage': vram_usage, 'file': file['path'].name, 'prompt': prompt['name'], 'iteration': iteration}
-                print("Processing " + file['path'].name + " with " + model_name + " (prompt: {}, iteration: {}/{})".format(prompt['name'], iteration, iterations))
-            
-                current_result['status'] = 'ok'
-                image_begin_time = datetime.datetime.now()
-                current_result['start_time'] = image_begin_time.strftime('%Y/%m/%d %H:%M:%S.%f')
-                try:
-                    content, images = prompt['prompt'], [file['path']]
-                    if input_type == 'text':
-                        content, images = prompt['prompt'] + "\n\n" + file['path'].read_text(), []
-                    if is_hub_model(model_name):
-                        response = hub_chat(model_name, content, images[0] if images else None)
-                        if response.ocr:
-                            current_result['ocr_hub_response'] = response.ocr
-                    else:
-                        response = chat_client.chat(
-                            model = model_name,
-                            messages = [
-                                {
-                                    'role': 'user',
-                                    'content': content,
-                                    'images': images,
-                                    'temperature': 0,
-                                    'seed': 42
-                                }
-                            ],
-                        )
-                except (TimeoutException, requests.Timeout):
-                    print("Timeout!")
-                    current_result['status'] = 'timeout'
-                except Exception as e:
-                    print("Error!")
-                    current_result['status'] = 'error'
-                    current_result['error_message'] = repr(e)
-    
-                image_time_spent = datetime.datetime.now() - image_begin_time
-                print("Time spent on this image: ", image_time_spent)
-                current_result['image_time_spent'] = image_time_spent.total_seconds()
-                if current_result['status'] == 'ok':
-                    try:
-                        json_response = json.loads(response.message.content)
-                        current_result['model_response'] = json_response
-                        items = json_response['items']
-                        model_response_bboxes = [ item['bbox'] for item in items ]
-                    except:
-                        print("No valid JSON structure found in response")
-                        current_result['model_response'] = response.message.content
 
-                results['results'].append(current_result)
+        def process(job):
+            task_id, (iteration, prompt, file) = job
+
+            def log(message):
+                with log_lock:
+                    for line in message.splitlines():
+                        print("[task {}] {}".format(task_id, line))
+
+            current_result = {'task_id': task_id, 'model': model_name, 'vram_usage': vram_usage, 'file': file['path'].name, 'prompt': prompt['name'], 'iteration': iteration}
+            log("Processing " + file['path'].name + " with " + model_name + " (prompt: {}, iteration: {}/{})".format(prompt['name'], iteration, iterations))
+
+            current_result['status'] = 'ok'
+            image_begin_time = datetime.datetime.now()
+            current_result['start_time'] = image_begin_time.strftime('%Y/%m/%d %H:%M:%S.%f')
+            try:
+                content, images = prompt['prompt'], [file['path']]
+                if input_type == 'text':
+                    content, images = prompt['prompt'] + "\n\n" + file['path'].read_text(), []
+                # A socket read timeout alone restarts whenever more data arrives.
+                timeout = ocr_hub_timeout if is_hub_model(model_name) else ollama_timeout
+                response = asyncio.run(asyncio.wait_for(chat(model_name, content, images), timeout))
+                if is_hub_model(model_name) and response.ocr:
+                    current_result['ocr_hub_response'] = response.ocr
+            except (asyncio.TimeoutError, httpx.TimeoutException, requests.Timeout):
+                log("Timeout!")
+                current_result['status'] = 'timeout'
+            except Exception as e:
+                log("Error!")
+                current_result['status'] = 'error'
+                current_result['error_message'] = repr(e)
+
+            image_time_spent = datetime.datetime.now() - image_begin_time
+            log("Time spent on this image: {}".format(image_time_spent))
+            current_result['image_time_spent'] = image_time_spent.total_seconds()
+            if current_result['status'] == 'ok':
+                try:
+                    json_response = json.loads(response.message.content)
+                    current_result['model_response'] = json_response
+                    items = json_response['items']
+                    model_response_bboxes = [ item['bbox'] for item in items ]
+                except:
+                    log("No valid JSON structure found in response")
+                    current_result['model_response'] = response.message.content
+
+            return current_result
+
+        combinations = itertools.product(range(1, iterations + 1), prompts, files)
+        jobs = ((new_task_id(), job) for job in combinations)
+        workers = hub_workers if is_hub_model(model_name) else ollama_workers
+        if args.workers:
+            workers = min(workers, args.workers)
+        model['workers'] = workers
+        print("Parallel requests: {}".format(workers))
+        pool = ThreadPoolExecutor(max_workers = workers)
+        try:
+            results['results'].extend(pool.map(process, jobs))
+        finally:
+            pool.shutdown(cancel_futures = True)
 
         model_time_spent = datetime.datetime.now() - model_begin_time
         print("Time spent running this model: ", model_time_spent)

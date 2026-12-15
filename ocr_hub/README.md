@@ -7,10 +7,11 @@ client (OpenAI SDK, curl, Open WebUI...)
 llama-swap :8080 ── starts / stops model processes on demand, routes on "model"
    ├─ indra-ocr      models/indra-ocr/.venv   (onnxruntime, CPU)
    ├─ trocr-*        models/trocr/.venv       (torch + transformers 4.x)
+   ├─ easyocr[:json] models/easyocr/.venv     (EasyOCR, torch, CUDA or CPU)
    ├─ teleocr[-vllm] models/teleocr/.venv     (torch 2.8, transformers 4.57, vllm 0.11)
    ├─ embeddinggemma2 models/embeddinggemma2/.venv  (sentence-transformers 6, /v1/embeddings)
    ├─ bertscore      models/bertscore/.venv   (torch + transformers 5, /v1/compare)
-   ├─ spice          models/spice/.venv       (spaCy + NLTK WordNet, CPU, /v1/compare)
+   ├─ spice          models/spice/.venv       (spaCy + NLTK WordNet, optional CUDA, /v1/compare)
    └─ hy-mt3         llama.cpp (`llama serve`), no venv  (translation, GGUF)
 ```
 
@@ -30,7 +31,10 @@ core/                     ocrserve: OpenAI-compatible server + Backend base clas
 models/
   indra-ocr/   pyproject.toml + backend.py   (datalab-to/indra-ocr)
   teleocr/     pyproject.toml + backend.py   (XingChen-AGI/TeleOCR)
+  unlimited-ocr/   shared backend + Transformers 4.57.1 environment
+  unlimited-ocr-2/ Transformers 4.52.1 environment for the second checkpoint
   trocr/       pyproject.toml + backend.py   (any VisionEncoderDecoder STR model)
+  easyocr/     pyproject.toml + backend.py   (JaidedAI/EasyOCR, detection + recognition)
   embeddinggemma2/  pyproject.toml + backend.py   (google/embeddinggemma-2, text embeddings)
   bertscore/   pyproject.toml + backend.py   (BERTScore, text comparison)
   spice/       pyproject.toml + backend.py   (SPICE, text comparison)
@@ -59,7 +63,6 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 
 # 2. environments (one .venv per model folder)
 ./setup.sh                 # all
-./setup.sh indra-ocr       # just one
 
 # 3. run
 export OCR_HUB=$PWD
@@ -86,7 +89,67 @@ Ollama way (each model with its `capabilities`: `vision` unless declared text-on
 forwarded unchanged to llama-swap, so clients need only this one URL.
 
 The TeleOCR env needs Linux + an NVIDIA GPU (TeleOCR pins torch 2.8 / vllm 0.11 and
-Python < 3.13). Indra OCR and TrOCR run on CPU.
+Python < 3.13). Indra OCR uses its CPU ONNX pipeline.
+
+## Multiple GPUs
+
+With two or more visible CUDA devices, `ocrserve` starts a separate copy of
+the active model on each device. Each process sees only its assigned GPU.
+This increases throughput for independent work, not the memory available
+to a single model. A single image is not split across GPUs. If a copy
+cannot load, the hub logs the failure and uses the remaining workers.
+With one GPU or none, the original single-process backend is used.
+
+- **EasyOCR, TrOCR, TeleOCR and both Unlimited-OCR versions:** requests and
+  documents (including rasterized PDF pages) go to available workers. TrOCR
+  and EasyOCR now use the default PyTorch wheels and retain CPU fallback.
+  After upgrading, run `uv sync --project models/easyocr` and
+  `uv sync --project models/trocr` from this directory and restart the hub.
+- **EmbeddingGemma 2 and BERTScore:** batches are split across workers and
+  returned in input order. BERTScore IDF uses the full reference set. Set
+  `embeddinggemma2_facts.batch_size` or `embeddinggemma2.batch_size` in
+  `../compare_metrics.yml` at least as high as the GPU count to feed all workers.
+- **SPICE:** the default is CPU. For GPU dependency parsing, after setup run
+  `uv sync --project models/spice --extra cuda12` or use `--extra cuda13`
+  for the matching CUDA installation, then restart. The parser uses
+  [spaCy GPU support](https://spacy.io/usage); WordNet and tuple scoring stay on CPU.
+- **Indra OCR:** the bundled CPU-only backend is unchanged.
+
+To select GPUs, start the hub with e.g. `CUDA_VISIBLE_DEVICES=0,2 ./start.sh`.
+Use a single ID to load only one copy. Explicit device choices such as
+`--opt device=cpu` (where supported) and EasyOCR's `--opt gpu=false` disable
+replication. The backend's `/health` response reports the request capacity
+as `workers`. See [run.py concurrency](../EVAL.md#parallel-requests).
+
+## Baidu Unlimited-OCR
+
+From `ocr_hub/`, run `./setup.sh` then `./start.sh`. The routes in
+`llama-swap/models.d/unlimited-ocr.yaml` start the same backend in two
+separate environments. Both use CUDA with bfloat16 and load Hugging Face
+custom code (`trust_remote_code=True`). See the model cards for
+[Unlimited-OCR](https://huggingface.co/baidu/Unlimited-OCR) and
+[Unlimited-OCR-2](https://huggingface.co/baidu/Unlimited-OCR-2).
+
+```bash
+python client_example.py unlimited-ocr scan.png
+python client_example.py unlimited-ocr-2 report.pdf
+```
+
+In `../run.py -t image`, select `unlimited-ocr@ocr_hub` or
+`unlimited-ocr-2@ocr_hub`. **Image only (no prompt)** sends no instructions:
+the backend supplies only the required image markers. For a prompted run,
+use e.g. `document parsing.` for v1 or `Multi page parsing.` for v2.
+PDFs are rasterized and processed one page at a time (default 200 dpi).
+
+Both versions default to 4096 new tokens per page. Unlimited-OCR-2 uses
+the page-count guard only for `Multi page parsing.`. For custom prompts
+and image-only requests it can stop without generating a page marker.
+
+The bundled base configuration lists Indra, EasyOCR, TrOCR and TeleOCR.
+If you already have a custom hub, keep its configuration and add the new
+YAML fragment to its models directory. Include both IDs in your GPU group
+if you use explicit groups. Other optional routes shown here require your
+own configuration.
 
 ## Use
 
@@ -97,6 +160,7 @@ python client_example.py teleocr report.pdf
 python client_example.py teleocr:photo phone_picture.jpg
 python client_example.py teleocr:table table_crop.png
 python client_example.py trocr-printed word1.png word2.png
+python client_example.py easyocr street_sign.jpg
 ```
 
 Request format = standard OpenAI chat:
@@ -124,6 +188,7 @@ client.chat.completions.create(
 |---|---|
 | `indra-ocr:json` | lines + boxes + layout blocks |
 | `indra-ocr:math` | LaTeX for math lines |
+| `easyocr:json` | lines + boxes + confidences |
 | `teleocr:photo` | Segmentation layout (camera, curved pages) |
 | `teleocr:table` / `:formula` / `:line` | skip layout; whole image is one table / formula / text line |
 
@@ -136,10 +201,34 @@ Made with llama-swap `filters.setParamsByID`, which replaces the request's `ocr_
 | indra-ocr | `threads`, `model_dir`, defaults for request keys | `format` md/text/json, `mode` auto/ocr/text, `math`, `furniture`, `image_ocr`, `dpi`, `max_pages`, `password` |
 | teleocr | `model_id`, `engine` transformers/vllm, `device`, `dtype`, `attn`, `gpu_memory_utilization`, `max_model_len` | `layout_mode` Detection/Segmentation/Region, `task` text/table/equation/code/seal/char, `drop_paratext`, `format` md/json, `max_new_tokens`, `dpi` |
 | trocr | `model_id`, `device`, `dtype` | `num_beams`, `max_new_tokens` |
+| unlimited-ocr / unlimited-ocr-2 | `model_id`, `version` | `max_new_tokens`, `dpi` |
+| easyocr | `gpu` auto/true/false, `model_dir`, defaults for request keys | `langs` (e.g. `fr,de,en`), `format` text/json, `paragraph`, `decoder` greedy/beamsearch/wordbeamsearch, `beam_width`, `min_conf`, `dpi` |
+
+Set a positive generation limit with `--opt max_new_tokens=1024` or
+`ocr_options.max_new_tokens`. Chat requests also accept `max_completion_tokens`
+or `max_tokens`; an explicit OCR option takes precedence. TrOCR defaults to
+64 new tokens per image and TeleOCR to 2048 per layout pass and per region.
+These limits can truncate output and do not replace the request timeout.
+
+`easyocr` ([JaidedAI/EasyOCR](https://github.com/JaidedAI/EasyOCR), Apache 2.0) detects
+words with CRAFT and reads them with a CRNN per language group (80+ languages); its
+weights are downloaded to `~/.EasyOCR/model` (`--opt model_dir=...`): the detector and the
+recognizer of the default `langs` on the first start, the recognizer of another script
+on its first request. The backend groups the detected boxes into text lines (top to
+bottom, left to right).
+
+`langs` is a comma separated list of [EasyOCR language codes](https://www.jaided.ai/easyocr/)
+(default `en`, set with `--opt langs=...` or per request). All the languages of a list
+must share one recognizer (Latin, Cyrillic, Arabic, Devanagari...; most also accept `en`;
+some, like `ja`, `ko`, `th` or `ch_sim`, only with `en`); an unknown or incompatible list
+gives HTTP 400. One reader is kept per list (up to 4), so several lists share the process.
+A fixed list can get its own alias in `llama-swap/config.yaml` (commented example
+`easyocr:fr`), which `run.py` then offers as `easyocr:fr@ocr_hub`. GPU detection
+is automatic; use `--opt gpu=false` to force CPU.
 
 ## Text modules (not OCR)
 
-All three are in the `gpu` group.
+The three comparison modules are loaded on demand.
 
 ### `embeddinggemma2`: text embeddings
 
@@ -200,7 +289,7 @@ matched by lemma or WordNet synonym: precision, recall, F1) in its own env, on
 scene-graph merging, tuple matching, F-score and tuple subsets, but spaCy instead of
 Stanford CoreNLP 3.6.0 for the dependency parse and NLTK's WordNet 3.0 instead of
 Meteor 1.5's for the synonyms, so scores are close to (Pearson 0.95 on SPICE's test set),
-not identical to, the Java ones. It runs on CPU (in the `cpu` group). The spaCy model
+not identical to, the Java ones. It runs on CPU unless GPU parsing is enabled. The spaCy model
 (`en_core_web_lg`) is a dependency in `pyproject.toml`; WordNet is downloaded into the
 venv on the first start.
 
@@ -245,7 +334,7 @@ curl localhost:8080/v1/chat/completions -H 'Content-Type: application/json' -d '
 1. `cp -r models/_template models/<name>`
 2. In `pyproject.toml`, pin exactly what the model card needs (transformers, torch, timm,
    custom package...). If it needs a specific torch/CUDA build, add a `[[tool.uv.index]]`
-   like `models/trocr/pyproject.toml` does.
+   for the appropriate wheels.
 3. In `backend.py`, implement `load()` (weights) and `ocr()` (images in, `Page`s out).
    PDFs are rasterized for you unless `accepts_pdf = True`.
    (An embedding model implements `embed()` instead, see `models/embeddinggemma2`; a
@@ -269,8 +358,8 @@ a backend. Point a llama-swap entry at `vllm serve` from its own env (example in
   weights are ready, and llama-swap queues requests meanwhile. If loading fails, the
   process exits so llama-swap reports the error right away
   (`OCRSERVE_KEEP_ALIVE_ON_ERROR=1` keeps it alive for debugging).
-- Inference is serialized per process (`--max-concurrency 1`) because most HF models
-  aren't thread-safe. For throughput, use the vLLM engine or run more entries.
+- Inference is serialized per GPU worker. Use `--max-concurrency 1` to
+  accept only one request at a time across the backend.
 - Security: remote URLs are fetched (`OCRSERVE_ALLOW_REMOTE_URLS=0` disables that), and
   local `file://` paths are off unless `OCRSERVE_ALLOW_LOCAL_FILES=1`. Model servers bind
   to 127.0.0.1. Set `apiKeys:` in config.yaml before exposing port 8080.

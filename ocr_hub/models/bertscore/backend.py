@@ -300,7 +300,7 @@ class BERTScoreBackend(Backend):
         self._truncated = 0
         refs = sorted(set(references))
         cands = sorted(set(candidates), key=len, reverse=True)
-        idf = self._idf(refs) if self.config["idf"] else None
+        idf = self._idf(options.get("_idf_refs", refs)) if self.config["idf"] else None
         ref_emb = self._embed(refs)
         by_cand: dict[str, list[int]] = {}
         for i, c in enumerate(candidates):

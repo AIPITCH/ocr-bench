@@ -28,7 +28,7 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--model-id", default=None, help="id reported by /v1/models (use llama-swap's ${MODEL_ID})")
     p.add_argument("--host", default="127.0.0.1")
     p.add_argument("--port", type=int, default=int(os.environ.get("PORT", 8000)))
-    p.add_argument("--max-concurrency", type=int, default=1, help="parallel inferences inside this process")
+    p.add_argument("--max-concurrency", type=int, help="parallel requests (default: one per GPU worker)")
     p.add_argument("--opt", action="append", type=_parse_opt, default=[], help="backend option KEY=VALUE (repeatable)")
     p.add_argument("--log-level", default="info")
     a = p.parse_args(argv)
@@ -39,10 +39,12 @@ def main(argv: list[str] | None = None) -> None:
     cls = getattr(importlib.import_module(mod_name), cls_name)
     backend = cls(**dict(a.opt))
 
+    from .gpu import gpu_backend
     from .server import create_app
     import uvicorn
 
-    app = create_app(backend, a.model_id or backend.name, a.max_concurrency)
+    backend = gpu_backend(backend)
+    app = create_app(backend, a.model_id or backend.name, a.max_concurrency or len(getattr(backend, "devices", [0])))
     uvicorn.run(app, host=a.host, port=a.port, log_level=a.log_level)
 
 

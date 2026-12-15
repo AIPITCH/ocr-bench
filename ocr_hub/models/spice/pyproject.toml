@@ -9,7 +9,12 @@ dependencies = [
     "nltk",                # WordNet 3.0 synsets (replaces Meteor's), downloaded on first start
 ]
 
+[project.optional-dependencies]
+cuda12 = ["cupy-cuda12x"]
+cuda13 = ["cupy-cuda13x"]
+
 [tool.uv]
+conflicts = [[{ extra = "cuda12" }, { extra = "cuda13" }]]
 package = false
 
 [tool.uv.sources]

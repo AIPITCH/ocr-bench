@@ -1,5 +1,6 @@
 # Metric selection and options for ./compare.py evaluate -c compare_metrics.yml
-# Metrics run in the order given here (the first one is used for rankings).
+# Rankings use the first applicable metric. For image-facts-structured and
+# image-facts-unstructured, fact matching replaces whole-answer cosine.
 # Every option can also be overridden on the command line: -s bertscore.idf=true
 
 metrics:
@@ -11,7 +12,7 @@ metrics:
     batch_size: 8
     rescale_with_baseline: true     # (cosine - baseline) / (1 - baseline): unrelated texts ~0, identical 1
     baseline: 0.76                  # mean cosine of unrelated texts (this model, STS prompt, 768 dims)
-  embeddinggemma2_facts:      # same ocr_hub module: facts matched one-to-one in embedding space
+  embeddinggemma2_facts:      # also aligns facts for BERTScore and SPICE on these two prompts
     hub_url: http://127.0.0.1:8080
     model: embeddinggemma2
     prompt_name: STS

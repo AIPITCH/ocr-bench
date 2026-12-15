@@ -84,13 +84,14 @@ def render_markdown(data: dict) -> str:
 
     out += ["## Results by prompt", "",
             "Scores are averaged over iterations per image, then over images (± = standard deviation "
-            "across images). Ranking uses the first metric's primary value.", ""]
-    first = metrics[0] if metrics else None
+            "across images). Ranking uses the first applicable metric's primary value.", ""]
     order = [p for r in inp["run_reports"] for p in r["prompts"]]       # prompts.yml order
     prompts = sorted({r["prompt"] for r in data["summary"]},
                      key=lambda p: (order.index(p) if p in order else len(order), p))
     for prompt in prompts:
         rows = [r for r in data["summary"] if r["prompt"] == prompt]
+        metrics = [m for m in data["metrics"] if any(m["name"] in r["scores"] for r in rows)]
+        first = metrics[0] if metrics else None
         if first:
             rows.sort(key=lambda r: r.get("rank", {}).get(first["name"], 10 ** 6))
         out += ["### {}".format(prompt), "",
@@ -228,7 +229,6 @@ def _table(head: list[str], rows: list[str], sortable: bool = True) -> str:
 def render_html(data: dict) -> str:
     """Standalone HTML page (no external resources): the Markdown report plus colours, sorting and samples."""
     metrics = data["metrics"]
-    first = metrics[0] if metrics else None
     inp, c, st = data["inputs"], data["counts"], data["settings"]
     order = [p for r in inp["run_reports"] for p in r["prompts"]]       # prompts.yml order
     prompts = sorted({r["prompt"] for r in data["summary"]},
@@ -272,10 +272,12 @@ def render_html(data: dict) -> str:
                        "<th>Range</th>", '<th class="l">Settings</th>'], rows, sortable=False))
 
     out.append("<h2>Results by prompt</h2><p>Scores are averaged over iterations per image, then over images "
-               "(± = standard deviation across images). Ranking uses the first metric's primary value. "
+               "(± = standard deviation across images). Ranking uses the first applicable metric's primary value. "
                "Click a column header to sort.</p>")
     for prompt in prompts:
         rows = [r for r in data["summary"] if r["prompt"] == prompt]
+        metrics = [m for m in data["metrics"] if any(m["name"] in r["scores"] for r in rows)]
+        first = metrics[0] if metrics else None
         if first:
             rows.sort(key=lambda r: r.get("rank", {}).get(first["name"], 10 ** 6))
         out.append('<h3 id="p-{0}">{0}</h3><p>Format <code>{1}</code>, {2} image(s) with ground truth.</p>'.format(

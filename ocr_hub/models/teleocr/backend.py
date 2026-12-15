@@ -19,7 +19,7 @@ Per request (`ocr_options`), defaults can also be set as CLI options:
   task=text                       Region mode: text | table | equation | code | seal | char
   drop_paratext=true              drop headers, footers, page numbers, margin notes
   format=md                       md | json (json adds the block list in `ocr.pages[].extra`)
-  max_new_tokens=2048             generation cap per region
+  max_new_tokens=2048             generation cap per layout pass and per region
 """
 
 from __future__ import annotations
@@ -102,7 +102,7 @@ class TeleOCRBackend(Backend):
 
         if mode not in self.LP:
             raise ValueError("layout_mode must be Detection, Segmentation or Region")
-        raw = vlm.predict(helper.prepare_for_layout(image), self.LP[mode], self._params("layout", max(1024, max_new)))
+        raw = vlm.predict(helper.prepare_for_layout(image), self.LP[mode], self._params("layout", max_new))
         blocks = helper.parse_layout_output(raw)
         if not blocks:
             return []

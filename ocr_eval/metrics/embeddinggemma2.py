@@ -56,6 +56,7 @@ BASELINE = 0.76  # mean cosine of unrelated texts (google/embeddinggemma-2, STS 
 FACT_SPLIT = (r"\n+|(?:(?<=\w{3}[.!?])|" r'(?<=[)"»*][.!?]))\s+(?=\W*[A-Z\u0400-\u042f\d])'   # not after Dr. / г.
               r"|\s*;\s*|,?\s+(?:while|whereas)\s+")
 FACT_FORMATS = ("fact_lines", "fact_json")   # answers already made of one fact per line
+FACT_PROMPTS = ("image-facts-structured", "image-facts-unstructured")
 
 
 @register_metric
@@ -164,24 +165,42 @@ class EmbeddingGemma2Facts(EmbeddingGemma2Similarity):
     empty_values = Metric.empty_values
 
     def _facts(self, pair, text):
-        return split_facts(text, r"\n+" if pair.meta.get("format") in FACT_FORMATS else self.config["split"])
+        if pair.meta.get("prompt") in FACT_PROMPTS or pair.meta.get("format") in FACT_FORMATS:
+            return split_facts(text, r"\n+")
+        return split_facts(text, self.config["split"])
 
     def compute(self, pairs):
+        facts = [(self._facts(p, p.candidate_text), self._facts(p, p.reference_text)) for p in pairs]
+        return [fact_scores(n, m, matches) for n, m, matches in self.match(facts)]
+
+    def match(self, facts):
+        """Keep the actual pairs so other metrics can reuse the same alignment."""
         import numpy as np
 
-        facts = [(self._facts(p, p.candidate_text), self._facts(p, p.reference_text)) for p in pairs]
-        emb, index = self._embed_texts(f for c, r in facts for f in c + r)
+        if any(c and r for c, r in facts):
+            emb, index = self._embed_texts(f for c, r in facts if c and r for f in c + r)
         out = []
         for c, r in facts:
-            if not c or not r:   # e.g. "***": no fact
-                out.append({k: float(not c and not r) for k in self.values})
+            matches = []
+            out.append((len(c), len(r), matches))
+            if not c or not r:
                 continue
             sim = self._rescale(emb[[index[f] for f in c]] @ emb[[index[f] for f in r]].T)
-            matched = 0
             while sim.max() >= float(self.config["threshold"]):   # greedy one-to-one matching
                 i, j = np.unravel_index(sim.argmax(), sim.shape)
+                matches.append((c[i], r[j]))
                 sim[i, :], sim[:, j] = -np.inf, -np.inf
-                matched += 1
-            prec, rec = matched / len(c), matched / len(r)
-            out.append({"f1": 2 * prec * rec / (prec + rec) if matched else 0.0, "precision": prec, "recall": rec})
         return out
+
+
+def fact_scores(predicted, expected, matches, scores=None):
+    """Unmatched facts contribute zero, but still count in the denominators."""
+    if not predicted or not expected:
+        return dict.fromkeys(("f1", "precision", "recall"), float(not predicted and not expected))
+    if scores is None:
+        precision, recall = len(matches) / predicted, len(matches) / expected
+    else:
+        precision = sum(max(0, scores[p]["precision"]) for p in matches) / predicted
+        recall = sum(max(0, scores[p]["recall"]) for p in matches) / expected
+    f1 = 2 * precision * recall / (precision + recall) if precision + recall else 0.0
+    return {"f1": f1, "precision": precision, "recall": recall}

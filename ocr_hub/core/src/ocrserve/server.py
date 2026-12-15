@@ -48,6 +48,7 @@ def create_app(backend: Backend, model_id: str, max_concurrency: int = 1) -> Fas
         t0 = time.time()
         try:
             backend.load()
+            state["workers"] = min(max_concurrency, len(getattr(backend, "workers", [backend])))
             state["status"] = "ok"
             log.info("model %s loaded in %.1fs", model_id, time.time() - t0)
         except Exception as e:

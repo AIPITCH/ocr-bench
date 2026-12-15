@@ -62,29 +62,47 @@ class Handler(BaseHTTPRequestHandler):
     def _send(self, code: int, body: bytes, ctype: str = "application/json", headers=()) -> None:
         self.send_response(code)
         for k, v in headers:
-            if k.lower() not in HOP_BY_HOP and k.lower() != "content-type":
+            if k.lower() not in HOP_BY_HOP and k.lower() not in ("content-type", "content-length"):
                 self.send_header(k, v)
         self.send_header("Content-Type", ctype)
         self.send_header("Content-Length", str(len(body)))
-        self.end_headers()
-        if self.command != "HEAD":
-            self.wfile.write(body)
+        try:
+            self.end_headers()
+            if self.command != "HEAD":
+                self.wfile.write(body)
+        except (BrokenPipeError, ConnectionResetError):
+            # The caller timed out or cancelled while the model was running.
+            self.close_connection = True
 
     def _json(self, code: int, obj) -> None:
         self._send(code, json.dumps(obj).encode())
 
     def _forward(self) -> None:
+        timeout = self.headers.get("X-OCR-Hub-Timeout")
+        if timeout is not None:
+            del self.headers["X-OCR-Hub-Timeout"]
+            if not timeout.isdecimal() or len(timeout) > 9 or int(timeout) < 1:
+                return self._json(400, {"error": "X-OCR-Hub-Timeout must be a positive number of seconds"})
+            timeout = int(timeout)
         n = int(self.headers.get("Content-Length") or 0)
         data = self.rfile.read(n) if n else None
         req = urllib.request.Request(self.upstream + self.path, data=data, method=self.command,
                                      headers={k: v for k, v in self.headers.items() if k.lower() not in HOP_BY_HOP})
         try:
-            with urllib.request.urlopen(req, timeout=None) as r:
+            try:
+                response = urllib.request.urlopen(req, timeout=timeout)
+            except urllib.error.HTTPError as e:
+                response = e   # forward the upstream status and body, including 502
+            with response as r:
                 self._send(r.status, r.read(), r.headers.get("Content-Type", "application/json"), r.headers.items())
-        except urllib.error.HTTPError as e:
-            self._send(e.code, e.read(), e.headers.get("Content-Type", "application/json"), e.headers.items())
+        except TimeoutError:
+            self._json(504, {"error": "llama-swap request timed out"})
         except urllib.error.URLError as e:
+            if isinstance(e.reason, TimeoutError):
+                return self._json(504, {"error": "llama-swap request timed out"})
             self._json(502, {"error": f"llama-swap unreachable at {self.upstream}: {e.reason}"})
+        except ConnectionError as e:
+            self._json(502, {"error": f"llama-swap connection failed: {e}"})
 
     def _route(self) -> None:
         path = self.path.split("?", 1)[0].rstrip("/") or "/"

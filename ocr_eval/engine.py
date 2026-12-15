@@ -14,6 +14,7 @@ from . import __version__
 from .formats import Parsed, get_format
 from .groundtruth import GroundTruth, check_against_report
 from .metrics import Metric, Pair
+from .metrics.embeddinggemma2 import FACT_PROMPTS, EmbeddingGemma2Facts, fact_scores, split_facts
 from .report import RunReport
 from .textutil import Normalization
 
@@ -95,7 +96,7 @@ def build_samples(reports: list[RunReport], gt: GroundTruth, settings: Settings)
                 counts["draft_only"] += 1
                 drafts.add((r.file, r.prompt))
                 continue
-            fmt_name = gt.format_for(r.prompt, report.prompts)
+            fmt_name = "text" if r.prompt == "image-facts-unstructured" else gt.format_for(r.prompt, report.prompts)
             fmt = get_format(fmt_name)
             parsed = None
             if r.status == "ok":
@@ -125,7 +126,7 @@ def build_samples(reports: list[RunReport], gt: GroundTruth, settings: Settings)
     return samples, dict(counts), warnings
 
 
-def run_metric(metric: Metric, samples: list[Sample]) -> None:
+def run_metric(metric: Metric, samples: list[Sample], alignments=None) -> None:
     """Score every sample with one metric (failed runs are scored as empty answers)."""
     pairs: list[Pair] = []
     index: list[tuple[int, int]] = []           # (sample idx, reference idx) per pair
@@ -149,7 +150,17 @@ def run_metric(metric: Metric, samples: list[Sample]) -> None:
     if not pairs:
         return
     _log("  {}: {} pair(s) to score ({} distinct)".format(metric.name, len(index), len(pairs)))
-    values = metric.score(pairs)
+    if alignments is None:
+        values = metric.score(pairs)
+    else:
+        aligned = [alignments[p.candidate_text, p.reference_text] for p in pairs]
+        scores = None
+        if metric.name != "embeddinggemma2_facts":
+            # Score distinct aligned pairs once; repeated facts still count separately.
+            keys = list(dict.fromkeys(key for _, _, matches in aligned for key in matches))
+            matched = [Pair(Parsed(c), Parsed(r), c, r) for c, r in keys]
+            scores = dict(zip(keys, metric.score(matched)))
+        values = [fact_scores(n, m, matches, scores) for n, m, matches in aligned]
     per_sample: dict[int, list[tuple[int, dict]]] = defaultdict(list)
     counters = Counter()
     for si, pi in index:
@@ -235,9 +246,34 @@ def evaluate(reports: list[RunReport], gt: GroundTruth, metrics: list[Metric], s
     samples, counts, warnings = build_samples(reports, gt, settings)
     warnings = list(gt.warnings) + warnings
     _log("{} sample(s) to evaluate ({} result(s) in run report(s))".format(len(samples), counts.get("results", 0)))
+    fact_samples = [s for s in samples if s.prompt in FACT_PROMPTS]
+    other_samples = [s for s in samples if s.prompt not in FACT_PROMPTS]
+    builtin = ("embeddinggemma2", "embeddinggemma2_facts", "bertscore", "spice")
+    selected = {m.name: m for m in metrics}
+    if fact_samples and any(name in selected for name in builtin):
+        matcher = selected.get("embeddinggemma2_facts")
+        if not matcher:
+            # A cosine-only request becomes fact F1 for these prompts.
+            cosine = selected.get("embeddinggemma2")
+            options = cosine.config if cosine else {"hub_url": next(
+                m.config["hub_url"] for m in metrics if m.name in builtin)}
+            matcher = EmbeddingGemma2Facts(**options)
+            metrics = list(metrics)
+            metrics.insert(metrics.index(cosine) + 1 if cosine else len(metrics), matcher)
+        if not other_samples:
+            metrics = [m for m in metrics if m.name != "embeddinggemma2"]
+        keys = list(dict.fromkeys((s.candidate_text or "", ref) for s in fact_samples for ref in s.references))
+        facts = [(split_facts(c, r"\n+"), split_facts(r, r"\n+")) for c, r in keys]
+        alignments = dict(zip(keys, matcher.match(facts)))
     for m in metrics:
         try:
-            run_metric(m, samples)
+            if fact_samples and m.name in builtin:
+                if m.name != "embeddinggemma2":
+                    run_metric(m, fact_samples, alignments)
+                if m.name in selected:
+                    run_metric(m, other_samples)
+            else:
+                run_metric(m, samples)
         finally:
             warnings += m.warnings
             info = m.info()

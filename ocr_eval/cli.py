@@ -174,6 +174,80 @@ def cmd_validate(args) -> int:
     return 1 if problems else 0
 
 
+def merge_references(out, single, images, specs, args):
+    """Update only successful (image, prompt) pairs in report-to-gt's YAML layout."""
+    if args.force:
+        raise SystemExit("--force cannot be combined with --update-existing or --add-new")
+    documents, changed = {}, set()
+
+    def read(path):
+        if path not in documents:
+            documents[path] = yaml.safe_load(path.read_text(encoding="utf-8")) if path.exists() else {
+                "schema_version": SCHEMA_VERSION}
+        return documents[path]
+
+    spec_file = out if single else out / "_prompt_specs.yml"
+    root = read(spec_file)
+    bindings = root.setdefault("prompt_specs", {})
+    by_file = {img["file"]: img for img in root.get("images", [])}
+    if single and "file" in root:
+        by_file[root["file"]] = root
+    added = updated = 0
+    for img in images:
+        name = img["file"]
+        if Path(name).name != name:
+            raise SystemExit("expected an image file name, got {}".format(name))
+        path = out if single else out / (name + ".gt.yml")
+        if single:
+            old = by_file.get(name)
+            if old is None and args.add_new:
+                if "file" in root:
+                    raise SystemExit("{} describes only one image".format(out))
+                old = {**img, "prompts": {}}
+                root.setdefault("images", []).append(old)
+        else:
+            old = read(path)
+            if not path.exists():
+                old.update({**img, "prompts": {}})
+        if old is None:
+            continue
+        entries = old.setdefault("prompts", {})
+        for p, entry in img["prompts"].items():
+            exists = p in entries
+            if not (args.update_existing if exists else args.add_new):
+                continue
+            previous = entries.get(p)
+            if isinstance(previous, dict):
+                entry = {**{k: previous[k] for k in ("notes", "language") if k in previous}, **entry}
+            if previous == entry:
+                continue
+            if old.get("file") != name or (old.get("sha256") and img["sha256"]
+                                          and old["sha256"] != img["sha256"]):
+                raise SystemExit("image mismatch for {}".format(name))
+            if p not in bindings:
+                bindings[p] = specs[p]
+                changed.add(spec_file)
+            else:
+                spec = bindings[p]
+                if isinstance(spec, str):
+                    spec = {"format": spec}
+                for key, value in specs[p].items():
+                    if spec.get(key) and spec[key] != value:
+                        raise SystemExit("{} differs for prompt {} (use a new prompt name)".format(key, p))
+            entries[p] = entry
+            changed.add(path)
+            if exists:
+                updated += 1
+            else:
+                added += 1
+
+    for path in sorted(changed):
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(dump_yaml(documents[path]), encoding="utf-8")
+    sys.stderr.write("{} reference(s) updated, {} added\n".format(updated, added))
+    return changed
+
+
 def cmd_init(args) -> int:
     """init-gt (skeletons / drafts) and report-to-gt (a model's answers become the references)."""
     report = load_report(args.result_file)
@@ -238,7 +312,10 @@ def cmd_init(args) -> int:
     else:
         header += "# References are model answers, not human-checked. See GROUND_TRUTH.md.\n"
     written = []
-    if single:
+    merging = convert and (args.update_existing or args.add_new)
+    if merging:
+        written = merge_references(out, single, images, specs, args)
+    elif single:
         if out.exists() and not args.force:
             raise SystemExit("{} exists (use --force)".format(out))
         out.parent.mkdir(parents=True, exist_ok=True)
@@ -262,7 +339,7 @@ def cmd_init(args) -> int:
     for f in written:
         sys.stderr.write("written {}\n".format(f))
     if convert and written:
-        errors = load_ground_truth(written).errors
+        errors = load_ground_truth(out if merging else written).errors
         for e in errors:
             sys.stderr.write("error: " + e + "\n")
         return 1 if errors else 0
@@ -344,6 +421,8 @@ def build_parser() -> argparse.ArgumentParser:
     c.add_argument("--prompts", help="comma-separated prompt names (default: all in the report)")
     c.add_argument("--files", help="comma-separated image names (default: all in the report)")
     c.add_argument("--force", action="store_true", help="overwrite existing files")
+    c.add_argument("--update-existing", action="store_true", help="replace changed references for existing image/prompt pairs")
+    c.add_argument("--add-new", action="store_true", help="add missing image/prompt pairs without replacing references")
     c.set_defaults(func=cmd_init)
 
     lm = sub.add_parser("list-metrics", help="list available metrics and their options")

@@ -48,6 +48,8 @@ DEFAULT_PROMPT_FORMATS = {
     "plain-text-ocr": "text",
     "image-description": "text",
     "image-facts": "fact_lines",
+    "image-facts-structured": "fact_lines",
+    "image-facts-unstructured": "text",
     "image-facts-json": "fact_json",
     "empty": "text",
 }
