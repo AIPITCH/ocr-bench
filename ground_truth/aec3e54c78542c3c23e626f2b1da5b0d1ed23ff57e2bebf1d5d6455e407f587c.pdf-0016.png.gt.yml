@@ -5,173 +5,469 @@ prompts:
   json-bboxes:
     items:
     - text: Подготовка к вылету
-      bbox: [78, 28, 522, 78]
-      polygon: [78, 28, 522, 28, 522, 78, 78, 78]
+      bbox:
+      - 78
+      - 28
+      - 522
+      - 78
+      polygon:
+      - 78
+      - 28
+      - 522
+      - 28
+      - 522
+      - 78
+      - 78
+      - 78
     - text: и анализ применения
-      bbox: [78, 78, 522, 128]
-      polygon: [78, 78, 522, 78, 522, 128, 78, 128]
+      bbox:
+      - 78
+      - 78
+      - 522
+      - 128
+      polygon:
+      - 78
+      - 78
+      - 522
+      - 78
+      - 522
+      - 128
+      - 78
+      - 128
     - text: Проверка RX на OSD перед вылетом
-      bbox: [78, 150, 588, 188]
-      polygon: [78, 150, 588, 150, 588, 188, 78, 188]
+      bbox:
+      - 78
+      - 150
+      - 588
+      - 188
+      polygon:
+      - 78
+      - 150
+      - 588
+      - 150
+      - 588
+      - 188
+      - 78
+      - 188
     - text: -24...-10
-      bbox: [78, 193, 230, 228]
-      polygon: [78, 193, 230, 193, 230, 228, 78, 228]
+      bbox:
+      - 78
+      - 193
+      - 230
+      - 228
+      polygon:
+      - 78
+      - 193
+      - 230
+      - 193
+      - 230
+      - 228
+      - 78
+      - 228
     - text: -10...-6
-      bbox: [340, 193, 470, 228]
-      polygon: [340, 193, 470, 193, 470, 228, 340, 228]
+      bbox:
+      - 340
+      - 193
+      - 470
+      - 228
+      polygon:
+      - 340
+      - 193
+      - 470
+      - 193
+      - 470
+      - 228
+      - 340
+      - 228
     - text: -5...-1
-      bbox: [638, 193, 740, 228]
-      polygon: [638, 193, 740, 193, 740, 228, 638, 228]
+      bbox:
+      - 638
+      - 193
+      - 740
+      - 228
+      polygon:
+      - 638
+      - 193
+      - 740
+      - 193
+      - 740
+      - 228
+      - 638
+      - 228
     - text: Низкий уровень сигнала — взлет запрещен до выявления причины и исправления неполадок.
-      bbox: [78, 245, 332, 285]
-      polygon: [78, 245, 332, 245, 332, 285, 78, 285]
+      bbox:
+      - 78
+      - 245
+      - 332
+      - 285
+      polygon:
+      - 78
+      - 245
+      - 332
+      - 245
+      - 332
+      - 285
+      - 78
+      - 285
     - text: Есть небольшое затухание сигнала, возможно неправильно подключен коннектор к НСУ.
-      bbox: [360, 245, 590, 285]
-      polygon: [360, 245, 590, 245, 590, 285, 360, 285]
+      bbox:
+      - 360
+      - 245
+      - 590
+      - 285
+      polygon:
+      - 360
+      - 245
+      - 590
+      - 245
+      - 590
+      - 285
+      - 360
+      - 285
     - text: Хороший уровень сигнала, можно взлетать.
-      bbox: [660, 245, 880, 278]
-      polygon: [660, 245, 880, 245, 880, 278, 660, 278]
+      bbox:
+      - 660
+      - 245
+      - 880
+      - 278
+      polygon:
+      - 660
+      - 245
+      - 880
+      - 245
+      - 880
+      - 278
+      - 660
+      - 278
     - text: Регулярно проверяйте в группе «Тех-поддержка КВН» наличие обновлений прошивки и исправлений багов.
-      bbox: [360, 298, 880, 385]
-      polygon: [360, 298, 880, 298, 880, 385, 360, 385]
+      bbox:
+      - 360
+      - 298
+      - 880
+      - 385
+      polygon:
+      - 360
+      - 298
+      - 880
+      - 298
+      - 880
+      - 385
+      - 360
+      - 385
     - text: Ссылка на .apk «Alpine Quest»
-      bbox: [208, 402, 290, 466]
-      polygon: [208, 402, 290, 402, 290, 466, 208, 466]
+      bbox:
+      - 208
+      - 402
+      - 290
+      - 466
+      polygon:
+      - 208
+      - 402
+      - 290
+      - 402
+      - 290
+      - 466
+      - 208
+      - 466
     - text: Перед вылетом заранее прокладывайте маршрут в приложении «AlpineQuest» или аналогичных совместно с напарником,
         который знает или изучил местность в целях минимизации обрывов оптоволокна.
-      bbox: [360, 398, 880, 470]
-      polygon: [360, 398, 880, 398, 880, 470, 360, 470]
+      bbox:
+      - 360
+      - 398
+      - 880
+      - 470
+      polygon:
+      - 360
+      - 398
+      - 880
+      - 398
+      - 880
+      - 470
+      - 360
+      - 470
     - text: Просматривай видео неудачных полётов. Рисуйте и просчитывайте дистанцию пути в «AlpineQuest» на основании видеозаписи,
         затем измеряйте рефлектометры дистанцию до обрыва — так вы поймете где произошел обрыв и, возможно, выявите дополнительные
         логистические маршруты противника.
-      bbox: [360, 478, 880, 585]
-      polygon: [360, 478, 880, 478, 880, 585, 360, 585]
+      bbox:
+      - 360
+      - 478
+      - 880
+      - 585
+      polygon:
+      - 360
+      - 478
+      - 880
+      - 478
+      - 880
+      - 585
+      - 360
+      - 585
     - text: Инструкция по использованию рефлектометра доступна в группе «Тех-поддержка КВН» в подтеме «Техническая информация»,
         сообщение от 04 января 2025 г.
-      bbox: [360, 600, 880, 745]
-      polygon: [360, 600, 880, 600, 880, 745, 360, 745]
+      bbox:
+      - 360
+      - 600
+      - 880
+      - 745
+      polygon:
+      - 360
+      - 600
+      - 880
+      - 600
+      - 880
+      - 745
+      - 360
+      - 745
     - text: Ссылка на «Медиа-проигрыватель VLC»
-      bbox: [208, 750, 300, 846]
-      polygon: [208, 750, 300, 750, 300, 846, 208, 846]
+      bbox:
+      - 208
+      - 750
+      - 300
+      - 846
+      polygon:
+      - 208
+      - 750
+      - 300
+      - 750
+      - 300
+      - 846
+      - 208
+      - 846
     - text: Если видео боевого вылета при проигривании не записалось до конца — необходимо установить видеоплеер «Медиапроигрыватель
         VLC». Откройте видеозапись в данном проигравателе, отмотайте видео до конца и после окончания тайминга недостающая
         часть видеозаписи будет проигрываться до самого конца.
-      bbox: [360, 748, 880, 870]
-      polygon: [360, 748, 880, 748, 880, 870, 360, 870]
+      bbox:
+      - 360
+      - 748
+      - 880
+      - 870
+      polygon:
+      - 360
+      - 748
+      - 880
+      - 748
+      - 880
+      - 870
+      - 360
+      - 870
     - text: '17'
-      bbox: [948, 922, 985, 948]
-      polygon: [948, 922, 985, 922, 985, 948, 948, 948]
+      bbox:
+      - 948
+      - 922
+      - 985
+      - 948
+      polygon:
+      - 948
+      - 922
+      - 985
+      - 922
+      - 985
+      - 948
+      - 948
+      - 948
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      Подготовка к вылету
+    text: 'Подготовка к вылету
+
       и analysis применения
+
 
       Проверка RX на OSD перед вылетом
 
+
       -24...-10
+
       -10...-6
+
       -5...-1
 
+
       Низкий уровень сигнала — взлет
+
       запрещен до выявления причины
+
       и исправления неполадок.
 
+
       Есть небольшое затухание сиг-
+
       нала, возможно неправильно
+
       подключен коннектор к НСУ.
 
+
       Хороший уровень сигнала, мож-
+
       но взлетать.
 
+
       Ссылка
+
       на .apk
+
       «Alpine
+
       Quest»
 
+
       Регулярно проверяйте в группе «Тех-
+
       поддержка КВН» наличие обновле-
+
       ний прошивки и исправлений багов.
 
+
       Перед вылетом заранее прокладывайте маршрут в при-
+
       ложении «AlpineQuest» или аналогичных совместно
+
       с напарником, который знает или изучил местность
+
       в целях минимизации обрывов оптоволокна.
 
+
       Просматривай видео неудачных полётов. Рисуйте
+
       и просчитывайте дистанцию пути в «AlpineQuest»
+
       на основании видеозаписи, затем измеряйте рефлек-
+
       тометр дистанцию до обрыва — так вы поймете где
+
       произошел обрыв и, возможно, выявите дополнитель-
+
       ные логистические маршруты противника.
 
+
       Инструкция по использованию реф-
+
       лектометра доступна в группе «Тех-
+
       поддержка КВН» в подтеме «Техни-
+
       ческая информация», сообщение
+
       от 04 января 2025 г.
 
+
       Ссылка
+
       на «Медиа-
+
       проигрива-
+
       тель VLC»
 
+
       Если видео боевого вылета при проигрывании не запи-
+
       салось до конца — необходимо установить видеоплеер
+
       «Медиапроигриватель VLC». Откройте видеозапись
+
       в данном проигривателе, отмотайте видео до конца
+
       и после окончания тайминга недостающая часть видео-
+
       записи будет проигриваться до самого конца.
 
-      17
-  image-description:
-    text: |-
-      ## Overview
 
-      This is page 17 of a Russian-language document, likely a manual or instruction sheet related to drone/flight operations. It covers pre-flight preparation and signal-level interpretation, with a color-coded signal strength scale, two QR codes, and several instructional paragraphs.
+      17'
+    reference_model: ornith-1.5:35b
+  image-description:
+    text: '## Overview
+
+
+      This is page 17 of a Russian-language document, likely a manual or instruction sheet related to drone/flight operations.
+      It covers pre-flight preparation and signal-level interpretation, with a color-coded signal strength scale, two QR codes,
+      and several instructional paragraphs.
+
 
       ## Title
 
+
       **"Подготовка к вылету и анализ применения"** (Preparation for flight and analysis of application)
+
 
       ## Signal Check Section
 
+
       **Heading:** "Проверка RX на OSD перед вылетом" (Checking RX on OSD before flight)
 
-      A horizontal arrow runs left to right, color-graded from red (left) through brown (middle) to green (right), with three ranges labeled above it:
 
-      - **-24...-10** (red) — *"Низкий уровень сигнала — взлет запрещен до выявления причины и исправления неполадок."* (Low signal level — flight is prohibited until the cause is identified and the fault is fixed.)
-      - **-10...-6** (brown/green) — *"Есть небольшое затухание сигнала, возможно неправильно подключен коннектор к НСУ."* (There is slight signal attenuation; the connector to the PSU may be connected incorrectly.)
+      A horizontal arrow runs left to right, color-graded from red (left) through brown (middle) to green (right), with three
+      ranges labeled above it:
+
+
+      - **-24...-10** (red) — *"Низкий уровень сигнала — взлет запрещен до выявления причины и исправления неполадок."* (Low
+      signal level — flight is prohibited until the cause is identified and the fault is fixed.)
+
+      - **-10...-6** (brown/green) — *"Есть небольшое затухание сигнала, возможно неправильно подключен коннектор к НСУ."*
+      (There is slight signal attenuation; the connector to the PSU may be connected incorrectly.)
+
       - **-5...-1** (green) — *"Хороший уровень сигнала, можно взлетать."* (Good signal level, you can take off.)
+
 
       ## Main Instructional Text
 
+
       A bolded paragraph reads:
 
-      **"Регулярно проверяйте в группе «Тех-поддержка КВН» наличие обновлений прошивки и исправлений багов."** (Regularly check in the "KVN Tech Support" group for firmware updates and bug fixes.)
+
+      **"Регулярно проверяйте в группе «Тех-поддержка КВН» наличие обновлений прошивки и исправлений багов."** (Regularly
+      check in the "KVN Tech Support" group for firmware updates and bug fixes.)
+
 
       Following paragraphs:
 
-      - "Перед вылетом заранее прокладывайте маршрут в приложении «AlpineQuest» или аналогичных совместно с напарником, который знает или изучил местность в целях минимизации обрывов оптоволокна." (Before the flight, plan the route in advance in the "AlpineQuest" app or similar, together with a partner who knows or has studied the terrain, in order to minimize fiber-optic breaks.)
 
-      - "Просматривай видео неудачных полётов. Рисуйте и просчитывайте дистанцию пути в «AlpineQuest» на основании видеозаписи, затем измеряйте рефлектометром дистанцию до обрыва — так вы поймете где произошел обрыв и, возможно, выявите дополнительные логистические маршруты противника." (Watch videos of failed flights. Draw and calculate the path distance in "AlpineQuest" based on the video recording, then measure the distance to the break with a reflectometer — this way you'll understand where the break occurred and, possibly, identify additional enemy logistics routes.)
+      - "Перед вылетом заранее прокладывайте маршрут в приложении «AlpineQuest» или аналогичных совместно с напарником, который
+      знает или изучил местность в целях минимизации обрывов оптоволокна." (Before the flight, plan the route in advance in
+      the "AlpineQuest" app or similar, together with a partner who knows or has studied the terrain, in order to minimize
+      fiber-optic breaks.)
+
+
+      - "Просматривай видео неудачных полётов. Рисуйте и просчитывайте дистанцию пути в «AlpineQuest» на основании видеозаписи,
+      затем измеряйте рефлектометром дистанцию до обрыва — так вы поймете где произошел обрыв и, возможно, выявите дополнительные
+      логистические маршруты противника." (Watch videos of failed flights. Draw and calculate the path distance in "AlpineQuest"
+      based on the video recording, then measure the distance to the break with a reflectometer — this way you''ll understand
+      where the break occurred and, possibly, identify additional enemy logistics routes.)
+
 
       A bolded paragraph reads:
 
-      **"Инструкция по использованию рефлектометра доступна в группе «Тех-поддержка КВН» в подтеме «Техническая информация», сообщение от 04 января 2025 г."** (Instructions for using the reflectometer are available in the "KVN Tech Support" group in the subsection "Technical Information," message dated January 04, 2025.)
+
+      **"Инструкция по использованию рефлектометра доступна в группе «Тех-поддержка КВН» в подтеме «Техническая информация»,
+      сообщение от 04 января 2025 г."** (Instructions for using the reflectometer are available in the "KVN Tech Support"
+      group in the subsection "Technical Information," message dated January 04, 2025.)
+
 
       Final paragraph:
 
-      - "Если видео боевого вылета при проигрывании не записалось до конца — необходимо установить видеоплеер «Медиaproигрыватель VLC». Откройте видеозапись в данном проигрывателе, отмотайте видео до конца и после окончания тайминга недостающая часть видеозаписи будет проигрываться до самого конца." (If the combat flight video did not record to the end during playback — it is necessary to install the "VLC Media Player" video player. Open the video recording in this player, fast-forward the video to the end, and after the timing ends, the missing part of the video recording will play to the very end.)
+
+      - "Если видео боевого вылета при проигрывании не записалось до конца — необходимо установить видеоплеер «Медиaproигрыватель
+      VLC». Откройте видеозапись в данном проигрывателе, отмотайте видео до конца и после окончания тайминга недостающая часть
+      видеозаписи будет проигрываться до самого конца." (If the combat flight video did not record to the end during playback
+      — it is necessary to install the "VLC Media Player" video player. Open the video recording in this player, fast-forward
+      the video to the end, and after the timing ends, the missing part of the video recording will play to the very end.)
+
 
       ## QR Codes
 
+
       - **Top-left QR code**, labeled: *"Ссылка на .apk «Alpine Quest»"* (Link to the .apk "Alpine Quest").
+
       - **Bottom-left QR code**, labeled: *"Ссылка на «Медиaproигрыватель VLC»"* (Link to "VLC Media Player").
+
 
       ## Notes
 
-      - The text contains some apparent OCR/typographical artifacts (e.g., "Медиaproигрыватель" appears to mix Latin and Cyrillic characters). These are transcribed as they appear in the image.
-      - The page number "17" appears in the bottom-right corner.
+
+      - The text contains some apparent OCR/typographical artifacts (e.g., "Медиaproигрыватель" appears to mix Latin and Cyrillic
+      characters). These are transcribed as they appear in the image.
+
+      - The page number "17" appears in the bottom-right corner.'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | scanned document'
@@ -213,73 +509,94 @@ prompts:
       видеоплеер «Медиапроиграватель VLC». Откройте видеозапись в данном проигравателе, отмотайте видео до конца и после окончания
       тайминга недостающая части видеозаписи будет проигриваться до самого конца.'
     - '[TEXT] page number | content | 17'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | photograph'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      I can see this is a Russian-language technical document about drone/UAV flight preparation. Here's an overview of what it contains:
-
-      ## Document Summary
-
-      **Title:** "Подготовка к вылету и анализ применения" (Preparation for flight and analysis of use)
-
-      **Main sections:**
-
-      1. **RX (receiver) signal strength check on OSD before flight** — A color-coded signal scale:
-         - **-24...-10 (red):** Low signal — flight prohibited until the cause is identified and faults corrected
-         - **-10...-6 (yellow):** Some signal attenuation, possibly a poorly connected connector to the NCU
-         - **-5...-1 (green):** Good signal level, can fly
-
-      2. **Firmware updates** — Instructions to regularly check a group called "Тех-поддержка КВН" (Tech-support KVN) for firmware updates and bug fixes, with a QR code linking to the AlpineQuest .apk.
-
-      3. **Route planning** — Advises pre-planning routes in the AlpineQuest app (or similar) with a partner who knows the terrain, to minimize fiber-optic cable breaks.
-
-      4. **Analyzing failed flights** — Instructions to watch failed flight videos, map the path distance in AlpineQuest, then measure distance to the break point with a reflectometer (OTDR) to locate where the fiber broke and identify enemy logistics routes.
-
-      5. **Reflectometer usage** — Notes that the instruction is available in the same group under "Technical information," dated January 4, 2025.
-
-      6. **VLC media player** — Instructions to install VLC media player to play combat flight recordings that don't play to completion.
-
-      There are two QR codes (for AlpineQuest and VLC) and the page number 17.
-
-      ---
-
-      **What would you like me to do with this?** I can:
-      - Translate specific sections into another language
-      - Explain any technical terms (OSD, RX, reflectometer/OTDR, NCU, etc.)
-      - Summarize or reformat the content
-      - Help with something else
-
-      Just let me know your goal.
+    text: "I can see this is a Russian-language technical document about drone/UAV flight preparation. Here's an overview\
+      \ of what it contains:\n\n## Document Summary\n\n**Title:** \"Подготовка к вылету и анализ применения\" (Preparation\
+      \ for flight and analysis of use)\n\n**Main sections:**\n\n1. **RX (receiver) signal strength check on OSD before flight**\
+      \ — A color-coded signal scale:\n   - **-24...-10 (red):** Low signal — flight prohibited until the cause is identified\
+      \ and faults corrected\n   - **-10...-6 (yellow):** Some signal attenuation, possibly a poorly connected connector to\
+      \ the NCU\n   - **-5...-1 (green):** Good signal level, can fly\n\n2. **Firmware updates** — Instructions to regularly\
+      \ check a group called \"Тех-поддержка КВН\" (Tech-support KVN) for firmware updates and bug fixes, with a QR code linking\
+      \ to the AlpineQuest .apk.\n\n3. **Route planning** — Advises pre-planning routes in the AlpineQuest app (or similar)\
+      \ with a partner who knows the terrain, to minimize fiber-optic cable breaks.\n\n4. **Analyzing failed flights** — Instructions\
+      \ to watch failed flight videos, map the path distance in AlpineQuest, then measure distance to the break point with\
+      \ a reflectometer (OTDR) to locate where the fiber broke and identify enemy logistics routes.\n\n5. **Reflectometer\
+      \ usage** — Notes that the instruction is available in the same group under \"Technical information,\" dated January\
+      \ 4, 2025.\n\n6. **VLC media player** — Instructions to install VLC media player to play combat flight recordings that\
+      \ don't play to completion.\n\nThere are two QR codes (for AlpineQuest and VLC) and the page number 17.\n\n---\n\n**What\
+      \ would you like me to do with this?** I can:\n- Translate specific sections into another language\n- Explain any technical\
+      \ terms (OSD, RX, reflectometer/OTDR, NCU, etc.)\n- Summarize or reformat the content\n- Help with something else\n\n\
+      Just let me know your goal."
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a document.
+    text: 'The image is a document.
+
       The image is in portrait orientation.
+
       The image is in color.
+
       The text is in Cyrillic script.
+
       There are 2 QR codes in the image.
+
       QR code 1 is in the left-middle of the image.
+
       QR code 2 is in the bottom-left of the image.
+
       The title at the top of the page reads "Подготовка к вылету и анализ применения".
+
       The title is on two lines.
+
       A subtitle reads "Проверка RX на OSD перед вылетом".
+
       The number -24...-10 is red.
+
       The number -10 is red.
+
       The number -6 is green.
+
       The number -5...-1 is green.
+
       There is a horizontal bar below the numbers.
+
       The left part of the bar is red.
+
       The right part of the bar is green.
+
       The bar ends in an arrowhead on the right.
+
       The text under the red range reads "Низкий уровень сигнала — взлет запрещен до выявления причины и исправления неполадок."
-      The text under the middle range reads "Есть небольшое затухание сигнала, возможно неправильно подключен коннектор к НСУ."
+
+      The text under the middle range reads "Есть небольшое затухание сигнала, возможно неправильно подключен коннектор к
+      НСУ."
+
       The text under the green range reads "Хороший уровень сигнала, можно взлетать."
-      A bold paragraph reads "Регулярно проверяйте в группе «Тех-поддержка КВН» наличие обновлений прошивки и исправлений багов."
+
+      A bold paragraph reads "Регулярно проверяйте в группе «Тех-поддержка КВН» наличие обновлений прошивки и исправлений
+      багов."
+
       The label next to QR code 1 reads "Ссылка на .apk «Alpine Quest»".
-      A paragraph reads "Перед вылетом заранее прокладывайте маршрут в приложении «AlpineQuest» или аналогичных совместно с напарником, который знает или изучил местность в целях минимизации обрывов оптоволокна."
-      A paragraph reads "Просматривай видео неудачных полётов. Рисуйте и просчитывайте дистанцию пути в «AlpineQuest» на основании видеозаписи, затем измеряйте рефлектометром дистанцию до обрыва — так вы поймете где произошел обрыв и, возможно, выявите дополнительные логистические маршруты противника."
-      A bold paragraph reads "Инструкция по использованию рефлектометра доступна в группе «Тех-поддержка КВН» в подтеме «Техническая информация», сообщение от 04 января 2025 г."
+
+      A paragraph reads "Перед вылетом заранее прокладывайте маршрут в приложении «AlpineQuest» или аналогичных совместно
+      с напарником, который знает или изучил местность в целях минимизации обрывов оптоволокна."
+
+      A paragraph reads "Просматривай видео неудачных полётов. Рисуйте и просчитывайте дистанцию пути в «AlpineQuest» на основании
+      видеозаписи, затем измеряйте рефлектометром дистанцию до обрыва — так вы поймете где произошел обрыв и, возможно, выявите
+      дополнительные логистические маршруты противника."
+
+      A bold paragraph reads "Инструкция по использованию рефлектометра доступна в группе «Тех-поддержка КВН» в подтеме «Техническая
+      информация», сообщение от 04 января 2025 г."
+
       The label next to QR code 2 reads "Ссылка на «Медиа-проигрыватель VLC»".
-      A paragraph reads "Если видео боевого вылета при проигрывании не записалось до конца — необходимо установить видеоплеер «Медиапроигрыватель VLC». Откройте видеозапись в данном проигравателе, отмотайте видео до конца и после окончания тайминга недостающая части видеозаписи будет проигрываться до самого конца."
-      The page number 17 is in the bottom-right corner of the page.
+
+      A paragraph reads "Если видео боевого вылета при проигрывании не записалось до конца — необходимо установить видеоплеер
+      «Медиапроигрыватель VLC». Откройте видеозапись в данном проигравателе, отмотайте видео до конца и после окончания тайминга
+      недостающая части видеозаписи будет проигрываться до самого конца."
+
+      The page number 17 is in the bottom-right corner of the page.'
+    reference_model: ornith-1.5:35b

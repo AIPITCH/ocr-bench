@@ -5,140 +5,483 @@ prompts:
   json-bboxes:
     items:
     - text: '24'
-      bbox: [470, 48, 492, 68]
-      polygon: [[470, 48], [492, 48], [492, 68], [470, 68]]
+      bbox:
+      - 470
+      - 48
+      - 492
+      - 68
+      polygon:
+      - - 470
+        - 48
+      - - 492
+        - 48
+      - - 492
+        - 68
+      - - 470
+        - 68
     - text: Изображение 76, 77. Электронная плата узла питания (вид с двух сторон).
-      bbox: [138, 336, 816, 354]
-      polygon: [[138, 336], [816, 336], [816, 354], [138, 354]]
+      bbox:
+      - 138
+      - 336
+      - 816
+      - 354
+      polygon:
+      - - 138
+        - 336
+      - - 816
+        - 336
+      - - 816
+        - 354
+      - - 138
+        - 354
     - text: Предохранительно-исполнительный механизм (См. Изображение 78-81) состоит
-      bbox: [68, 368, 940, 389]
-      polygon: [[68, 368], [940, 368], [940, 389], [68, 389]]
+      bbox:
+      - 68
+      - 368
+      - 940
+      - 389
+      polygon:
+      - - 68
+        - 368
+      - - 940
+        - 368
+      - - 940
+        - 389
+      - - 68
+        - 389
     - text: из двух электроподжигателей (EA1 и EA2), электропиротехнического переключателя,
-      bbox: [68, 394, 940, 414]
-      polygon: [[68, 394], [940, 394], [940, 414], [68, 414]]
+      bbox:
+      - 68
+      - 394
+      - 940
+      - 414
+      polygon:
+      - - 68
+        - 394
+      - - 940
+        - 394
+      - - 940
+        - 414
+      - - 68
+        - 414
     - text: соленоида, датчика удара, кнопки, пиротехнического стопора, самоликвидатора,
-      bbox: [68, 417, 940, 437]
-      polygon: [[68, 417], [940, 417], [940, 437], [68, 437]]
+      bbox:
+      - 68
+      - 417
+      - 940
+      - 437
+      polygon:
+      - - 68
+        - 417
+      - - 940
+        - 417
+      - - 940
+        - 437
+      - - 68
+        - 437
     - text: движка с капсулем-детонатором лучевом действии.
-      bbox: [68, 442, 612, 461]
-      polygon: [[68, 442], [612, 442], [612, 461], [68, 461]]
+      bbox:
+      - 68
+      - 442
+      - 612
+      - 461
+      polygon:
+      - - 68
+        - 442
+      - - 612
+        - 442
+      - - 612
+        - 461
+      - - 68
+        - 461
     - text: '2'
-      bbox: [201, 465, 211, 481]
-      polygon: [[201, 465], [211, 465], [211, 481], [201, 481]]
+      bbox:
+      - 201
+      - 465
+      - 211
+      - 481
+      polygon:
+      - - 201
+        - 465
+      - - 211
+        - 465
+      - - 211
+        - 481
+      - - 201
+        - 481
     - text: '3'
-      bbox: [431, 466, 441, 482]
-      polygon: [[431, 466], [441, 466], [441, 482], [431, 482]]
+      bbox:
+      - 431
+      - 466
+      - 441
+      - 482
+      polygon:
+      - - 431
+        - 466
+      - - 441
+        - 466
+      - - 441
+        - 482
+      - - 431
+        - 482
     - text: '1'
-      bbox: [491, 466, 500, 482]
-      polygon: [[491, 466], [500, 466], [500, 482], [491, 482]]
+      bbox:
+      - 491
+      - 466
+      - 500
+      - 482
+      polygon:
+      - - 491
+        - 466
+      - - 500
+        - 466
+      - - 500
+        - 482
+      - - 491
+        - 482
     - text: '1'
-      bbox: [155, 636, 165, 652]
-      polygon: [[155, 636], [165, 636], [165, 652], [155, 652]]
+      bbox:
+      - 155
+      - 636
+      - 165
+      - 652
+      polygon:
+      - - 155
+        - 636
+      - - 165
+        - 636
+      - - 165
+        - 652
+      - - 155
+        - 652
     - text: '4'
-      bbox: [415, 641, 425, 657]
-      polygon: [[415, 641], [425, 641], [425, 657], [415, 657]]
+      bbox:
+      - 415
+      - 641
+      - 425
+      - 657
+      polygon:
+      - - 415
+        - 641
+      - - 425
+        - 641
+      - - 425
+        - 657
+      - - 415
+        - 657
     - text: '3'
-      bbox: [501, 651, 511, 667]
-      polygon: [[501, 651], [511, 651], [511, 667], [501, 667]]
+      bbox:
+      - 501
+      - 651
+      - 511
+      - 667
+      polygon:
+      - - 501
+        - 651
+      - - 511
+        - 651
+      - - 511
+        - 667
+      - - 501
+        - 667
     - text: '5'
-      bbox: [791, 656, 801, 672]
-      polygon: [[791, 656], [801, 656], [801, 672], [791, 672]]
+      bbox:
+      - 791
+      - 656
+      - 801
+      - 672
+      polygon:
+      - - 791
+        - 656
+      - - 801
+        - 656
+      - - 801
+        - 672
+      - - 791
+        - 672
     - text: '8'
-      bbox: [436, 691, 446, 707]
-      polygon: [[436, 691], [446, 691], [446, 707], [436, 707]]
+      bbox:
+      - 436
+      - 691
+      - 446
+      - 707
+      polygon:
+      - - 436
+        - 691
+      - - 446
+        - 691
+      - - 446
+        - 707
+      - - 436
+        - 707
     - text: '6'
-      bbox: [156, 836, 166, 852]
-      polygon: [[156, 836], [166, 836], [166, 852], [156, 852]]
+      bbox:
+      - 156
+      - 836
+      - 166
+      - 852
+      polygon:
+      - - 156
+        - 836
+      - - 166
+        - 836
+      - - 166
+        - 852
+      - - 156
+        - 852
     - text: '7'
-      bbox: [396, 841, 406, 857]
-      polygon: [[396, 841], [406, 841], [406, 857], [396, 857]]
+      bbox:
+      - 396
+      - 841
+      - 406
+      - 857
+      polygon:
+      - - 396
+        - 841
+      - - 406
+        - 841
+      - - 406
+        - 857
+      - - 396
+        - 857
     - text: '9'
-      bbox: [776, 826, 786, 842]
-      polygon: [[776, 826], [786, 826], [786, 842], [776, 842]]
+      bbox:
+      - 776
+      - 826
+      - 786
+      - 842
+      polygon:
+      - - 776
+        - 826
+      - - 786
+        - 826
+      - - 786
+        - 842
+      - - 776
+        - 842
     - text: 78-81. Каркас с элементами предохранительно-исполнительного механизма.
-      bbox: [138, 841, 828, 860]
-      polygon: [[138, 841], [828, 841], [828, 860], [138, 860]]
+      bbox:
+      - 138
+      - 841
+      - 828
+      - 860
+      polygon:
+      - - 138
+        - 841
+      - - 828
+        - 841
+      - - 828
+        - 860
+      - - 138
+        - 860
     - text: 1-электропиротехнический переключатель, 2-соленоид, 3-датчик удара, 4-крышка
-      bbox: [138, 865, 845, 885]
-      polygon: [[138, 865], [845, 865], [845, 885], [138, 885]]
+      bbox:
+      - 138
+      - 865
+      - 845
+      - 885
+      polygon:
+      - - 138
+        - 865
+      - - 845
+        - 865
+      - - 845
+        - 885
+      - - 138
+        - 885
     - text: втулки пиротехнической самоликвидации, 5-прижимная пластина, 6-провода
-      bbox: [75, 889, 845, 909]
-      polygon: [[75, 889], [845, 889], [845, 909], [75, 909]]
+      bbox:
+      - 75
+      - 889
+      - 845
+      - 909
+      polygon:
+      - - 75
+        - 889
+      - - 845
+        - 889
+      - - 845
+        - 909
+      - - 75
+        - 909
     - text: электроподжигателя EA2, 7-крышка пиротехнического стопора, 8-электросжигатель
-      bbox: [58, 914, 850, 934]
-      polygon: [[58, 914], [850, 914], [850, 934], [58, 934]]
+      bbox:
+      - 58
+      - 914
+      - 850
+      - 934
+      polygon:
+      - - 58
+        - 914
+      - - 850
+        - 914
+      - - 850
+        - 934
+      - - 58
+        - 934
     - text: EA1, 9-кнопка
-      bbox: [425, 937, 510, 957]
-      polygon: [[425, 937], [510, 937], [510, 957], [425, 957]]
+      bbox:
+      - 425
+      - 937
+      - 510
+      - 957
+      polygon:
+      - - 425
+        - 937
+      - - 510
+        - 937
+      - - 510
+        - 957
+      - - 425
+        - 957
     - text: t.me/skaz_engineera
-      bbox: [128, 961, 340, 981]
-      polygon: [[128, 961], [340, 961], [340, 981], [128, 981]]
+      bbox:
+      - 128
+      - 961
+      - 340
+      - 981
+      polygon:
+      - - 128
+        - 961
+      - - 340
+        - 961
+      - - 340
+        - 981
+      - - 128
+        - 981
     - text: t.me/combat_engineer
-      bbox: [635, 961, 872, 981]
-      polygon: [[635, 961], [872, 961], [872, 981], [635, 981]]
+      bbox:
+      - 635
+      - 961
+      - 872
+      - 981
+      polygon:
+      - - 635
+        - 961
+      - - 872
+        - 961
+      - - 872
+        - 981
+      - - 635
+        - 981
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      24
+    text: '24
+
 
       Изображение 76, 77. Электронная плата узла питания (вид с двух сторон).
 
-      Предохранительно-исполнительный механизм (См. Изображение 78-81) состоит из двух электродвигателей (EA1 и EA2), электопиротехнического переключателя, соленоида, датчика удара, кнопки, пиротехнического стопора, самоликвидатора, движка с капсюлем-детонатором лучевого действия.
+
+      Предохранительно-исполнительный механизм (См. Изображение 78-81) состоит из двух электродвигателей (EA1 и EA2), электопиротехнического
+      переключателя, соленоида, датчика удара, кнопки, пиротехнического стопора, самоликвидатора, движка с капсюлем-детонатором
+      лучевого действия.
+
 
       2
+
       3
+
       1
+
       4
+
       1
+
       3
+
       5
+
       6
+
       7
+
       8
+
       9
 
+
       78-81. Каркас с элементами предохранительно-исполнительного механизма.
-      1-электопиротехнический переключатель, 2-солой, 3-датчик удара, 4-крышка втулки пиротехнической самоликвидации, 5-прижимная пластина, 6-проводы электродвигателя EA2, 7-крышка пиротехнического стопора, 8-электросжигатель EA1, 9-кнопка
+
+      1-электопиротехнический переключатель, 2-солой, 3-датчик удара, 4-крышка втулки пиротехнической самоликвидации, 5-прижимная
+      пластина, 6-проводы электродвигателя EA2, 7-крышка пиротехнического стопора, 8-электросжигатель EA1, 9-кнопка
+
 
       t.me/skaz_engineera
-      t.me/combat_engineer
-  image-description:
-    text: |-
-      ## Overview
 
-      This is a scanned page (page 24) from a Russian-language technical document containing four photographs of electronic/mechanical assemblies, captions, and a labeled legend. Two images at the top show a circular printed circuit board from both sides; four images at the bottom show a cylindrical metallic component assembly with numbered red callout arrows.
+      t.me/combat_engineer'
+    reference_model: ornith-1.5:35b
+  image-description:
+    text: '## Overview
+
+
+      This is a scanned page (page 24) from a Russian-language technical document containing four photographs of electronic/mechanical
+      assemblies, captions, and a labeled legend. Two images at the top show a circular printed circuit board from both sides;
+      four images at the bottom show a cylindrical metallic component assembly with numbered red callout arrows.
+
 
       ## Photographs (top row)
 
-      - **Image 76 (left):** A green, circular printed circuit board viewed from one side. It carries surface-mount components—chips, resistors, capacitors, and two prominent yellow rectangular components in the center. Multicolored wires are soldered around the perimeter.
-      - **Image 77 (right):** The same circular board shown from the reverse side, revealing two square integrated-circuit packages in the center and additional components and solder points.
 
-      **Caption:** *Изображение 76, 77. Электронная плата узла питания (вид с двух сторон).* (Images 76, 77. Electronic board of the power unit (view from both sides).)
+      - **Image 76 (left):** A green, circular printed circuit board viewed from one side. It carries surface-mount components—chips,
+      resistors, capacitors, and two prominent yellow rectangular components in the center. Multicolored wires are soldered
+      around the perimeter.
+
+      - **Image 77 (right):** The same circular board shown from the reverse side, revealing two square integrated-circuit
+      packages in the center and additional components and solder points.
+
+
+      **Caption:** *Изображение 76, 77. Электронная плата узла питания (вид с двух сторон).* (Images 76, 77. Electronic board
+      of the power unit (view from both sides).)
+
 
       ## Photographs (bottom row)
 
+
       Four images (78–81) show a cylindrical metal frame assembly, each with red numbered arrows:
+
       - **78 (top-left):** Top view of the circular assembly with cylindrical parts and wires; callouts 1, 2, 3, 4.
+
       - **79 (top-right):** A brass-colored rectangular plate (callout 5) mounted on the disc, with callouts 1 and 3.
+
       - **80 (bottom-left):** Cylindrical coil/motor elements with connecting wires; callouts 6, 7, 8.
+
       - **81 (bottom-right):** A cylindrical element with bundled red/white wires; callout 9.
+
 
       ## Text
 
+
       **Introductory paragraph:**
-      > Предохранительно-исполнительный механизм (См. Изображение 78-81) состоит из двух электродвигателей (EA1 и EA2), электропиротехнического переключателя, соленоида, датчика удара, кнопки, пиротехнического стопора, самоликвидатора, движка с капсулем-детонатором лучевых действия.
+
+      > Предохранительно-исполнительный механизм (См. Изображение 78-81) состоит из двух электродвигателей (EA1 и EA2), электропиротехнического
+      переключателя, соленоида, датчика удара, кнопки, пиротехнического стопора, самоликвидатора, движка с капсулем-детонатором
+      лучевых действия.
+
 
       **Image caption:**
+
       > 78-81. Каркас с элементами предохранительно-исполнительного механизма.
 
+
       **Legend (numbered):**
-      1-электронный переключатель, 2-соленоид, 3-датчик удара, 4-крышка втуки пиротехнической самоликвидации, 5-прижимная пластина, 6-проводы электродвигателя EA2, 7-крышка пиротехнического стопора, 8-электросжигатель EA1, 9-кнопка
+
+      1-электронный переключатель, 2-соленоид, 3-датчик удара, 4-крышка втуки пиротехнической самоликвидации, 5-прижимная
+      пластина, 6-проводы электродвигателя EA2, 7-крышка пиротехнического стопора, 8-электросжигатель EA1, 9-кнопка
+
 
       **Footer (watermark URLs):**
+
       t.me/skaz_engineera · t.me/combat_engineer
+
 
       ## Note on content
 
-      The document describes the internal components of a pyrotechnic/explosive-type assembly (electromagnets, a pyrotechnic switch, solenoid, shock sensor, detonator capsule, and a self-destruct/"самоликвидатор" element). The transcription above reflects the text as printed; the quality of the source limits some word-level certainty, but all transcribed words are readable as shown.
+
+      The document describes the internal components of a pyrotechnic/explosive-type assembly (electromagnets, a pyrotechnic
+      switch, solenoid, shock sensor, detonator capsule, and a self-destruct/"самоликвидатор" element). The transcription
+      above reflects the text as printed; the quality of the source limits some word-level certainty, but all transcribed
+      words are readable as shown.'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | scanned document'
@@ -178,6 +521,7 @@ prompts:
     - '[WATERMARK] watermark 1 | location | bottom-left'
     - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
     - '[WATERMARK] watermark 2 | location | bottom-right'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | scanned document'
@@ -216,44 +560,85 @@ prompts:
     - '[POSITION] legend | location | below assembly photos'
     - '[POSITION] watermark 1 | location | bottom-left'
     - '[POSITION] watermark 2 | location | bottom-right'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      This appears to be page 24 from a technical document (in Russian) describing components of what looks like an explosive or pyrotechnic device's initiation and safety system. Specifically, it shows:
+    text: 'This appears to be page 24 from a technical document (in Russian) describing components of what looks like an explosive
+      or pyrotechnic device''s initiation and safety system. Specifically, it shows:
+
 
       - **Images 76-77:** A printed circuit board for a power unit, shown from both sides
-      - **Images 78-81:** A framework containing the "safety-execution mechanism" with labeled components like pyrotechnic switches, a solenoid, impact sensor, electric igniters, a self-destruct mechanism, and a pyrotechnic stop
+
+      - **Images 78-81:** A framework containing the "safety-execution mechanism" with labeled components like pyrotechnic
+      switches, a solenoid, impact sensor, electric igniters, a self-destruct mechanism, and a pyrotechnic stop
+
 
       The footer references two Telegram channels (`t.me/skaz_engineera` and `t.me/combat_engineer`).
 
-      I'm not entirely sure what you'd like me to do with this, so let me ask: are you looking for a **translation** of the text, some **context** about what this is, or something else?
 
-      One caveat I want to be upfront about: if the goal is to understand how to construct, assemble, or modify an explosive or incendiary device, I can't help with that. If it's a legitimate question—historical/archival context, translation for research, understanding a document you've come across—I'm happy to help. What's the context?
+      I''m not entirely sure what you''d like me to do with this, so let me ask: are you looking for a **translation** of
+      the text, some **context** about what this is, or something else?
+
+
+      One caveat I want to be upfront about: if the goal is to understand how to construct, assemble, or modify an explosive
+      or incendiary device, I can''t help with that. If it''s a legitimate question—historical/archival context, translation
+      for research, understanding a document you''ve come across—I''m happy to help. What''s the context?'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a scanned document page.
+    text: 'The image is a scanned document page.
+
       The image is in color.
+
       The image is in portrait orientation.
+
       The page number 24 is at the top center of the page.
+
       There are 2 circuit boards in the top of the image.
+
       Circuit board 1 is in the top-left of the image.
+
       Circuit board 2 is in the top-right of the image.
+
       Circuit board 1 is green.
+
       Circuit board 2 is green.
+
       Circuit board 1 has multicolored wires attached to its edge.
+
       Circuit board 2 has multicolored wires attached to its edge.
+
       The caption below the circuit boards reads "Изображение 76, 77. Электронная плата узла питания (вид с двух сторон)."
-      The paragraph text reads "Предохранительно-исполнительный механизм (См. Изображение 78-81) состоит из двух электроподжигателей (EA1 и EA2), электропиротехнического переключателя, соленоида, датчика удара, кнопки, пиротехнического стопора, самоликвидатора, движка с капсулем-детонатором лучевого действия."
+
+      The paragraph text reads "Предохранительно-исполнительный механизм (См. Изображение 78-81) состоит из двух электроподжигателей
+      (EA1 и EA2), электропиротехнического переключателя, соленоида, датчика удара, кнопки, пиротехнического стопора, самоликвидатора,
+      движка с капсулем-детонатором лучевого действия."
+
       There are 4 device images in the lower half of the image.
+
       The device images are arranged in a 2 by 2 grid.
+
       Image 3 is in the middle-left of the image.
+
       Image 4 is in the middle-right of the image.
+
       Image 5 is in the bottom-left of the image.
+
       Image 6 is in the bottom-right of the image.
+
       Image 3 shows a circular device with red arrows labeled 1, 2, 3 and 4.
+
       Image 4 shows a circular device with red arrows labeled 1, 3 and 5.
+
       Image 5 shows a device with red arrows labeled 6, 7 and 8.
+
       Image 6 shows a device with a red arrow labeled 9.
+
       The caption below the device images reads "78-81. Каркас с элементами предохранительно-исполнительного механизма."
-      The numbered list reads "1-электропиротехнический переключатель, 2-соленоид, 3-датчик удара, 4-крышка втуки пиротехнической самоликвидации, 5-прижимная пластина, 6- провода электроподжигателя EA2, 7-кры пиротехнического стопора, 8-электросжигатель EA1, 9-кнопка".
+
+      The numbered list reads "1-электропиротехнический переключатель, 2-соленоид, 3-датчик удара, 4-крышка втуки пиротехнической
+      самоликвидации, 5-прижимная пластина, 6- провода электроподжигателя EA2, 7-кры пиротехнического стопора, 8-электросжигатель
+      EA1, 9-кнопка".
+
       A watermark in the bottom-left of the image reads "t.me/skaz_engineera".
-      A watermark in the bottom-right of the image reads "t.me/combat_engineer".
+
+      A watermark in the bottom-right of the image reads "t.me/combat_engineer".'
+    reference_model: ornith-1.5:35b

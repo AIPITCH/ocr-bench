@@ -5,122 +5,591 @@ prompts:
   json-bboxes:
     items:
     - text: '19'
-      bbox: [503, 45, 527, 68]
-      polygon: [[503, 45], [527, 45], [527, 68], [503, 68]]
+      bbox:
+      - 503
+      - 45
+      - 527
+      - 68
+      polygon:
+      - - 503
+        - 45
+      - - 527
+        - 45
+      - - 527
+        - 68
+      - - 503
+        - 68
     - text: которому размещается жало ударника незведённого взрывателя, блокируя
-      bbox: [125, 66, 955, 86]
-      polygon: [[125, 66], [955, 66], [955, 86], [125, 86]]
+      bbox:
+      - 125
+      - 66
+      - 955
+      - 86
+      polygon:
+      - - 125
+        - 66
+      - - 955
+        - 66
+      - - 955
+        - 86
+      - - 125
+        - 86
     - text: движок от вращения на оси.
-      bbox: [125, 88, 405, 108]
-      polygon: [[125, 88], [405, 88], [405, 108], [125, 108]]
+      bbox:
+      - 125
+      - 88
+      - 405
+      - 108
+      polygon:
+      - - 125
+        - 88
+      - - 405
+        - 88
+      - - 405
+        - 108
+      - - 125
+        - 108
     - text: В боковой поверхности корпуса детонирующего устройство имеется
-      bbox: [125, 114, 955, 134]
-      polygon: [[125, 114], [955, 114], [955, 134], [125, 134]]
+      bbox:
+      - 125
+      - 114
+      - 955
+      - 134
+      polygon:
+      - - 125
+        - 114
+      - - 955
+        - 114
+      - - 955
+        - 134
+      - - 125
+        - 134
     - text: отверстие, закрыторе прозрачной крышкой из оргстекла. Данное отверстие
-      bbox: [125, 136, 955, 156]
-      polygon: [[125, 136], [955, 136], [955, 156], [125, 156]]
+      bbox:
+      - 125
+      - 136
+      - 955
+      - 156
+      polygon:
+      - - 125
+        - 136
+      - - 955
+        - 136
+      - - 955
+        - 156
+      - - 125
+        - 156
     - text: является сигнальным окошком, через которую можно контролировать положение
-      bbox: [125, 158, 955, 178]
-      polygon: [[125, 158], [955, 158], [955, 178], [125, 178]]
+      bbox:
+      - 125
+      - 158
+      - 955
+      - 178
+      polygon:
+      - - 125
+        - 158
+      - - 955
+        - 158
+      - - 955
+        - 178
+      - - 125
+        - 178
     - text: движка с капсулем-детонатором. Боковая поверхность движка имеет маркировку
-      bbox: [125, 180, 955, 200]
-      polygon: [[125, 180], [955, 180], [955, 200], [125, 200]]
+      bbox:
+      - 125
+      - 180
+      - 955
+      - 200
+      polygon:
+      - - 125
+        - 180
+      - - 955
+        - 180
+      - - 955
+        - 200
+      - - 125
+        - 200
     - text: красным и зеленым цветом. Если через окошко видна боковая поверхность
-      bbox: [125, 202, 955, 222]
-      polygon: [[125, 202], [955, 202], [955, 222], [125, 222]]
+      bbox:
+      - 125
+      - 202
+      - 955
+      - 222
+      polygon:
+      - - 125
+        - 202
+      - - 955
+        - 202
+      - - 955
+        - 222
+      - - 125
+        - 222
     - text: движка, промаркированная зеленым цветом – значит взрыватель не взведёт, его
-      bbox: [125, 224, 955, 244]
-      polygon: [[125, 224], [955, 224], [955, 244], [125, 244]]
+      bbox:
+      - 125
+      - 224
+      - 955
+      - 244
+      polygon:
+      - - 125
+        - 224
+      - - 955
+        - 224
+      - - 955
+        - 244
+      - - 125
+        - 244
     - text: капсоль-детонатор отведён от оси ударника, если через окошко видна боковая
-      bbox: [125, 224, 955, 244]
-      polygon: [[125, 224], [955, 224], [955, 244], [125, 244]]
+      bbox:
+      - 125
+      - 224
+      - 955
+      - 244
+      polygon:
+      - - 125
+        - 224
+      - - 955
+        - 224
+      - - 955
+        - 244
+      - - 125
+        - 244
     - text: поверхность движка, промаркированная красным цветом – значит Детонатор
-      bbox: [125, 268, 955, 288]
-      polygon: [[125, 268], [955, 268], [955, 288], [125, 288]]
+      bbox:
+      - 125
+      - 268
+      - 955
+      - 288
+      polygon:
+      - - 125
+        - 268
+      - - 955
+        - 268
+      - - 955
+        - 288
+      - - 125
+        - 288
     - text: взведён, капсуль-детонатор на одной оси с ударником. Оконце в боковой
-      bbox: [125, 290, 955, 310]
-      polygon: [[125, 290], [955, 290], [955, 310], [125, 310]]
+      bbox:
+      - 125
+      - 290
+      - 955
+      - 310
+      polygon:
+      - - 125
+        - 290
+      - - 955
+        - 290
+      - - 955
+        - 310
+      - - 125
+        - 310
     - text: поверхности корпуса детонирующего устройства доступно для осмотра только в
-      bbox: [125, 312, 955, 332]
-      polygon: [[125, 312], [955, 312], [955, 332], [125, 332]]
+      bbox:
+      - 125
+      - 312
+      - 955
+      - 332
+      polygon:
+      - - 125
+        - 312
+      - - 955
+        - 312
+      - - 955
+        - 332
+      - - 125
+        - 332
     - text: варианте применения взрывателя с предзарядом тандемной боевой части, в
-      bbox: [125, 334, 955, 354]
-      polygon: [[125, 334], [955, 334], [955, 354], [125, 354]]
+      bbox:
+      - 125
+      - 334
+      - 955
+      - 354
+      polygon:
+      - - 125
+        - 334
+      - - 955
+        - 334
+      - - 955
+        - 354
+      - - 125
+        - 354
     - text: варианте с проникающей боевой частью детонирующее устройство взрывателя
-      bbox: [125, 356, 955, 376]
-      polygon: [[125, 356], [955, 356], [955, 376], [125, 376]]
+      bbox:
+      - 125
+      - 356
+      - 955
+      - 376
+      polygon:
+      - - 125
+        - 356
+      - - 955
+        - 356
+      - - 955
+        - 376
+      - - 125
+        - 376
     - text: находится в полости воспалительного стакана БЧ.
-      bbox: [125, 378, 510, 398]
-      polygon: [[125, 378], [510, 378], [510, 398], [125, 398]]
+      bbox:
+      - 125
+      - 378
+      - 510
+      - 398
+      polygon:
+      - - 125
+        - 378
+      - - 510
+        - 378
+      - - 510
+        - 398
+      - - 125
+        - 398
     - text: Передаточный заряд (см. изображение 63) размещается в осевом канале
-      bbox: [125, 404, 955, 424]
-      polygon: [[125, 404], [955, 404], [955, 424], [125, 424]]
+      bbox:
+      - 125
+      - 404
+      - 955
+      - 424
+      polygon:
+      - - 125
+        - 404
+      - - 955
+        - 404
+      - - 955
+        - 424
+      - - 125
+        - 424
     - text: корпуса детонирующего устройства со стороны detonator. Передаточный заряд
-      bbox: [125, 426, 955, 446]
-      polygon: [[125, 426], [955, 426], [955, 446], [125, 446]]
+      bbox:
+      - 125
+      - 426
+      - 955
+      - 446
+      polygon:
+      - - 125
+        - 426
+      - - 955
+        - 426
+      - - 955
+        - 446
+      - - 125
+        - 446
     - text: имеет медный корпус с отбортовкой и закрывается пломбой-наклейкой (см.
-      bbox: [125, 448, 955, 468]
-      polygon: [[125, 448], [955, 448], [955, 468], [125, 468]]
+      bbox:
+      - 125
+      - 448
+      - 955
+      - 468
+      polygon:
+      - - 125
+        - 448
+      - - 955
+        - 448
+      - - 955
+        - 468
+      - - 125
+        - 468
     - text: рисунок 61). Вид передаточного заряда в корпусе детонирующего устройства при
-      bbox: [125, 470, 955, 490]
-      polygon: [[125, 470], [955, 470], [955, 490], [125, 490]]
+      bbox:
+      - 125
+      - 470
+      - 955
+      - 490
+      polygon:
+      - - 125
+        - 470
+      - - 955
+        - 470
+      - - 955
+        - 490
+      - - 125
+        - 490
     - text: снятой пломбе приведён на изображении 62.
-      bbox: [125, 492, 500, 512]
-      polygon: [[125, 492], [500, 492], [500, 512], [125, 512]]
+      bbox:
+      - 125
+      - 492
+      - 500
+      - 512
+      polygon:
+      - - 125
+        - 492
+      - - 500
+        - 492
+      - - 500
+        - 512
+      - - 125
+        - 512
     - text: Изображение 63. Передаточный заряд.
-      bbox: [395, 572, 700, 592]
-      polygon: [[395, 572], [700, 572], [700, 592], [395, 592]]
+      bbox:
+      - 395
+      - 572
+      - 700
+      - 592
+      polygon:
+      - - 395
+        - 572
+      - - 700
+        - 572
+      - - 700
+        - 592
+      - - 395
+        - 592
     - text: Ударный механизм(см. Изображение 64) размещённый в полости
-      bbox: [125, 596, 955, 616]
-      polygon: [[125, 596], [955, 596], [955, 616], [125, 616]]
+      bbox:
+      - 125
+      - 596
+      - 955
+      - 616
+      polygon:
+      - - 125
+        - 596
+      - - 955
+        - 596
+      - - 955
+        - 616
+      - - 125
+        - 616
     - text: соединяющей муфты узла взведения, состоящий из ударника с жалом и
-      bbox: [125, 618, 955, 638]
-      polygon: [[125, 618], [955, 618], [955, 638], [125, 638]]
+      bbox:
+      - 125
+      - 618
+      - 955
+      - 638
+      polygon:
+      - - 125
+        - 618
+      - - 955
+        - 618
+      - - 955
+        - 638
+      - - 125
+        - 638
     - text: контрпредохранительной пружины.
-      bbox: [125, 640, 420, 660]
-      polygon: [[125, 640], [420, 640], [420, 660], [125, 660]]
+      bbox:
+      - 125
+      - 640
+      - 420
+      - 660
+      polygon:
+      - - 125
+        - 640
+      - - 420
+        - 640
+      - - 420
+        - 660
+      - - 125
+        - 660
     - text: Узол взведения(см. изображение 64) состоит из соединительной муфты с
-      bbox: [125, 664, 955, 684]
-      polygon: [[125, 664], [955, 664], [955, 684], [125, 684]]
+      bbox:
+      - 125
+      - 664
+      - 955
+      - 684
+      polygon:
+      - - 125
+        - 664
+      - - 955
+        - 664
+      - - 955
+        - 684
+      - - 125
+        - 684
     - text: направляющими канавками, втулки продольного перемещения, резьбовой втулки,
-      bbox: [125, 686, 955, 706]
-      polygon: [[125, 686], [955, 686], [955, 706], [125, 706]]
+      bbox:
+      - 125
+      - 686
+      - 955
+      - 706
+      polygon:
+      - - 125
+        - 686
+      - - 955
+        - 686
+      - - 955
+        - 706
+      - - 125
+        - 706
     - text: электромотора с редуктором, корпуса и крышки узла взвода.
-      bbox: [125, 708, 735, 728]
-      polygon: [[125, 708], [735, 708], [735, 728], [125, 728]]
+      bbox:
+      - 125
+      - 708
+      - 735
+      - 728
+      polygon:
+      - - 125
+        - 708
+      - - 735
+        - 708
+      - - 735
+        - 728
+      - - 125
+        - 728
     - text: '1'
-      bbox: [150, 818, 168, 842]
-      polygon: [[150, 818], [168, 818], [168, 842], [150, 842]]
+      bbox:
+      - 150
+      - 818
+      - 168
+      - 842
+      polygon:
+      - - 150
+        - 818
+      - - 168
+        - 818
+      - - 168
+        - 842
+      - - 150
+        - 842
     - text: '2'
-      bbox: [325, 735, 345, 758]
-      polygon: [[325, 735], [345, 735], [345, 758], [325, 758]]
+      bbox:
+      - 325
+      - 735
+      - 345
+      - 758
+      polygon:
+      - - 325
+        - 735
+      - - 345
+        - 735
+      - - 345
+        - 758
+      - - 325
+        - 758
     - text: '3'
-      bbox: [380, 818, 400, 842]
-      polygon: [[380, 818], [400, 818], [400, 842], [380, 842]]
+      bbox:
+      - 380
+      - 818
+      - 400
+      - 842
+      polygon:
+      - - 380
+        - 818
+      - - 400
+        - 818
+      - - 400
+        - 842
+      - - 380
+        - 842
     - text: '4'
-      bbox: [470, 728, 490, 750]
-      polygon: [[470, 728], [490, 728], [490, 750], [470, 750]]
+      bbox:
+      - 470
+      - 728
+      - 490
+      - 750
+      polygon:
+      - - 470
+        - 728
+      - - 490
+        - 728
+      - - 490
+        - 750
+      - - 470
+        - 750
     - text: '5'
-      bbox: [550, 818, 570, 842]
-      polygon: [[550, 818], [570, 818], [570, 842], [550, 842]]
+      bbox:
+      - 550
+      - 818
+      - 570
+      - 842
+      polygon:
+      - - 550
+        - 818
+      - - 570
+        - 818
+      - - 570
+        - 842
+      - - 550
+        - 842
     - text: '6'
-      bbox: [840, 828, 860, 852]
-      polygon: [[840, 828], [860, 828], [860, 852], [840, 852]]
+      bbox:
+      - 840
+      - 828
+      - 860
+      - 852
+      polygon:
+      - - 840
+        - 828
+      - - 860
+        - 828
+      - - 860
+        - 852
+      - - 840
+        - 852
     - text: 64. Ударный механизм и узел взведения в частично разобранном состоянии.
-      bbox: [185, 872, 895, 892]
-      polygon: [[185, 872], [895, 872], [895, 892], [185, 892]]
+      bbox:
+      - 185
+      - 872
+      - 895
+      - 892
+      polygon:
+      - - 185
+        - 872
+      - - 895
+        - 872
+      - - 895
+        - 892
+      - - 185
+        - 892
     - text: 1-соединяющая муфта с направляющими канавками, 2-контрпредохранительная пружина, 3-ударник
-      bbox: [125, 894, 955, 914]
-      polygon: [[125, 894], [955, 894], [955, 914], [125, 914]]
+      bbox:
+      - 125
+      - 894
+      - 955
+      - 914
+      polygon:
+      - - 125
+        - 894
+      - - 955
+        - 894
+      - - 955
+        - 914
+      - - 125
+        - 914
     - text: с жалом, 4-тулка продольного перемещения, 5-резбовая втулка, 6-электромотор.
-      bbox: [125, 916, 955, 936]
-      polygon: [[125, 916], [955, 916], [955, 936], [125, 936]]
+      bbox:
+      - 125
+      - 916
+      - 955
+      - 936
+      polygon:
+      - - 125
+        - 916
+      - - 955
+        - 916
+      - - 955
+        - 936
+      - - 125
+        - 936
     - text: t.me/skaz_engineera
-      bbox: [100, 966, 345, 988]
-      polygon: [[100, 966], [345, 966], [345, 988], [100, 988]]
+      bbox:
+      - 100
+      - 966
+      - 345
+      - 988
+      polygon:
+      - - 100
+        - 966
+      - - 345
+        - 966
+      - - 345
+        - 988
+      - - 100
+        - 988
     - text: t.me/combat_engineer
-      bbox: [655, 966, 900, 988]
-      polygon: [[655, 966], [900, 966], [900, 988], [655, 988]]
+      bbox:
+      - 655
+      - 966
+      - 900
+      - 988
+      polygon:
+      - - 655
+        - 966
+      - - 900
+        - 966
+      - - 900
+        - 988
+      - - 655
+        - 988
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
     text: "19\n\nкоторому размещается жало ударника невзведенного взывателя, блокируя\nдвижок от вращения на оси.\n\n\tВ боковой\
       \ поверхности корпуса детонирующего устройства имеется\nотверстие, закрытное прозрачной крышкой из оргтекла. Данное\
@@ -140,58 +609,110 @@ prompts:
       \ механизм и узел взведения в частично разобранном состоянии.\n1-соединяющая муфта с направляющими канавками, 2-контрпредохранительная\
       \ пружина, 3-ударник\nс жалом, 4-тулка продольного перемещения, 5-резбoвая втулка, 6-электромотор.\n\n[WATERMARK] t.me/skaz_engineera\n\
       [WATERMARK] t.me/combat_engineer"
+    reference_model: ornith-1.5:35b
   image-description:
-    text: |-
-      ## Overview
+    text: '## Overview
 
-      This is page 19 of a Russian-language technical document, likely an ordnance or engineering manual describing components of a detonating/explosive device. The page contains three paragraphs of text, two embedded photographs (labeled "Изображение 63" and "64"), each with a caption and, in the second case, numbered labels pointing to disassembled parts. A ruler appears in both photographs for scale. Two Telegram watermarks appear at the bottom.
+
+      This is page 19 of a Russian-language technical document, likely an ordnance or engineering manual describing components
+      of a detonating/explosive device. The page contains three paragraphs of text, two embedded photographs (labeled "Изображение
+      63" and "64"), each with a caption and, in the second case, numbered labels pointing to disassembled parts. A ruler
+      appears in both photographs for scale. Two Telegram watermarks appear at the bottom.
+
 
       ## Text (transcribed as shown, including apparent typos)
 
+
       **Paragraph 1:**
+
       > которому размещается жало ударника взведенного взывателя, блокируя движок от вращения на оси.
 
+
       **Paragraph 2:**
-      > В боковой поверхности корпуса детонирующего устройства имеется отверстие, закрытое прозрачной крышкой из оргтекла. Данное отверстие является сигнальным окошком, через которое можно контролировать положение движка с капсюлем-детонатором. Боковая поверхность движка имеет маркировку красным и зеленым цветом. Если через окошко видна боковая поверхность движка, промаркированная зеленым цветом – значит взыватель не взведен, его капсюль-детонатор отведен от оси ударника, если через окошко видна боковая поверхность движка, промаркированная красным цветом – значит Детонатор взведен, капсюль-детонатор на одной оси с ударником. Оконце в боковой поверхности корпуса детонирующего доступно для осмотра только в варианте применения взывателя с предзарядом тандемной боевой части, в варианте с проникающей боевой частью детонирующее взывателя находится в полости воспалительного стакана БЧ.
+
+      > В боковой поверхности корпуса детонирующего устройства имеется отверстие, закрытое прозрачной крышкой из оргтекла.
+      Данное отверстие является сигнальным окошком, через которое можно контролировать положение движка с капсюлем-детонатором.
+      Боковая поверхность движка имеет маркировку красным и зеленым цветом. Если через окошко видна боковая поверхность движка,
+      промаркированная зеленым цветом – значит взыватель не взведен, его капсюль-детонатор отведен от оси ударника, если через
+      окошко видна боковая поверхность движка, промаркированная красным цветом – значит Детонатор взведен, капсюль-детонатор
+      на одной оси с ударником. Оконце в боковой поверхности корпуса детонирующего доступно для осмотра только в варианте
+      применения взывателя с предзарядом тандемной боевой части, в варианте с проникающей боевой частью детонирующее взывателя
+      находится в полости воспалительного стакана БЧ.
+
 
       **Paragraph 3:**
-      > Передаточный заряд (см. изображение 63) размещается в осевом канале корпуса детонирующего устройства со стороны детонатора. Передаточный заряд имеет медный корпус с отбортовкой и закрывается пломбой-наклейкой (см. рисунок 61). Вид передаточного заряда в корпусе детонирующего устройства при снятой пломбе приведен на изображении 62.
+
+      > Передаточный заряд (см. изображение 63) размещается в осевом канале корпуса детонирующего устройства со стороны детонатора.
+      Передаточный заряд имеет медный корпус с отбортовкой и закрывается пломбой-наклейкой (см. рисунок 61). Вид передаточного
+      заряда в корпусе детонирующего устройства при снятой пломбе приведен на изображении 62.
+
 
       ## Image 63
 
+
       **Caption:** "Изображение 63. Передаточный заряд." (Transfer charge.)
 
-      A short, copper-colored cylindrical object lies horizontally, photographed against a white background with a yellow ruler beneath it for scale. It has a rounded end and appears to be a small brass/copper casing.
+
+      A short, copper-colored cylindrical object lies horizontally, photographed against a white background with a yellow
+      ruler beneath it for scale. It has a rounded end and appears to be a small brass/copper casing.
+
 
       ## Text following Image 63
 
-      > Ударный механизм (см. Изображение 64) размещенный в полости соединяющей муфты узла взведения, состоящий из ударника с жалом и контрпредохранительной пружины.
+
+      > Ударный механизм (см. Изображение 64) размещенный в полости соединяющей муфты узла взведения, состоящий из ударника
+      с жалом и контрпредохранительной пружины.
+
       >
-      > Узел взведения (см. изображение 64) состоит из соединяющей муфты с направляющими канавками, втулки продольного перемещения, резьбовой втулки, электромотора с редуктором, корпуса и крышки узла взвода.
+
+      > Узел взведения (см. изображение 64) состоит из соединяющей муфты с направляющими канавками, втулки продольного перемещения,
+      резьбовой втулки, электромотора с редуктором, корпуса и крышки узла взвода.
+
 
       ## Image 64
 
-      **Caption:** "64. Ударный механизм и узел взведения в частично разбранном состоянии." (Impact mechanism and arming unit in partially disassembled state.)
+
+      **Caption:** "64. Ударный механизм и узел взведения в частично разбранном состоянии." (Impact mechanism and arming unit
+      in partially disassembled state.)
+
 
       **Component key:**
-      > 1-соединяющая муфта с направляющими канавками, 2-контрпредохранительная пружина, 3-ударник с жалом, 4-тулка продольного перемещения, 5-резбовая втулка, 6-электромотор.
 
-      The photograph shows the components of the mechanism laid out horizontally in disassembled (exploded) order against a white background, with a long yellow ruler beneath them. Red arrows with red numbers identify each part, from left to right:
+      > 1-соединяющая муфта с направляющими канавками, 2-контрпредохранительная пружина, 3-ударник с жалом, 4-тулка продольного
+      перемещения, 5-резбовая втулка, 6-электромотор.
+
+
+      The photograph shows the components of the mechanism laid out horizontally in disassembled (exploded) order against
+      a white background, with a long yellow ruler beneath them. Red arrows with red numbers identify each part, from left
+      to right:
+
 
       1. A large brass cylinder (the connecting coupling with guide grooves)
+
       2. A coiled metal spring (the safety spring)
+
       3. A small brass cylinder (the striker with jaw)
+
       4. A small brass ring/bushing (the longitudinal movement bushing)
+
       5. A larger brass cylinder (the threaded bushing)
+
       6. A motor assembly with yellow markings (the electric motor)
+
 
       ## Footer
 
+
       Two faint pink watermarks appear at the very bottom: `t.me/skaz_engineera` (left) and `t.me/combat_engineer` (right).
+
 
       ---
 
-      **Note on language:** The source text contains several apparent misspellings preserved verbatim above (e.g., "взывателя" where "взрывателя" is likely intended, "оргтекла" for "оргстекла", "Оконце", "разбранном", "тулка"). These are transcribed exactly as printed rather than corrected.
+
+      **Note on language:** The source text contains several apparent misspellings preserved verbatim above (e.g., "взывателя"
+      where "взрывателя" is likely intended, "оргтекла" for "оргстекла", "Оконце", "разбранном", "тулка"). These are transcribed
+      exactly as printed rather than corrected.'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | scanned document'
@@ -248,6 +769,7 @@ prompts:
     - '[DATA] caption | reference | см. рисунок 61'
     - '[DATA] caption | reference | изображении 62'
     - '[DATA] caption | reference | Изображение 64'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | scanned document'
@@ -281,41 +803,78 @@ prompts:
       с жalom, 4-тулка продольного перемещения, 5-резбowa втулка, 6-электромotor.'
     - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
     - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      This appears to be a page from a technical manual describing the internal components of an explosive detonating device — including a detonator with armed/unarmed safety indicators (red/green), a transfer charge, a firing/striking mechanism, and an arming unit with an electric motor.
+    text: 'This appears to be a page from a technical manual describing the internal components of an explosive detonating
+      device — including a detonator with armed/unarmed safety indicators (red/green), a transfer charge, a firing/striking
+      mechanism, and an arming unit with an electric motor.
 
-      I'm not able to help transcribe, translate, or elaborate on the technical details of explosive device components. If you're comfortable sharing what you're actually trying to accomplish, I'm glad to help with legitimate alternatives — for example:
+
+      I''m not able to help transcribe, translate, or elaborate on the technical details of explosive device components. If
+      you''re comfortable sharing what you''re actually trying to accomplish, I''m glad to help with legitimate alternatives
+      — for example:
+
 
       - **General concepts** about how safety mechanisms or arming sequences work at a high level
-      - **Context** about the type of document or its historical/technical background
-      - **Help finding authoritative sources** (e.g., demining manuals, official technical specifications, academic or journalistic materials)
 
-      If this relates to your work (demining, security, journalism, research, etc.), let me know the context and I'll do what I reasonably can within safe bounds.
+      - **Context** about the type of document or its historical/technical background
+
+      - **Help finding authoritative sources** (e.g., demining manuals, official technical specifications, academic or journalistic
+      materials)
+
+
+      If this relates to your work (demining, security, journalism, research, etc.), let me know the context and I''ll do
+      what I reasonably can within safe bounds.'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a scanned document page.
+    text: 'The image is a scanned document page.
+
       The image is in portrait orientation.
+
       The image is in color.
+
       The page number 19 is at the top of the page.
+
       The page contains Russian text.
+
       There are 2 embedded images on the page.
+
       Image 63 is in the middle of the page.
+
       Image 64 is at the bottom of the page.
+
       Image 63 shows a transfer charge.
+
       Image 63 contains a copper-colored cylindrical object.
+
       Image 63 contains a yellow ruler below the object.
+
       The caption below image 63 reads "Изображение 63. Передаточный заряд."
+
       Image 64 shows a partially disassembled mechanism.
+
       Image 64 contains brass-colored mechanical components.
+
       Image 64 contains a yellow ruler below the components.
+
       The caption below image 64 reads "64. Ударный механизм и узел взведения в частично разобранном состоянии."
+
       The numbered label 1 points to the leftmost component.
+
       The numbered label 2 points to a spring.
+
       The numbered label 3 points to a cylindrical component.
+
       The numbered label 4 points to a cylindrical component.
+
       The numbered label 5 points to a cylindrical component.
+
       The numbered label 6 points to the rightmost component.
-      The legend below image 64 reads "1-соединяющая муфта с направляющими канавками, 2-контрпредохранительная пружина, 3-ударник с жалом, 4-втулка продольного перемещения, 5-резбовая втулка, 6-электромотор."
+
+      The legend below image 64 reads "1-соединяющая муфта с направляющими канавками, 2-контрпредохранительная пружина, 3-ударник
+      с жалом, 4-втулка продольного перемещения, 5-резбовая втулка, 6-электромотор."
+
       A watermark at the bottom-left reads "t.me/skaz_engineera".
-      A watermark at the bottom-right reads "t.me/combat_engineer".
+
+      A watermark at the bottom-right reads "t.me/combat_engineer".'
+    reference_model: ornith-1.5:35b

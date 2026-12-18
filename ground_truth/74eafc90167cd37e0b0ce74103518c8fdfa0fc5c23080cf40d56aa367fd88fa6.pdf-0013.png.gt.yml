@@ -5,185 +5,570 @@ prompts:
   json-bboxes:
     items:
     - text: 9. Робота інструнтом ФУНКЦІЇ/Трекінг.
-      bbox: [108, 108, 595, 135]
-      polygon: [108, 108, 595, 108, 595, 135, 108, 135]
+      bbox:
+      - 108
+      - 108
+      - 595
+      - 135
+      polygon:
+      - 108
+      - 108
+      - 595
+      - 108
+      - 595
+      - 135
+      - 108
+      - 135
     - text: Для позначення наземних та повітряних маршрутів, виміру їх довжини
-      bbox: [78, 162, 920, 182]
-      polygon: [78, 162, 920, 162, 920, 182, 78, 182]
+      bbox:
+      - 78
+      - 162
+      - 920
+      - 182
+      polygon:
+      - 78
+      - 162
+      - 920
+      - 162
+      - 920
+      - 182
+      - 78
+      - 182
     - text: використовється інструнт ФУНКЦІЇ/Трекінг.
-      bbox: [78, 187, 520, 207]
-      polygon: [78, 187, 520, 187, 520, 207, 78, 207]
+      bbox:
+      - 78
+      - 187
+      - 520
+      - 207
+      polygon:
+      - 78
+      - 187
+      - 520
+      - 187
+      - 520
+      - 207
+      - 78
+      - 207
     - text: Нові точки треку додаються з під поточного розташування курсора і натисканням
-      bbox: [78, 215, 920, 235]
-      polygon: [78, 215, 920, 215, 920, 235, 78, 235]
+      bbox:
+      - 78
+      - 215
+      - 920
+      - 235
+      polygon:
+      - 78
+      - 215
+      - 920
+      - 215
+      - 920
+      - 235
+      - 78
+      - 235
     - text: кнопки «Плюс». Точки треку можна змінювати перетягнанням в інше місце. Після
-      bbox: [78, 240, 920, 260]
-      polygon: [78, 240, 920, 240, 920, 260, 78, 260]
+      bbox:
+      - 78
+      - 240
+      - 920
+      - 260
+      polygon:
+      - 78
+      - 240
+      - 920
+      - 240
+      - 920
+      - 260
+      - 78
+      - 260
     - text: редагування трек треба зберегти відповідною кнопкою з дискетою.
-      bbox: [78, 265, 615, 285]
-      polygon: [78, 265, 615, 265, 615, 285, 78, 285]
+      bbox:
+      - 78
+      - 265
+      - 615
+      - 285
+      polygon:
+      - 78
+      - 265
+      - 615
+      - 265
+      - 615
+      - 285
+      - 78
+      - 285
     - text: Тепер ми бачимо довжину польоту і можемо робити висновки чи вистачить нашого
-      bbox: [78, 290, 920, 310]
-      polygon: [78, 290, 920, 290, 920, 310, 78, 310]
+      bbox:
+      - 78
+      - 290
+      - 920
+      - 310
+      polygon:
+      - 78
+      - 290
+      - 920
+      - 290
+      - 920
+      - 310
+      - 78
+      - 310
     - text: обладнання для виконання такого завдання, чи треба щось змінювати.
-      bbox: [78, 315, 590, 335]
-      polygon: [78, 315, 590, 315, 590, 335, 78, 335]
+      bbox:
+      - 78
+      - 315
+      - 590
+      - 335
+      polygon:
+      - 78
+      - 315
+      - 590
+      - 315
+      - 590
+      - 335
+      - 78
+      - 335
     - text: ФУНКЦІЇ КАРТО ТОПО
-      bbox: [90, 350, 255, 368]
-      polygon: [90, 350, 255, 350, 255, 368, 90, 368]
+      bbox:
+      - 90
+      - 350
+      - 255
+      - 368
+      polygon:
+      - 90
+      - 350
+      - 255
+      - 350
+      - 255
+      - 368
+      - 90
+      - 368
     - text: Треки
-      bbox: [95, 385, 145, 400]
-      polygon: [95, 385, 145, 385, 145, 400, 95, 400]
+      bbox:
+      - 95
+      - 385
+      - 145
+      - 400
+      polygon:
+      - 95
+      - 385
+      - 145
+      - 385
+      - 145
+      - 400
+      - 95
+      - 400
     - text: Моя позиція
-      bbox: [90, 415, 180, 430]
-      polygon: [90, 415, 180, 415, 180, 430, 90, 430]
+      bbox:
+      - 90
+      - 415
+      - 180
+      - 430
+      polygon:
+      - 90
+      - 415
+      - 180
+      - 415
+      - 180
+      - 430
+      - 90
+      - 430
     - text: Центрувати на мойй позиції
-      bbox: [90, 440, 230, 455]
-      polygon: [90, 440, 230, 440, 230, 455, 90, 455]
+      bbox:
+      - 90
+      - 440
+      - 230
+      - 455
+      polygon:
+      - 90
+      - 440
+      - 230
+      - 440
+      - 230
+      - 455
+      - 90
+      - 455
     - text: Трек
-      bbox: [90, 470, 125, 485]
-      polygon: [90, 470, 125, 470, 125, 485, 90, 485]
+      bbox:
+      - 90
+      - 470
+      - 125
+      - 485
+      polygon:
+      - 90
+      - 470
+      - 125
+      - 470
+      - 125
+      - 485
+      - 90
+      - 485
     - text: Запис
-      bbox: [195, 470, 230, 485]
-      polygon: [195, 470, 230, 470, 230, 485, 195, 485]
+      bbox:
+      - 195
+      - 470
+      - 230
+      - 485
+      polygon:
+      - 195
+      - 470
+      - 230
+      - 470
+      - 230
+      - 485
+      - 195
+      - 485
     - text: Трек не записується
-      bbox: [90, 500, 230, 515]
-      polygon: [90, 500, 230, 500, 230, 515, 90, 515]
+      bbox:
+      - 90
+      - 500
+      - 230
+      - 515
+      polygon:
+      - 90
+      - 500
+      - 230
+      - 500
+      - 230
+      - 515
+      - 90
+      - 515
     - text: Збережені треки
-      bbox: [90, 528, 205, 543]
-      polygon: [90, 528, 205, 528, 205, 543, 90, 543]
+      bbox:
+      - 90
+      - 528
+      - 205
+      - 543
+      polygon:
+      - 90
+      - 528
+      - 205
+      - 528
+      - 205
+      - 543
+      - 90
+      - 543
     - text: Немає трків
-      bbox: [90, 558, 175, 573]
-      polygon: [90, 558, 175, 558, 175, 573, 90, 573]
+      bbox:
+      - 90
+      - 558
+      - 175
+      - 573
+      polygon:
+      - 90
+      - 558
+      - 175
+      - 558
+      - 175
+      - 573
+      - 90
+      - 573
     - text: ФУНКЦІЇ КАРТО ТОПО
-      bbox: [640, 350, 805, 368]
-      polygon: [640, 350, 805, 350, 805, 368, 640, 368]
+      bbox:
+      - 640
+      - 350
+      - 805
+      - 368
+      polygon:
+      - 640
+      - 350
+      - 805
+      - 350
+      - 805
+      - 368
+      - 640
+      - 368
     - text: Трек1
-      bbox: [645, 385, 690, 400]
-      polygon: [645, 385, 690, 385, 690, 400, 645, 400]
+      bbox:
+      - 645
+      - 385
+      - 690
+      - 400
+      polygon:
+      - 645
+      - 385
+      - 690
+      - 385
+      - 690
+      - 400
+      - 645
+      - 400
     - text: Назва трека Трек1
-      bbox: [640, 412, 745, 427]
-      polygon: [640, 412, 745, 412, 745, 427, 640, 427]
+      bbox:
+      - 640
+      - 412
+      - 745
+      - 427
+      polygon:
+      - 640
+      - 412
+      - 745
+      - 412
+      - 745
+      - 427
+      - 640
+      - 427
     - text: Колір трека Світосній
-      bbox: [640, 438, 790, 453]
-      polygon: [640, 438, 790, 438, 790, 453, 640, 453]
+      bbox:
+      - 640
+      - 438
+      - 790
+      - 453
+      polygon:
+      - 640
+      - 438
+      - 790
+      - 438
+      - 790
+      - 453
+      - 640
+      - 453
     - text: Товщина лінії трека 2
-      bbox: [640, 463, 780, 478]
-      polygon: [640, 463, 780, 463, 780, 478, 640, 478]
+      bbox:
+      - 640
+      - 463
+      - 780
+      - 478
+      polygon:
+      - 640
+      - 463
+      - 780
+      - 463
+      - 780
+      - 478
+      - 640
+      - 478
     - text: 'Кількість точок: 6'
-      bbox: [640, 498, 780, 513]
-      polygon: [640, 498, 780, 498, 780, 513, 640, 513]
+      bbox:
+      - 640
+      - 498
+      - 780
+      - 513
+      polygon:
+      - 640
+      - 498
+      - 780
+      - 498
+      - 780
+      - 513
+      - 640
+      - 513
     - text: 'Довжина треку: 7987 м'
-      bbox: [640, 523, 800, 538]
-      polygon: [640, 523, 800, 523, 800, 538, 640, 538]
+      bbox:
+      - 640
+      - 523
+      - 800
+      - 538
+      polygon:
+      - 640
+      - 523
+      - 800
+      - 523
+      - 800
+      - 538
+      - 640
+      - 538
     - text: Бронетехніка МБТ_2
-      bbox: [475, 385, 545, 400]
-      polygon: [475, 385, 545, 385, 545, 400, 475, 400]
+      bbox:
+      - 475
+      - 385
+      - 545
+      - 400
+      polygon:
+      - 475
+      - 385
+      - 545
+      - 385
+      - 545
+      - 400
+      - 475
+      - 400
     - text: Бронетехніка МБТ_1
-      bbox: [545, 405, 615, 420]
-      polygon: [545, 405, 615, 405, 615, 420, 545, 420]
+      bbox:
+      - 545
+      - 405
+      - 615
+      - 420
+      polygon:
+      - 545
+      - 405
+      - 615
+      - 405
+      - 615
+      - 420
+      - 545
+      - 420
     - text: КСП
-      bbox: [360, 478, 390, 493]
-      polygon: [360, 478, 390, 478, 390, 493, 360, 493]
+      bbox:
+      - 360
+      - 478
+      - 390
+      - 493
+      polygon:
+      - 360
+      - 478
+      - 390
+      - 478
+      - 390
+      - 493
+      - 360
+      - 493
     - text: Край н.п. Пн
-      bbox: [535, 478, 590, 493]
-      polygon: [535, 478, 590, 478, 590, 493, 535, 493]
+      bbox:
+      - 535
+      - 478
+      - 590
+      - 493
+      polygon:
+      - 535
+      - 478
+      - 590
+      - 478
+      - 590
+      - 493
+      - 535
+      - 493
     - text: Кайн. Закід
-      bbox: [415, 528, 470, 543]
-      polygon: [415, 528, 470, 528, 470, 543, 415, 543]
+      bbox:
+      - 415
+      - 528
+      - 470
+      - 543
+      polygon:
+      - 415
+      - 528
+      - 470
+      - 528
+      - 470
+      - 543
+      - 415
+      - 543
     - text: Каліба
-      bbox: [445, 588, 480, 603]
-      polygon: [445, 588, 480, 588, 480, 603, 445, 603]
+      bbox:
+      - 445
+      - 588
+      - 480
+      - 603
+      polygon:
+      - 445
+      - 588
+      - 480
+      - 588
+      - 480
+      - 603
+      - 445
+      - 603
     - text: 1 км
-      bbox: [655, 655, 685, 668]
-      polygon: [655, 655, 685, 655, 685, 668, 655, 668]
+      bbox:
+      - 655
+      - 655
+      - 685
+      - 668
+      polygon:
+      - 655
+      - 655
+      - 685
+      - 655
+      - 685
+      - 668
+      - 655
+      - 668
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      9. Робота інструментом ФУНКЦІЇ/Трекінг.
+    text: '9. Робота інструментом ФУНКЦІЇ/Трекінг.
+
 
       Для позначення наземних та повітряних маршрутів, виміру їх довжини використовується інструмент ФУНКЦІЇ/Трекінг.
 
-      Нові точки треку додаються з під поточного розташування курсора і натисканням кнопки «Плюс». Точки треку можна змінювати перетягуванням в інше місце. Після редагування трек треба зберегти відповідною кнопкою з дискетою.
 
-      Тепер ми бачимо довжину польоту і можемо робити висновки чи вистачить нашого обладнання для виконання такого завдання, чи треба щось змінювати.
+      Нові точки треку додаються з під поточного розташування курсора і натисканням кнопки «Плюс». Точки треку можна змінювати
+      перетягуванням в інше місце. Після редагування трек треба зберегти відповідною кнопкою з дискетою.
+
+
+      Тепер ми бачимо довжину польоту і можемо робити висновки чи вистачить нашого обладнання для виконання такого завдання,
+      чи треба щось змінювати.
+
 
       [WATERMARK]BEREGINI
 
+
       ФУНКЦІЇ КАРТА ТОПО
+
       Треки
+
       Моя позиція
+
       Центрувати на мойй позиції
+
       Трек
+
       Запис
+
       Трек не записується
+
       Збережені треки
+
       Немає треків
 
+
       Бронтехніка МЛ_БТ_2
+
       Бронтехніка МЛ_БТ_1
+
       КП
+
       Трей н.п. Пн
+
       Трей н.п. Захід
+
       Валіса
+
       КПЛ
+
       Т F
+
       1 км
 
+
       ФУНКЦІЇ КАРТА ТОПО
+
       Трек1
+
       Назва треку Трек1
+
       Колір треку Свілоній
+
       Товщина лінії треку 2
+
       Кількість точок: 6
+
       Довжина треку: 7987 м
 
-      [WATERMARK]BEREGINI
+
+      [WATERMARK]BEREGINI'
+    reference_model: ornith-1.5:35b
   image-description:
-    text: |-
-      ## Overview
-
-      This is a page from a Ukrainian-language software manual or instruction guide, watermarked with the repeated diagonal text "BEREGINI." It is Section 9, titled "Working with the FUNCTION/Tracking tool" (ФУНКЦІІ/Трекінг). The page combines explanatory prose with three smartphone app screenshots that illustrate a map-tracking feature. Red boxes and arrows are drawn over the screenshots to demonstrate the workflow.
-
-      ## Document Text
-
-      **Heading:**
-      "9. Робота інструментом ФУНКЦІІ/Трекінг."
-
-      **Body paragraphs:**
-
-      1. "Для позначения наземних та повітряних маррутів, виміру їх довжини використовується інструмент ФУНКЦІІ/Трекінг."
-
-      2. "Нові точки треку додаються з під поточного розташування курсора і натисканням кнопки «Плюс». Точки треку можна змінювати перетягуванням в інше місце. Після редагування трек треба зберегти відповідною кнопкою з дискегою."
-
-      3. "Тепер ми бачимо довжину польоту і можемо робити висновки чи вистачить нашої обладнання для виконання такого завдання, чи треба щось змінювати."
-
-      *(Note: several words appear to contain typos as printed, e.g., "позначения," "маррутів," "з дискегою." They are transcribed exactly as shown.)*
-
-      ## Screenshots
-
-      Three side-by-side screenshots show a mobile mapping app with Ukrainian interface labels. Red hand-drawn boxes and arrows connect them to show the process of creating and editing a track.
-
-      **Left screenshot — Menu panel:**
-      - Top tabs: **ФУНКЦІІ**, **КАРТА**, **ТОПО**, plus camera and menu icons.
-      - Menu items: "Моя позиція" (My position) and "Центрувати на мойй позиції" (Center on my position), each with a toggle switch.
-      - "Трек" with a red "Запис" (Recording) indicator; "Трек не записується" (Track not recording).
-      - "Збережені треки" (Saved tracks), then "Немає треків" (No tracks).
-      - Red boxes highlight the **ФУНКЦІІ** tab, the "Треки" back button, and a **+** (Plus) button.
-
-      **Middle screenshot — Map view:**
-      - A topographic map showing a tracked route in yellow and cyan lines, plus a brown shaded area.
-      - Map labels include "Бронетехніка МЛ_БТ_2," "Бронетехніка МЛ_БТ_1," and location names.
-      - A coordinate box ("...КСП..."), a "T F" marker, and a scale bar labeled "1 km."
-
-      **Right screenshot — Track details panel:**
-      - Header: **Трек1**, with save, delete, and export icons.
-      - Fields:
-        - "Назва треку: Треки1" (Track name)
-        - "Колір треку: Світласний" (Track color — shown as a light-blue swatch)
-        - "Товщина ліії треку: 2" (Line thickness)
-        - "Кількість точок: 6" (Number of points)
-        - "Довжина треку: 7987 м" (Track length: 7987 m) — this value is highlighted with a green box.
-      - Red boxes and arrows point to the track-editing icon, the save button, and the length value.
+    text: "## Overview\n\nThis is a page from a Ukrainian-language software manual or instruction guide, watermarked with\
+      \ the repeated diagonal text \"BEREGINI.\" It is Section 9, titled \"Working with the FUNCTION/Tracking tool\" (ФУНКЦІІ/Трекінг).\
+      \ The page combines explanatory prose with three smartphone app screenshots that illustrate a map-tracking feature.\
+      \ Red boxes and arrows are drawn over the screenshots to demonstrate the workflow.\n\n## Document Text\n\n**Heading:**\n\
+      \"9. Робота інструментом ФУНКЦІІ/Трекінг.\"\n\n**Body paragraphs:**\n\n1. \"Для позначения наземних та повітряних маррутів,\
+      \ виміру їх довжини використовується інструмент ФУНКЦІІ/Трекінг.\"\n\n2. \"Нові точки треку додаються з під поточного\
+      \ розташування курсора і натисканням кнопки «Плюс». Точки треку можна змінювати перетягуванням в інше місце. Після редагування\
+      \ трек треба зберегти відповідною кнопкою з дискегою.\"\n\n3. \"Тепер ми бачимо довжину польоту і можемо робити висновки\
+      \ чи вистачить нашої обладнання для виконання такого завдання, чи треба щось змінювати.\"\n\n*(Note: several words appear\
+      \ to contain typos as printed, e.g., \"позначения,\" \"маррутів,\" \"з дискегою.\" They are transcribed exactly as shown.)*\n\
+      \n## Screenshots\n\nThree side-by-side screenshots show a mobile mapping app with Ukrainian interface labels. Red hand-drawn\
+      \ boxes and arrows connect them to show the process of creating and editing a track.\n\n**Left screenshot — Menu panel:**\n\
+      - Top tabs: **ФУНКЦІІ**, **КАРТА**, **ТОПО**, plus camera and menu icons.\n- Menu items: \"Моя позиція\" (My position)\
+      \ and \"Центрувати на мойй позиції\" (Center on my position), each with a toggle switch.\n- \"Трек\" with a red \"Запис\"\
+      \ (Recording) indicator; \"Трек не записується\" (Track not recording).\n- \"Збережені треки\" (Saved tracks), then\
+      \ \"Немає треків\" (No tracks).\n- Red boxes highlight the **ФУНКЦІІ** tab, the \"Треки\" back button, and a **+** (Plus)\
+      \ button.\n\n**Middle screenshot — Map view:**\n- A topographic map showing a tracked route in yellow and cyan lines,\
+      \ plus a brown shaded area.\n- Map labels include \"Бронетехніка МЛ_БТ_2,\" \"Бронетехніка МЛ_БТ_1,\" and location names.\n\
+      - A coordinate box (\"...КСП...\"), a \"T F\" marker, and a scale bar labeled \"1 km.\"\n\n**Right screenshot — Track\
+      \ details panel:**\n- Header: **Трек1**, with save, delete, and export icons.\n- Fields:\n  - \"Назва треку: Треки1\"\
+      \ (Track name)\n  - \"Колір треку: Світласний\" (Track color — shown as a light-blue swatch)\n  - \"Товщина ліії треку:\
+      \ 2\" (Line thickness)\n  - \"Кількість точок: 6\" (Number of points)\n  - \"Довжина треку: 7987 м\" (Track length:\
+      \ 7987 m) — this value is highlighted with a green box.\n- Red boxes and arrows point to the track-editing icon, the\
+      \ save button, and the length value."
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | screenshot'
@@ -246,55 +631,96 @@ prompts:
     - '[TEXT] map label | content | Міна'
     - '[TEXT] map label | content | КСП_1'
     - '[WATERMARK] watermark | content | BEREGINI'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | photograph'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      Я бачу скріншот сторінки з інструкції українською мовою про інструмент «ФУНКЦІЇ/Трекінг». Документ описує:
+    text: 'Я бачу скріншот сторінки з інструкції українською мовою про інструмент «ФУНКЦІЇ/Трекінг». Документ описує:
+
 
       - Призначен інструмента для позначення наземних та повітряних маршрутів і виміру їх довжини
+
       - Як додавати точки треку (натисканням «Плюс») та змінювати їх перетягуванням
+
       - Як зберігати трек кнопкою з дискетою
+
       - Приклад інтерфейсу з картой, налаштуваннями треку (назва, колір, товщина лінії) і відображенням довжини (7987 м)
+
 
       Що саме вам потрібно? Наприклад, я можу:
 
+
       - **Перекласти** текст на іншу мову
+
       - **Сформувати стислий конспект** або інструкцію
+
       - **Пояснити**, як працює цей інструмент
+
       - **Оформити** текст для документації (наприклад, у форматі Markdown чи HTML)
 
-      Скажіть, будь ласка, що саме вам потрібно. 📋
+
+      Скажіть, будь ласка, що саме вам потрібно. 📋'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a screenshot.
+    text: 'The image is a screenshot.
+
       The image is in portrait orientation.
+
       The image is in color.
+
       A watermark with the text "BEREGINI" repeats across the document.
+
       A heading near the top reads "9. Робота інструментом ФУНКЦІЇ/Трекінг."
+
       A paragraph of Ukrainian text sits below the heading.
+
       Three mobile interface screenshots are arranged horizontally in the lower half of the image.
+
       The leftmost screenshot shows a menu with the header "ФУНКЦІЇ КАРТА ТОПО".
+
       The leftmost screenshot contains the label "Треки".
+
       The leftmost screenshot contains the label "Моя позиція".
+
       The leftmost screenshot contains the label "Трек".
+
       The leftmost screenshot contains the label "Збережені треки".
+
       The leftmost screenshot contains the label "Немає треків".
+
       A red box outlines the "ФУНКЦІЇ" button in the leftmost screenshot.
+
       A red box outlines the "Треки" button in the leftmost screenshot.
+
       A red box outlines a plus icon in the leftmost screenshot.
+
       The center screenshot shows a green map with a brown outlined area.
+
       The center screenshot shows a blue triangle marker at the bottom.
+
       The center screenshot contains a scale bar labeled "1 km".
+
       The rightmost screenshot shows a panel with the label "Трек1".
+
       The rightmost screenshot contains the label "Назва треку Трек1".
+
       The rightmost screenshot contains the label "Колір треку".
+
       The rightmost screenshot contains the label "Товщина ліії треку 2".
+
       The rightmost screenshot contains the label "Кількість точок: 6".
+
       The rightmost screenshot contains the label "Довжина треку: 7987 м".
+
       A red box outlines a save icon in the rightmost screenshot.
+
       Red arrows connect the leftmost screenshot to the center and rightmost screenshots.
+
       Red boxes annotate buttons across the three screenshots.
+
       The top of the document has a yellow and grey horizontal banner with a shield logo.
-      The text is written in Ukrainian.
+
+      The text is written in Ukrainian.'
+    reference_model: ornith-1.5:35b

@@ -5,326 +5,1011 @@ prompts:
   json-bboxes:
     items:
     - text: Подключение НСУ
-      bbox: [70, 33, 457, 75]
-      polygon: [70, 33, 457, 33, 457, 75, 70, 75]
+      bbox:
+      - 70
+      - 33
+      - 457
+      - 75
+      polygon:
+      - 70
+      - 33
+      - 457
+      - 33
+      - 457
+      - 75
+      - 70
+      - 75
     - text: и FPV-дрона к ПК
-      bbox: [70, 75, 437, 116]
-      polygon: [70, 75, 437, 75, 437, 116, 70, 116]
+      bbox:
+      - 70
+      - 75
+      - 437
+      - 116
+      polygon:
+      - 70
+      - 75
+      - 437
+      - 75
+      - 437
+      - 116
+      - 70
+      - 116
     - text: 1. Перед подключением коннектора к НСУ
-      bbox: [340, 149, 628, 164]
-      polygon: [340, 149, 628, 149, 628, 164, 340, 164]
+      bbox:
+      - 340
+      - 149
+      - 628
+      - 164
+      polygon:
+      - 340
+      - 149
+      - 628
+      - 149
+      - 628
+      - 164
+      - 340
+      - 164
     - text: открутите заглушку с красным колпачком
-      bbox: [340, 164, 620, 179]
-      polygon: [340, 164, 620, 164, 620, 179, 340, 179]
+      bbox:
+      - 340
+      - 164
+      - 620
+      - 179
+      polygon:
+      - 340
+      - 164
+      - 620
+      - 164
+      - 620
+      - 179
+      - 340
+      - 179
     - text: 3. Подключите АКБ к НСУ в разъем ХТ-60
-      bbox: [480, 216, 597, 249]
-      polygon: [480, 216, 597, 216, 597, 249, 480, 249]
+      bbox:
+      - 480
+      - 216
+      - 597
+      - 249
+      polygon:
+      - 480
+      - 216
+      - 597
+      - 216
+      - 597
+      - 249
+      - 480
+      - 249
     - text: 2. Подключите конне катушки к НСУ. Обязательно соблюдайте соосность паза на конекторе с выемкой на оптической
         розетке НСУ. Рифленую контргайку коннектора нужно закрутить до упора.
-      bbox: [638, 201, 780, 307]
-      polygon: [638, 201, 780, 201, 780, 307, 638, 307]
+      bbox:
+      - 638
+      - 201
+      - 780
+      - 307
+      polygon:
+      - 638
+      - 201
+      - 780
+      - 201
+      - 780
+      - 307
+      - 638
+      - 307
     - text: 4. Подключите НСУ к компьютеру через витую пару
-      bbox: [231, 293, 319, 328]
-      polygon: [231, 293, 319, 293, 319, 328, 231, 328]
+      bbox:
+      - 231
+      - 293
+      - 319
+      - 328
+      polygon:
+      - 231
+      - 293
+      - 319
+      - 293
+      - 319
+      - 328
+      - 231
+      - 328
     - text: АКБ 4S или 6S
-      bbox: [513, 271, 565, 287]
-      polygon: [513, 271, 565, 271, 565, 287, 513, 287]
+      bbox:
+      - 513
+      - 271
+      - 565
+      - 287
+      polygon:
+      - 513
+      - 271
+      - 565
+      - 271
+      - 565
+      - 287
+      - 513
+      - 287
     - text: ethernet НСУ
-      bbox: [430, 327, 472, 343]
-      polygon: [430, 327, 472, 327, 472, 343, 430, 343]
+      bbox:
+      - 430
+      - 327
+      - 472
+      - 343
+      polygon:
+      - 430
+      - 327
+      - 472
+      - 327
+      - 472
+      - 343
+      - 430
+      - 343
     - text: Оптическая розетка
-      bbox: [515, 327, 576, 343]
-      polygon: [515, 327, 576, 327, 576, 343, 515, 343]
+      bbox:
+      - 515
+      - 327
+      - 576
+      - 343
+      polygon:
+      - 515
+      - 327
+      - 576
+      - 327
+      - 576
+      - 343
+      - 515
+      - 343
     - text: XT-60
-      bbox: [463, 353, 493, 365]
-      polygon: [463, 353, 493, 353, 493, 365, 463, 365]
+      bbox:
+      - 463
+      - 353
+      - 493
+      - 365
+      polygon:
+      - 463
+      - 353
+      - 493
+      - 353
+      - 493
+      - 365
+      - 463
+      - 365
     - text: Коннектор
-      bbox: [682, 353, 725, 365]
-      polygon: [682, 353, 725, 353, 725, 365, 682, 365]
+      bbox:
+      - 682
+      - 353
+      - 725
+      - 365
+      polygon:
+      - 682
+      - 353
+      - 725
+      - 353
+      - 725
+      - 365
+      - 682
+      - 365
     - text: ethernet компьютера
-      bbox: [258, 366, 327, 382]
-      polygon: [258, 366, 327, 366, 327, 382, 258, 382]
+      bbox:
+      - 258
+      - 366
+      - 327
+      - 382
+      polygon:
+      - 258
+      - 366
+      - 327
+      - 366
+      - 327
+      - 382
+      - 258
+      - 382
     - text: Соблюдайте соосность!
-      bbox: [620, 368, 718, 384]
-      polygon: [620, 368, 718, 368, 718, 384, 620, 384]
+      bbox:
+      - 620
+      - 368
+      - 718
+      - 384
+      polygon:
+      - 620
+      - 368
+      - 718
+      - 368
+      - 718
+      - 384
+      - 620
+      - 384
     - text: Напряжение всей АКБ
-      bbox: [376, 398, 456, 414]
-      polygon: [376, 398, 456, 398, 456, 414, 376, 414]
+      bbox:
+      - 376
+      - 398
+      - 456
+      - 414
+      polygon:
+      - 376
+      - 398
+      - 456
+      - 398
+      - 456
+      - 414
+      - 376
+      - 414
     - text: Напряжение ячейки
-      bbox: [500, 398, 580, 414]
-      polygon: [500, 398, 580, 398, 580, 414, 500, 414]
+      bbox:
+      - 500
+      - 398
+      - 580
+      - 414
+      polygon:
+      - 500
+      - 398
+      - 580
+      - 398
+      - 580
+      - 414
+      - 500
+      - 414
     - text: Не вытягивайте больше 2 м. оптоволокна на позиции без необходимости и не более 10 см при проверке работы катушки!
-      bbox: [821, 345, 959, 433]
-      polygon: [821, 345, 959, 345, 959, 433, 821, 433]
+      bbox:
+      - 821
+      - 345
+      - 959
+      - 433
+      polygon:
+      - 821
+      - 345
+      - 959
+      - 345
+      - 959
+      - 433
+      - 821
+      - 433
     - text: Режим полета
-      bbox: [133, 437, 213, 453]
-      polygon: [133, 437, 213, 437, 213, 453, 133, 453]
+      bbox:
+      - 133
+      - 437
+      - 213
+      - 453
+      polygon:
+      - 133
+      - 437
+      - 213
+      - 437
+      - 213
+      - 453
+      - 133
+      - 453
     - text: ACRO*
-      bbox: [234, 450, 268, 462]
-      polygon: [234, 450, 268, 450, 268, 462, 234, 462]
+      bbox:
+      - 234
+      - 450
+      - 268
+      - 462
+      polygon:
+      - 234
+      - 450
+      - 268
+      - 450
+      - 268
+      - 462
+      - 234
+      - 462
     - text: 00:00
-      bbox: [234, 463, 262, 475]
-      polygon: [234, 463, 262, 463, 262, 475, 234, 475]
+      bbox:
+      - 234
+      - 463
+      - 262
+      - 475
+      polygon:
+      - 234
+      - 463
+      - 262
+      - 463
+      - 262
+      - 475
+      - 234
+      - 475
     - text: Время в полете
-      bbox: [122, 476, 213, 492]
-      polygon: [122, 476, 213, 476, 213, 492, 122, 492]
+      bbox:
+      - 122
+      - 476
+      - 213
+      - 492
+      polygon:
+      - 122
+      - 476
+      - 213
+      - 476
+      - 213
+      - 492
+      - 122
+      - 492
     - text: 1.1 alt m
-      bbox: [234, 476, 275, 488]
-      polygon: [234, 476, 275, 476, 275, 488, 234, 488]
+      bbox:
+      - 234
+      - 476
+      - 275
+      - 488
+      polygon:
+      - 234
+      - 476
+      - 275
+      - 476
+      - 275
+      - 488
+      - 234
+      - 488
     - text: Высота от точки взлета
-      bbox: [122, 495, 213, 527]
-      polygon: [122, 495, 213, 495, 213, 527, 122, 527]
+      bbox:
+      - 122
+      - 495
+      - 213
+      - 527
+      polygon:
+      - 122
+      - 495
+      - 213
+      - 495
+      - 213
+      - 527
+      - 122
+      - 527
     - text: Уровень сигнала связи (RX)
-      bbox: [91, 555, 213, 587]
-      polygon: [91, 555, 213, 555, 213, 587, 91, 587]
+      bbox:
+      - 91
+      - 555
+      - 213
+      - 587
+      polygon:
+      - 91
+      - 555
+      - 213
+      - 555
+      - 213
+      - 587
+      - 91
+      - 587
     - text: link-ok
-      bbox: [234, 558, 275, 570]
-      polygon: [234, 558, 275, 558, 275, 570, 234, 570]
+      bbox:
+      - 234
+      - 558
+      - 275
+      - 570
+      polygon:
+      - 234
+      - 558
+      - 275
+      - 558
+      - 275
+      - 570
+      - 234
+      - 570
     - text: 'rx: -3.642'
-      bbox: [234, 583, 285, 595]
-      polygon: [234, 583, 285, 583, 285, 595, 234, 595]
+      bbox:
+      - 234
+      - 583
+      - 285
+      - 595
+      polygon:
+      - 234
+      - 583
+      - 285
+      - 583
+      - 285
+      - 595
+      - 234
+      - 595
     - text: 'tx: -0.074'
-      bbox: [234, 596, 285, 608]
-      polygon: [234, 596, 285, 596, 285, 608, 234, 608]
+      bbox:
+      - 234
+      - 596
+      - 285
+      - 608
+      polygon:
+      - 234
+      - 596
+      - 285
+      - 596
+      - 285
+      - 608
+      - 234
+      - 608
     - text: 'FW: 2.18'
-      bbox: [234, 621, 278, 633]
-      polygon: [234, 621, 278, 621, 278, 633, 234, 633]
+      bbox:
+      - 234
+      - 621
+      - 278
+      - 633
+      polygon:
+      - 234
+      - 621
+      - 278
+      - 621
+      - 278
+      - 633
+      - 234
+      - 633
     - text: 26.9V
-      bbox: [437, 449, 470, 461]
-      polygon: [437, 449, 470, 449, 470, 461, 437, 461]
+      bbox:
+      - 437
+      - 449
+      - 470
+      - 461
+      polygon:
+      - 437
+      - 449
+      - 470
+      - 449
+      - 470
+      - 461
+      - 437
+      - 461
     - text: 4.48V
-      bbox: [477, 449, 508, 461]
-      polygon: [477, 449, 508, 449, 508, 461, 477, 461]
+      bbox:
+      - 477
+      - 449
+      - 508
+      - 461
+      polygon:
+      - 477
+      - 449
+      - 508
+      - 449
+      - 508
+      - 461
+      - 477
+      - 461
     - text: 'FPS: 30'
-      bbox: [457, 623, 500, 635]
-      polygon: [457, 623, 500, 623, 500, 635, 457, 635]
+      bbox:
+      - 457
+      - 623
+      - 500
+      - 635
+      polygon:
+      - 457
+      - 623
+      - 500
+      - 623
+      - 500
+      - 635
+      - 457
+      - 635
     - text: 0.5 A
-      bbox: [613, 550, 641, 562]
-      polygon: [613, 550, 641, 550, 641, 562, 613, 562]
+      bbox:
+      - 613
+      - 550
+      - 641
+      - 562
+      polygon:
+      - 613
+      - 550
+      - 641
+      - 550
+      - 641
+      - 562
+      - 613
+      - 562
     - text: 14 mAh
-      bbox: [613, 563, 648, 575]
-      polygon: [613, 563, 648, 563, 648, 575, 613, 575]
+      bbox:
+      - 613
+      - 563
+      - 648
+      - 575
+      polygon:
+      - 613
+      - 563
+      - 648
+      - 563
+      - 648
+      - 575
+      - 613
+      - 575
     - text: 99 %
-      bbox: [613, 576, 638, 588]
-      polygon: [613, 576, 638, 576, 638, 588, 613, 588]
+      bbox:
+      - 613
+      - 576
+      - 638
+      - 588
+      polygon:
+      - 613
+      - 576
+      - 638
+      - 576
+      - 638
+      - 588
+      - 613
+      - 588
     - text: 'raz: 0 %'
-      bbox: [613, 595, 650, 607]
-      polygon: [613, 595, 650, 595, 650, 607, 613, 607]
+      bbox:
+      - 613
+      - 595
+      - 650
+      - 607
+      polygon:
+      - 613
+      - 595
+      - 650
+      - 595
+      - 650
+      - 607
+      - 613
+      - 607
     - text: 'pitch: 2.2'
-      bbox: [613, 608, 657, 620]
-      polygon: [613, 608, 657, 608, 657, 620, 613, 620]
+      bbox:
+      - 613
+      - 608
+      - 657
+      - 620
+      polygon:
+      - 613
+      - 608
+      - 657
+      - 608
+      - 657
+      - 620
+      - 613
+      - 620
     - text: 'SN: 12345678'
-      bbox: [613, 623, 675, 635]
-      polygon: [613, 623, 675, 623, 675, 635, 613, 635]
+      bbox:
+      - 613
+      - 623
+      - 675
+      - 635
+      polygon:
+      - 613
+      - 623
+      - 675
+      - 623
+      - 675
+      - 635
+      - 613
+      - 635
     - text: Потребление тока
-      bbox: [758, 550, 855, 566]
-      polygon: [758, 550, 855, 550, 855, 566, 758, 566]
+      bbox:
+      - 758
+      - 550
+      - 855
+      - 566
+      polygon:
+      - 758
+      - 550
+      - 855
+      - 550
+      - 855
+      - 566
+      - 758
+      - 566
     - text: Ирасхожованный заряд АКБ
-      bbox: [758, 573, 893, 605]
-      polygon: [758, 573, 893, 573, 893, 605, 758, 605]
+      bbox:
+      - 758
+      - 573
+      - 893
+      - 605
+      polygon:
+      - 758
+      - 573
+      - 893
+      - 573
+      - 893
+      - 605
+      - 758
+      - 605
     - text: Остаток АКБ в %
-      bbox: [758, 603, 858, 619]
-      polygon: [758, 603, 858, 603, 858, 619, 758, 619]
+      bbox:
+      - 758
+      - 603
+      - 858
+      - 619
+      polygon:
+      - 758
+      - 603
+      - 858
+      - 603
+      - 858
+      - 619
+      - 758
+      - 619
     - text: Серийный номер
-      bbox: [758, 623, 845, 639]
-      polygon: [758, 623, 845, 623, 845, 639, 758, 639]
+      bbox:
+      - 758
+      - 623
+      - 845
+      - 639
+      polygon:
+      - 758
+      - 623
+      - 845
+      - 623
+      - 845
+      - 639
+      - 758
+      - 639
     - text: USB-вход компьютера
-      bbox: [809, 654, 869, 686]
-      polygon: [809, 654, 869, 654, 869, 686, 809, 686]
+      bbox:
+      - 809
+      - 654
+      - 869
+      - 686
+      polygon:
+      - 809
+      - 654
+      - 869
+      - 654
+      - 869
+      - 686
+      - 809
+      - 686
     - text: Количество кадров в секунду
-      bbox: [437, 693, 540, 725]
-      polygon: [437, 693, 540, 693, 540, 725, 437, 725]
+      bbox:
+      - 437
+      - 693
+      - 540
+      - 725
+      polygon:
+      - 437
+      - 693
+      - 540
+      - 693
+      - 540
+      - 725
+      - 437
+      - 725
     - text: 5. Подключите пульт управления к компьютеру и выберите тип подключения «USB Joystick»
-      bbox: [647, 732, 742, 800]
-      polygon: [647, 732, 742, 732, 742, 800, 647, 800]
+      bbox:
+      - 647
+      - 732
+      - 742
+      - 800
+      polygon:
+      - 647
+      - 732
+      - 742
+      - 732
+      - 742
+      - 800
+      - 647
+      - 800
     - text: Устанавливайте пропеллеры строго в соответствии со схемой
-      bbox: [370, 804, 493, 872]
-      polygon: [370, 804, 493, 804, 493, 872, 370, 872]
+      bbox:
+      - 370
+      - 804
+      - 493
+      - 872
+      polygon:
+      - 370
+      - 804
+      - 493
+      - 804
+      - 493
+      - 872
+      - 370
+      - 872
     - text: Type-C вход пульта
-      bbox: [803, 843, 843, 875]
-      polygon: [803, 843, 843, 843, 843, 875, 803, 875]
+      bbox:
+      - 803
+      - 843
+      - 843
+      - 875
+      polygon:
+      - 803
+      - 843
+      - 843
+      - 843
+      - 843
+      - 875
+      - 803
+      - 875
     - text: Select mode
-      bbox: [837, 793, 885, 805]
-      polygon: [837, 793, 885, 793, 885, 805, 837, 805]
+      bbox:
+      - 837
+      - 793
+      - 885
+      - 805
+      polygon:
+      - 837
+      - 793
+      - 885
+      - 793
+      - 885
+      - 805
+      - 837
+      - 805
     - text: USB Joystick (HID)
-      bbox: [837, 805, 911, 817]
-      polygon: [837, 805, 911, 805, 911, 817, 837, 817]
+      bbox:
+      - 837
+      - 805
+      - 911
+      - 817
+      polygon:
+      - 837
+      - 805
+      - 911
+      - 805
+      - 911
+      - 817
+      - 837
+      - 817
     - text: USB Storage (SD)
-      bbox: [837, 817, 905, 829]
-      polygon: [837, 817, 905, 817, 905, 829, 837, 829]
+      bbox:
+      - 837
+      - 817
+      - 905
+      - 829
+      polygon:
+      - 837
+      - 817
+      - 905
+      - 817
+      - 905
+      - 829
+      - 837
+      - 829
     - text: USB Serial (VCP)
-      bbox: [837, 829, 900, 841]
-      polygon: [837, 829, 900, 829, 900, 841, 837, 841]
+      bbox:
+      - 837
+      - 829
+      - 900
+      - 841
+      polygon:
+      - 837
+      - 829
+      - 900
+      - 829
+      - 900
+      - 841
+      - 837
+      - 841
     - text: '5'
-      bbox: [953, 928, 977, 952]
-      polygon: [953, 928, 977, 928, 977, 952, 953, 952]
+      bbox:
+      - 953
+      - 928
+      - 977
+      - 952
+      polygon:
+      - 953
+      - 928
+      - 977
+      - 928
+      - 977
+      - 952
+      - 953
+      - 952
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      Подключение НСУ
+    text: 'Подключение НСУ
+
       и FPV-дрона к ПК
 
+
       1. Перед подключением коннектора к НСУ
+
       открутите заглушку с красным колпачком
 
+
       3. Подключите АКБ
+
       к НСУ в разъеме
+
       ХТ-60
+
 
       АКБ 4S
+
       или 6S
 
+
       2. Подключите коннектор
+
       катушки к НСУ. Обяза-
+
       тельно соблюдайте
+
       соосность паза на кон-
+
       екторе с выемкой
+
       на оптической розетке
+
       НСУ. Рифленую контр-
+
       гайку коннектора нужно
+
       закрутить до упора.
 
+
       4. Подключите НСУ
+
       к компьютеру
+
       через витую пару
 
+
       ethernet
+
       НСУ
+
       Оптическая
+
       розетка
+
       ХТ-60
+
       Коннектор
 
+
       Соблюдайте
+
       соосность!
 
+
       Не вытягивайте
+
       больше 2 м.
+
       оптоволокна
+
       на позиции без
+
       необходимости
+
       и не более 10 см
+
       при проверке
+
       работы катушки!
 
+
       ethernet
+
       компьютера
 
+
       Напряжение
+
       всей АКБ
+
       Напряжение
+
       ячейки
 
+
       Режим полета
+
       Время в полете
+
       Высота от точки
+
       взлета
 
+
       ACRO*
+
       00:00
+
       1.1 alt m
+
       26.9V 4.48V
+
       link-ok
+
       rx: -3.642
+
       tx: -0.074
+
       FW: 2.18
+
       FPS: 30
 
+
       Уровень сигнала
+
       связи (RX)
 
+
       0.5 A
+
       14 mAh
+
       99 %
+
       raz: 0 %
+
       pitch: 2.2
+
       SN: 12345678
 
+
       Потребление тока
+
       Израсходованный
+
       заряд АКБ
+
       Остаток АКБ в %
+
       Серийный номер
 
+
       Количество
+
       кадров в секунду
 
+
       USB-вход
+
       компьютера
 
+
       5. Подключите
+
       пульт управления
+
       к компьютеру
+
       и выберите тип
+
       подключения
+
       «USB Joystick»
 
+
       Type-C
+
       вход
+
       пульта
 
+
       Select mode
+
       USB Joystick (HID)
+
       USB Storage (SD)
+
       USB Serial (VCP)
 
+
       Устанавливайте
+
       пропеллеры строго
+
       в соответствии
+
       со схемой
 
-      5
+
+      5'
+    reference_model: ornith-1.5:35b
   image-description:
-    text: |-
-      ## Overview
-
-      This is page 5 of a technical instruction manual (in Russian) with a schematic diagram titled **"Подключение НСУ и FPV-дрона к ПК"** ("Connecting NSU and FPV Drone to PC"). It illustrates a five-step process for wiring a control unit (НСУ), an FPV drone, and a radio controller to a computer, including a depiction of the resulting software readout on a laptop screen. The illustration uses gray line drawings on a white background, with red highlights and callouts for important warnings.
-
-      ## Step-by-step instructions
-
-      The numbered steps are as follows:
-
-      1. **"1. Перед подключением коннектора к НСУ открутите заглушку с красным колпачком"** (Before connecting the connector to the NSU, unscrew the plug with the red cap). Shown with a cylinder-shaped housing and a red-capped plug.
-
-      2. **"2. Подключите коннектор катушки к НСУ. Обязательно соблюдайте соосность паза на коннекторе с выемкой на оптической розетке НСУ. Рифленую контргайку коннектора нужно закрутить до упора."** (Connect the coil connector to the NSU. Always align the groove on the connector with the notch on the NSU's optical socket. Tighten the ribbed counter-nut of the connector until it stops.) A red circle marks the connection point on the drone.
-
-         - Red warning text: **"Не вытягивайте больше 2 м. оптоволокна на позиции без необходимости и не более 10 см при проверке работы катушки!"** (Do not pull out more than 2 m of optical fiber unnecessarily, and not more than 10 cm when checking the coil.)
-         - Red note near the plug: **"Соблюдайте соосность!"** (Maintain co-axiality!)
-
-      3. **"3. Подключите АКБ к НСУ в разъем ХТ-60"** (Connect the battery to the NSU via the XT-60 connector). A labeled box reads **"АКБ 4S или 6S"** (Battery 4S or 6S).
-
-      4. **"4. Подключите НСУ к компьютеру через витую пару"** (Connect the NSU to the computer via twisted pair). Shown connecting to an **"ethernet компьютера"** (computer ethernet) icon.
-
-      5. **"5. Подключите пульт управления к компьютеру и выберите тип подключения «USB Joystick»** (Connect the controller to the computer and select the connection type "USB Joystick"). Shown connecting to a **"USB-вход компьютера"** (computer USB input) using a **"Type-C вход пульта"** (Type-C controller input).
-
-      ## Central device and screen details
-
-      The NSU unit (labeled **XT-60**) shows three ports: **"ethernet НСУ"**, **"Оптическая розетка"** (optical socket), and the XT-60 battery port.
-
-      The laptop screen displays a telemetry overlay with these labeled readings:
-
-      - **Напряжение всей АКБ** (Battery voltage): 26.9V
-      - **Напряжение ячейки** (Cell voltage): 4.48V
-      - **Режим полета** (Flight mode): ACRO*
-      - **Время в полете** (Flight time): 00:00
-      - **Высота от точки взлёта** (Altitude from takeoff): 1.1 alt m
-      - **Уровень сигнала связи (RX)** (Signal strength): link-ok, rx: -3.648, tx: -0.074
-      - **Потребление тока** (Current draw): 0.5 A
-      - **Израсходованный заряд АКБ** (Charge consumed): 14 mAh
-      - **Остаток АКБ в %** (Battery remaining): 99%
-      - Also shown: raz: 0%, pitch: 2.2, FW: 2.18
-      - **Серийный номер** (Serial number): SN: 12345678
-      - **Количество кадров в секунду** (Frames per second): FPS: 30
-
-      The controller's on-screen menu (**"Select mode"**) lists three options:
-      - USB Joystick (HID)
-      - USB Storage (SD)
-      - USB Serial (VCP)
-
-      ## Additional diagram
-
-      Bottom-left shows a top-down drone view with four propellers numbered **1, 2, 3, 4**, each with a curved rotation arrow and a red arrow indicating the front. Accompanying text: **"Устанавливайте проперлеры строго в соответствии со схемой"** (Install the propellers strictly according to the diagram).
-
-      The page number **5** appears in the bottom-right corner.
+    text: "## Overview\n\nThis is page 5 of a technical instruction manual (in Russian) with a schematic diagram titled **\"\
+      Подключение НСУ и FPV-дрона к ПК\"** (\"Connecting NSU and FPV Drone to PC\"). It illustrates a five-step process for\
+      \ wiring a control unit (НСУ), an FPV drone, and a radio controller to a computer, including a depiction of the resulting\
+      \ software readout on a laptop screen. The illustration uses gray line drawings on a white background, with red highlights\
+      \ and callouts for important warnings.\n\n## Step-by-step instructions\n\nThe numbered steps are as follows:\n\n1. **\"\
+      1. Перед подключением коннектора к НСУ открутите заглушку с красным колпачком\"** (Before connecting the connector to\
+      \ the NSU, unscrew the plug with the red cap). Shown with a cylinder-shaped housing and a red-capped plug.\n\n2. **\"\
+      2. Подключите коннектор катушки к НСУ. Обязательно соблюдайте соосность паза на коннекторе с выемкой на оптической розетке\
+      \ НСУ. Рифленую контргайку коннектора нужно закрутить до упора.\"** (Connect the coil connector to the NSU. Always align\
+      \ the groove on the connector with the notch on the NSU's optical socket. Tighten the ribbed counter-nut of the connector\
+      \ until it stops.) A red circle marks the connection point on the drone.\n\n   - Red warning text: **\"Не вытягивайте\
+      \ больше 2 м. оптоволокна на позиции без необходимости и не более 10 см при проверке работы катушки!\"** (Do not pull\
+      \ out more than 2 m of optical fiber unnecessarily, and not more than 10 cm when checking the coil.)\n   - Red note\
+      \ near the plug: **\"Соблюдайте соосность!\"** (Maintain co-axiality!)\n\n3. **\"3. Подключите АКБ к НСУ в разъем ХТ-60\"\
+      ** (Connect the battery to the NSU via the XT-60 connector). A labeled box reads **\"АКБ 4S или 6S\"** (Battery 4S or\
+      \ 6S).\n\n4. **\"4. Подключите НСУ к компьютеру через витую пару\"** (Connect the NSU to the computer via twisted pair).\
+      \ Shown connecting to an **\"ethernet компьютера\"** (computer ethernet) icon.\n\n5. **\"5. Подключите пульт управления\
+      \ к компьютеру и выберите тип подключения «USB Joystick»** (Connect the controller to the computer and select the connection\
+      \ type \"USB Joystick\"). Shown connecting to a **\"USB-вход компьютера\"** (computer USB input) using a **\"Type-C\
+      \ вход пульта\"** (Type-C controller input).\n\n## Central device and screen details\n\nThe NSU unit (labeled **XT-60**)\
+      \ shows three ports: **\"ethernet НСУ\"**, **\"Оптическая розетка\"** (optical socket), and the XT-60 battery port.\n\
+      \nThe laptop screen displays a telemetry overlay with these labeled readings:\n\n- **Напряжение всей АКБ** (Battery\
+      \ voltage): 26.9V\n- **Напряжение ячейки** (Cell voltage): 4.48V\n- **Режим полета** (Flight mode): ACRO*\n- **Время\
+      \ в полете** (Flight time): 00:00\n- **Высота от точки взлёта** (Altitude from takeoff): 1.1 alt m\n- **Уровень сигнала\
+      \ связи (RX)** (Signal strength): link-ok, rx: -3.648, tx: -0.074\n- **Потребление тока** (Current draw): 0.5 A\n- **Израсходованный\
+      \ заряд АКБ** (Charge consumed): 14 mAh\n- **Остаток АКБ в %** (Battery remaining): 99%\n- Also shown: raz: 0%, pitch:\
+      \ 2.2, FW: 2.18\n- **Серийный номер** (Serial number): SN: 12345678\n- **Количество кадров в секунду** (Frames per second):\
+      \ FPS: 30\n\nThe controller's on-screen menu (**\"Select mode\"**) lists three options:\n- USB Joystick (HID)\n- USB\
+      \ Storage (SD)\n- USB Serial (VCP)\n\n## Additional diagram\n\nBottom-left shows a top-down drone view with four propellers\
+      \ numbered **1, 2, 3, 4**, each with a curved rotation arrow and a red arrow indicating the front. Accompanying text:\
+      \ **\"Устанавливайте проперлеры строго в соответствии со схемой\"** (Install the propellers strictly according to the\
+      \ diagram).\n\nThe page number **5** appears in the bottom-right corner."
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | diagram'
@@ -402,6 +1087,7 @@ prompts:
     - '[ACTION] propeller 4 | rotation | counterclockwise indicator shown'
     - '[ACTION] arrow | direction | pointing up on drone 2'
     - '[STYLE] diagram | dominant color | olive and black with red accents'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | diagram'
@@ -495,99 +1181,190 @@ prompts:
     - '[DATA] select mode menu 1 | value | USB Joystick (HID)'
     - '[DATA] select mode menu 2 | value | USB Storage (SD)'
     - '[DATA] select mode menu 3 | value | USB Serial (VCP)'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      I can see this is page 5 of a Russian-language manual for connecting an NSU (navigation/sensor unit) and an FPV drone to a PC. Here's a breakdown of what the diagram shows:
+    text: 'I can see this is page 5 of a Russian-language manual for connecting an NSU (navigation/sensor unit) and an FPV
+      drone to a PC. Here''s a breakdown of what the diagram shows:
+
 
       ## The 5 Connection Steps
 
+
       1. **Remove the red-cap plug** — Before connecting the connector to the NSU, unscrew the plug with the red cap.
 
-      2. **Connect the coil (катушка) to the NSU** — Align the groove on the connector with the notch on the NSU's optical socket, then screw the knurled counter-nut in all the way. The diagram emphasizes "Соблюдайте соосность!" (Maintain alignment!).
+
+      2. **Connect the coil (катушка) to the NSU** — Align the groove on the connector with the notch on the NSU''s optical
+      socket, then screw the knurled counter-nut in all the way. The diagram emphasizes "Соблюдайте соосность!" (Maintain
+      alignment!).
+
 
       3. **Connect the battery (АКБ)** — Connect the 4S or 6S battery to the NSU using the XT-60 connector.
 
+
       4. **Connect the NSU to the computer** — Use an Ethernet (twisted pair) cable.
 
-      5. **Connect the remote controller** — Use a Type-C connection and select "USB Joystick" mode from the menu (the diagram shows options for USB Joystick [HID], USB Storage [SD], and USB Serial [VCP]).
+
+      5. **Connect the remote controller** — Use a Type-C connection and select "USB Joystick" mode from the menu (the diagram
+      shows options for USB Joystick [HID], USB Storage [SD], and USB Serial [VCP]).
+
 
       ## Important Warning (in red)
-      Don't extend more than **2 m of optical fiber** unnecessarily, and no more than **10 cm** when checking the coil's operation.
+
+      Don''t extend more than **2 m of optical fiber** unnecessarily, and no more than **10 cm** when checking the coil''s
+      operation.
+
 
       ## On-Screen Telemetry
-      The laptop screen displays live data including flight mode (ACRO), flight time, altitude, total battery voltage (26.9V), cell voltage (4.48V), signal strength (rx/tx levels), current draw (0.5 A), energy consumed (14 mAh), battery percentage (99%), serial number, and frame rate (FPS: 30).
+
+      The laptop screen displays live data including flight mode (ACRO), flight time, altitude, total battery voltage (26.9V),
+      cell voltage (4.48V), signal strength (rx/tx levels), current draw (0.5 A), energy consumed (14 mAh), battery percentage
+      (99%), serial number, and frame rate (FPS: 30).
+
 
       ## Propeller Installation
-      The bottom-left shows the propeller placement diagram (motors numbered 1–4) with rotation directions, noting that propellers must be installed strictly according to the scheme.
+
+      The bottom-left shows the propeller placement diagram (motors numbered 1–4) with rotation directions, noting that propellers
+      must be installed strictly according to the scheme.
+
 
       ---
 
-      Is there something specific you'd like help with — for example, translating a section, troubleshooting a connection step, or understanding the telemetry readings?
+
+      Is there something specific you''d like help with — for example, translating a section, troubleshooting a connection
+      step, or understanding the telemetry readings?'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a technical diagram.
+    text: 'The image is a technical diagram.
+
       The image is in color.
+
       The image is in portrait orientation.
+
       The document is in Russian.
+
       The heading at the top of the page reads "Подключение НСУ и FPV-дрона к ПК".
+
       There are 2 drones in the image.
+
       Drone 1 is in the top-right of the image.
+
       Drone 1 has 4 propellers.
+
       Drone 1 is shown from below.
+
       Drone 2 is in the bottom-left of the image.
+
       Drone 2 has 4 propellers.
+
       Drone 2 has numbers 1, 2, 3, and 4 on its propellers.
+
       Drone 2 has curved arrows showing propeller rotation.
+
       There is 1 laptop in the image.
+
       The laptop is in the center of the image.
+
       The laptop screen shows a flight data interface.
+
       There is 1 remote control in the image.
+
       The remote control is in the bottom-right of the image.
+
       The instruction numbered 1 reads "1. Перед подключением коннектора к НСУ открутите заглушку с красным колпачком".
-      The instruction numbered 2 reads "2. Подключите коннекор катушки к НСУ. Соблюдайте соосность паза на коннекторе с выемкой на оптичес розетке НСУ. Рифленую контр-гайку коннектора нужно закрутить до упора.".
+
+      The instruction numbered 2 reads "2. Подключите коннекор катушки к НСУ. Соблюдайте соосность паза на коннекторе с выемкой
+      на оптичес розетке НСУ. Рифленую контр-гайку коннектора нужно закрутить до упора.".
+
       The instruction numbered 3 reads "3. Подключите АКБ к НСУ в разъем ХТ-60".
+
       The instruction numbered 4 reads "4. Подключите НСУ к компьютеру через витую пару".
+
       The instruction numbered 5 reads "5. Подключите пульт управления к компьютеру и выберите тип подключения «USB Joystick»".
+
       The battery label reads "АКБ 4S или 6S".
-      The red warning text reads "Не вытягивайте больше 2 м. оптоволокна на позиции без необходимости и не более 10 см при проверке работы катушки!".
+
+      The red warning text reads "Не вытягивайте больше 2 м. оптоволокна на позиции без необходимости и не более 10 см при
+      проверке работы катушки!".
+
       The label reads "Соблюдайте соосность!".
+
       The label reads "ethernet НСУ".
+
       The label reads "Оптическая розетка".
+
       The label reads "XT-60".
+
       The label reads "Коннектор".
+
       The label reads "ethernet компьютера".
+
       The label reads "Напряжение всей АКБ".
+
       The label reads "Напряжение ячейки".
+
       The label reads "Режим полета".
+
       The label reads "Время в полете".
+
       The label reads "Высота от точки взлета".
+
       The label reads "Уровень сигнала связи (RX)".
+
       The label reads "Потребление тока".
+
       The label reads "Израсходованный заряд АКБ".
+
       The label reads "Остаток АКБ в %".
+
       The label reads "Серийный номер".
+
       The label reads "Количество кадров в секунду".
+
       The label reads "USB-вход компьютера".
+
       The label reads "Type-C вход пульта".
+
       The text reads "Устанавливайте пропеллеры строго в соответствии со схемой".
+
       The screen reads "ACRO*".
+
       The screen reads "00:00".
+
       The screen reads "1.1 alt m".
+
       The screen reads "26.9V".
+
       The screen reads "4.48V".
+
       The screen reads "link-ok".
+
       The screen reads "rx: -3.642".
+
       The screen reads "tx: -0.074".
+
       The screen reads "FW: 2.18".
+
       The screen reads "FPS: 30".
+
       The screen reads "0.5 A".
+
       The screen reads "14 mAh".
+
       The screen reads "99 %".
+
       The screen reads "raz: 0 %".
+
       The screen reads "pitch: 2.2".
+
       The screen reads "SN: 12345678".
+
       The joystick menu reads "Select mode".
+
       The joystick menu reads "USB Joystick (HID)".
+
       The joystick menu reads "USB Storage (SD)".
+
       The joystick menu reads "USB Serial (VCP)".
-      The page number reads "5".
+
+      The page number reads "5".'
+    reference_model: ornith-1.5:35b

@@ -8,6 +8,8 @@
   --accent: #006e85;
   --active: #deeff3;
   --bad: #a53120;
+  --gt-bg: #eee7ff;
+  --gt-ink: #56328b;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -19,6 +21,8 @@
     --accent: #80dfef;
     --active: #264852;
     --bad: #ffb6a8;
+    --gt-bg: #463462;
+    --gt-ink: #f0e5ff;
   }
 }
 * { box-sizing: border-box; }
@@ -58,6 +62,13 @@ h3 { font-size: 21px; }
 p, ul { color: var(--muted); margin: 10px 0; }
 ul { padding-left: 20px; }
 code, pre { font: 13px/1.4 ui-monospace, monospace; }
+code.reference {
+  background: var(--gt-bg);
+  color: var(--gt-ink);
+  border-radius: 4px;
+  padding: 2px 5px;
+}
+code.reference::after { content: " GT"; font: bold 11px system-ui, sans-serif; }
 .cards {
   display: grid;
   grid-template-columns: repeat(6, 1fr);

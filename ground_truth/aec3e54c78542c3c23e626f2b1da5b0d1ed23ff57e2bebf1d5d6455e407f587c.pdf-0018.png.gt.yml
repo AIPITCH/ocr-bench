@@ -5,146 +5,499 @@ prompts:
   json-bboxes:
     items:
     - text: Правила построения
-      bbox: [79, 31, 508, 73]
-      polygon: [79, 31, 508, 31, 508, 73, 79, 73]
+      bbox:
+      - 79
+      - 31
+      - 508
+      - 73
+      polygon:
+      - 79
+      - 31
+      - 508
+      - 31
+      - 508
+      - 73
+      - 79
+      - 73
     - text: маршрута
-      bbox: [79, 73, 281, 108]
-      polygon: [79, 73, 281, 73, 281, 108, 79, 108]
+      bbox:
+      - 79
+      - 73
+      - 281
+      - 108
+      polygon:
+      - 79
+      - 73
+      - 281
+      - 73
+      - 281
+      - 108
+      - 79
+      - 108
     - text: Не прокладывайте волокно по дорогам, на которых воз-
-      bbox: [79, 150, 572, 170]
-      polygon: [79, 150, 572, 150, 572, 170, 79, 170]
+      bbox:
+      - 79
+      - 150
+      - 572
+      - 170
+      polygon:
+      - 79
+      - 150
+      - 572
+      - 150
+      - 572
+      - 170
+      - 79
+      - 170
     - text: можно передвижение союзной или вражеской техники,
-      bbox: [79, 172, 586, 190]
-      polygon: [79, 172, 586, 172, 586, 190, 79, 190]
+      bbox:
+      - 79
+      - 172
+      - 586
+      - 190
+      polygon:
+      - 79
+      - 172
+      - 586
+      - 172
+      - 586
+      - 190
+      - 79
+      - 190
     - text: личного состава противника, животных. Проезд техники
-      bbox: [79, 192, 581, 210]
-      polygon: [79, 192, 581, 192, 581, 210, 79, 210]
+      bbox:
+      - 79
+      - 192
+      - 581
+      - 210
+      polygon:
+      - 79
+      - 192
+      - 581
+      - 192
+      - 581
+      - 210
+      - 79
+      - 210
     - text: поволокну с высокой вероятностью поврит его
-      bbox: [79, 212, 580, 230]
-      polygon: [79, 212, 580, 212, 580, 230, 79, 230]
+      bbox:
+      - 79
+      - 212
+      - 580
+      - 230
+      polygon:
+      - 79
+      - 212
+      - 580
+      - 212
+      - 580
+      - 230
+      - 79
+      - 230
     - text: и приведет к утрате дрона.
-      bbox: [79, 232, 326, 249]
-      polygon: [79, 232, 326, 232, 326, 249, 79, 249]
+      bbox:
+      - 79
+      - 232
+      - 326
+      - 249
+      polygon:
+      - 79
+      - 232
+      - 326
+      - 232
+      - 326
+      - 249
+      - 79
+      - 249
     - text: Пересекайте дороги в наиболее
-      bbox: [79, 663, 301, 680]
-      polygon: [79, 663, 301, 663, 301, 680, 79, 680]
+      bbox:
+      - 79
+      - 663
+      - 301
+      - 680
+      polygon:
+      - 79
+      - 663
+      - 301
+      - 663
+      - 301
+      - 680
+      - 79
+      - 680
     - text: узких местах, с растительностью
-      bbox: [79, 682, 301, 700]
-      polygon: [79, 682, 301, 682, 301, 700, 79, 700]
+      bbox:
+      - 79
+      - 682
+      - 301
+      - 700
+      polygon:
+      - 79
+      - 682
+      - 301
+      - 682
+      - 301
+      - 700
+      - 79
+      - 700
     - text: по краям обочины. Пролетая над
-      bbox: [79, 702, 301, 720]
-      polygon: [79, 702, 301, 702, 301, 720, 79, 720]
+      bbox:
+      - 79
+      - 702
+      - 301
+      - 720
+      polygon:
+      - 79
+      - 702
+      - 301
+      - 702
+      - 301
+      - 720
+      - 79
+      - 720
     - text: дорогой постарайтесь «повесить»
-      bbox: [79, 722, 307, 740]
-      polygon: [79, 722, 307, 722, 307, 740, 79, 740]
+      bbox:
+      - 79
+      - 722
+      - 307
+      - 740
+      polygon:
+      - 79
+      - 722
+      - 307
+      - 722
+      - 307
+      - 740
+      - 79
+      - 740
     - text: волокно на деревья, чтобы оно
-      bbox: [79, 742, 295, 760]
-      polygon: [79, 742, 295, 742, 295, 760, 79, 760]
+      bbox:
+      - 79
+      - 742
+      - 295
+      - 760
+      polygon:
+      - 79
+      - 742
+      - 295
+      - 742
+      - 295
+      - 760
+      - 79
+      - 760
     - text: не касалось дорожного полотна
-      bbox: [79, 762, 298, 780]
-      polygon: [79, 762, 298, 762, 298, 780, 79, 780]
+      bbox:
+      - 79
+      - 762
+      - 298
+      - 780
+      polygon:
+      - 79
+      - 762
+      - 298
+      - 762
+      - 298
+      - 780
+      - 79
+      - 780
     - text: и техника с высоким профилем
-      bbox: [79, 782, 293, 800]
-      polygon: [79, 782, 293, 782, 293, 800, 79, 800]
+      bbox:
+      - 79
+      - 782
+      - 293
+      - 800
+      polygon:
+      - 79
+      - 782
+      - 293
+      - 782
+      - 293
+      - 800
+      - 79
+      - 800
     - text: не смогла порвать висящее воло-
-      bbox: [79, 802, 301, 820]
-      polygon: [79, 802, 301, 802, 301, 820, 79, 820]
+      bbox:
+      - 79
+      - 802
+      - 301
+      - 820
+      polygon:
+      - 79
+      - 802
+      - 301
+      - 802
+      - 301
+      - 820
+      - 79
+      - 820
     - text: кно во время движения.
-      bbox: [79, 822, 252, 840]
-      polygon: [79, 822, 252, 822, 252, 840, 79, 840]
+      bbox:
+      - 79
+      - 822
+      - 252
+      - 840
+      polygon:
+      - 79
+      - 822
+      - 252
+      - 822
+      - 252
+      - 840
+      - 79
+      - 840
     - text: Избегайте мест,
-      bbox: [663, 663, 880, 688]
-      polygon: [663, 663, 880, 663, 880, 688, 663, 688]
+      bbox:
+      - 663
+      - 663
+      - 880
+      - 688
+      polygon:
+      - 663
+      - 663
+      - 880
+      - 663
+      - 880
+      - 688
+      - 663
+      - 688
     - text: подвергающихся
-      bbox: [663, 692, 907, 718]
-      polygon: [663, 692, 907, 692, 907, 718, 663, 718]
+      bbox:
+      - 663
+      - 692
+      - 907
+      - 718
+      polygon:
+      - 663
+      - 692
+      - 907
+      - 692
+      - 907
+      - 718
+      - 663
+      - 718
     - text: артиллерийским
-      bbox: [663, 722, 889, 748]
-      polygon: [663, 722, 889, 722, 889, 748, 663, 748]
+      bbox:
+      - 663
+      - 722
+      - 889
+      - 748
+      polygon:
+      - 663
+      - 722
+      - 889
+      - 722
+      - 889
+      - 748
+      - 663
+      - 748
     - text: обстрелам — ос-
-      bbox: [663, 752, 886, 778]
-      polygon: [663, 752, 886, 752, 886, 778, 663, 778]
+      bbox:
+      - 663
+      - 752
+      - 886
+      - 778
+      polygon:
+      - 663
+      - 752
+      - 886
+      - 752
+      - 886
+      - 778
+      - 663
+      - 778
     - text: колки снарядов
-      bbox: [663, 782, 865, 808]
-      polygon: [663, 782, 865, 782, 865, 808, 663, 808]
+      bbox:
+      - 663
+      - 782
+      - 865
+      - 808
+      polygon:
+      - 663
+      - 782
+      - 865
+      - 782
+      - 865
+      - 808
+      - 663
+      - 808
     - text: и тлеющие места
-      bbox: [663, 812, 877, 838]
-      polygon: [663, 812, 877, 812, 877, 838, 663, 838]
+      bbox:
+      - 663
+      - 812
+      - 877
+      - 838
+      polygon:
+      - 663
+      - 812
+      - 877
+      - 812
+      - 877
+      - 838
+      - 663
+      - 838
     - text: прилетов оборвут
-      bbox: [663, 842, 904, 868]
-      polygon: [663, 842, 904, 842, 904, 868, 663, 868]
+      bbox:
+      - 663
+      - 842
+      - 904
+      - 868
+      polygon:
+      - 663
+      - 842
+      - 904
+      - 842
+      - 904
+      - 868
+      - 663
+      - 868
     - text: волокно
-      bbox: [663, 872, 776, 898]
-      polygon: [663, 872, 776, 872, 776, 898, 663, 898]
+      bbox:
+      - 663
+      - 872
+      - 776
+      - 898
+      polygon:
+      - 663
+      - 872
+      - 776
+      - 872
+      - 776
+      - 898
+      - 663
+      - 898
     - text: '19'
-      bbox: [945, 927, 977, 947]
-      polygon: [945, 927, 977, 927, 977, 947, 945, 947]
+      bbox:
+      - 945
+      - 927
+      - 977
+      - 947
+      polygon:
+      - 945
+      - 927
+      - 977
+      - 927
+      - 977
+      - 947
+      - 945
+      - 947
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      Правила построения
+    text: 'Правила построения
+
       маршрута
 
+
       Не прокладывайте волокно по дорогам, на которых воз-
+
       можно передвижение союзной или вражской техники,
+
       личного состава противника, животных. Проезд техни-
+
       ки по волокну с высокой вероятностью поврит его
+
       и приведет к утрате дрона.
 
+
       Пересекайте дороги в наиболее
+
       узких местах,с растительностью
+
       по краям обочины. Пролетая над
+
       дорогой постарайтесь «повесить»
+
       волокно на деревья, чтобы оно
+
       не касалось дорожного полотна
+
       и техника с высоким профилем
+
       не смогла порвать висящее воло-
+
       чно во время движения.
 
+
       [WATERMARK] Избегайте мест,
+
       [WATERMARK] подвергающихся
+
       [WATERMARK] артиллерийским
+
       [WATERMARK] обстрелам — ос-
+
       [WATERMARK] коки снарядов
+
       [WATERMARK] и тлеющие места
+
       [WATERMARK] прилетов оборвут
+
       [WATERMARK] волоко
 
-      19
-  image-description:
-    text: |-
-      ## Overview
 
-      This is page 19 of a Russian-language instructional document (likely a manual) about route planning for a fiber-optic-cable drone. It combines a heading, three blocks of text, and a central isometric illustration demonstrating the advice.
+      19'
+    reference_model: ornith-1.5:35b
+  image-description:
+    text: '## Overview
+
+
+      This is page 19 of a Russian-language instructional document (likely a manual) about route planning for a fiber-optic-cable
+      drone. It combines a heading, three blocks of text, and a central isometric illustration demonstrating the advice.
+
 
       ## Text
 
+
       **Heading (top, large black type):**
+
       > Правила построения маршрута
+
       > *(Route-building rules)*
 
+
       **Red paragraph (below heading):**
-      > Не прокладывайте волокно по дорогам, на которых возможно передвижение союзной или вражеской техники, личного состава противника, животных. Проезд техники по волокну с высокой вероятностью повредит его и приведет к потере дрона.
+
+      > Не прокладывайте волокно по дорогам, на которых возможно передвижение союзной или вражеской техники, личного состава
+      противника, животных. Проезд техники по волокну с высокой вероятностью повредит его и приведет к потере дрона.
+
 
       **Black paragraph (bottom left):**
-      > Пересекайте дороги в наиболее узких местах, с растительностью по краям обочины. Пролетая над дорогой постарайтесь «повесить» волокно на деревья, чтобы оно не касалось дорожного полотна и техника с высоким профилем не смогла порвать висящее волокно во время движения.
+
+      > Пересекайте дороги в наиболее узких местах, с растительностью по краям обочины. Пролетая над дорогой постарайтесь
+      «повесить» волокно на деревья, чтобы оно не касалось дорожного полотна и техника с высоким профилем не смогла порвать
+      висящее волокно во время движения.
+
 
       **Red paragraph (bottom right):**
+
       > Избегайте мест, подвергающихся артиллерийским обстрелам — осколки снарядов и тлеющие места прилетов оборвут волокно
+
 
       **Page number (bottom right corner):** 19
 
+
       ## Illustration
+
 
       A 3D isometric "cutaway" diorama of a grassy, wooded terrain block containing:
 
-      - A **red two-lane road** running diagonally through the scene, with a **tank-like vehicle** traveling on it (the road and vehicle are tinted red to indicate they should be avoided).
+
+      - A **red two-lane road** running diagonally through the scene, with a **tank-like vehicle** traveling on it (the road
+      and vehicle are tinted red to indicate they should be avoided).
+
       - Green **trees and bushes** surrounding the road and field.
+
       - A tall **electrical transmission tower (pylon)** on the right, standing in a plowed field.
-      - A small **triangular road sign** near the road's edge.
-      - A glowing **yellow line** tracing a drone/cable route that arcs *over* the treetops, deliberately routing above the road rather than along it.
+
+      - A small **triangular road sign** near the road''s edge.
+
+      - A glowing **yellow line** tracing a drone/cable route that arcs *over* the treetops, deliberately routing above the
+      road rather than along it.
+
       - A small **red mark** on a tree trunk near the left, illustrating where the cable should be "hung."
 
-      The visual reinforces the text: the yellow path avoids the red road (where vehicles pass) and instead flies over the trees, consistent with the guidance to cross roads at their narrowest points and suspend the cable above the pavement.
+
+      The visual reinforces the text: the yellow path avoids the red road (where vehicles pass) and instead flies over the
+      trees, consistent with the guidance to cross roads at their narrowest points and suspend the cable above the pavement.'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | document page'
@@ -185,6 +538,7 @@ prompts:
     - '[TEXT] bottom-right paragraph | content | Избегайте мест, подвергающихся артиллерийским обстрелам — осколки снарядов
       и тлеющие места прилетов оборвут волокно'
     - '[TEXT] page number | content | 19'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | document'
@@ -219,57 +573,108 @@ prompts:
       прилетов оборвут волокно'
     - '[TEXT] page number | content | 19'
     - '[STYLE] illustration | style | isometric'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      This is page 19 of what appears to be a Russian-language manual on operating **fiber-optic reconnaissance drones** — the kind of loitering/drone systems that are controlled via a spool of fiber-optic cable they trail behind them (this avoids radio-frequency detection and jamming).
+    text: 'This is page 19 of what appears to be a Russian-language manual on operating **fiber-optic reconnaissance drones**
+      — the kind of loitering/drone systems that are controlled via a spool of fiber-optic cable they trail behind them (this
+      avoids radio-frequency detection and jamming).
 
-      Here's a translation and summary of the guidance shown:
+
+      Here''s a translation and summary of the guidance shown:
+
 
       **Title:** «Правила построения маршрута» — *Rules for building a route*
 
-      **Top (red) — Don't lay the cable on roads:**
-      > Don't lay the fiber-optic cable along roads where allied or enemy vehicles, enemy personnel, or animals may be moving. Driving over the cable with vehicles is very likely to damage it and will lead to the loss of the drone.
+
+      **Top (red) — Don''t lay the cable on roads:**
+
+      > Don''t lay the fiber-optic cable along roads where allied or enemy vehicles, enemy personnel, or animals may be moving.
+      Driving over the cable with vehicles is very likely to damage it and will lead to the loss of the drone.
+
 
       **Bottom left — Crossing roads:**
-      > Cross roads at their narrowest points, where there's vegetation along the road shoulders. While flying over the road, try to "hang" the fiber on the trees so it doesn't touch the road surface — then high-profile vehicles can't tear the suspended cable as they pass.
+
+      > Cross roads at their narrowest points, where there''s vegetation along the road shoulders. While flying over the road,
+      try to "hang" the fiber on the trees so it doesn''t touch the road surface — then high-profile vehicles can''t tear
+      the suspended cable as they pass.
+
 
       **Right (red) — Avoid artillery areas:**
+
       > Avoid areas subject to artillery shelling — shell fragments and burning impact craters will sever the cable.
+
 
       ---
 
-      The illustration reinforces these points: the **yellow line** traces the drone's route routing the fiber *through trees* and *over* the road (suspended), while the **red road** with a tank marks the hazard zone to avoid.
 
-      This is essentially defensive/operational guidance about protecting your own drone's control line — essentially "how not to break your equipment and lose the drone."
+      The illustration reinforces these points: the **yellow line** traces the drone''s route routing the fiber *through trees*
+      and *over* the road (suspended), while the **red road** with a tank marks the hazard zone to avoid.
 
-      Is there something specific you'd like me to explain, or are you working with this manual for a particular purpose?
+
+      This is essentially defensive/operational guidance about protecting your own drone''s control line — essentially "how
+      not to break your equipment and lose the drone."
+
+
+      Is there something specific you''d like me to explain, or are you working with this manual for a particular purpose?'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a document page.
+    text: 'The image is a document page.
+
       The image is in portrait orientation.
+
       The image is in color.
+
       The heading at the top of the page reads "Правила построения маршрута".
+
       The heading text is black.
+
       The heading is in the top-left of the page.
-      The red paragraph reads "Не прокладывайте волокно по дорогам, на возможно передвижение союзной или вражской техники, личного состава противника, животных. Проезд техники поволокну с высокой вероятностью поврит его и приведёт к утрате дрона."
+
+      The red paragraph reads "Не прокладывайте волокно по дорогам, на возможно передвижение союзной или вражской техники,
+      личного состава противника, животных. Проезд техники поволокну с высокой вероятностью поврит его и приведёт к утрате
+      дрона."
+
       The red paragraph is below the heading.
-      The black paragraph reads "Полностью перекрывать дорогу нельзя. Пролетая над дорогой, расположите волокно так, чтобы оно не касалось дорожного полотна и техника с высоким профилем не смогла порвать висящее волокно во время движения."
+
+      The black paragraph reads "Полностью перекрывать дорогу нельзя. Пролетая над дорогой, расположите волокно так, чтобы
+      оно не касалось дорожного полотна и техника с высоким профилем не смогла порвать висящее волокно во время движения."
+
       The black paragraph is in the bottom-left of the page.
-      The red paragraph on the right reads "Избегайте мест, подверженных артиллерийским обстрелам — осколки снарядов и тлеющие места прилетов обордут волокно".
+
+      The red paragraph on the right reads "Избегайте мест, подверженных артиллерийским обстрелам — осколки снарядов и тлеющие
+      места прилетов обордут волокно".
+
       The red paragraph on the right is in the bottom-right of the page.
+
       The page number 19 is in the bottom-right corner of the page.
+
       The illustration is in the center of the page.
+
       The red road is in the center of the illustration.
+
       The road is red.
+
       The road is straight.
+
       The tank is on the road.
+
       The tank is red.
+
       The tank is in the center of the illustration.
+
       The trees are green.
+
       The trees surround the road.
+
       The tower is on the right side of the illustration.
+
       The tower is a metal power line tower.
+
       The yellow line is above the trees.
+
       The yellow line curves over the trees.
+
       The road sign is at the bottom of the road.
-      The road sign is a small triangle.
+
+      The road sign is a small triangle.'
+    reference_model: ornith-1.5:35b

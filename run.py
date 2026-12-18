@@ -418,6 +418,8 @@ def main() -> int:
     results["prompts"] = prompts
     results["results"] = []
     log_lock = Lock()
+    total_tasks = len(models) * iterations * len(prompts) * len(files)
+    completed_tasks = 0
     task_ids = set()
 
     def new_task_id():
@@ -456,10 +458,14 @@ def main() -> int:
         def process(job):
             task_id, (iteration, prompt, file) = job
 
-            def log(message):
+            def log(message, finished=False):
+                nonlocal completed_tasks
                 with log_lock:
+                    if finished:
+                        completed_tasks += 1
+                    progress = 100 * completed_tasks // total_tasks
                     for line in message.splitlines():
-                        print("[task {}] {}".format(task_id, line))
+                        print("[task {}] [{}%] {}".format(task_id, progress, line))
 
             current_result = {'task_id': task_id, 'model': model_name, 'vram_usage': vram_usage, 'file': file['path'].name, 'prompt': prompt['name'], 'iteration': iteration}
             log("Processing " + file['path'].name + " with " + model_name + " (prompt: {}, iteration: {}/{})".format(prompt['name'], iteration, iterations))
@@ -485,7 +491,6 @@ def main() -> int:
                 current_result['error_message'] = repr(e)
 
             image_time_spent = datetime.datetime.now() - image_begin_time
-            log("Time spent on this image: {}".format(image_time_spent))
             current_result['image_time_spent'] = image_time_spent.total_seconds()
             if current_result['status'] == 'ok':
                 try:
@@ -497,6 +502,7 @@ def main() -> int:
                     log("No valid JSON structure found in response")
                     current_result['model_response'] = response.message.content
 
+            log("Time spent on this image: {}".format(image_time_spent), finished=True)
             return current_result
 
         combinations = itertools.product(range(1, iterations + 1), prompts, files)

@@ -4,26 +4,45 @@ sha256: f6fc16701f4eb546bbcf61cf2e66e8e16fcab2de136a866fe0d162b235d51062
 prompts:
   json-bboxes:
     text: ''
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
     text: There is no visible text or special characters in this image. The image depicts a natural outdoor scene with trees,
       branches, fallen wood, and green foliage, but contains no textual content.
+    reference_model: ornith-1.5:35b
   image-description:
-    text: |-
-      This is a photograph of a natural outdoor scene, likely at the edge of a wooded area or hedge bordering a field.
+    text: 'This is a photograph of a natural outdoor scene, likely at the edge of a wooded area or hedge bordering a field.
+
 
       **Overview**
-      The image is dominated by a large, tangled pile of cut branches and brush in the foreground, with several tree trunks rising through it and a leafy canopy above. In the background, visible through gaps in the trees, is a bright green field.
+
+      The image is dominated by a large, tangled pile of cut branches and brush in the foreground, with several tree trunks
+      rising through it and a leafy canopy above. In the background, visible through gaps in the trees, is a bright green
+      field.
+
 
       **Details**
-      - **Foreground:** A dense, chaotic heap of dried twigs, small branches, and a few thicker logs. The debris is brownish-grey and interwoven, suggesting cleared vegetation or brush that has been left to accumulate. A couple of larger cut logs lie across the pile, one catching sunlight on its pale, exposed inner wood.
 
-      - **Middle ground:** Several upright tree trunks and thin stems rise from within the brush. The bark varies in appearance—some is smooth and light grey, while others show greenish moss or lichen. One trunk leans noticeably to the right through the center of the frame.
+      - **Foreground:** A dense, chaotic heap of dried twigs, small branches, and a few thicker logs. The debris is brownish-grey
+      and interwoven, suggesting cleared vegetation or brush that has been left to accumulate. A couple of larger cut logs
+      lie across the pile, one catching sunlight on its pale, exposed inner wood.
 
-      - **Upper portion:** Green leaves fill the top of the image, forming a partial canopy. The leaves are broad and dense, catching dappled sunlight.
 
-      - **Background:** Beyond the trees and brush, a flat, vividly green field stretches out, visible through the openings in the foliage. The bright lighting indicates a sunny day.
+      - **Middle ground:** Several upright tree trunks and thin stems rise from within the brush. The bark varies in appearance—some
+      is smooth and light grey, while others show greenish moss or lichen. One trunk leans noticeably to the right through
+      the center of the frame.
 
-      The overall impression is of an untamed edge-of-woods area where pruning or clearing material has piled up at the base of established trees.
+
+      - **Upper portion:** Green leaves fill the top of the image, forming a partial canopy. The leaves are broad and dense,
+      catching dappled sunlight.
+
+
+      - **Background:** Beyond the trees and brush, a flat, vividly green field stretches out, visible through the openings
+      in the foliage. The bright lighting indicates a sunny day.
+
+
+      The overall impression is of an untamed edge-of-woods area where pruning or clearing material has piled up at the base
+      of established trees.'
+    reference_model: ornith-1.5:35b
   image-facts-structured:
     facts:
     - '[TYPE] image | kind | photograph'
@@ -50,6 +69,7 @@ prompts:
     - '[SETTING] scene | location type | outdoors'
     - '[SETTING] scene | time of day | daytime'
     - '[SETTING] scene | lighting | sunny'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | photograph'
@@ -68,48 +88,86 @@ prompts:
     - '[SETTING] environment | type | outdoors'
     - '[SETTING] environment | location type | wooded area'
     - '[SETTING] field | color | green'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a photograph.
-      The image is in portrait orientation.
-      The image is in color.
-      A pile of cut branches and twigs fills the lower half of the image.
-      The pile of branches is brown.
-      The pile of branches is gray.
-      The branches are dry.
-      The branches are thin and tangled.
-      Several tree trunks stand in the center of the image.
-      The tree trunks are brown.
-      The tree trunks have textured bark.
-      A tree trunk in the center leans to the right.
-      Green leaves cover the upper portion of the image.
-      The leaves belong to the trees and bushes.
-      A green field is visible in the background.
-      The field is seen through gaps in the trees.
-      The field is in the upper-right of the image.
-      The scene takes place during the daytime.
-  short-summary:
-    text: |-
-      Not enough content to summarize.
+    text: 'The image is a photograph.
 
-      The content provided between the `<text>` and `</text>` tags is an image rather than text, so there is no written content to summarize according to the rules.
+      The image is in portrait orientation.
+
+      The image is in color.
+
+      A pile of cut branches and twigs fills the lower half of the image.
+
+      The pile of branches is brown.
+
+      The pile of branches is gray.
+
+      The branches are dry.
+
+      The branches are thin and tangled.
+
+      Several tree trunks stand in the center of the image.
+
+      The tree trunks are brown.
+
+      The tree trunks have textured bark.
+
+      A tree trunk in the center leans to the right.
+
+      Green leaves cover the upper portion of the image.
+
+      The leaves belong to the trees and bushes.
+
+      A green field is visible in the background.
+
+      The field is seen through gaps in the trees.
+
+      The field is in the upper-right of the image.
+
+      The scene takes place during the daytime.'
+    reference_model: ornith-1.5:35b
+  short-summary:
+    text: 'Not enough content to summarize.
+
+
+      The content provided between the `<text>` and `</text>` tags is an image rather than text, so there is no written content
+      to summarize according to the rules.'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      This image shows what appears to be a pile of cut brush and tree debris, likely from landscaping or clearing work. Here's what I can make out:
+    text: 'This image shows what appears to be a pile of cut brush and tree debris, likely from landscaping or clearing work.
+      Here''s what I can make out:
+
 
       **Foreground:**
-      - A large, tangled pile of cut branches, twigs, and small logs—typical of garden waste that's been accumulated (possibly for composting or brush removal)
+
+      - A large, tangled pile of cut branches, twigs, and small logs—typical of garden waste that''s been accumulated (possibly
+      for composting or brush removal)
+
 
       **Mid-ground:**
+
       - Several standing tree trunks of varying thickness
+
       - Some fallen logs lying horizontally across the brush pile
+
       - Dense tangle of bare branches mixed with leafy vegetation
 
+
       **Background/upper area:**
+
       - Broadleaf evergreen shrubs (they resemble rhododendron or similar) with glossy green leaves
-      - A bright green grassy field visible through the trees, suggesting this is at the edge of a woodland, hedge, or property boundary near open field
+
+      - A bright green grassy field visible through the trees, suggesting this is at the edge of a woodland, hedge, or property
+      boundary near open field
+
 
       **Overall impression:**
-      This looks like the result of hedge trimming, tree maintenance, or clearing overgrown undergrowth. The brush pile and the mix of freshly cut wood with living shrubs suggest recent gardening or land management activity, perhaps along a property line bordering farmland.
 
-      Is there something specific you'd like to know about this image—like identifying a plant, or understanding what's happening in the scene?
+      This looks like the result of hedge trimming, tree maintenance, or clearing overgrown undergrowth. The brush pile and
+      the mix of freshly cut wood with living shrubs suggest recent gardening or land management activity, perhaps along a
+      property line bordering farmland.
+
+
+      Is there something specific you''d like to know about this image—like identifying a plant, or understanding what''s
+      happening in the scene?'
+    reference_model: ornith-1.5:35b

@@ -5,107 +5,326 @@ prompts:
   json-bboxes:
     items:
     - text: Вижу БПЛА! Что делать?
-      bbox: [60, 35, 585, 55]
-      polygon: [60, 35, 585, 35, 585, 55, 60, 55]
+      bbox:
+      - 60
+      - 35
+      - 585
+      - 55
+      polygon:
+      - 60
+      - 35
+      - 585
+      - 35
+      - 585
+      - 55
+      - 60
+      - 55
     - text: ЛЕТИТ НА МЕНЯ!
-      bbox: [50, 100, 665, 180]
-      polygon: [50, 100, 665, 100, 665, 180, 50, 180]
+      bbox:
+      - 50
+      - 100
+      - 665
+      - 180
+      polygon:
+      - 50
+      - 100
+      - 665
+      - 100
+      - 665
+      - 180
+      - 50
+      - 180
     - text: ЧТО
-      bbox: [50, 185, 215, 215]
-      polygon: [50, 185, 215, 185, 215, 215, 50, 215]
+      bbox:
+      - 50
+      - 185
+      - 215
+      - 215
+      polygon:
+      - 50
+      - 185
+      - 215
+      - 185
+      - 215
+      - 215
+      - 50
+      - 215
     - text: ДЕЛАТЬ?
-      bbox: [50, 218, 415, 255]
-      polygon: [50, 218, 415, 218, 415, 255, 50, 255]
+      bbox:
+      - 50
+      - 218
+      - 415
+      - 255
+      polygon:
+      - 50
+      - 218
+      - 415
+      - 218
+      - 415
+      - 255
+      - 50
+      - 255
     - text: Внимание! Запоминаем!
-      bbox: [50, 305, 515, 330]
-      polygon: [50, 305, 515, 305, 515, 330, 50, 330]
+      bbox:
+      - 50
+      - 305
+      - 515
+      - 330
+      polygon:
+      - 50
+      - 305
+      - 515
+      - 305
+      - 515
+      - 330
+      - 50
+      - 330
     - text: 'Если вы дома:'
-      bbox: [50, 340, 320, 365]
-      polygon: [50, 340, 320, 340, 320, 365, 50, 365]
+      bbox:
+      - 50
+      - 340
+      - 320
+      - 365
+      polygon:
+      - 50
+      - 340
+      - 320
+      - 340
+      - 320
+      - 365
+      - 50
+      - 365
     - text: Прячемся за вторую стену от окна или в
-      bbox: [50, 370, 830, 395]
-      polygon: [50, 370, 830, 370, 830, 395, 50, 395]
+      bbox:
+      - 50
+      - 370
+      - 830
+      - 395
+      polygon:
+      - 50
+      - 370
+      - 830
+      - 370
+      - 830
+      - 395
+      - 50
+      - 395
     - text: ванную/туалет.
-      bbox: [50, 400, 340, 425]
-      polygon: [50, 400, 340, 400, 340, 425, 50, 425]
+      bbox:
+      - 50
+      - 400
+      - 340
+      - 425
+      polygon:
+      - 50
+      - 400
+      - 340
+      - 400
+      - 340
+      - 425
+      - 50
+      - 425
     - text: 'Если в машине:'
-      bbox: [50, 450, 345, 475]
-      polygon: [50, 450, 345, 450, 345, 475, 50, 475]
+      bbox:
+      - 50
+      - 450
+      - 345
+      - 475
+      polygon:
+      - 50
+      - 450
+      - 345
+      - 450
+      - 345
+      - 475
+      - 50
+      - 475
     - text: Выбираемся из авто и бежим подальше, чтобы
-      bbox: [50, 480, 935, 505]
-      polygon: [50, 480, 935, 480, 935, 505, 50, 505]
+      bbox:
+      - 50
+      - 480
+      - 935
+      - 505
+      polygon:
+      - 50
+      - 480
+      - 935
+      - 480
+      - 935
+      - 505
+      - 50
+      - 505
     - text: не рвануло.
-      bbox: [50, 510, 260, 535]
-      polygon: [50, 510, 260, 510, 260, 535, 50, 535]
+      bbox:
+      - 50
+      - 510
+      - 260
+      - 535
+      polygon:
+      - 50
+      - 510
+      - 260
+      - 510
+      - 260
+      - 535
+      - 50
+      - 535
     - text: 'На улице:'
-      bbox: [50, 545, 235, 570]
-      polygon: [50, 545, 235, 545, 235, 570, 50, 570]
+      bbox:
+      - 50
+      - 545
+      - 235
+      - 570
+      polygon:
+      - 50
+      - 545
+      - 235
+      - 545
+      - 235
+      - 570
+      - 50
+      - 570
     - text: Прячемся за любое укрытие или падаем на
-      bbox: [50, 575, 875, 600]
-      polygon: [50, 575, 875, 575, 875, 600, 50, 600]
+      bbox:
+      - 50
+      - 575
+      - 875
+      - 600
+      polygon:
+      - 50
+      - 575
+      - 875
+      - 575
+      - 875
+      - 600
+      - 50
+      - 600
     - text: землю, прикрывая голову руками.
-      bbox: [50, 605, 690, 630]
-      polygon: [50, 605, 690, 605, 690, 630, 50, 630]
+      bbox:
+      - 50
+      - 605
+      - 690
+      - 630
+      polygon:
+      - 50
+      - 605
+      - 690
+      - 605
+      - 690
+      - 630
+      - 50
+      - 630
     - text: майнор
-      bbox: [55, 935, 935, 965]
-      polygon: [55, 935, 935, 935, 935, 965, 55, 965]
+      bbox:
+      - 55
+      - 935
+      - 935
+      - 965
+      polygon:
+      - 55
+      - 935
+      - 935
+      - 935
+      - 935
+      - 965
+      - 55
+      - 965
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      ВИЖУ БПЛА! ЧТО ДЕЛАТЬ?
+    text: 'ВИЖУ БПЛА! ЧТО ДЕЛАТЬ?
+
 
       ЛЕТИТ НА МЕНЯ!
+
       ЧТО
+
       ДЕЛАТЬ?
+
 
       ВНИМАНИЕ! ЗАПОМИНАЕМ!
 
+
       ЕСЛИ ВЫ ДОМА:
+
       ПРЯЧЕМСЯ ЗА ВТОРУЮ СТЕНУ ОТ ОКНА ИЛИ В
+
       ВАННУЮ/ТУАЛЕТ.
 
+
       ЕСЛИ В МАШИНЕ:
+
       ВЫБИРАЕМСЯ ИЗ АВТО И БЕЖИМ ПОДАЛЬШЕ, ЧТОБЫ
+
       НЕ РВАНУЛО.
 
+
       НА УЛИЦЕ:
+
       ПРЯЧЕМСЯ ЗА ЛЮБОЕ УКРЫТИЕ ИЛИ ПАДАЕМ НА
+
       ЗЕМЛЮ, ПРИКРЫВАЯ ГОЛОВУ РУКАМИ.
 
-      m a h r o c m
-  image-description:
-    text: |-
-      ## Overview
 
-      This is a Russian-language infographic poster giving safety advice on what to do if you spot an unmanned aerial vehicle (drone). It uses a blue color scheme over a crumpled-paper-textured background, combining instructional text with several illustrative images.
+      m a h r o c m'
+    reference_model: ornith-1.5:35b
+  image-description:
+    text: '## Overview
+
+
+      This is a Russian-language infographic poster giving safety advice on what to do if you spot an unmanned aerial vehicle
+      (drone). It uses a blue color scheme over a crumpled-paper-textured background, combining instructional text with several
+      illustrative images.
+
 
       ## Text Content
 
+
       **Header (top):** "Вижу БПЛА! Что делать?" (I see a drone! What to do?)
 
-      **Main title (large blue letters):** "ЛЕТИТ НА МЕНЯ! ЧТО ДЕЛАТЬ?" (It's flying at me! What to do?)
 
-      **Logo (upper right):** A circular black badge containing a rainbow-colored letter "M" with two small eyes, giving it a cat-like appearance.
+      **Main title (large blue letters):** "ЛЕТИТ НА МЕНЯ! ЧТО ДЕЛАТЬ?" (It''s flying at me! What to do?)
+
+
+      **Logo (upper right):** A circular black badge containing a rainbow-colored letter "M" with two small eyes, giving it
+      a cat-like appearance.
+
 
       **Body instructions:**
 
+
       > **Внимание! Запоминаем!** (Attention! Remember this!)
 
-      > **Если вы дома:** Прьемся за вторую стену от окна или в ванную/туалет. (If you're at home: Hide behind the second wall from the window, or go into the bathroom/toilet.)
 
-      > **Если в машине:** Выбираемся из авто и бежим подальше, чтобы не рвануло. (If you're in a car: Get out of the vehicle and run away, so you don't get caught in the blast.)
+      > **Если вы дома:** Прьемся за вторую стену от окна или в ванную/туалет. (If you''re at home: Hide behind the second
+      wall from the window, or go into the bathroom/toilet.)
 
-      > **На улице:** Прьемся за любое укрытие или падаем на землю, прикрывая голову руками. (On the street: Hide behind any shelter or drop to the ground, covering your head with your hands.)
+
+      > **Если в машине:** Выбираемся из авто и бежим подальше, чтобы не рвануло. (If you''re in a car: Get out of the vehicle
+      and run away, so you don''t get caught in the blast.)
+
+
+      > **На улице:** Прьемся за любое укрытие или падаем на землю, прикрывая голову руками. (On the street: Hide behind any
+      shelter or drop to the ground, covering your head with your hands.)
+
 
       **Bottom signature:** Spaced-out letters spelling "мадрон" (likely a handle/credit).
 
+
       ## Visual Elements
 
-      - A faded, large portrait of a man's face fills the background behind the text.
-      - A freestanding clawfoot bathtub appears mid-image, tilted as if floating.
-      - Lower left: a man in a striped shirt stands beside an open car door.
-      - Lower center and right: two people are crouched on the ground, arms over their heads in a protective posture—one curled near the bathtub, one in the bottom right corner.
 
-      The imagery visually corresponds to the three scenarios described (home/bathroom, car, street).
+      - A faded, large portrait of a man''s face fills the background behind the text.
+
+      - A freestanding clawfoot bathtub appears mid-image, tilted as if floating.
+
+      - Lower left: a man in a striped shirt stands beside an open car door.
+
+      - Lower center and right: two people are crouched on the ground, arms over their heads in a protective posture—one curled
+      near the bathtub, one in the bottom right corner.
+
+
+      The imagery visually corresponds to the three scenarios described (home/bathroom, car, street).'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | mixed'
@@ -147,6 +366,7 @@ prompts:
     - '[STYLE] poster | medium | designed graphic'
     - '[STYLE] poster | dominant color | blue'
     - '[LIMITATION] bottom text | readability | partially legible'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | photograph'
@@ -199,74 +419,136 @@ prompts:
     - '[WATERMARK] logo 1 | content | M'
     - '[STYLE] poster | medium | graphic design'
     - '[STYLE] poster | dominant color | blue'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      This is a Russian-language safety poster about what to do if a drone (БПЛА = беспилотный летательный аппарат, i.e., UAV) is heading toward you. Here's a breakdown:
+    text: 'This is a Russian-language safety poster about what to do if a drone (БПЛА = беспилотный летательный аппарат, i.e.,
+      UAV) is heading toward you. Here''s a breakdown:
+
 
       ## The header
+
       - **"Вижу БПЛА! Что делать?"** — "I see a drone! What to do?"
-      - **"ЛЕТИТ НА МЕНЯ! ЧТО ДЕЛАТЬ?"** — "IT'S FLYING AT ME! WHAT TO DO?"
+
+      - **"ЛЕТИТ НА МЕНЯ! ЧТО ДЕЛАТЬ?"** — "IT''S FLYING AT ME! WHAT TO DO?"
+
 
       ## The instructions ("Внимание! Запоминаем!" = "Attention! Remember this!")
 
-      **Если вы дома** (If you're at home):
+
+      **Если вы дома** (If you''re at home):
+
       > Прячемся за вторую стену от окна или в ванную/туалет.
+
       > "Hide behind the second wall from the window, or in the bathroom/toilet."
 
-      **Если в машине** (If you're in a car):
+
+      **Если в машине** (If you''re in a car):
+
       > Выбираемся из авто и бежим подальше, чтобы не рвануло.
-      > "Get out of the car and run away, so it doesn't blow up."
+
+      > "Get out of the car and run away, so it doesn''t blow up."
+
 
       **На улице** (On the street):
+
       > Прячамся за любое укрытие или падаем на землю, прикрывая голову руками.
+
       > "Hide behind any shelter or drop to the ground, covering your head with your hands."
 
+
       ## Visual notes
-      - There's a rainbow **"M"** logo with eyes in the corner.
-      - The imagery is surreal/collage-style: a floating bathtub, people crouching in defensive poses, and a man leaning on a car.
+
+      - There''s a rainbow **"M"** logo with eyes in the corner.
+
+      - The imagery is surreal/collage-style: a floating bathtub, people crouching in defensive poses, and a man leaning on
+      a car.
+
       - Scattered letters at the bottom appear to spell out a brand/company name.
 
-      ## A quick caveat
-      This poster has the look of a **meme or satirical take** on official emergency guidance rather than an authoritative source. The advice (like hiding in the bathroom) is a common folk recommendation, but for genuine safety information about drones or air threats, it's worth checking official government/emergency services guidance.
 
-      Would you like a more literal word-for-word translation, or is there a specific part you'd like me to explain?
+      ## A quick caveat
+
+      This poster has the look of a **meme or satirical take** on official emergency guidance rather than an authoritative
+      source. The advice (like hiding in the bathroom) is a common folk recommendation, but for genuine safety information
+      about drones or air threats, it''s worth checking official government/emergency services guidance.
+
+
+      Would you like a more literal word-for-word translation, or is there a specific part you''d like me to explain?'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a designed poster.
+    text: 'The image is a designed poster.
+
       The poster is in portrait orientation.
+
       The poster is in color.
+
       The dominant color of the poster is blue.
+
       The poster has a light off-white background.
+
       The text on the poster is in Russian.
+
       The text at the top of the poster reads "Вижу БПЛА! Что делать?".
+
       The heading near the top of the poster reads "ЛЕТИТ НА МЕНЯ!".
+
       The text below the heading reads "ЧТО ДЕЛАТЬ?".
+
       The text in the upper-middle of the poster reads "Внимание! Запоминаем!".
+
       The text reads "Если вы дома:".
+
       The text reads "Прячемся за вторую стену от окна или в ванную/туалет.".
+
       The text reads "Если в машине:".
+
       The text reads "Выбираемся из авто и бежим подальше, чтобы не рвануло.".
+
       The text reads "На улице:".
+
       The text reads "Прячемся за любое укрытие или падаем на землю, прикрывая голову руками.".
+
       There is a logo in the top-right of the poster.
+
       The logo is a black circle.
+
       The logo contains a rainbow-colored letter M.
+
       The logo has two white dots that resemble eyes.
+
       There is a bathtub in the center of the poster.
+
       The bathtub is blue.
+
       There is a car in the bottom-left of the poster.
+
       The car door is open.
+
       There are 5 people in the image.
+
       Person 1 is a man standing next to the car.
+
       Person 1 is in the bottom-left of the image.
+
       Person 1 wears a striped shirt.
+
       Person 2 is a faint translucent face in the background.
+
       Person 2 is in the center of the image.
+
       Person 3 is a person curled up inside the bathtub.
+
       Person 3 is in the center of the image.
+
       Person 4 is a person crouching at the bottom of the image.
+
       Person 4 covers their head with their hands.
+
       Person 5 is a person at the bottom-right of the image.
+
       Person 5 covers their head with their hands.
+
       Partially legible letters appear at the bottom of the poster.
-      The partially legible letters read [unclear].
+
+      The partially legible letters read [unclear].'
+    reference_model: ornith-1.5:35b

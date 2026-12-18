@@ -5,58 +5,171 @@ prompts:
   json-bboxes:
     items:
     - text: Вижу БПЛА! Что делать?
-      bbox: [55, 32, 585, 50]
-      polygon: [55, 33, 585, 33, 585, 50, 55, 50]
+      bbox:
+      - 55
+      - 32
+      - 585
+      - 50
+      polygon:
+      - 55
+      - 33
+      - 585
+      - 33
+      - 585
+      - 50
+      - 55
+      - 50
     - text: БЕЗ ПАНИКИ!
-      bbox: [55, 130, 640, 215]
-      polygon: [55, 131, 640, 131, 640, 214, 55, 214]
+      bbox:
+      - 55
+      - 130
+      - 640
+      - 215
+      polygon:
+      - 55
+      - 131
+      - 640
+      - 131
+      - 640
+      - 214
+      - 55
+      - 214
     - text: Мы хотим, чтобы вы были целы и
-      bbox: [38, 288, 665, 310]
-      polygon: [38, 289, 665, 289, 665, 309, 38, 309]
+      bbox:
+      - 38
+      - 288
+      - 665
+      - 310
+      polygon:
+      - 38
+      - 289
+      - 665
+      - 289
+      - 665
+      - 309
+      - 38
+      - 309
     - text: здоровы. Прочтите пару раз и запомните
-      bbox: [38, 318, 825, 340]
-      polygon: [38, 319, 825, 319, 825, 339, 38, 339]
+      bbox:
+      - 38
+      - 318
+      - 825
+      - 340
+      polygon:
+      - 38
+      - 319
+      - 825
+      - 319
+      - 825
+      - 339
+      - 38
+      - 339
     - text: эти правила, чтобы не паниковать, если
-      bbox: [38, 348, 795, 370]
-      polygon: [38, 349, 795, 349, 795, 369, 38, 369]
+      bbox:
+      - 38
+      - 348
+      - 795
+      - 370
+      polygon:
+      - 38
+      - 349
+      - 795
+      - 349
+      - 795
+      - 369
+      - 38
+      - 369
     - text: такое (не дай Бог) произойдёт.
-      bbox: [38, 378, 625, 400]
-      polygon: [38, 379, 625, 379, 625, 399, 38, 399]
+      bbox:
+      - 38
+      - 378
+      - 625
+      - 400
+      polygon:
+      - 38
+      - 379
+      - 625
+      - 379
+      - 625
+      - 399
+      - 38
+      - 399
     - text: m a s h r o o m
-      bbox: [58, 935, 950, 965]
-      polygon: [58, 936, 950, 936, 950, 964, 58, 964]
+      bbox:
+      - 58
+      - 935
+      - 950
+      - 965
+      polygon:
+      - 58
+      - 936
+      - 950
+      - 936
+      - 950
+      - 964
+      - 58
+      - 964
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      Вижу БПЛА! Что делать?
+    text: 'Вижу БПЛА! Что делать?
+
 
       БЕЗ ПАНИКИ!
 
-      Мы хотим, чтобы вы были целы и здоровы. Прочтите пару раз и запомните эти правила, чтобы не паниковать, если такое (недай Бог) произойдёт.
 
-      m a s h r o o m
+      Мы хотим, чтобы вы были целы и здоровы. Прочтите пару раз и запомните эти правила, чтобы не паниковать, если такое (недай
+      Бог) произойдёт.
+
+
+      m a s h r o o m'
+    reference_model: ornith-1.5:35b
   image-description:
-    text: |-
-      ## Overview
+    text: '## Overview
 
-      This is a vertically oriented poster/graphic with a blue-and-cream color scheme, written in Russian. It appears to be an informational safety notice about what to do if you spot an unmanned aerial vehicle (drone/BPLA). The design combines text with a photographic image of a frightened woman.
+
+      This is a vertically oriented poster/graphic with a blue-and-cream color scheme, written in Russian. It appears to be
+      an informational safety notice about what to do if you spot an unmanned aerial vehicle (drone/BPLA). The design combines
+      text with a photographic image of a frightened woman.
+
 
       ## Text Content (Russian, in reading order)
 
+
       - **Top line:** "Вижу БПЛА! Что делать?" (roughly: "I see a UAV! What to do?")
+
       - **Main heading (large blue letters):** "БЕЗ ПАНИКИ!" ("WITHOUT PANIC!")
-      - **Body paragraph:** "Мы хотим, чтобы вы были целы и здоровы. Прочтите пару раз и запомните эти правила, чтобы не паниковать, если такое (не Бог) произойдёт." ("We want you to be safe and healthy. Read this a couple of times and remember these rules so you don't panic if such a thing (God forbid) happens.")
+
+      - **Body paragraph:** "Мы хотим, чтобы вы были целы и здоровы. Прочтите пару раз и запомните эти правила, чтобы не паниковать,
+      если такое (не Бог) произойдёт." ("We want you to be safe and healthy. Read this a couple of times and remember these
+      rules so you don''t panic if such a thing (God forbid) happens.")
+
       - **Bottom:** "m a s h r o o m" (spaced-out letters)
+
 
       ## Visual Elements
 
-      - **Foreground figure:** A young woman with long dark hair, shown in profile, sitting with her knees drawn up. She is clutching a pillow against her mouth and nose in a gesture of fear or anxiety. She wears a dark t-shirt and jeans. The entire figure is tinted blue.
-      - **Background figure:** A faint, ghostly duplicate of the same woman sits behind her, rendered as a translucent white outline, adding to the sense of distress.
-      - **Logo:** In the upper-right corner, a black circle contains a rainbow-colored "M" shape with two small white eyes at its base (a stylized mushroom character), with a blue diagonal stripe extending from it.
-      - **Background:** A textured, off-white surface resembling crumpled paper. Thin horizontal lines separate the header sections.
+
+      - **Foreground figure:** A young woman with long dark hair, shown in profile, sitting with her knees drawn up. She is
+      clutching a pillow against her mouth and nose in a gesture of fear or anxiety. She wears a dark t-shirt and jeans. The
+      entire figure is tinted blue.
+
+      - **Background figure:** A faint, ghostly duplicate of the same woman sits behind her, rendered as a translucent white
+      outline, adding to the sense of distress.
+
+      - **Logo:** In the upper-right corner, a black circle contains a rainbow-colored "M" shape with two small white eyes
+      at its base (a stylized mushroom character), with a blue diagonal stripe extending from it.
+
+      - **Background:** A textured, off-white surface resembling crumpled paper. Thin horizontal lines separate the header
+      sections.
+
 
       ## Style
 
-      The image uses a distressed, paper-like texture and a limited blue monochrome palette for the photography, contrasting with the clean cream background. The tone is reassuring ("WITHOUT PANIC!") despite the anxious imagery, consistent with an educational/public-safety poster.
+
+      The image uses a distressed, paper-like texture and a limited blue monochrome palette for the photography, contrasting
+      with the clean cream background. The tone is reassuring ("WITHOUT PANIC!") despite the anxious imagery, consistent with
+      an educational/public-safety poster.'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | artwork'
@@ -90,6 +203,7 @@ prompts:
       не паниковать, если такое (недай Бог) произойдёт.'
     - '[TEXT] bottom text | content | mashroom'
     - '[LIMITATION] image | texture | crumpled paper effect'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | mixed'
@@ -121,55 +235,97 @@ prompts:
     - '[TEXT] brand | content | mashroom'
     - '[STYLE] poster | dominant color | blue'
     - '[STYLE] background | texture | crumpled paper'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      This is a Russian-language safety poster, seemingly produced by a company called **mashroom** (the rainbow-M logo in the corner). Here's what it says and does:
+    text: 'This is a Russian-language safety poster, seemingly produced by a company called **mashroom** (the rainbow-M logo
+      in the corner). Here''s what it says and does:
+
 
       ## Translation
 
+
       **Top line:** "Вижy БПЛА! Что делать?" → *"I see a drone! What to do?"*
 
-      **Big headline:** "БЕЗ ПАНИКИ!" → *"DON'T PANIC!"*
 
-      **Body text:** *"We want you to be safe and healthy. Read this a couple of times and remember these rules so you don't panic if something like this (God forbid) happens."*
+      **Big headline:** "БЕЗ ПАНИКИ!" → *"DON''T PANIC!"*
+
+
+      **Body text:** *"We want you to be safe and healthy. Read this a couple of times and remember these rules so you don''t
+      panic if something like this (God forbid) happens."*
+
 
       **Bottom:** "mashroom"
 
+
       ## What it is
 
-      This is the **intro/covers page** of a safety guide about drones (БПЛА = беспилотный летательный аппарат = UAV/drone). Given the context (Russian-language, drone-safety messaging), it appears designed to reassure people about what to do if they spot a drone overhead.
+
+      This is the **intro/covers page** of a safety guide about drones (БПЛА = беспилотный летательный аппарат = UAV/drone).
+      Given the context (Russian-language, drone-safety messaging), it appears designed to reassure people about what to do
+      if they spot a drone overhead.
+
 
       ## One thing worth noting
 
-      The poster **promises to list safety rules** ("remember these rules") but the image you shared only contains the **introduction**. The actual rules/instructions would be on a following page or section that isn't shown here.
 
-      Is there something specific you'd like help with? For example:
+      The poster **promises to list safety rules** ("remember these rules") but the image you shared only contains the **introduction**.
+      The actual rules/instructions would be on a following page or section that isn''t shown here.
+
+
+      Is there something specific you''d like help with? For example:
+
       - Do you have the **rest of the poster** and want it translated?
+
       - Are you looking to understand the **safety guidance** itself?
+
       - Do you need help **recreating or analyzing** this design?
 
-      Just let me know!
+
+      Just let me know!'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a designed graphic poster.
+    text: 'The image is a designed graphic poster.
+
       The image is in color.
+
       The image is in portrait orientation.
+
       The dominant colors are blue and cream.
+
       There is 1 woman in the image.
+
       Woman 1 has long dark hair.
+
       Woman 1 wears a dark short-sleeved top.
+
       Woman 1 wears jeans.
+
       Woman 1 is sitting.
+
       Woman 1 holds a pillow against her chest.
+
       Woman 1 covers her mouth with both hands.
+
       Woman 1 is in the lower-left of the image.
+
       There is 1 logo in the image.
+
       The logo is a rainbow M on a black circle.
+
       The logo is in the top-right of the image.
+
       The text at the top reads "Вижу БПЛА! Что делать?".
+
       The large blue text reads "БЕЗ ПАНИКИ!".
+
       The large blue text is below the top text.
-      The body text reads "Мы хотим, чтобы вы были целы и здоровы. Прочтите пару раз и запомните эти правила, чтобы не паниковать, если такое (недай Бог) произойдёт.".
+
+      The body text reads "Мы хотим, чтобы вы были целы и здоровы. Прочтите пару раз и запомните эти правила, чтобы не паниковать,
+      если такое (недай Бог) произойдёт.".
+
       The body text is below the large blue text.
+
       The text at the bottom reads "m a s h r o o m".
-      The background has a crumpled paper texture.
+
+      The background has a crumpled paper texture.'
+    reference_model: ornith-1.5:35b

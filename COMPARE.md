@@ -39,6 +39,10 @@ The first run after ocr_hub start downloading required models from Hugging Face
 
 # Create a comparison report
 ./compare.py evaluate -f run_results/1764686400_run_results.json -g ground_truth/ -o eval_results/
+
+# Merge a later run into that comparison
+./compare.py evaluate -f run_results/1764686500_run_results.json -g ground_truth/ \
+    --target eval_results/1764686400_comparison.json --add-new --update-existing
 ```
 
 `evaluate` options:
@@ -49,6 +53,9 @@ The first run after ocr_hub start downloading required models from Hugging Face
 | `-g DIR_OR_FILE ...` | ground truth |
 | `-d`, `--dry-run` | generate reproducible mock scores without running metrics or contacting the hub; default stem: `<run ids>_comparison_dry_run` |
 | `-o DIR`, `-n STEM` | output directory (default `eval_results/`) and file stem (default `<run ids>_comparison`) |
+| `--target FILE.json` | update an existing comparison and regenerate its Markdown, HTML and CSV files; use one source run and omit `-o` and `-n` |
+| `--add-new` | add only samples missing from the target |
+| `--update-existing` | replace only matching samples in the target |
 | `-M NAME` (repeatable) | metrics to run, in order; default `embeddinggemma2`, `embeddinggemma2_facts`, `bertscore`, `spice` |
 | `-c compare_metrics.yml` | metric options and text normalisation (see the commented file) |
 | `-s METRIC.OPTION=VALUE` | override one option, e.g. `-s bertscore.idf=true` |
@@ -58,6 +65,13 @@ The first run after ocr_hub start downloading required models from Hugging Face
 | `--include-drafts` | also use references still marked `draft: true` |
 | `--ignore-hash` | keep references whose image sha256 changed |
 | `--force` | run despite ground-truth validation errors |
+
+With `--target`, use either merge flag or both. Samples match by model, prompt,
+file and iteration, not run ID. An update with multiple matches is rejected.
+Use the same ground truth, metrics and scoring settings as the target.
+Filters apply to the source only. Skipped results never replace existing scores.
+The evaluator recomputes summaries and ranks from the merged samples, keeps
+the target's skipped counts, and reports evaluation time for the latest operation.
 
 Results whose references are all still `draft: true` are not evaluated: they
 are counted in the "Draft only" column of the coverage table and listed (image
@@ -202,6 +216,15 @@ counts (its index is recorded in `best_reference`).
 ## Comparison report
 
 The Markdown and HTML headers show ground-truth file, image and entry counts.
+When known, the header also names the ground-truth model(s) and explains the
+GT marker. HTML uses violet model labels in rankings, per-image column headers,
+sample details and resource tables. Markdown uses **GT**. Score colors, ranks
+and CSV values are unchanged.
+
+The evaluator reads `reference_model` from the ground-truth entries and stores
+the names in `inputs.ground_truth.reference_models`. To set the field before
+evaluation, see [convert_gt.py](GROUND_TRUTH.md#setting-the-reference-model).
+
 GPU configuration lists only the evaluation machine's GPU devices (optional
 nvidia-smi). Run GPU metadata remains in the JSON inputs.
 

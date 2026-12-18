@@ -5,250 +5,869 @@ prompts:
   json-bboxes:
     items:
     - text: 8. Аналіз кута розкриття власних антен.
-      bbox: [119, 128, 694, 158]
-      polygon: [119, 128, 694, 128, 694, 158, 119, 158]
+      bbox:
+      - 119
+      - 128
+      - 694
+      - 158
+      polygon:
+      - 119
+      - 128
+      - 694
+      - 128
+      - 694
+      - 158
+      - 119
+      - 158
     - text: Для розуміння кута розкриття власних антен треба додати на місцевість Сектори їх дії
-      bbox: [119, 165, 909, 185]
-      polygon: [119, 165, 909, 165, 909, 185, 119, 185]
+      bbox:
+      - 119
+      - 165
+      - 909
+      - 185
+      polygon:
+      - 119
+      - 165
+      - 909
+      - 165
+      - 909
+      - 185
+      - 119
+      - 185
     - text: через меню Арта/Розвідка/Сектор. Завчасно вимірюємо Циркулем азимуні і дистанцію від
-      bbox: [119, 188, 909, 208]
-      polygon: [119, 188, 909, 188, 909, 208, 119, 208]
+      bbox:
+      - 119
+      - 188
+      - 909
+      - 208
+      polygon:
+      - 119
+      - 188
+      - 909
+      - 188
+      - 909
+      - 208
+      - 119
+      - 208
     - text: КСП на орієнтири та цілі, щоб потім їх внести в характеристики секторів. Додаємо кілька
-      bbox: [119, 211, 909, 231]
-      polygon: [119, 211, 909, 211, 909, 231, 119, 231]
+      bbox:
+      - 119
+      - 211
+      - 909
+      - 231
+      polygon:
+      - 119
+      - 211
+      - 909
+      - 211
+      - 909
+      - 231
+      - 119
+      - 231
     - text: секторів від КСП, щоб зрозуміти на скільки треба буде повертать антену, щоб вона
-      bbox: [119, 234, 909, 254]
-      polygon: [119, 234, 909, 234, 909, 254, 119, 254]
+      bbox:
+      - 119
+      - 234
+      - 909
+      - 254
+      polygon:
+      - 119
+      - 234
+      - 909
+      - 234
+      - 909
+      - 254
+      - 119
+      - 254
     - text: перекривала весь маршрут польоту.
-      bbox: [119, 257, 406, 277]
-      polygon: [119, 257, 406, 257, 406, 277, 119, 277]
+      bbox:
+      - 119
+      - 257
+      - 406
+      - 277
+      polygon:
+      - 119
+      - 257
+      - 406
+      - 257
+      - 406
+      - 277
+      - 119
+      - 277
     - text: ФУНКЦІІ КАРТОПО
-      bbox: [145, 270, 298, 282]
-      polygon: [145, 270, 298, 270, 298, 282, 145, 282]
+      bbox:
+      - 145
+      - 270
+      - 298
+      - 282
+      polygon:
+      - 145
+      - 270
+      - 298
+      - 270
+      - 298
+      - 282
+      - 145
+      - 282
     - text: Розвідка
-      bbox: [145, 294, 224, 310]
-      polygon: [145, 294, 224, 294, 224, 310, 145, 310]
+      bbox:
+      - 145
+      - 294
+      - 224
+      - 310
+      polygon:
+      - 145
+      - 294
+      - 224
+      - 294
+      - 224
+      - 310
+      - 145
+      - 310
     - text: Напрям
-      bbox: [145, 324, 213, 340]
-      polygon: [145, 324, 213, 324, 213, 340, 145, 340]
+      bbox:
+      - 145
+      - 324
+      - 213
+      - 340
+      polygon:
+      - 145
+      - 324
+      - 213
+      - 324
+      - 213
+      - 340
+      - 145
+      - 340
     - text: Сектор
-      bbox: [145, 354, 208, 370]
-      polygon: [145, 354, 208, 354, 208, 370, 145, 370]
+      bbox:
+      - 145
+      - 354
+      - 208
+      - 370
+      polygon:
+      - 145
+      - 354
+      - 208
+      - 354
+      - 208
+      - 370
+      - 145
+      - 370
     - text: Сектор 1
-      bbox: [145, 378, 209, 392]
-      polygon: [145, 378, 209, 378, 209, 392, 145, 392]
+      bbox:
+      - 145
+      - 378
+      - 209
+      - 392
+      polygon:
+      - 145
+      - 378
+      - 209
+      - 378
+      - 209
+      - 392
+      - 145
+      - 392
     - text: Зона видимості
-      bbox: [145, 402, 268, 418]
-      polygon: [145, 402, 268, 402, 268, 418, 145, 418]
+      bbox:
+      - 145
+      - 402
+      - 268
+      - 418
+      polygon:
+      - 145
+      - 402
+      - 268
+      - 402
+      - 268
+      - 418
+      - 145
+      - 418
     - text: Зона видимості 1
-      bbox: [145, 432, 256, 446]
-      polygon: [145, 432, 256, 432, 256, 446, 145, 446]
+      bbox:
+      - 145
+      - 432
+      - 256
+      - 446
+      polygon:
+      - 145
+      - 432
+      - 256
+      - 432
+      - 256
+      - 446
+      - 145
+      - 446
     - text: ФУНКЦІІ КАРТОПО
-      bbox: [608, 270, 758, 282]
-      polygon: [608, 270, 758, 270, 758, 282, 608, 282]
+      bbox:
+      - 608
+      - 270
+      - 758
+      - 282
+      polygon:
+      - 608
+      - 270
+      - 758
+      - 270
+      - 758
+      - 282
+      - 608
+      - 282
     - text: Сектор
-      bbox: [608, 294, 665, 310]
-      polygon: [608, 294, 665, 294, 665, 310, 608, 310]
+      bbox:
+      - 608
+      - 294
+      - 665
+      - 310
+      polygon:
+      - 608
+      - 294
+      - 665
+      - 294
+      - 665
+      - 310
+      - 608
+      - 310
     - text: Назва
-      bbox: [650, 324, 697, 338]
-      polygon: [650, 324, 697, 324, 697, 338, 650, 338]
+      bbox:
+      - 650
+      - 324
+      - 697
+      - 338
+      polygon:
+      - 650
+      - 324
+      - 697
+      - 324
+      - 697
+      - 338
+      - 650
+      - 338
     - text: Сектор 1
-      bbox: [726, 324, 786, 338]
-      polygon: [726, 324, 786, 324, 786, 338, 726, 338]
+      bbox:
+      - 726
+      - 324
+      - 786
+      - 338
+      polygon:
+      - 726
+      - 324
+      - 786
+      - 324
+      - 786
+      - 338
+      - 726
+      - 338
     - text: Колір
-      bbox: [650, 354, 692, 368]
-      polygon: [650, 354, 692, 354, 692, 368, 650, 368]
+      bbox:
+      - 650
+      - 354
+      - 692
+      - 368
+      polygon:
+      - 650
+      - 354
+      - 692
+      - 354
+      - 692
+      - 368
+      - 650
+      - 368
     - text: Яскравий
-      bbox: [726, 354, 786, 368]
-      polygon: [726, 354, 786, 354, 786, 368, 726, 368]
+      bbox:
+      - 726
+      - 354
+      - 786
+      - 368
+      polygon:
+      - 726
+      - 354
+      - 786
+      - 354
+      - 786
+      - 368
+      - 726
+      - 368
     - text: Мінімальна відстань
-      bbox: [650, 384, 734, 406]
-      polygon: [650, 384, 734, 384, 734, 406, 650, 406]
+      bbox:
+      - 650
+      - 384
+      - 734
+      - 406
+      polygon:
+      - 650
+      - 384
+      - 734
+      - 384
+      - 734
+      - 406
+      - 650
+      - 406
     - text: '1000'
-      bbox: [726, 384, 758, 400]
-      polygon: [726, 384, 758, 384, 758, 400, 726, 400]
+      bbox:
+      - 726
+      - 384
+      - 758
+      - 400
+      polygon:
+      - 726
+      - 384
+      - 758
+      - 384
+      - 758
+      - 400
+      - 726
+      - 400
     - text: Макс. відстань
-      bbox: [650, 414, 734, 436]
-      polygon: [650, 414, 734, 414, 734, 436, 650, 436]
+      bbox:
+      - 650
+      - 414
+      - 734
+      - 436
+      polygon:
+      - 650
+      - 414
+      - 734
+      - 414
+      - 734
+      - 436
+      - 650
+      - 436
     - text: '6000'
-      bbox: [726, 414, 758, 430]
-      polygon: [726, 414, 758, 414, 758, 430, 726, 430]
+      bbox:
+      - 726
+      - 414
+      - 758
+      - 430
+      polygon:
+      - 726
+      - 414
+      - 758
+      - 414
+      - 758
+      - 430
+      - 726
+      - 430
     - text: Аон
-      bbox: [650, 444, 680, 458]
-      polygon: [650, 444, 680, 444, 680, 458, 650, 458]
+      bbox:
+      - 650
+      - 444
+      - 680
+      - 458
+      polygon:
+      - 650
+      - 444
+      - 680
+      - 444
+      - 680
+      - 458
+      - 650
+      - 458
     - text: '0.00'
-      bbox: [701, 444, 733, 458]
-      polygon: [701, 444, 733, 444, 733, 458, 701, 458]
+      bbox:
+      - 701
+      - 444
+      - 733
+      - 458
+      polygon:
+      - 701
+      - 444
+      - 733
+      - 444
+      - 733
+      - 458
+      - 701
+      - 458
     - text: Am
-      bbox: [764, 444, 786, 458]
-      polygon: [764, 444, 786, 444, 786, 458, 764, 458]
+      bbox:
+      - 764
+      - 444
+      - 786
+      - 458
+      polygon:
+      - 764
+      - 444
+      - 786
+      - 444
+      - 786
+      - 458
+      - 764
+      - 458
     - text: Кут сектора
-      bbox: [650, 468, 708, 490]
-      polygon: [650, 468, 708, 468, 708, 490, 650, 490]
+      bbox:
+      - 650
+      - 468
+      - 708
+      - 490
+      polygon:
+      - 650
+      - 468
+      - 708
+      - 468
+      - 708
+      - 490
+      - 650
+      - 490
     - text: '20.00'
-      bbox: [701, 468, 733, 484]
-      polygon: [701, 468, 733, 468, 733, 484, 701, 484]
+      bbox:
+      - 701
+      - 468
+      - 733
+      - 484
+      polygon:
+      - 701
+      - 468
+      - 733
+      - 468
+      - 733
+      - 484
+      - 701
+      - 484
     - text: 'Створено: 07.07.2024 13:36:16'
-      bbox: [650, 494, 830, 508]
-      polygon: [650, 494, 830, 494, 830, 508, 650, 508]
+      bbox:
+      - 650
+      - 494
+      - 830
+      - 508
+      polygon:
+      - 650
+      - 494
+      - 830
+      - 494
+      - 830
+      - 508
+      - 650
+      - 508
     - text: Координати
-      bbox: [650, 514, 742, 528]
-      polygon: [650, 514, 742, 514, 742, 528, 650, 528]
+      bbox:
+      - 650
+      - 514
+      - 742
+      - 528
+      polygon:
+      - 650
+      - 514
+      - 742
+      - 514
+      - 742
+      - 528
+      - 650
+      - 528
     - text: 'X: 56-92636'
-      bbox: [650, 538, 758, 552]
-      polygon: [650, 538, 758, 538, 758, 552, 650, 552]
+      bbox:
+      - 650
+      - 538
+      - 758
+      - 552
+      polygon:
+      - 650
+      - 538
+      - 758
+      - 538
+      - 758
+      - 552
+      - 650
+      - 552
     - text: 'Y: 56-67747'
-      bbox: [650, 558, 758, 572]
-      polygon: [650, 558, 758, 558, 758, 572, 650, 572]
+      bbox:
+      - 650
+      - 558
+      - 758
+      - 572
+      polygon:
+      - 650
+      - 558
+      - 758
+      - 558
+      - 758
+      - 572
+      - 650
+      - 572
     - text: 'h: 159 м'
-      bbox: [650, 578, 728, 592]
-      polygon: [650, 578, 728, 578, 728, 592, 650, 592]
+      bbox:
+      - 650
+      - 578
+      - 728
+      - 592
+      polygon:
+      - 650
+      - 578
+      - 728
+      - 578
+      - 728
+      - 592
+      - 650
+      - 592
     - text: Пересилання
-      bbox: [650, 602, 748, 616]
-      polygon: [650, 602, 748, 602, 748, 616, 650, 616]
+      bbox:
+      - 650
+      - 602
+      - 748
+      - 616
+      polygon:
+      - 650
+      - 602
+      - 748
+      - 602
+      - 748
+      - 616
+      - 650
+      - 616
     - text: Сцена 2
-      bbox: [224, 598, 284, 612]
-      polygon: [224, 598, 284, 598, 284, 612, 224, 612]
+      bbox:
+      - 224
+      - 598
+      - 284
+      - 612
+      polygon:
+      - 224
+      - 598
+      - 284
+      - 598
+      - 284
+      - 612
+      - 224
+      - 612
     - text: ФУНКЦІІ КАРТОПО
-      bbox: [620, 598, 770, 612]
-      polygon: [620, 598, 770, 598, 770, 612, 620, 612]
+      bbox:
+      - 620
+      - 598
+      - 770
+      - 612
+      polygon:
+      - 620
+      - 598
+      - 770
+      - 598
+      - 770
+      - 612
+      - 620
+      - 612
     - text: Ближня антена
-      bbox: [650, 674, 750, 688]
-      polygon: [650, 674, 750, 674, 750, 688, 650, 688]
+      bbox:
+      - 650
+      - 674
+      - 750
+      - 688
+      polygon:
+      - 650
+      - 674
+      - 750
+      - 674
+      - 750
+      - 688
+      - 650
+      - 688
     - text: на ціль 1
-      bbox: [650, 702, 714, 716]
-      polygon: [650, 702, 714, 702, 714, 716, 650, 716]
+      bbox:
+      - 650
+      - 702
+      - 714
+      - 716
+      polygon:
+      - 650
+      - 702
+      - 714
+      - 702
+      - 714
+      - 716
+      - 650
+      - 716
     - text: на ціль 2
-      bbox: [650, 730, 714, 744]
-      polygon: [650, 730, 714, 730, 714, 744, 650, 744]
+      bbox:
+      - 650
+      - 730
+      - 714
+      - 744
+      polygon:
+      - 650
+      - 730
+      - 714
+      - 730
+      - 714
+      - 744
+      - 650
+      - 744
     - text: на ціль 3
-      bbox: [650, 758, 714, 772]
-      polygon: [650, 758, 714, 758, 714, 772, 650, 772]
+      bbox:
+      - 650
+      - 758
+      - 714
+      - 772
+      polygon:
+      - 650
+      - 758
+      - 714
+      - 758
+      - 714
+      - 772
+      - 650
+      - 772
     - text: Зона видимості
-      bbox: [650, 782, 770, 796]
-      polygon: [650, 782, 770, 782, 770, 796, 650, 796]
+      bbox:
+      - 650
+      - 782
+      - 770
+      - 796
+      polygon:
+      - 650
+      - 782
+      - 770
+      - 782
+      - 770
+      - 796
+      - 650
+      - 796
     - text: Зона видимості 1
-      bbox: [650, 806, 760, 820]
-      polygon: [650, 806, 760, 806, 760, 820, 650, 820]
+      bbox:
+      - 650
+      - 806
+      - 760
+      - 820
+      polygon:
+      - 650
+      - 806
+      - 760
+      - 806
+      - 760
+      - 820
+      - 650
+      - 820
     - text: 'x: 56-95907 y: 56-68973 h: 156'
-      bbox: [130, 848, 316, 862]
-      polygon: [130, 848, 316, 848, 316, 862, 130, 862]
+      bbox:
+      - 130
+      - 848
+      - 316
+      - 862
+      polygon:
+      - 130
+      - 848
+      - 316
+      - 848
+      - 316
+      - 862
+      - 130
+      - 862
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      8. Аналіз кута розкриття власних антен.
-      Для розуміння кута розкриття власних антен треба додати на місцевість Сектори їх дії через меню Арта/Розвідка/Сектор. Завчно вимірюємо Циркулем азимуты и дистанцію від КСП на оріентири та цілі, щоб потім їх внести в характеристики секторів. Додаємо кілька секторів від КСП, щоб зрозуміти на скільки треба повертать антену, щоб вона перекривала весь маршрутольоту.
+    text: '8. Аналіз кута розкриття власних антен.
+
+      Для розуміння кута розкриття власних антен треба додати на місцевість Сектори їх дії через меню Арта/Розвідка/Сектор.
+      Завчно вимірюємо Циркулем азимуты и дистанцію від КСП на оріентири та цілі, щоб потім їх внести в характеристики секторів.
+      Додаємо кілька секторів від КСП, щоб зрозуміти на скільки треба повертать антену, щоб вона перекривала весь маршрутольоту.
+
 
       ---
+
 
       **Лівка панель (верх):**
+
       ФУНКЦІІ КАРТОПО
+
       Розвідка
+
       Напрям +
+
       Сектор +
+
       Сектор 1
+
       01-12 тис. 20°
+
       Зона видимості +
+
       Зона видимості 1
+
       В: 10,0м, Р: 8000,0м, Проз.: 10%
 
+
       ---
+
 
       **Права панель (верх):**
+
       ФУНКЦІІ КАРТОПО
+
       Сектор
+
       Назва Сектор 1
+
       Колір Яскравий
+
       Мінімальная відстань 1000
+
       Макс. відстань 6000
+
       Аон 0.00 Am
+
       Кут сектора 20.00 °
+
       Створено: 07.07.2024 13:36:16
+
       Координати
+
       X: 56-92636
+
       Y: 56-67747
+
       h: 159 м
+
       Пересилання
+
 
       ---
 
+
       **Нижній екран:**
+
       Сцена 2
+
       ФУНКЦІІ КАРТОПО
+
       Розвідка
+
       Напрям +
+
       Сектор +
+
       Ближня антена
+
       04-12 тис. 180°
+
       на ціль 1
+
       04-12 тис. 20°
+
       на ціль 2
+
       01-12 тис. 20°
+
       на ціль 3
+
       06-45 тис. 20°
+
       Зона видимості +
+
       Зона видимості 1
+
       В: 10,0м, Р: 8000,0м, Проз.: 10%
+
 
       x: 56-95907 y: 56-68973 h: 156
 
+
       ---
+
 
       **Текст на карті:**
+
       Бронтежніка МТ_2
+
       Зона видимості 1
+
       Бронтежніка МТ_1
+
       Бронтежніка МТ_3
+
       Край н.п. Пн
+
       Край н.п. Захід
+
       КПП
+
       Сектор 1
+
       КСП 1
+
       1 км
+
 
       ---
 
-      *WATERMARK: BEREGIN REGIMENT (діагональний фоновий водяний знак)*
-  image-description:
-    text: |-
-      ## Overview
 
-      This is a page from what appears to be a Ukrainian-language manual or instructional guide for a tactical mapping/military application. The page is titled "8. Аналіз кута розкриття власних антен" (Analysis of the opening angle of own antennas) and includes a paragraph of instructions followed by three screenshots of the app interface, with red annotations highlighting specific UI elements. A large diagonal watermark repeats across the entire page.
+      *WATERMARK: BEREGIN REGIMENT (діагональний фоновий водяний знак)*'
+    reference_model: ornith-1.5:35b
+  image-description:
+    text: '## Overview
+
+
+      This is a page from what appears to be a Ukrainian-language manual or instructional guide for a tactical mapping/military
+      application. The page is titled "8. Аналіз кута розкриття власних антен" (Analysis of the opening angle of own antennas)
+      and includes a paragraph of instructions followed by three screenshots of the app interface, with red annotations highlighting
+      specific UI elements. A large diagonal watermark repeats across the entire page.
+
 
       ## Header
 
+
       At the top is a centered emblem/logo flanked by a yellow and gray horizontal line.
+
 
       ## Body Text
 
+
       **Heading:** "8. Аналіз кута розкриття власних антен."
 
-      **Paragraph:** "Для розуміння кута розкриття власних антен треба додати на місцевість Сектори їх дії через меню Арта/Розвідка/Сектор. Завчасно вимірюємо Циркулем азимути і дистанцію від КСП на орієнтири та цілі, щоб потім їх внести в характеристики секторів. Додаємо кілька секторів від КСП, щоб зрозуміти на скільки треба буде повертати антену, щоб вона перекривала весь маршрут польоту."
 
-      *(Translation summary: The text explains how to add "Sectors" of operation to the map via the menu Arta/Розвідка/Сектор, using a compass to measure azimuths and distances to landmarks and targets, so that several sectors can be added from KSP to determine how much to rotate the antenna to cover the entire flight route.)*
+      **Paragraph:** "Для розуміння кута розкриття власних антен треба додати на місцевість Сектори їх дії через меню Арта/Розвідка/Сектор.
+      Завчасно вимірюємо Циркулем азимути і дистанцію від КСП на орієнтири та цілі, щоб потім їх внести в характеристики секторів.
+      Додаємо кілька секторів від КСП, щоб зрозуміти на скільки треба буде повертати антену, щоб вона перекривала весь маршрут
+      польоту."
+
+
+      *(Translation summary: The text explains how to add "Sectors" of operation to the map via the menu Arta/Розвідка/Сектор,
+      using a compass to measure azimuths and distances to landmarks and targets, so that several sectors can be added from
+      KSP to determine how much to rotate the antenna to cover the entire flight route.)*
+
 
       ## Screenshots
 
-      **Top-left screenshot** — Shows a sidebar menu under "ФУНКЦІЇ КАРТА ТОПО." Sections visible: "Розвідка" (highlighted with a red box), "Напрям," "Сектор" (with a red "+" button annotation), "Зона видимості." Items listed include "Сектор 1" and "Зона видимості 1."
 
-      **Top-right screenshot** — Shows a topographic map with colored polygonal sectors and a settings panel titled "Сектор." Visible fields:
+      **Top-left screenshot** — Shows a sidebar menu under "ФУНКЦІЇ КАРТА ТОПО." Sections visible: "Розвідка" (highlighted
+      with a red box), "Напрям," "Сектор" (with a red "+" button annotation), "Зона видимості." Items listed include "Сектор
+      1" and "Зона видимості 1."
+
+
+      **Top-right screenshot** — Shows a topographic map with colored polygonal sectors and a settings panel titled "Сектор."
+      Visible fields:
+
       - Назва (Name): Сектор 1
+
       - Колір (Color): Яскравий (with a purple swatch)
+
       - Мінімальная відстань (Minimum distance): 1000
+
       - Макс. відстань (Maximum distance): 6000
+
       - Аон (Azimuth): 0.00 Am *(red-circled)*
+
       - Кут сектора (Sector angle): 20.00° *(red-circled)*
+
       - Створено (Created): 07.07.2024 13:36:16
+
       - Координати (Coordinates): X: 56-92636, Y: 56-67747, h: 159 м
+
 
       A red arrow connects the "Сектор" menu item to this settings panel.
 
-      **Bottom screenshot** — A wider map view showing multiple overlapping colored sectors (red, orange, green, blue) over terrain. Toolbars include map icons and a right-side panel listing "Вближня антенна" (near antenna) with targets "на ціль 1/2/3" (to target 1/2/3), and "Зона видимості 1." Coordinates shown at bottom-left: "x: 56-95907 y: 56-68973 h: 156."
+
+      **Bottom screenshot** — A wider map view showing multiple overlapping colored sectors (red, orange, green, blue) over
+      terrain. Toolbars include map icons and a right-side panel listing "Вближня антенна" (near antenna) with targets "на
+      ціль 1/2/3" (to target 1/2/3), and "Зона видимості 1." Coordinates shown at bottom-left: "x: 56-95907 y: 56-68973 h:
+      156."
+
 
       ## Other Notes
 
+
       - Red hand-drawn-style annotations (boxes, circles, arrows) highlight specific buttons and input fields.
-      - A faint diagonal watermark text repeats across the whole page (partly legible, possibly a security/copyright mark); the text is too obscured to transcribe reliably.
-      - Map labels within the app include location names such as "Бронетехніка БТ_2," "Край н.п. Пн," and "КСП 1."
+
+      - A faint diagonal watermark text repeats across the whole page (partly legible, possibly a security/copyright mark);
+      the text is too obscured to transcribe reliably.
+
+      - Map labels within the app include location names such as "Бронетехніка БТ_2," "Край н.п. Пн," and "КСП 1."'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | mixed'
@@ -314,6 +933,7 @@ prompts:
     - '[STYLE] document | dominant colors | black, white, green'
     - '[LIMITATION] screenshot 2 | obstruction | obscured by watermark'
     - '[LIMITATION] screenshot 3 | obstruction | obscured by watermark'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | document'
@@ -339,79 +959,99 @@ prompts:
     - '[TEXT] screenshot 2 coordinates | content | h: 159 м'
     - '[TEXT] screenshot 3 coordinate | content | x: 56-95907 y: 56-68973 h: 156'
     - '[WATERMARK] watermark 1 | content | RECON BEG'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      I can see this is a page from what appears to be a Ukrainian-language technical or operational manual. Here's what I can identify:
-
-      ## Overview
-
-      The document is **Section 8: "Analysis of the angle of coverage of own antennas"** (Аналіз кута розкриття власних антен). Based on the watermark (Bereginya/Берегиня), this relates to the **Bereginya Ukrainian air defense system**.
-
-      ## What the text describes
-
-      The instructions explain how to use mapping software to plan antenna coverage:
-
-      1. **Add coverage sectors** through the menu *Армия/Розвідка/Сектор* (Army/Reconnaissance/Sector)
-      2. **Pre-measure azimuths and distances** from the KSP (command post) to landmarks and targets using a protractor/compass
-      3. **Enter these into the sector characteristics**
-      4. **Add several sectors** to determine how much the antenna needs to rotate to cover the entire flight route
-
-      ## The screenshots show
-
-      - **Top-left:** A panel menu with "Розвідка" (Reconnaissance) options and "Сектор" (Sector) settings
-      - **Top-right:** The sector configuration panel, showing fields for:
-        - Azimuth (Азимут): `0.00°`
-        - Sector angle (Кут сектора): `20.00°`
-        - Min/max distance: 1000 / 6000
-        - Coordinates (X, Y, h)
-      - **Bottom:** A map view showing colored coverage sectors (red, orange, cyan, blue) overlaid on terrain
-
-      ---
-
-      Is there something specific you'd like help with? For example, I could:
-      - **Translate** the full text more completely
-      - **Explain** any part of the software workflow
-      - **Describe** specific UI elements in more detail
-
-      Just let me know what you need.
+    text: "I can see this is a page from what appears to be a Ukrainian-language technical or operational manual. Here's what\
+      \ I can identify:\n\n## Overview\n\nThe document is **Section 8: \"Analysis of the angle of coverage of own antennas\"\
+      ** (Аналіз кута розкриття власних антен). Based on the watermark (Bereginya/Берегиня), this relates to the **Bereginya\
+      \ Ukrainian air defense system**.\n\n## What the text describes\n\nThe instructions explain how to use mapping software\
+      \ to plan antenna coverage:\n\n1. **Add coverage sectors** through the menu *Армия/Розвідка/Сектор* (Army/Reconnaissance/Sector)\n\
+      2. **Pre-measure azimuths and distances** from the KSP (command post) to landmarks and targets using a protractor/compass\n\
+      3. **Enter these into the sector characteristics**\n4. **Add several sectors** to determine how much the antenna needs\
+      \ to rotate to cover the entire flight route\n\n## The screenshots show\n\n- **Top-left:** A panel menu with \"Розвідка\"\
+      \ (Reconnaissance) options and \"Сектор\" (Sector) settings\n- **Top-right:** The sector configuration panel, showing\
+      \ fields for:\n  - Azimuth (Азимут): `0.00°`\n  - Sector angle (Кут сектора): `20.00°`\n  - Min/max distance: 1000 /\
+      \ 6000\n  - Coordinates (X, Y, h)\n- **Bottom:** A map view showing colored coverage sectors (red, orange, cyan, blue)\
+      \ overlaid on terrain\n\n---\n\nIs there something specific you'd like help with? For example, I could:\n- **Translate**\
+      \ the full text more completely\n- **Explain** any part of the software workflow\n- **Describe** specific UI elements\
+      \ in more detail\n\nJust let me know what you need."
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a document containing embedded screenshots.
+    text: 'The image is a document containing embedded screenshots.
+
       The image is in color.
+
       The image is in portrait orientation.
+
       A watermark is repeated diagonally across the image.
+
       The watermark reads "REGISTERED BEG...".
+
       A shield logo containing an eye symbol is at the top-center of the image.
+
       The heading reads "8. Аналіз кута розкриття власних антен.".
+
       The heading is below the logo.
+
       A paragraph of Ukrainian text is below the heading.
+
       The body text mentions the menu "Арта/Розвідка/Сектор".
+
       Three interface screenshots are below the text.
+
       Interface 1 is in the upper-left of the image.
+
       Interface 2 is in the upper-right of the image.
+
       Interface 3 is in the lower part of the image.
+
       Interface 1 shows a menu titled "ФУНКЦІЇ КАРТА ТОПО".
+
       Interface 1 contains a button labeled "Розвідка".
+
       Interface 1 contains a button labeled "Сектор".
+
       Interface 1 contains a section labeled "Зона видимості".
+
       Interface 2 shows a map with colored sectors.
+
       Interface 2 contains a panel labeled "Сектор".
+
       The panel shows "Назва Сектор 1".
+
       The panel shows "Мінімальна відстань 1000".
+
       The panel shows "Макс. відстань 6000".
+
       The panel shows "Аон 0.00".
+
       The panel shows "Кут сектора 20.00".
+
       The panel shows "Створено: 07.07.2024 13:36:16".
+
       The panel shows "X: 56-92636".
+
       The panel shows "Y: 56-67747".
+
       The panel shows "h: 159 м".
+
       Interface 3 shows a map with multiple colored sectors.
+
       Interface 3 contains a label "Сцена 2".
+
       Interface 3 shows "Ближня антенa 04-12 тыс. 180°".
+
       Interface 3 shows "на ціль 1 04-12 тыс. 20°".
+
       Interface 3 shows "на ціль 2 01-12 тыс. 20°".
+
       Interface 3 shows "на ціль 3 06-45 тыс. 20°".
+
       The bottom of interface 3 shows "x: 56-95907 y: 56-68973 h: 156".
+
       Red boxes highlight certain buttons in interface 1.
+
       Red arrows connect interface 1 to interface 2.
-      Red boxes highlight the "Аон" and "Кут сектора" fields in interface 2.
+
+      Red boxes highlight the "Аон" and "Кут сектора" fields in interface 2.'
+    reference_model: ornith-1.5:35b

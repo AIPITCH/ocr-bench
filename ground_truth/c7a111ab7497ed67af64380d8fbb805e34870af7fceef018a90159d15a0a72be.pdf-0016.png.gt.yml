@@ -5,150 +5,477 @@ prompts:
   json-bboxes:
     items:
     - text: '17'
-      bbox: [505, 48, 535, 68]
-      polygon: [[505, 48], [535, 48], [535, 68], [505, 68]]
+      bbox:
+      - 505
+      - 48
+      - 535
+      - 68
+      polygon:
+      - - 505
+        - 48
+      - - 535
+        - 48
+      - - 535
+        - 68
+      - - 505
+        - 68
     - text: 56. Готовые впечатляющие элементы.
-      bbox: [355, 230, 690, 248]
-      polygon: [[355, 230], [690, 230], [690, 248], [355, 248]]
+      bbox:
+      - 355
+      - 230
+      - 690
+      - 248
+      polygon:
+      - - 355
+        - 230
+      - - 690
+        - 230
+      - - 690
+        - 248
+      - - 355
+        - 248
     - text: Тербобарический заряд боевой части – взраватое вещество серого цвета в
-      bbox: [110, 258, 938, 278]
-      polygon: [[110, 258], [938, 258], [938, 278], [110, 278]]
+      bbox:
+      - 110
+      - 258
+      - 938
+      - 278
+      polygon:
+      - - 110
+        - 258
+      - - 938
+        - 258
+      - - 938
+        - 278
+      - - 110
+        - 278
     - text: агрегатном состоянии густой жидкости (по морфологическим признакам не
-      bbox: [110, 280, 940, 300]
-      polygon: [[110, 280], [940, 280], [940, 300], [110, 300]]
+      bbox:
+      - 110
+      - 280
+      - 940
+      - 300
+      polygon:
+      - - 110
+        - 280
+      - - 940
+        - 280
+      - - 940
+        - 300
+      - - 110
+        - 300
     - text: отличается от терробаниного заряда боевой части ТББЧ-50М). В состав
-      bbox: [110, 302, 935, 322]
-      polygon: [[110, 302], [935, 302], [935, 322], [110, 322]]
+      bbox:
+      - 110
+      - 302
+      - 935
+      - 322
+      polygon:
+      - - 110
+        - 302
+      - - 935
+        - 302
+      - - 935
+        - 322
+      - - 110
+        - 322
     - text: взраватого вещества входят изопробилнитрат, метилйодид,
-      bbox: [110, 324, 800, 344]
-      polygon: [[110, 324], [800, 324], [800, 344], [110, 344]]
+      bbox:
+      - 110
+      - 324
+      - 800
+      - 344
+      polygon:
+      - - 110
+        - 324
+      - - 800
+        - 324
+      - - 800
+        - 344
+      - - 110
+        - 344
     - text: этиленгликодинитрат (предположительно компонент вещества ЛД-70),
-      bbox: [110, 346, 935, 366]
-      polygon: [[110, 346], [935, 346], [935, 366], [110, 366]]
+      bbox:
+      - 110
+      - 346
+      - 935
+      - 366
+      polygon:
+      - - 110
+        - 346
+      - - 935
+        - 346
+      - - 935
+        - 366
+      - - 110
+        - 366
     - text: перхлорат бария и алюминий. При нахождении на открытом воздухе (в
-      bbox: [110, 368, 938, 388]
-      polygon: [[110, 368], [938, 368], [938, 388], [110, 388]]
+      bbox:
+      - 110
+      - 368
+      - 938
+      - 388
+      polygon:
+      - - 110
+        - 368
+      - - 938
+        - 368
+      - - 938
+        - 388
+      - - 110
+        - 388
     - text: разгерметизированном корпусе боевой части или отдельно от корпуса)
-      bbox: [110, 390, 935, 410]
-      polygon: [[110, 390], [935, 390], [935, 410], [110, 410]]
+      bbox:
+      - 110
+      - 390
+      - 935
+      - 410
+      polygon:
+      - - 110
+        - 390
+      - - 935
+        - 390
+      - - 935
+        - 410
+      - - 110
+        - 410
     - text: растворители улетучиваются из взраватого вещества и оно переходит в твердое
-      bbox: [110, 412, 940, 432]
-      polygon: [[110, 412], [940, 412], [940, 432], [110, 432]]
+      bbox:
+      - 110
+      - 412
+      - 940
+      - 432
+      polygon:
+      - - 110
+        - 412
+      - - 940
+        - 412
+      - - 940
+        - 432
+      - - 110
+        - 432
     - text: агрегатное состояние.
-      bbox: [110, 434, 340, 454]
-      polygon: [[110, 434], [340, 434], [340, 454], [110, 454]]
+      bbox:
+      - 110
+      - 434
+      - 340
+      - 454
+      polygon:
+      - - 110
+        - 434
+      - - 340
+        - 434
+      - - 340
+        - 454
+      - - 110
+        - 454
     - text: Боевая части данного типа снаряжается донным электронным взравателем
-      bbox: [110, 458, 938, 478]
-      polygon: [[110, 458], [938, 458], [938, 478], [110, 478]]
+      bbox:
+      - 110
+      - 458
+      - 938
+      - 478
+      polygon:
+      - - 110
+        - 458
+      - - 938
+        - 458
+      - - 938
+        - 478
+      - - 110
+        - 478
     - text: ' с предупредающе-исполнительным механизмом НУ-17.'
-      bbox: [110, 480, 700, 500]
-      polygon: [[110, 480], [700, 480], [700, 500], [110, 500]]
+      bbox:
+      - 110
+      - 480
+      - 700
+      - 500
+      polygon:
+      - - 110
+        - 480
+      - - 700
+        - 480
+      - - 700
+        - 500
+      - - 110
+        - 500
     - text: Кроме вышеприведенных боевых частей встречаются случаи снаряжения
-      bbox: [110, 502, 938, 522]
-      polygon: [[110, 502], [938, 502], [938, 522], [110, 522]]
+      bbox:
+      - 110
+      - 502
+      - 938
+      - 522
+      polygon:
+      - - 110
+        - 502
+      - - 938
+        - 502
+      - - 938
+        - 522
+      - - 110
+        - 522
     - text: БПЛА «Герань-2» имитаторами боевых частей.
-      bbox: [110, 524, 615, 544]
-      polygon: [[110, 524], [615, 524], [615, 544], [110, 544]]
+      bbox:
+      - 110
+      - 524
+      - 615
+      - 544
+      polygon:
+      - - 110
+        - 524
+      - - 615
+        - 524
+      - - 615
+        - 544
+      - - 110
+        - 544
     - text: На изображении 57 приведен вид имитатора боевой части (наряд с ТББЧ-
-      bbox: [110, 546, 938, 566]
-      polygon: [[110, 546], [938, 546], [938, 566], [110, 566]]
+      bbox:
+      - 110
+      - 546
+      - 938
+      - 566
+      polygon:
+      - - 110
+        - 546
+      - - 938
+        - 546
+      - - 938
+        - 566
+      - - 110
+        - 566
     - text: 50М). Данный имитатор склеен с фанерных дисков, которые стянуты резьбовой
-      bbox: [110, 568, 940, 588]
-      polygon: [[110, 568], [940, 568], [940, 588], [110, 588]]
+      bbox:
+      - 110
+      - 568
+      - 940
+      - 588
+      polygon:
+      - - 110
+        - 568
+      - - 940
+        - 568
+      - - 940
+        - 588
+      - - 110
+        - 588
     - text: шпилькой. БПЛА, в котором был обнаружен данный имитатор, боевой части не
-      bbox: [110, 590, 938, 610]
-      polygon: [[110, 590], [938, 590], [938, 610], [110, 610]]
+      bbox:
+      - 110
+      - 590
+      - 938
+      - 610
+      polygon:
+      - - 110
+        - 590
+      - - 938
+        - 590
+      - - 938
+        - 610
+      - - 110
+        - 610
     - text: было.
-      bbox: [110, 612, 210, 632]
-      polygon: [[110, 612], [210, 612], [210, 632], [110, 632]]
+      bbox:
+      - 110
+      - 612
+      - 210
+      - 632
+      polygon:
+      - - 110
+        - 612
+      - - 210
+        - 612
+      - - 210
+        - 632
+      - - 110
+        - 632
     - text: 57. Фанерный имитатор боевой рядом с ТББЧ-50М.
-      bbox: [280, 912, 815, 930]
-      polygon: [[280, 912], [815, 912], [815, 930], [280, 930]]
+      bbox:
+      - 280
+      - 912
+      - 815
+      - 930
+      polygon:
+      - - 280
+        - 912
+      - - 815
+        - 912
+      - - 815
+        - 930
+      - - 280
+        - 930
     - text: t.me/skaz_engineera
-      bbox: [125, 972, 345, 990]
-      polygon: [[125, 972], [345, 972], [345, 990], [125, 990]]
+      bbox:
+      - 125
+      - 972
+      - 345
+      - 990
+      polygon:
+      - - 125
+        - 972
+      - - 345
+        - 972
+      - - 345
+        - 990
+      - - 125
+        - 990
     - text: t.me/combat_engineer
-      bbox: [630, 972, 875, 990]
-      polygon: [[630, 972], [875, 972], [875, 990], [630, 990]]
+      bbox:
+      - 630
+      - 972
+      - 875
+      - 990
+      polygon:
+      - - 630
+        - 972
+      - - 875
+        - 972
+      - - 875
+        - 990
+      - - 630
+        - 990
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      17
+    text: '17
+
 
       56. Готовые впечатляющие элементы.
 
+
       Тербарический заряд боевой части – взрывное вещество серого цвета в
+
       агегатном состоянии густой жидкости (по морфологическим признакам не
+
       отличается от тербаричного заряда боевой части ТББЧ-50М). В состав
+
       взрывного вещества входят изопролнитрат, метилйодид,
+
       этиленгликодинитрат (предположительно компонент вещества ЛД-70),
+
       перхлорат бария и алюминий. При нахождении на открытом воздухе (в
+
       разгерметизированном корпусе боевой части или отдельно от корпуса)
+
       растворители улетучиваются из взрывного вещества и оно переходит в твердое
+
       агегатное состояние.
+
       Боевая часть данного типа снаряжается донным электронным взрывателем
+
       с предупредительно-исполнительным механизмом НУ-17.
+
       Кроме вышеприведенных боевых частей встречаются случаи снаряжения
+
       БПЛА «Герань-2» имитаторами боевых частей.
+
       На изображении 57 приведен вид имитатора боевой части (наряду с ТББЧ-
+
       50М). Данный имитатор склеен с фанерных дисков, которые стянуты резьбовой
+
       шпилкой. БПЛА, в котором был обнаружен данный имитатор, боевой части не
+
       было.
+
 
       57. Фанерный имитатор боевой части рядом с ТББЧ-50М.
 
-      t.me/skaz_engineera
-      t.me/combat_engineer
-  image-description:
-    text: |-
-      ## Overview
 
-      This is page 17 of a Russian-language technical document concerning explosive warheads (specifically thermobaric warheads and their components). The page contains two numbered photographs interspersed with descriptive paragraphs, plus footer text with Telegram links.
+      t.me/skaz_engineera
+
+      t.me/combat_engineer'
+    reference_model: ornith-1.5:35b
+  image-description:
+    text: '## Overview
+
+
+      This is page 17 of a Russian-language technical document concerning explosive warheads (specifically thermobaric warheads
+      and their components). The page contains two numbered photographs interspersed with descriptive paragraphs, plus footer
+      text with Telegram links.
+
 
       ---
+
 
       ## Image 1 (Figure 56)
 
+
       **Caption:** "56. Готовые впечатляющие элементы." (Finished fragmentation/shaping elements.)
 
-      Five small, shiny metallic spheres are arranged in a horizontal row on a white surface. Below them lies a yellow measuring tape with centimeter subdivisions; the visible numbered markings read 3, 4, 5, 6, and 7. The spheres are roughly 1 cm in diameter based on the scale shown.
+
+      Five small, shiny metallic spheres are arranged in a horizontal row on a white surface. Below them lies a yellow measuring
+      tape with centimeter subdivisions; the visible numbered markings read 3, 4, 5, 6, and 7. The spheres are roughly 1 cm
+      in diameter based on the scale shown.
+
 
       ---
+
 
       ## Text (between the two images)
 
+
       The body text is a technical description in Russian. Transcribed in reading order:
 
-      > Термобарический заряд боевой части – взрывчатое вещество серого цвета в агрегатном состоянии густой жидкости (по морфологическим признакам не отличается от термобаричного заряда боевой части ТБЧ-50М). В состав взрывчатого вещества входят изопропилнитрат, метильйодид, этиленгликольдинитрат (предположительно компонент вещества ЛД-70), перхлорат бария и алюминий. При нахождении на открытом воздухе (в разгерметизированном корпусе боевой части или отдельно от корпуса) растворители улетучиваются из взрывчатого вещества и оно переходит в тверное агрегатное состояние.
-      >
-      > Боевая часть данного типа снаряжается донным электронным взрывателем с предупредительно-исполнительным механизмом НУ-17.
-      >
-      > Кроме вышеприведенных боевых частей встречаются случаи снаряжения БПЛА «Герань-2» имитаторами боевых частей.
-      >
-      > На изображении 57 приведен вид имитатора боевой части (наряду с ТБЧ-50М). Данный имитатор склеен с фнерных дисков, которые стянуты резьбовой шпилкой. БПЛА, в котором был обнаружен данный имитатор, боевой части не было.
 
-      **Note:** The transcription preserves the original spelling, which contains apparent typos (e.g., "метильйодид," "предупредительно-," "тверное," "склеен с фнерных").
+      > Термобарический заряд боевой части – взрывчатое вещество серого цвета в агрегатном состоянии густой жидкости (по морфологическим
+      признакам не отличается от термобаричного заряда боевой части ТБЧ-50М). В состав взрывчатого вещества входят изопропилнитрат,
+      метильйодид, этиленгликольдинитрат (предположительно компонент вещества ЛД-70), перхлорат бария и алюминий. При нахождении
+      на открытом воздухе (в разгерметизированном корпусе боевой части или отдельно от корпуса) растворители улетучиваются
+      из взрывчатого вещества и оно переходит в тверное агрегатное состояние.
+
+      >
+
+      > Боевая часть данного типа снаряжается донным электронным взрывателем с предупредительно-исполнительным механизмом
+      НУ-17.
+
+      >
+
+      > Кроме вышеприведенных боевых частей встречаются случаи снаряжения БПЛА «Герань-2» имитаторами боевых частей.
+
+      >
+
+      > На изображении 57 приведен вид имитатора боевой части (наряду с ТБЧ-50М). Данный имитатор склеен с фнерных дисков,
+      которые стянуты резьбовой шпилкой. БПЛА, в котором был обнаружен данный имитатор, боевой части не было.
+
+
+      **Note:** The transcription preserves the original spelling, which contains apparent typos (e.g., "метильйодид," "предупредительно-,"
+      "тверное," "склеен с фнерных").
+
 
       ---
+
 
       ## Image 2 (Figure 57)
 
+
       **Caption:** "57. Фнерный имитатор боевой части рядом с ТБЧ-50М." (Plywood warhead imitator next to the ТБЧ-50M.)
+
 
       Two objects rest on a dirt/concrete surface:
 
-      - **Left:** A brownish, truncated-cone (tapered) cylindrical object constructed from visible layered discs, consistent with stacked plywood.
+
+      - **Left:** A brownish, truncated-cone (tapered) cylindrical object constructed from visible layered discs, consistent
+      with stacked plywood.
+
       - **Right:** A light gray/white cylinder with horizontal banding, identified as a ТБЧ-50M warhead.
+
       - A piece of metal hardware is visible at the top of the frame.
+
 
       ---
 
+
       ## Footer
 
+
       Two watermarked Telegram URLs appear at the bottom in pink:
+
       - `t.me/skaz_engineera`
+
       - `t.me/combat_engineer`
 
-      A faint watermark logo is visible in the top-right corner.
+
+      A faint watermark logo is visible in the top-right corner.'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | scanned document'
@@ -190,6 +517,7 @@ prompts:
     - '[TEXT] ruler | content | 6'
     - '[TEXT] ruler | content | 7'
     - '[DATA] ruler unit | label | centimeters (estimated)'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | photograph'
@@ -224,66 +552,73 @@ prompts:
     - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
     - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
     - '[WATERMARK] watermark 3 | content | cat logo'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      This appears to be a page from a technical/military analysis document (in Russian) about UAV warheads. Since you haven't asked a specific question, let me give you an overview of what's on the page:
-
-      ## Summary of the content
-
-      **Image 56** shows finished "indenting elements" (metallic spheres, roughly 1 cm in diameter, shown next to a ruler).
-
-      **Main text discusses:**
-
-      - **Thermobaric warhead explosive** — a gray-colored explosive in a thick-liquid aggregate state, morphologically similar to the ТББЧ-50M warhead. Its described composition includes:
-        - Isopropyl nitrate
-        - Methyleniodide
-        - Ethylene glycol dinitrate (possibly a component of the ЛД-70 mixture)
-        - Barium perchlorate
-        - Aluminum
-
-      - It notes that when exposed to air (in a de-pressurized warhead body or separately), the solvents evaporate and the substance hardens into a solid state.
-
-      - The warhead is armed with a **bottom electronic detonator** with a pre-arming/firing mechanism **НУ-17**.
-
-      - It mentions that, besides live warheads, **imitators** of warheads have been found in **"Gran-2"** (Герань-2) drones.
-
-      **Image 57** shows a **plywood imitator** of a warhead placed next to a ТББЧ-50M warhead. The document notes the drone in which this imitator was found had no actual warhead.
-
-      ---
-
-      The footers reference Telegram channels (`t.me/skaz_engineera`, `t.me/combat_engineer`).
-
-      **What would you like me to do?** For example, I could:
-      - Provide a full English translation of the text
-      - Explain the technical/military concepts
-      - Discuss the significance of the components mentioned
-
-      Just let me know!
+    text: "This appears to be a page from a technical/military analysis document (in Russian) about UAV warheads. Since you\
+      \ haven't asked a specific question, let me give you an overview of what's on the page:\n\n## Summary of the content\n\
+      \n**Image 56** shows finished \"indenting elements\" (metallic spheres, roughly 1 cm in diameter, shown next to a ruler).\n\
+      \n**Main text discusses:**\n\n- **Thermobaric warhead explosive** — a gray-colored explosive in a thick-liquid aggregate\
+      \ state, morphologically similar to the ТББЧ-50M warhead. Its described composition includes:\n  - Isopropyl nitrate\n\
+      \  - Methyleniodide\n  - Ethylene glycol dinitrate (possibly a component of the ЛД-70 mixture)\n  - Barium perchlorate\n\
+      \  - Aluminum\n\n- It notes that when exposed to air (in a de-pressurized warhead body or separately), the solvents\
+      \ evaporate and the substance hardens into a solid state.\n\n- The warhead is armed with a **bottom electronic detonator**\
+      \ with a pre-arming/firing mechanism **НУ-17**.\n\n- It mentions that, besides live warheads, **imitators** of warheads\
+      \ have been found in **\"Gran-2\"** (Герань-2) drones.\n\n**Image 57** shows a **plywood imitator** of a warhead placed\
+      \ next to a ТББЧ-50M warhead. The document notes the drone in which this imitator was found had no actual warhead.\n\
+      \n---\n\nThe footers reference Telegram channels (`t.me/skaz_engineera`, `t.me/combat_engineer`).\n\n**What would you\
+      \ like me to do?** For example, I could:\n- Provide a full English translation of the text\n- Explain the technical/military\
+      \ concepts\n- Discuss the significance of the components mentioned\n\nJust let me know!"
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a scanned document page.
+    text: 'The image is a scanned document page.
+
       The image is in portrait orientation.
+
       The image is in color.
+
       The page number 17 appears at the top of the page.
+
       The photograph labeled 56 is in the upper portion of the page.
+
       There are 5 metallic spheres in the photograph labeled 56.
+
       The spheres are silver in color.
+
       The spheres are arranged in a horizontal row.
+
       The spheres are shiny and reflective.
+
       A yellow ruler with black markings is below the spheres in the photograph.
+
       The caption under the photograph labeled 56 reads "56. Готовые впечатляющие элементы."
+
       The caption is located below the photograph labeled 56.
+
       There are several paragraphs of Russian text below the first photograph.
+
       The text mentions the term ТББЧ-50М.
+
       The text mentions the term ЛД-70.
+
       The text mentions the term НУ-17.
+
       The text mentions the term «Герань-2».
+
       The photograph labeled 57 is in the lower portion of the page.
+
       A wooden cylindrical object is on the left in the photograph labeled 57.
+
       The wooden object is brown and layered.
+
       A light blue cylindrical object is on the right in the photograph labeled 57.
+
       The light blue object has a white band near its top.
+
       The two objects rest on a ground surface with small patches of snow.
+
       The caption under the photograph labeled 57 reads "57. Фанерный имитатор боевой рядом с ТББЧ-50М."
+
       The watermark t.me/skaz_engineera is at the bottom-left of the page.
-      The watermark t.me/combat_engineer is at the bottom-right of the page.
+
+      The watermark t.me/combat_engineer is at the bottom-right of the page.'
+    reference_model: ornith-1.5:35b

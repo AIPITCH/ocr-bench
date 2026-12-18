@@ -25,157 +25,408 @@ prompts:
     - '[TEXT] body | content | Поэтому угомоните свой интерес, вернитесь к предыдущему пункту и сообщите информацию на 112.'
     - '[TEXT] body | content | Ну и предупреждайте окружающих, что туда ходить не стоит!'
     - '[TEXT] footer | content | mashroom'
+    reference_model: ornith-1.5:35b
   image-facts-json:
-    text: |-
-      {"facts": [
-        {"category": "type", "subject": "image", "attribute": "kind", "value": "artwork", "certainty": "observed"},
-        {"category": "type", "subject": "image", "attribute": "orientation", "value": "portrait", "certainty": "observed"},
-        {"category": "type", "subject": "image", "attribute": "color", "value": "color", "certainty": "observed"},
-        {"category": "object", "subject": "drone", "attribute": "color", "value": "blue", "certainty": "observed"},
-        {"category": "object", "subject": "drone", "attribute": "size", "value": "large", "certainty": "observed"},
-        {"category": "object", "subject": "logo", "attribute": "color", "value": "black", "certainty": "observed"},
-        {"category": "count", "subject": "drone", "attribute": "number", "value": "1", "certainty": "observed"},
-        {"category": "position", "subject": "top line", "attribute": "location", "value": "top-left", "certainty": "observed"},
-        {"category": "position", "subject": "logo", "attribute": "location", "value": "top-right", "certainty": "observed"},
-        {"category": "position", "subject": "heading", "attribute": "location", "value": "upper-center", "certainty": "observed"},
-        {"category": "position", "subject": "body text", "attribute": "location", "value": "center", "certainty": "observed"},
-        {"category": "position", "subject": "drone", "attribute": "location", "value": "bottom-center", "certainty": "observed"},
-        {"category": "position", "subject": "bottom text", "attribute": "location", "value": "bottom-center", "certainty": "observed"},
-        {"category": "action", "subject": "drone", "attribute": "pose", "value": "tilted at an angle, nose pointing up-right", "certainty": "observed"},
-        {"category": "setting", "subject": "background", "attribute": "texture", "value": "crumpled paper", "certainty": "observed"},
-        {"category": "text", "subject": "top line", "attribute": "content", "value": "\u0412\u0418\u0416\u0423 \u0411\u041F\u041B\u0410! \u0427\u0422\u041E \u0414\u041E\u041B\u0410\u0422\u042C?", "certainty": "observed"},
-        {"category": "text", "subject": "heading", "attribute": "content", "value": "\u0423\u041F\u0410\u041B \u2014 \u041D\u041E \u041F\u041E\u0414\u0425\u041E\u0414\u0418!", "certainty": "observed"},
-        {"category": "text", "subject": "body text", "attribute": "content", "value": "\u041E\u0441\u0444\u0438 \u0432\u0438\u0434\u0438\u0442\u043E \u0443\u043F\u0430\u0432\u0448\u0438\u0439 \u0431\u0435\u0441\u043F\u0438\u043B\u043E\u0442\u043D\u0438\u043A, \u043D\u0438 \u0432 \u043A\u043E\u0435\u043C \u0441\u043B\u0443\u0447\u0430\u043E \u043D\u043E \u043F\u043E\u0434\u0425\u043E\u0434\u0438 \u043A \u043D\u043E\u043C\u0443. \u041D\u043E \u043C\u043E\u0436\u043E\u0442 \u0432\u0437\u0437\u043E\u0440\u043D\u0430\u0442\u044C\u044C\u0441\u044F \u0434\u0430\u0436\u0435 \u043E\u0442 \u043F\u0440\u043E\u0434\u0438\u043B\u0436\u0435\u043D\u0438\u044F \u0441\u043C\u0430\u0440\u0442\u0444\u043E\u043D\u0430 \u2014 \u043F\u043E\u0447\u0443\u0432\u0441\u0442\u0432\u0443\u0435\u0442 \u0441\u0438\u0433\u043D\u0430\u043B \u0438 \u043C\u043E\u0436\u043E\u0442 \u0022\u0431\u0430\u0445\u043D\u0443\u0442\u044C\u0022. \u041F\u043E\u0442\u043E\u043C\u0443\u0434\u043E \u0443\u0433\u043E\u043C\u043E\u043D\u0438\u0442\u043E \u0441\u0432\u043E\u0439 \u0438\u043D\u0442\u0435\u0440\u0435\u0441, \u0432\u043E\u0440\u043D\u0438\u0442\u043E\u044C\u0441\u044F \u043K \u043F\u0440\u043E\u0434\u044B\u0434\u0443\u0449\u043E\u043C\u0443 \u043F\u0443\u043D\u043A\u0442\u0443 \u0438 \u0441\u043E\u043E\u0431\u0449\u0438\u0442\u043E \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u044E \u043D\u0430 112. \u041D\u0443 \u0438 \u043F\u0440\u043E\u0434\u0443\u043F\u0440\u043E\u0436\u0434\u0430\u0439\u0442\u043E \u043E\u043A\u043E\u0440\u0443\u0436\u0430\u044E\u0449\u0438\u0445, \u0447\u0442\u043E \u0442\u0443\u0434\u0430 \u0445\u043E\u0434\u0438\u0442\u044C \u043D\u043E \u0441\u0442\u043E\u0439\u0442!", "certainty": "observed"},
-        {"category": "text", "subject": "bottom text", "attribute": "content", "value": "mashroom", "certainty": "observed"},
-        {"category": "style", "subject": "poster", "attribute": "dominant colors", "value": "blue and white", "certainty": "observed"}
-      ]}
+    text: "{\"facts\": [\n  {\"category\": \"type\", \"subject\": \"image\", \"attribute\": \"kind\", \"value\": \"artwork\"\
+      , \"certainty\": \"observed\"},\n  {\"category\": \"type\", \"subject\": \"image\", \"attribute\": \"orientation\",\
+      \ \"value\": \"portrait\", \"certainty\": \"observed\"},\n  {\"category\": \"type\", \"subject\": \"image\", \"attribute\"\
+      : \"color\", \"value\": \"color\", \"certainty\": \"observed\"},\n  {\"category\": \"object\", \"subject\": \"drone\"\
+      , \"attribute\": \"color\", \"value\": \"blue\", \"certainty\": \"observed\"},\n  {\"category\": \"object\", \"subject\"\
+      : \"drone\", \"attribute\": \"size\", \"value\": \"large\", \"certainty\": \"observed\"},\n  {\"category\": \"object\"\
+      , \"subject\": \"logo\", \"attribute\": \"color\", \"value\": \"black\", \"certainty\": \"observed\"},\n  {\"category\"\
+      : \"count\", \"subject\": \"drone\", \"attribute\": \"number\", \"value\": \"1\", \"certainty\": \"observed\"},\n  {\"\
+      category\": \"position\", \"subject\": \"top line\", \"attribute\": \"location\", \"value\": \"top-left\", \"certainty\"\
+      : \"observed\"},\n  {\"category\": \"position\", \"subject\": \"logo\", \"attribute\": \"location\", \"value\": \"top-right\"\
+      , \"certainty\": \"observed\"},\n  {\"category\": \"position\", \"subject\": \"heading\", \"attribute\": \"location\"\
+      , \"value\": \"upper-center\", \"certainty\": \"observed\"},\n  {\"category\": \"position\", \"subject\": \"body text\"\
+      , \"attribute\": \"location\", \"value\": \"center\", \"certainty\": \"observed\"},\n  {\"category\": \"position\",\
+      \ \"subject\": \"drone\", \"attribute\": \"location\", \"value\": \"bottom-center\", \"certainty\": \"observed\"},\n\
+      \  {\"category\": \"position\", \"subject\": \"bottom text\", \"attribute\": \"location\", \"value\": \"bottom-center\"\
+      , \"certainty\": \"observed\"},\n  {\"category\": \"action\", \"subject\": \"drone\", \"attribute\": \"pose\", \"value\"\
+      : \"tilted at an angle, nose pointing up-right\", \"certainty\": \"observed\"},\n  {\"category\": \"setting\", \"subject\"\
+      : \"background\", \"attribute\": \"texture\", \"value\": \"crumpled paper\", \"certainty\": \"observed\"},\n  {\"category\"\
+      : \"text\", \"subject\": \"top line\", \"attribute\": \"content\", \"value\": \"\\u0412\\u0418\\u0416\\u0423 \\u0411\\\
+      u041F\\u041B\\u0410! \\u0427\\u0422\\u041E \\u0414\\u041E\\u041B\\u0410\\u0422\\u042C?\", \"certainty\": \"observed\"\
+      },\n  {\"category\": \"text\", \"subject\": \"heading\", \"attribute\": \"content\", \"value\": \"\\u0423\\u041F\\u0410\\\
+      u041B \\u2014 \\u041D\\u041E \\u041F\\u041E\\u0414\\u0425\\u041E\\u0414\\u0418!\", \"certainty\": \"observed\"},\n \
+      \ {\"category\": \"text\", \"subject\": \"body text\", \"attribute\": \"content\", \"value\": \"\\u041E\\u0441\\u0444\\\
+      u0438 \\u0432\\u0438\\u0434\\u0438\\u0442\\u043E \\u0443\\u043F\\u0430\\u0432\\u0448\\u0438\\u0439 \\u0431\\u0435\\\
+      u0441\\u043F\\u0438\\u043B\\u043E\\u0442\\u043D\\u0438\\u043A, \\u043D\\u0438 \\u0432 \\u043A\\u043E\\u0435\\u043C \\\
+      u0441\\u043B\\u0443\\u0447\\u0430\\u043E \\u043D\\u043E \\u043F\\u043E\\u0434\\u0425\\u043E\\u0434\\u0438 \\u043A \\\
+      u043D\\u043E\\u043C\\u0443. \\u041D\\u043E \\u043C\\u043E\\u0436\\u043E\\u0442 \\u0432\\u0437\\u0437\\u043E\\u0440\\\
+      u043D\\u0430\\u0442\\u044C\\u044C\\u0441\\u044F \\u0434\\u0430\\u0436\\u0435 \\u043E\\u0442 \\u043F\\u0440\\u043E\\\
+      u0434\\u0438\\u043B\\u0436\\u0435\\u043D\\u0438\\u044F \\u0441\\u043C\\u0430\\u0440\\u0442\\u0444\\u043E\\u043D\\u0430\
+      \ \\u2014 \\u043F\\u043E\\u0447\\u0443\\u0432\\u0441\\u0442\\u0432\\u0443\\u0435\\u0442 \\u0441\\u0438\\u0433\\u043D\\\
+      u0430\\u043B \\u0438 \\u043C\\u043E\\u0436\\u043E\\u0442 \\u0022\\u0431\\u0430\\u0445\\u043D\\u0443\\u0442\\u044C\\\
+      u0022. \\u041F\\u043E\\u0442\\u043E\\u043C\\u0443\\u0434\\u043E \\u0443\\u0433\\u043E\\u043C\\u043E\\u043D\\u0438\\\
+      u0442\\u043E \\u0441\\u0432\\u043E\\u0439 \\u0438\\u043D\\u0442\\u0435\\u0440\\u0435\\u0441, \\u0432\\u043E\\u0440\\\
+      u043D\\u0438\\u0442\\u043E\\u044C\\u0441\\u044F \\u043K \\u043F\\u0440\\u043E\\u0434\\u044B\\u0434\\u0443\\u0449\\u043E\\\
+      u043C\\u0443 \\u043F\\u0443\\u043D\\u043A\\u0442\\u0443 \\u0438 \\u0441\\u043E\\u043E\\u0431\\u0449\\u0438\\u0442\\\
+      u043E \\u0438\\u043D\\u0444\\u043E\\u0440\\u043C\\u0430\\u0446\\u0438\\u044E \\u043D\\u0430 112. \\u041D\\u0443 \\u0438\
+      \ \\u043F\\u0440\\u043E\\u0434\\u0443\\u043F\\u0440\\u043E\\u0436\\u0434\\u0430\\u0439\\u0442\\u043E \\u043E\\u043A\\\
+      u043E\\u0440\\u0443\\u0436\\u0430\\u044E\\u0449\\u0438\\u0445, \\u0447\\u0442\\u043E \\u0442\\u0443\\u0434\\u0430 \\\
+      u0445\\u043E\\u0434\\u0438\\u0442\\u044C \\u043D\\u043E \\u0441\\u0442\\u043E\\u0439\\u0442!\", \"certainty\": \"observed\"\
+      },\n  {\"category\": \"text\", \"subject\": \"bottom text\", \"attribute\": \"content\", \"value\": \"mashroom\", \"\
+      certainty\": \"observed\"},\n  {\"category\": \"style\", \"subject\": \"poster\", \"attribute\": \"dominant colors\"\
+      , \"value\": \"blue and white\", \"certainty\": \"observed\"}\n]}"
+    reference_model: ornith-1.5:35b
   json-bboxes:
     items:
     - text: Вижу БПЛА! Что делать?
-      bbox: [58, 33, 586, 54]
-      polygon: [[58, 33], [586, 33], [586, 54], [58, 54]]
+      bbox:
+      - 58
+      - 33
+      - 586
+      - 54
+      polygon:
+      - - 58
+        - 33
+      - - 586
+        - 33
+      - - 586
+        - 54
+      - - 58
+        - 54
     - text: УПАЛ —
-      bbox: [52, 116, 355, 152]
-      polygon: [[52, 116], [355, 116], [355, 152], [52, 152]]
+      bbox:
+      - 52
+      - 116
+      - 355
+      - 152
+      polygon:
+      - - 52
+        - 116
+      - - 355
+        - 116
+      - - 355
+        - 152
+      - - 52
+        - 152
     - text: НЕ ПОДХОДИ!
-      bbox: [52, 156, 618, 243]
-      polygon: [[52, 156], [618, 156], [618, 243], [52, 243]]
+      bbox:
+      - 52
+      - 156
+      - 618
+      - 243
+      polygon:
+      - - 52
+        - 156
+      - - 618
+        - 156
+      - - 618
+        - 243
+      - - 52
+        - 243
     - text: Если видите упавший беспилотник, ни в коем
-      bbox: [52, 301, 915, 321]
-      polygon: [[52, 301], [915, 301], [915, 321], [52, 321]]
+      bbox:
+      - 52
+      - 301
+      - 915
+      - 321
+      polygon:
+      - - 52
+        - 301
+      - - 915
+        - 301
+      - - 915
+        - 321
+      - - 52
+        - 321
     - text: случае не подходите к нему. Он может
-      bbox: [52, 326, 771, 346]
-      polygon: [[52, 326], [771, 326], [771, 346], [52, 346]]
+      bbox:
+      - 52
+      - 326
+      - 771
+      - 346
+      polygon:
+      - - 52
+        - 326
+      - - 771
+        - 326
+      - - 771
+        - 346
+      - - 52
+        - 346
     - text: Взжаться даже от приближения смартфона
-      bbox: [52, 351, 915, 371]
-      polygon: [[52, 351], [915, 351], [915, 371], [52, 371]]
+      bbox:
+      - 52
+      - 351
+      - 915
+      - 371
+      polygon:
+      - - 52
+        - 351
+      - - 915
+        - 351
+      - - 915
+        - 371
+      - - 52
+        - 371
     - text: – почувствует сигнал и может "бахнить"
-      bbox: [52, 376, 822, 396]
-      polygon: [[52, 376], [822, 376], [822, 396], [52, 396]]
+      bbox:
+      - 52
+      - 376
+      - 822
+      - 396
+      polygon:
+      - - 52
+        - 376
+      - - 822
+        - 376
+      - - 822
+        - 396
+      - - 52
+        - 396
     - text: Поэтому угомоните свой интерес, вернитесь
-      bbox: [52, 401, 885, 421]
-      polygon: [[52, 401], [885, 401], [885, 421], [52, 421]]
+      bbox:
+      - 52
+      - 401
+      - 885
+      - 421
+      polygon:
+      - - 52
+        - 401
+      - - 885
+        - 401
+      - - 885
+        - 421
+      - - 52
+        - 421
     - text: к предыдущему пункту и сообщите
-      bbox: [52, 426, 720, 446]
-      polygon: [[52, 426], [720, 426], [720, 446], [52, 446]]
+      bbox:
+      - 52
+      - 426
+      - 720
+      - 446
+      polygon:
+      - - 52
+        - 426
+      - - 720
+        - 426
+      - - 720
+        - 446
+      - - 52
+        - 446
     - text: информацию на 112.
-      bbox: [52, 451, 406, 471]
-      polygon: [[52, 451], [406, 451], [406, 471], [52, 471]]
+      bbox:
+      - 52
+      - 451
+      - 406
+      - 471
+      polygon:
+      - - 52
+        - 451
+      - - 406
+        - 451
+      - - 406
+        - 471
+      - - 52
+        - 471
     - text: Ну и предупреждайте окружающих, что туда
-      bbox: [52, 476, 915, 496]
-      polygon: [[52, 476], [915, 476], [915, 496], [52, 496]]
+      bbox:
+      - 52
+      - 476
+      - 915
+      - 496
+      polygon:
+      - - 52
+        - 476
+      - - 915
+        - 476
+      - - 915
+        - 496
+      - - 52
+        - 496
     - text: ходить не стоит!
-      bbox: [52, 501, 365, 521]
-      polygon: [[52, 501], [365, 501], [365, 521], [52, 521]]
+      bbox:
+      - 52
+      - 501
+      - 365
+      - 521
+      polygon:
+      - - 52
+        - 501
+      - - 365
+        - 501
+      - - 365
+        - 521
+      - - 52
+        - 521
     - text: m a s h r o o m
-      bbox: [58, 940, 938, 975]
-      polygon: [[58, 940], [938, 940], [938, 975], [58, 975]]
+      bbox:
+      - 58
+      - 940
+      - 938
+      - 975
+      polygon:
+      - - 58
+        - 940
+      - - 938
+        - 940
+      - - 938
+        - 975
+      - - 58
+        - 975
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      Вижу БПЛА! Что делать?
+    text: 'Вижу БПЛА! Что делать?
+
 
       УПАЛ —
+
       НЕ ПОДХОДИ!
 
-      Если видите упавший беспилотник, ни в коем случае не подходите к нему. Он может взорваться даже от приближения смартфона — почувствует сигнал и может "бахнуть". Поэтому угомоните свой интерес, вернитесь к предыдущему пункту и сообщите информацию на 112. Ну и предупреждайте окружающих, что туда ходить не стоит!
 
-      m a s h r o o m
+      Если видите упавший беспилотник, ни в коем случае не подходите к нему. Он может взорваться даже от приближения смартфона
+      — почувствует сигнал и может "бахнуть". Поэтому угомоните свой интерес, вернитесь к предыдущему пункту и сообщите информацию
+      на 112. Ну и предупреждайте окружающих, что туда ходить не стоит!
+
+
+      m a s h r o o m'
+    reference_model: ornith-1.5:35b
   image-description:
-    text: |-
-      ## Overview
+    text: '## Overview
 
-      This is a vertical Russian-language safety poster with a blue-on-cream color scheme and a crumpled-paper texture background. It warns the public not to approach a fallen unmanned aerial vehicle (drone). The layout combines a headline, an explanatory paragraph, a graphic illustration of a drone, a logo, and a wordmark.
+
+      This is a vertical Russian-language safety poster with a blue-on-cream color scheme and a crumpled-paper texture background.
+      It warns the public not to approach a fallen unmanned aerial vehicle (drone). The layout combines a headline, an explanatory
+      paragraph, a graphic illustration of a drone, a logo, and a wordmark.
+
 
       ## Text
 
+
       **Top header:**
+
       "Вижу БПЛА! Что делать?"
+
       (I see a drone! What to do?)
 
+
       **Main heading (large, blue):**
+
       "УПАЛ — НЕ ПОДХОДИ!"
-      (FELL — DON'T APPROACH!)
+
+      (FELL — DON''T APPROACH!)
+
 
       **Body paragraph:**
-      "Если видите упавший беспилотник, ни в коем случае не подходите к нему. Он может взорваться даже от приближения смартфона — почувствует сигнал и может «бахнуть». Поэтому угоните свой интерес, вернитесь к предыдущему пункту и сообщите информацию на 112. Ну и предупреждайте окружающих, что туда ходить не стоит!"
 
-      (Roughly: "If you see a fallen drone, never approach it. It can explode even from the proximity of a smartphone — it will sense the signal and may 'blow up'. So curb your curiosity, go back to the previous step, and report the information to 112. And warn others that they shouldn't go there!")
+      "Если видите упавший беспилотник, ни в коем случае не подходите к нему. Он может взорваться даже от приближения смартфона
+      — почувствует сигнал и может «бахнуть». Поэтому угоните свой интерес, вернитесь к предыдущему пункту и сообщите информацию
+      на 112. Ну и предупреждайте окружающих, что туда ходить не стоит!"
+
+
+      (Roughly: "If you see a fallen drone, never approach it. It can explode even from the proximity of a smartphone — it
+      will sense the signal and may ''blow up''. So curb your curiosity, go back to the previous step, and report the information
+      to 112. And warn others that they shouldn''t go there!")
+
 
       **Bottom wordmark:** "m a s h r o o m" (letters spaced apart)
 
+
       ## Visual Elements
 
-      - **Logo (top right):** A black circle containing a rainbow-colored, stylized "M" with two small white dots beneath it (resembling eyes), set against a diagonal blue band.
-      - **Illustration (lower half):** A blue drone shown from a three-quarter angle, featuring fixed wings, a tail stabilizer, and two visible landing-gear wheels. The drone appears cracked or weathered. A fainter, ghosted duplicate image of the same drone is layered behind it.
-      - **Design:** Thin horizontal rules separate the header, heading, and body text. The overall palette is two-tone (light blue and cream/white).
+
+      - **Logo (top right):** A black circle containing a rainbow-colored, stylized "M" with two small white dots beneath
+      it (resembling eyes), set against a diagonal blue band.
+
+      - **Illustration (lower half):** A blue drone shown from a three-quarter angle, featuring fixed wings, a tail stabilizer,
+      and two visible landing-gear wheels. The drone appears cracked or weathered. A fainter, ghosted duplicate image of the
+      same drone is layered behind it.
+
+      - **Design:** Thin horizontal rules separate the header, heading, and body text. The overall palette is two-tone (light
+      blue and cream/white).'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      This is a Russian-language public safety poster about fallen drones (БПЛА = *беспилотный летательный аппарат*, i.e., unmanned aerial vehicle/drone). Here's what it says:
+    text: 'This is a Russian-language public safety poster about fallen drones (БПЛА = *беспилотный летательный аппарат*,
+      i.e., unmanned aerial vehicle/drone). Here''s what it says:
+
 
       ---
 
+
       **Top line:** "Вижу БПЛА! Что делать?"
+
       → *"I see a drone! What to do?"*
 
+
       **Main heading:** "УПАЛ — НЕ ПОДХОДИ!"
-      → *"FELL DOWN — DON'T APPROACH!"*
+
+      → *"FELL DOWN — DON''T APPROACH!"*
+
 
       **Body text:**
-      > "If you see a fallen drone, **under no circumstances approach it.** It may explode even from the approach of a smartphone — it will sense the signal and can 'blow up'. So rein in your curiosity, return to the previous step and report the information to **112** (the emergency number). And warn others that you shouldn't go near it!"
+
+      > "If you see a fallen drone, **under no circumstances approach it.** It may explode even from the approach of a smartphone
+      — it will sense the signal and can ''blow up''. So rein in your curiosity, return to the previous step and report the
+      information to **112** (the emergency number). And warn others that you shouldn''t go near it!"
+
 
       **Bottom:** "mashroom" (the organization that produced it — the colorful M-on-black-circle logo)
 
+
       ---
+
 
       A couple of notes:
 
-      - **112** is the unified emergency number used across Russia and many European countries.
-      - The poster is part of a series (it references "the previous point"), so it's likely one panel of several safety instructions about drones.
-      - The advice to not approach and to warn others is reasonable general safety guidance for any suspicious downed/unidentified object.
 
-      Would you like me to translate the other posters in the series, or do you have a specific question about this one?
+      - **112** is the unified emergency number used across Russia and many European countries.
+
+      - The poster is part of a series (it references "the previous point"), so it''s likely one panel of several safety instructions
+      about drones.
+
+      - The advice to not approach and to warn others is reasonable general safety guidance for any suspicious downed/unidentified
+      object.
+
+
+      Would you like me to translate the other posters in the series, or do you have a specific question about this one?'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a digital poster or graphic.
+    text: 'The image is a digital poster or graphic.
+
       The image is in portrait orientation.
+
       The image is in color.
+
       The dominant colors are blue and cream.
+
       The poster has a crumpled paper texture with visible crease lines.
+
       The text at the top of the image reads "Вижу БПЛА! Что делать?".
+
       A horizontal line is under the top line of text.
+
       The text "УПАЛ — НЕ ПОДХОДИ!" appears below the top line.
+
       The word "УПАЛ" is above the words "НЕ ПОДХОДИ!".
+
       A horizontal line is below the words "НЕ ПОДХОДИ!".
+
       The body text is below the second horizontal line.
+
       The body text starts with the word "Если".
+
       The body text contains the number "112".
+
       The body text contains the word "бахнуть" in quotation marks.
+
       A circular logo is in the top-right corner of the image.
+
       The logo is a black circle containing a colorful letter M shaped like a cat face.
+
       A blue diagonal shape extends from the logo toward the right edge.
+
       A blue drone image is in the lower half of the image.
+
       The drone is shown from underneath with its wheels facing up.
+
       The drone has wings and a tail fin.
+
       The word "mashroom" appears at the bottom of the image.
+
       The letters of "mashroom" are spaced apart.
-      A faint larger drone image is visible behind the body text.
+
+      A faint larger drone image is visible behind the body text.'
+    reference_model: ornith-1.5:35b

@@ -5,136 +5,471 @@ prompts:
   json-bboxes:
     items:
     - text: '8'
-      bbox: [474, 52, 487, 63]
-      polygon: [[474, 52], [487, 52], [487, 63], [474, 63]]
+      bbox:
+      - 474
+      - 52
+      - 487
+      - 63
+      polygon:
+      - - 474
+        - 52
+      - - 487
+        - 52
+      - - 487
+        - 63
+      - - 474
+        - 63
     - text: Кумулятивная выемка в передней части БЖД предположительно предназначена
-      bbox: [128, 75, 940, 96]
-      polygon: [[128, 75], [940, 75], [940, 96], [128, 96]]
+      bbox:
+      - 128
+      - 75
+      - 940
+      - 96
+      polygon:
+      - - 128
+        - 75
+      - - 940
+        - 75
+      - - 940
+        - 96
+      - - 128
+        - 96
     - text: для усиления помехового действия поражающих факторов взрыва заряда боевой части
-      bbox: [70, 100, 940, 118]
-      polygon: [[70, 100], [940, 100], [940, 118], [70, 118]]
+      bbox:
+      - 70
+      - 100
+      - 940
+      - 118
+      polygon:
+      - - 70
+        - 100
+      - - 940
+        - 100
+      - - 940
+        - 118
+      - - 70
+        - 118
     - text: через отверстие, пробитое кумулятивной струей.
-      bbox: [70, 123, 565, 140]
-      polygon: [[70, 123], [565, 123], [565, 140], [70, 140]]
+      bbox:
+      - 70
+      - 123
+      - 565
+      - 140
+      polygon:
+      - - 70
+        - 123
+      - - 565
+        - 123
+      - - 565
+        - 140
+      - - 70
+        - 140
     - text: Зажигательный заряд в полости кумулятивной выемки представляет собой
-      bbox: [128, 145, 940, 164]
-      polygon: [[128, 145], [940, 145], [940, 164], [128, 164]]
+      bbox:
+      - 128
+      - 145
+      - 940
+      - 164
+      polygon:
+      - - 128
+        - 145
+      - - 940
+        - 145
+      - - 940
+        - 164
+      - - 128
+        - 164
     - text: вещество, в состав которого входит перхлрат бария,粉末 алюминия, сера и
-      bbox: [70, 170, 940, 187]
-      polygon: [[70, 170], [940, 170], [940, 187], [70, 187]]
+      bbox:
+      - 70
+      - 170
+      - 940
+      - 187
+      polygon:
+      - - 70
+        - 170
+      - - 940
+        - 170
+      - - 940
+        - 187
+      - - 70
+        - 187
     - text: порошок вольфрама. Данный заряд предположительно предназначен для усиления
-      bbox: [70, 192, 940, 210]
-      polygon: [[70, 192], [940, 192], [940, 210], [70, 210]]
+      bbox:
+      - 70
+      - 192
+      - 940
+      - 210
+      polygon:
+      - - 70
+        - 192
+      - - 940
+        - 192
+      - - 940
+        - 210
+      - - 70
+        - 210
     - text: воспламеняющего действия со стороны передней поверхности боевой части (по
-      bbox: [70, 215, 940, 233]
-      polygon: [[70, 215], [940, 215], [940, 233], [70, 233]]
+      bbox:
+      - 70
+      - 215
+      - 940
+      - 233
+      polygon:
+      - - 70
+        - 215
+      - - 940
+        - 215
+      - - 940
+        - 233
+      - - 70
+        - 233
     - text: направлению удара).
-      bbox: [70, 238, 255, 255]
-      polygon: [[70, 238], [255, 238], [255, 255], [70, 255]]
+      bbox:
+      - 70
+      - 238
+      - 255
+      - 255
+      polygon:
+      - - 70
+        - 238
+      - - 255
+        - 238
+      - - 255
+        - 255
+      - - 70
+        - 255
     - text: Боевая часть «БСТ-52» снаряжается донным электронным взравателем "493М".
-      bbox: [128, 260, 935, 278]
-      polygon: [[128, 260], [935, 260], [935, 278], [128, 278]]
+      bbox:
+      - 128
+      - 260
+      - 935
+      - 278
+      polygon:
+      - - 128
+        - 260
+      - - 935
+        - 260
+      - - 935
+        - 278
+      - - 128
+        - 278
     - text: Осколочно-фугасно-зажигательная боевая часть «БСФ»(см. изображение 23-
-      bbox: [105, 282, 940, 303]
-      polygon: [[105, 282], [940, 282], [940, 303], [105, 303]]
+      bbox:
+      - 105
+      - 282
+      - 940
+      - 303
+      polygon:
+      - - 105
+        - 282
+      - - 940
+        - 282
+      - - 940
+        - 303
+      - - 105
+        - 303
     - text: 25) состоит из корпуса, разрывного заряда, шести гермоэлементов ГЭ30М, детонатора
-      bbox: [70, 308, 940, 325]
-      polygon: [[70, 308], [940, 308], [940, 325], [70, 325]]
+      bbox:
+      - 70
+      - 308
+      - 940
+      - 325
+      polygon:
+      - - 70
+        - 308
+      - - 940
+        - 308
+      - - 940
+        - 325
+      - - 70
+        - 325
     - text: и двух полос с готовыми поражающими элементами.
-      bbox: [70, 330, 480, 347]
-      polygon: [[70, 330], [480, 330], [480, 347], [70, 347]]
+      bbox:
+      - 70
+      - 330
+      - 480
+      - 347
+      polygon:
+      - - 70
+        - 330
+      - - 480
+        - 330
+      - - 480
+        - 347
+      - - 70
+        - 347
     - text: МСНИ 372364 372
-      bbox: [505, 400, 525, 505]
-      polygon: [[505, 400], [525, 400], [525, 505], [505, 505]]
+      bbox:
+      - 505
+      - 400
+      - 525
+      - 505
+      polygon:
+      - - 505
+        - 400
+      - - 525
+        - 400
+      - - 525
+        - 505
+      - - 505
+        - 505
     - text: 35-424
-      bbox: [495, 410, 510, 465]
-      polygon: [[495, 410], [510, 410], [510, 465], [495, 465]]
+      bbox:
+      - 495
+      - 410
+      - 510
+      - 465
+      polygon:
+      - - 495
+        - 410
+      - - 510
+        - 410
+      - - 510
+        - 465
+      - - 495
+        - 465
     - text: '1'
-      bbox: [790, 450, 805, 470]
-      polygon: [[790, 450], [805, 450], [805, 470], [790, 470]]
+      bbox:
+      - 790
+      - 450
+      - 805
+      - 470
+      polygon:
+      - - 790
+        - 450
+      - - 805
+        - 450
+      - - 805
+        - 470
+      - - 790
+        - 470
     - text: '2'
-      bbox: [90, 720, 105, 740]
-      polygon: [[90, 720], [105, 720], [105, 740], [90, 740]]
+      bbox:
+      - 90
+      - 720
+      - 105
+      - 740
+      polygon:
+      - - 90
+        - 720
+      - - 105
+        - 720
+      - - 105
+        - 740
+      - - 90
+        - 740
     - text: '3'
-      bbox: [80, 780, 95, 800]
-      polygon: [[80, 780], [95, 780], [95, 800], [80, 800]]
+      bbox:
+      - 80
+      - 780
+      - 95
+      - 800
+      polygon:
+      - - 80
+        - 780
+      - - 95
+        - 780
+      - - 95
+        - 800
+      - - 80
+        - 800
     - text: '4'
-      bbox: [840, 745, 855, 765]
-      polygon: [[840, 745], [855, 745], [855, 765], [840, 765]]
+      bbox:
+      - 840
+      - 745
+      - 855
+      - 765
+      polygon:
+      - - 840
+        - 745
+      - - 855
+        - 745
+      - - 855
+        - 765
+      - - 840
+        - 765
     - text: Изображение 23-25. Боевая часть "БСФ".
-      bbox: [330, 845, 690, 865]
-      polygon: [[330, 845], [690, 845], [690, 865], [330, 865]]
+      bbox:
+      - 330
+      - 845
+      - 690
+      - 865
+      polygon:
+      - - 330
+        - 845
+      - - 690
+        - 845
+      - - 690
+        - 865
+      - - 330
+        - 865
     - text: 1-полосы с готовыми поражающими элементами, 2- стаканы с гермоэлементами, 3-детонатор, 4-
-      bbox: [90, 870, 925, 887]
-      polygon: [[90, 870], [925, 870], [925, 887], [90, 887]]
+      bbox:
+      - 90
+      - 870
+      - 925
+      - 887
+      polygon:
+      - - 90
+        - 870
+      - - 925
+        - 870
+      - - 925
+        - 887
+      - - 90
+        - 887
     - text: заливная горловина.
-      bbox: [235, 890, 420, 907]
-      polygon: [[235, 890], [420, 890], [420, 907], [235, 907]]
+      bbox:
+      - 235
+      - 890
+      - 420
+      - 907
+      polygon:
+      - - 235
+        - 890
+      - - 420
+        - 890
+      - - 420
+        - 907
+      - - 235
+        - 907
     - text: t.me/skaz_engineera
-      bbox: [100, 970, 360, 990]
-      polygon: [[100, 970], [360, 970], [360, 990], [100, 990]]
+      bbox:
+      - 100
+      - 970
+      - 360
+      - 990
+      polygon:
+      - - 100
+        - 970
+      - - 360
+        - 970
+      - - 360
+        - 990
+      - - 100
+        - 990
     - text: t.me/combat_engineer
-      bbox: [640, 970, 900, 990]
-      polygon: [[640, 970], [900, 970], [900, 990], [640, 990]]
+      bbox:
+      - 640
+      - 970
+      - 900
+      - 990
+      polygon:
+      - - 640
+        - 970
+      - - 900
+        - 970
+      - - 900
+        - 990
+      - - 640
+        - 990
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      8
+    text: '8
 
-      Кумулятивная выемка в передней части БЖД предполагажически предназначена для усиления помехового действия поражающих факторов взряда заряда боевой части через отверстие, пробитое кумулятивной струей.
 
-      Зажигательный заряд в полости кумулятивной выемки представляет собой вещество, в состав которого входит перхлрат бария, порошок алюминия, сера и порошок вольфрама. Данный заряд предполагажически предназначен для усиления воспламеняющего действия со стороны передней поверхности боевой части (по направлению удара).
+      Кумулятивная выемка в передней части БЖД предполагажически предназначена для усиления помехового действия поражающих
+      факторов взряда заряда боевой части через отверстие, пробитое кумулятивной струей.
+
+
+      Зажигательный заряд в полости кумулятивной выемки представляет собой вещество, в состав которого входит перхлрат бария,
+      порошок алюминия, сера и порошок вольфрама. Данный заряд предполагажически предназначен для усиления воспламеняющего
+      действия со стороны передней поверхности боевой части (по направлению удара).
+
 
       Боевая часть «БСТ-52» снаряжается донным электронным взрывателем "493М".
 
-      Осколочно-фугасно-зажигательная боевая часть «БСФ»(см. изображение 23-25) состоит из корпуса, разрывного заряда, шести гермоэлементов ГЭ30М, детонатора и двух полос с готовыми поражающими элементами.
+
+      Осколочно-фугасно-зажигательная боевая часть «БСФ»(см. изображение 23-25) состоит из корпуса, разрывного заряда, шести
+      гермоэлементов ГЭ30М, детонатора и двух полос с готовыми поражающими элементами.
+
 
       [WATERMARK] МСНИ 372364 372
+
       [WATERMARK] 35-424
+
       1
+
       2
+
       3
+
       4
 
+
       Изображение 23-25. Боевая часть "БСФ".
+
       1-полосы с готовыми поражающими элементами, 2- стаканы с гермоэлементами, 3-детонатор, 4- заливная горловина.
 
-      t.me/skaz_engineera
-      t.me/combat_engineer
-  image-description:
-    text: |-
-      ## Overview
 
-      This is a scanned document page (page 8) in Russian, containing technical text about ammunition warheads followed by three color photographs illustrating a component labeled as a warhead "БСФ" (fragmentation-fragementation-incendiary warhead).
+      t.me/skaz_engineera
+
+      t.me/combat_engineer'
+    reference_model: ornith-1.5:35b
+  image-description:
+    text: '## Overview
+
+
+      This is a scanned document page (page 8) in Russian, containing technical text about ammunition warheads followed by
+      three color photographs illustrating a component labeled as a warhead "БСФ" (fragmentation-fragementation-incendiary
+      warhead).
+
 
       ## Text Transcription
 
+
       **Page number:** 8
+
 
       **Main text:**
 
-      Кумулятивная выемка в передней части БЖД предположительно предназначена для усиления помехового действия поражающих факторов взрыва заряда боевой части через отверстие, пробитое кумулятивной струей.
 
-      Зажигательный заряд в полости кумулятивной выемки представляет собой вещество, в состав которого входит перхлат бария, порошок алюминия, сера и порошок вольфрама. Данный заряд предположительно предназначен для усиления воспламеняющего действия со стороны передней поверхности боевой части (по направлению удара).
+      Кумулятивная выемка в передней части БЖД предположительно предназначена для усиления помехового действия поражающих
+      факторов взрыва заряда боевой части через отверстие, пробитое кумулятивной струей.
+
+
+      Зажигательный заряд в полости кумулятивной выемки представляет собой вещество, в состав которого входит перхлат бария,
+      порошок алюминия, сера и порошок вольфрама. Данный заряд предположительно предназначен для усиления воспламеняющего
+      действия со стороны передней поверхности боевой части (по направлению удара).
+
 
       Боевая часть «БСТ-52» снаряжается донным электронным взрывателем "493М".
 
-      **Осколочно-фугасно-зажигательная боевая часть «БСФ»**(см. изображение 23-25) состоит из корпуса, разрывного заряда, шести гермоэлементов ГЭ30М, детонатора и двух полос с готовыми поражающими элементами.
+
+      **Осколочно-фугасно-зажигательная боевая часть «БСФ»**(см. изображение 23-25) состоит из корпуса, разрывного заряда,
+      шести гермоэлементов ГЭ30М, детонатора и двух полос с готовыми поражающими элементами.
+
 
       ## Photographs and Labels
 
+
       Three photographs show a cylindrical, pale-blue metal object resting on grass (with a scale bar in each):
 
-      - **Top (full image):** The cylinder lies horizontally. Stenciled on its side is "МСНИ 372364 372" and "35-424." Two red arrows labeled **1** point to the cylindrical body.
-      - **Bottom left:** A top-down view showing multiple circular ports/compartments. Red arrow **2** points to two upper circular cups; red arrow **3** points to a central circular component.
-      - **Bottom right:** Another top-down view (likely the base) with a central raised component. Red arrow **4** points to it.
+
+      - **Top (full image):** The cylinder lies horizontally. Stenciled on its side is "МСНИ 372364 372" and "35-424." Two
+      red arrows labeled **1** point to the cylindrical body.
+
+      - **Bottom left:** A top-down view showing multiple circular ports/compartments. Red arrow **2** points to two upper
+      circular cups; red arrow **3** points to a central circular component.
+
+      - **Bottom right:** Another top-down view (likely the base) with a central raised component. Red arrow **4** points
+      to it.
+
 
       **Caption:**
+
       "Изображение 23-25. Боевая часть "БСФ"."
+
       "1-полосы с готовыми поражающими элементами, 2- стаканы с гермоэлементами, 3-детонатор, 4-заливная горловина."
 
+
       ## Footer
+
       - Left: t.me/skaz_engineera
-      - Right: t.me/combat_engineer
+
+      - Right: t.me/combat_engineer'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | scanned document'
@@ -173,47 +508,85 @@ prompts:
     - '[DATA] annotation 2 | number | 2'
     - '[DATA] annotation 3 | number | 3'
     - '[DATA] annotation 4 | number | 4'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | photograph'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      I can see this is a page (page 8) from what appears to be a Russian-language technical document describing munitions components. It covers:
+    text: 'I can see this is a page (page 8) from what appears to be a Russian-language technical document describing munitions
+      components. It covers:
+
 
       - A cumulative cavity and incendiary charge composition (barium perchlorate, aluminum powder, sulfur, tungsten powder)
-      - A "БСФ" fragmentation-incendiary warhead with labeled components (strips with fragments, sealing cups, detonator, filling neck)
 
-      I don't see a specific question with your message, so I'm not sure what you'd like help with. A couple of possibilities:
+      - A "БСФ" fragmentation-incendiary warhead with labeled components (strips with fragments, sealing cups, detonator,
+      filling neck)
+
+
+      I don''t see a specific question with your message, so I''m not sure what you''d like help with. A couple of possibilities:
+
 
       - **If you want a translation** of the Russian text into English, I can help with that.
-      - **If you're researching or studying** this material academically or journalistically, I can help with analysis or context.
 
-      However, if the goal is to get help assembling, manufacturing, or weaponizing these devices, I won't be able to assist with that. The document describes how to construct explosive and incendiary components, and I can't help turn such information into actionable weaponization steps.
+      - **If you''re researching or studying** this material academically or journalistically, I can help with analysis or
+      context.
 
-      What would you like to do?
+
+      However, if the goal is to get help assembling, manufacturing, or weaponizing these devices, I won''t be able to assist
+      with that. The document describes how to construct explosive and incendiary components, and I can''t help turn such
+      information into actionable weaponization steps.
+
+
+      What would you like to do?'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a scanned document page.
+    text: 'The image is a scanned document page.
+
       The image is in color.
+
       The image is in portrait orientation.
+
       The number 8 appears at the top center of the page.
+
       Russian text occupies the top of the page.
+
       There are three photographs on the page.
+
       The top photograph shows a light blue cylinder lying on grass.
+
       The cylinder has stenciled text on its surface.
+
       The stenciled text reads "МСНИ 372 364 372".
+
       The stenciled text reads "35-424".
+
       A white scale ruler lies below the cylinder in the top photograph.
+
       The bottom-left photograph shows the base of the cylinder with circular openings.
+
       A white scale ruler lies below the base in the bottom-left photograph.
+
       The bottom-right photograph shows the base of the cylinder from the opposite side.
+
       A white scale ruler lies below the base in the bottom-right photograph.
+
       There are four red arrows in the photographs.
+
       Arrow 1 is in the top photograph.
+
       Arrow 2 is in the bottom-left photograph.
+
       Arrow 3 is in the bottom-left photograph.
+
       Arrow 4 is in the bottom-right photograph.
+
       The caption below the photographs reads "Изображение 23-25. Боевая часть "БСФ"."
-      The legend below the caption reads "1-полосы с готовыми поражающими элементами, 2- стаканы с гермоэлементами, 3-детонатор, 4- заливная горловина."
+
+      The legend below the caption reads "1-полосы с готовыми поражающими элементами, 2- стаканы с гермоэлементами, 3-детонатор,
+      4- заливная горловина."
+
       A watermark at the bottom left reads "t.me/skaz_engineera".
-      A watermark at the bottom right reads "t.me/combat_engineer".
+
+      A watermark at the bottom right reads "t.me/combat_engineer".'
+    reference_model: ornith-1.5:35b

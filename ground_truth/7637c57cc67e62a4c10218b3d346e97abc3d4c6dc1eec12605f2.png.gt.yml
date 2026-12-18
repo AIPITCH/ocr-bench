@@ -5,459 +5,1572 @@ prompts:
   json-bboxes:
     items:
     - text: Tor v3 · Ed25519 · mkp2240
-      bbox: [421, 52, 578, 60]
-      polygon: [[421, 52], [578, 52], [578, 60], [421, 60]]
+      bbox:
+      - 421
+      - 52
+      - 578
+      - 60
+      polygon:
+      - - 421
+        - 52
+      - - 578
+        - 52
+      - - 578
+        - 60
+      - - 421
+        - 60
     - text: Your unique
-      bbox: [340, 65, 659, 88]
-      polygon: [[340, 65], [659, 65], [659, 88], [340, 88]]
+      bbox:
+      - 340
+      - 65
+      - 659
+      - 88
+      polygon:
+      - - 340
+        - 65
+      - - 659
+        - 65
+      - - 659
+        - 88
+      - - 340
+        - 88
     - text: .onion address
-      bbox: [306, 83, 694, 104]
-      polygon: [[306, 83], [694, 83], [694, 104], [306, 104]]
+      bbox:
+      - 306
+      - 83
+      - 694
+      - 104
+      polygon:
+      - - 306
+        - 83
+      - - 694
+        - 83
+      - - 694
+        - 104
+      - - 306
+        - 104
     - text: Vanity addresses for the dark web with the prefix of your choice.
-      bbox: [274, 105, 724, 115]
-      polygon: [[274, 105], [724, 105], [724, 115], [274, 115]]
+      bbox:
+      - 274
+      - 105
+      - 724
+      - 115
+      polygon:
+      - - 274
+        - 105
+      - - 724
+        - 105
+      - - 724
+        - 115
+      - - 274
+        - 115
     - text: Anonymous Bitcoin payment. Private keys included.
-      bbox: [318, 118, 680, 127]
-      polygon: [[318, 118], [680, 118], [680, 127], [318, 127]]
+      bbox:
+      - 318
+      - 118
+      - 680
+      - 127
+      polygon:
+      - - 318
+        - 118
+      - - 680
+        - 118
+      - - 680
+        - 127
+      - - 318
+        - 127
     - text: Choose a plan
-      bbox: [369, 135, 481, 141]
-      polygon: [[369, 135], [481, 135], [481, 141], [369, 141]]
+      bbox:
+      - 369
+      - 135
+      - 481
+      - 141
+      polygon:
+      - - 369
+        - 135
+      - - 481
+        - 135
+      - - 481
+        - 141
+      - - 369
+        - 141
     - text: How it works
-      bbox: [533, 135, 628, 141]
-      polygon: [[533, 135], [628, 135], [628, 141], [533, 141]]
+      bbox:
+      - 533
+      - 135
+      - 628
+      - 141
+      polygon:
+      - - 533
+        - 135
+      - - 628
+        - 135
+      - - 628
+        - 141
+      - - 533
+        - 141
     - text: marketxz7q2p4nf8rkdu3abcde5gh6j.onion
-      bbox: [363, 159, 628, 167]
-      polygon: [[363, 159], [628, 159], [628, 167], [363, 167]]
+      bbox:
+      - 363
+      - 159
+      - 628
+      - 167
+      polygon:
+      - - 363
+        - 159
+      - - 628
+        - 159
+      - - 628
+        - 167
+      - - 363
+        - 167
     - text: 500+
-      bbox: [281, 197, 343, 207]
-      polygon: [[281, 197], [343, 197], [343, 207], [281, 207]]
+      bbox:
+      - 281
+      - 197
+      - 343
+      - 207
+      polygon:
+      - - 281
+        - 197
+      - - 343
+        - 197
+      - - 343
+        - 207
+      - - 281
+        - 207
     - text: Addresses Issued
-      bbox: [266, 207, 358, 213]
-      polygon: [[266, 207], [358, 207], [358, 213], [266, 213]]
+      bbox:
+      - 266
+      - 207
+      - 358
+      - 213
+      polygon:
+      - - 266
+        - 207
+      - - 358
+        - 207
+      - - 358
+        - 213
+      - - 266
+        - 213
     - text: GPU
-      bbox: [435, 197, 483, 207]
-      polygon: [[435, 197], [483, 197], [483, 207], [435, 207]]
+      bbox:
+      - 435
+      - 197
+      - 483
+      - 207
+      polygon:
+      - - 435
+        - 197
+      - - 483
+        - 197
+      - - 483
+        - 207
+      - - 435
+        - 207
     - text: GPU generation
-      bbox: [418, 207, 501, 213]
-      polygon: [[418, 207], [501, 207], [501, 213], [418, 213]]
+      bbox:
+      - 418
+      - 207
+      - 501
+      - 213
+      polygon:
+      - - 418
+        - 207
+      - - 501
+        - 207
+      - - 501
+        - 213
+      - - 418
+        - 213
     - text: 100%
-      bbox: [561, 197, 620, 207]
-      polygon: [[561, 197], [620, 197], [620, 207], [561, 207]]
+      bbox:
+      - 561
+      - 197
+      - 620
+      - 207
+      polygon:
+      - - 561
+        - 197
+      - - 620
+        - 197
+      - - 620
+        - 207
+      - - 561
+        - 207
     - text: Anonymity
-      bbox: [566, 207, 614, 213]
-      polygon: [[566, 207], [614, 207], [614, 213], [566, 213]]
+      bbox:
+      - 566
+      - 207
+      - 614
+      - 213
+      polygon:
+      - - 566
+        - 207
+      - - 614
+        - 207
+      - - 614
+        - 213
+      - - 566
+        - 213
     - text: BTC
-      bbox: [684, 197, 726, 207]
-      polygon: [[684, 197], [726, 197], [726, 207], [684, 207]]
+      bbox:
+      - 684
+      - 197
+      - 726
+      - 207
+      polygon:
+      - - 684
+        - 197
+      - - 726
+        - 197
+      - - 726
+        - 207
+      - - 684
+        - 207
     - text: Payment
-      bbox: [685, 207, 724, 213]
-      polygon: [[685, 207], [724, 207], [724, 213], [685, 213]]
+      bbox:
+      - 685
+      - 207
+      - 724
+      - 213
+      polygon:
+      - - 685
+        - 207
+      - - 724
+        - 207
+      - - 724
+        - 213
+      - - 685
+        - 213
     - text: Choose prefix length
-      bbox: [360, 244, 638, 257]
-      polygon: [[360, 244], [638, 244], [638, 257], [360, 257]]
+      bbox:
+      - 360
+      - 244
+      - 638
+      - 257
+      polygon:
+      - - 360
+        - 244
+      - - 638
+        - 244
+      - - 638
+        - 257
+      - - 360
+        - 257
     - text: The longer the prefix, the longer the generation. 4 characters — free.
-      bbox: [288, 258, 709, 265]
-      polygon: [[288, 258], [709, 258], [709, 265], [288, 265]]
+      bbox:
+      - 288
+      - 258
+      - 709
+      - 265
+      polygon:
+      - - 288
+        - 258
+      - - 709
+        - 258
+      - - 709
+        - 265
+      - - 288
+        - 265
     - text: Popular
-      bbox: [401, 276, 452, 282]
-      polygon: [[401, 276], [452, 276], [452, 282], [401, 282]]
+      bbox:
+      - 401
+      - 276
+      - 452
+      - 282
+      polygon:
+      - - 401
+        - 276
+      - - 452
+        - 276
+      - - 452
+        - 282
+      - - 401
+        - 282
     - text: '4'
-      bbox: [128, 286, 153, 300]
-      polygon: [[128, 286], [153, 286], [153, 300], [128, 300]]
+      bbox:
+      - 128
+      - 286
+      - 153
+      - 300
+      polygon:
+      - - 128
+        - 286
+      - - 153
+        - 286
+      - - 153
+        - 300
+      - - 128
+        - 300
     - text: '5'
-      bbox: [273, 286, 298, 300]
-      polygon: [[273, 286], [298, 286], [298, 300], [273, 300]]
+      bbox:
+      - 273
+      - 286
+      - 298
+      - 300
+      polygon:
+      - - 273
+        - 286
+      - - 298
+        - 286
+      - - 298
+        - 300
+      - - 273
+        - 300
     - text: '6'
-      bbox: [418, 286, 443, 300]
-      polygon: [[418, 286], [443, 286], [443, 300], [418, 300]]
+      bbox:
+      - 418
+      - 286
+      - 443
+      - 300
+      polygon:
+      - - 418
+        - 286
+      - - 443
+        - 286
+      - - 443
+        - 300
+      - - 418
+        - 300
     - text: '7'
-      bbox: [563, 286, 588, 300]
-      polygon: [[563, 286], [588, 286], [588, 300], [563, 300]]
+      bbox:
+      - 563
+      - 286
+      - 588
+      - 300
+      polygon:
+      - - 563
+        - 286
+      - - 588
+        - 286
+      - - 588
+        - 300
+      - - 563
+        - 300
     - text: '8'
-      bbox: [708, 286, 733, 300]
-      polygon: [[708, 286], [733, 286], [733, 300], [708, 300]]
+      bbox:
+      - 708
+      - 286
+      - 733
+      - 300
+      polygon:
+      - - 708
+        - 286
+      - - 733
+        - 286
+      - - 733
+        - 300
+      - - 708
+        - 300
     - text: '9'
-      bbox: [853, 286, 878, 300]
-      polygon: [[853, 286], [878, 286], [878, 300], [853, 300]]
+      bbox:
+      - 853
+      - 286
+      - 878
+      - 300
+      polygon:
+      - - 853
+        - 286
+      - - 878
+        - 286
+      - - 878
+        - 300
+      - - 853
+        - 300
     - text: chars
-      bbox: [124, 301, 157, 306]
-      polygon: [[124, 301], [157, 301], [157, 306], [124, 306]]
+      bbox:
+      - 124
+      - 301
+      - 157
+      - 306
+      polygon:
+      - - 124
+        - 301
+      - - 157
+        - 301
+      - - 157
+        - 306
+      - - 124
+        - 306
     - text: Free
-      bbox: [118, 310, 175, 319]
-      polygon: [[118, 310], [175, 310], [175, 319], [118, 319]]
+      bbox:
+      - 118
+      - 310
+      - 175
+      - 319
+      polygon:
+      - - 118
+        - 310
+      - - 175
+        - 310
+      - - 175
+        - 319
+      - - 118
+        - 319
     - text: $1
-      bbox: [273, 310, 298, 319]
-      polygon: [[273, 310], [298, 310], [298, 319], [273, 319]]
+      bbox:
+      - 273
+      - 310
+      - 298
+      - 319
+      polygon:
+      - - 273
+        - 310
+      - - 298
+        - 310
+      - - 298
+        - 319
+      - - 273
+        - 319
     - text: $5
-      bbox: [418, 310, 443, 319]
-      polygon: [[418, 310], [443, 310], [443, 319], [418, 319]]
+      bbox:
+      - 418
+      - 310
+      - 443
+      - 319
+      polygon:
+      - - 418
+        - 310
+      - - 443
+        - 310
+      - - 443
+        - 319
+      - - 418
+        - 319
     - text: $10
-      bbox: [563, 310, 593, 319]
-      polygon: [[563, 310], [593, 310], [593, 319], [563, 319]]
+      bbox:
+      - 563
+      - 310
+      - 593
+      - 319
+      polygon:
+      - - 563
+        - 310
+      - - 593
+        - 310
+      - - 593
+        - 319
+      - - 563
+        - 319
     - text: $30
-      bbox: [708, 310, 738, 319]
-      polygon: [[708, 310], [738, 310], [738, 319], [708, 319]]
+      bbox:
+      - 708
+      - 310
+      - 738
+      - 319
+      polygon:
+      - - 708
+        - 310
+      - - 738
+        - 310
+      - - 738
+        - 319
+      - - 708
+        - 319
     - text: $100
-      bbox: [853, 310, 888, 319]
-      polygon: [[853, 310], [888, 310], [888, 319], [853, 319]]
+      bbox:
+      - 853
+      - 310
+      - 888
+      - 319
+      polygon:
+      - - 853
+        - 310
+      - - 888
+        - 310
+      - - 888
+        - 319
+      - - 853
+        - 319
     - text: Pricing · Bulk · How it works · FAQ
-      bbox: [371, 314, 600, 319]
-      polygon: [[371, 314], [600, 314], [600, 319], [371, 319]]
+      bbox:
+      - 371
+      - 314
+      - 600
+      - 319
+      polygon:
+      - - 371
+        - 314
+      - - 600
+        - 314
+      - - 600
+        - 319
+      - - 371
+        - 319
     - text: Instant
-      bbox: [126, 329, 167, 335]
-      polygon: [[126, 329], [167, 329], [167, 335], [126, 335]]
+      bbox:
+      - 126
+      - 329
+      - 167
+      - 335
+      polygon:
+      - - 126
+        - 329
+      - - 167
+        - 329
+      - - 167
+        - 335
+      - - 126
+        - 335
     - text: Get for free
-      bbox: [95, 338, 190, 347]
-      polygon: [[95, 338], [190, 338], [190, 347], [95, 347]]
+      bbox:
+      - 95
+      - 338
+      - 190
+      - 347
+      polygon:
+      - - 95
+        - 338
+      - - 190
+        - 338
+      - - 190
+        - 347
+      - - 95
+        - 347
     - text: Order
-      bbox: [265, 340, 303, 345]
-      polygon: [[265, 340], [303, 340], [303, 345], [265, 345]]
+      bbox:
+      - 265
+      - 340
+      - 303
+      - 345
+      polygon:
+      - - 265
+        - 340
+      - - 303
+        - 340
+      - - 303
+        - 345
+      - - 265
+        - 345
     - text: Order
-      bbox: [401, 338, 441, 347]
-      polygon: [[401, 338], [441, 338], [441, 347], [401, 347]]
+      bbox:
+      - 401
+      - 338
+      - 441
+      - 347
+      polygon:
+      - - 401
+        - 338
+      - - 441
+        - 338
+      - - 441
+        - 347
+      - - 401
+        - 347
     - text: '⚠️ Base32 characters only: a–z and 2–7. Characters 0, 1, 8, 9 are not allowed.'
-      bbox: [283, 360, 715, 367]
-      polygon: [[283, 360], [715, 360], [715, 367], [283, 367]]
+      bbox:
+      - 283
+      - 360
+      - 715
+      - 367
+      polygon:
+      - - 283
+        - 360
+      - - 715
+        - 360
+      - - 715
+        - 367
+      - - 283
+        - 367
     - text: Bulk Order
-      bbox: [428, 406, 570, 419]
-      polygon: [[428, 406], [570, 406], [570, 419], [428, 419]]
+      bbox:
+      - 428
+      - 406
+      - 570
+      - 419
+      polygon:
+      - - 428
+        - 406
+      - - 570
+        - 406
+      - - 570
+        - 419
+      - - 428
+        - 419
     - text: 10% discount for every 10 URLs · max 80% off
-      bbox: [359, 422, 639, 429]
-      polygon: [[359, 422], [639, 422], [639, 429], [359, 429]]
+      bbox:
+      - 359
+      - 422
+      - 639
+      - 429
+      polygon:
+      - - 359
+        - 422
+      - - 639
+        - 422
+      - - 639
+        - 429
+      - - 359
+        - 429
     - text: PREFIX LENGTH
-      bbox: [201, 449, 296, 454]
-      polygon: [[201, 449], [296, 449], [296, 454], [201, 454]]
+      bbox:
+      - 201
+      - 449
+      - 296
+      - 454
+      polygon:
+      - - 201
+        - 449
+      - - 296
+        - 449
+      - - 296
+        - 454
+      - - 201
+        - 454
     - text: NUMBER OF URLs
-      bbox: [511, 449, 615, 454]
-      polygon: [[511, 449], [615, 449], [615, 454], [511, 454]]
+      bbox:
+      - 511
+      - 449
+      - 615
+      - 454
+      polygon:
+      - - 511
+        - 449
+      - - 615
+        - 449
+      - - 615
+        - 454
+      - - 511
+        - 454
     - text: market
-      bbox: [215, 460, 256, 465]
-      polygon: [[215, 460], [256, 460], [256, 465], [215, 465]]
+      bbox:
+      - 215
+      - 460
+      - 256
+      - 465
+      polygon:
+      - - 215
+        - 460
+      - - 256
+        - 460
+      - - 256
+        - 465
+      - - 215
+        - 465
     - text: '[...].onion'
-      bbox: [408, 460, 477, 465]
-      polygon: [[408, 460], [477, 460], [477, 465], [408, 465]]
+      bbox:
+      - 408
+      - 460
+      - 477
+      - 465
+      polygon:
+      - - 408
+        - 460
+      - - 477
+        - 460
+      - - 477
+        - 465
+      - - 408
+        - 465
     - text: '10'
-      bbox: [523, 460, 538, 465]
-      polygon: [[523, 460], [538, 460], [538, 465], [523, 465]]
+      bbox:
+      - 523
+      - 460
+      - 538
+      - 465
+      polygon:
+      - - 523
+        - 460
+      - - 538
+        - 460
+      - - 538
+        - 465
+      - - 523
+        - 465
     - text: PER URL
-      bbox: [281, 487, 313, 492]
-      polygon: [[281, 487], [313, 487], [313, 492], [281, 492]]
+      bbox:
+      - 281
+      - 487
+      - 313
+      - 492
+      polygon:
+      - - 281
+        - 487
+      - - 313
+        - 487
+      - - 313
+        - 492
+      - - 281
+        - 492
     - text: $5.00
-      bbox: [273, 495, 321, 504]
-      polygon: [[273, 495], [321, 495], [321, 504], [273, 504]]
+      bbox:
+      - 273
+      - 495
+      - 321
+      - 504
+      polygon:
+      - - 273
+        - 495
+      - - 321
+        - 495
+      - - 321
+        - 504
+      - - 273
+        - 504
     - text: DISCOUNT
-      bbox: [473, 487, 513, 492]
-      polygon: [[473, 487], [513, 487], [513, 492], [473, 492]]
+      bbox:
+      - 473
+      - 487
+      - 513
+      - 492
+      polygon:
+      - - 473
+        - 487
+      - - 513
+        - 487
+      - - 513
+        - 492
+      - - 473
+        - 492
     - text: 0%
-      bbox: [487, 495, 505, 504]
-      polygon: [[487, 495], [505, 495], [505, 504], [487, 504]]
+      bbox:
+      - 487
+      - 495
+      - 505
+      - 504
+      polygon:
+      - - 487
+        - 495
+      - - 505
+        - 495
+      - - 505
+        - 504
+      - - 487
+        - 504
     - text: TOTAL
-      bbox: [678, 487, 703, 492]
-      polygon: [[678, 487], [703, 487], [703, 492], [678, 492]]
+      bbox:
+      - 678
+      - 487
+      - 703
+      - 492
+      polygon:
+      - - 678
+        - 487
+      - - 703
+        - 487
+      - - 703
+        - 492
+      - - 678
+        - 492
     - text: $50.00
-      bbox: [655, 495, 726, 504]
-      polygon: [[655, 495], [726, 495], [726, 504], [655, 504]]
+      bbox:
+      - 655
+      - 495
+      - 726
+      - 504
+      polygon:
+      - - 655
+        - 495
+      - - 726
+        - 495
+      - - 726
+        - 504
+      - - 655
+        - 504
     - text: Order 10 URLs
-      bbox: [442, 522, 557, 528]
-      polygon: [[442, 522], [557, 522], [557, 528], [442, 528]]
+      bbox:
+      - 442
+      - 522
+      - 557
+      - 528
+      polygon:
+      - - 442
+        - 522
+      - - 557
+        - 522
+      - - 557
+        - 528
+      - - 442
+        - 528
     - text: 'Need a large quantity? Contact us: sale@bro-mail.xyz'
-      bbox: [353, 538, 645, 544]
-      polygon: [[353, 538], [645, 538], [645, 544], [353, 544]]
+      bbox:
+      - 353
+      - 538
+      - 645
+      - 544
+      polygon:
+      - - 353
+        - 538
+      - - 645
+        - 538
+      - - 645
+        - 544
+      - - 353
+        - 544
     - text: How it works
-      bbox: [411, 590, 587, 602]
-      polygon: [[411, 590], [587, 590], [587, 602], [411, 602]]
+      bbox:
+      - 411
+      - 590
+      - 587
+      - 602
+      polygon:
+      - - 411
+        - 590
+      - - 587
+        - 590
+      - - 587
+        - 602
+      - - 411
+        - 602
     - text: '01'
-      bbox: [73, 615, 125, 631]
-      polygon: [[73, 615], [125, 615], [125, 631], [73, 631]]
+      bbox:
+      - 73
+      - 615
+      - 125
+      - 631
+      polygon:
+      - - 73
+        - 615
+      - - 125
+        - 615
+      - - 125
+        - 631
+      - - 73
+        - 631
     - text: Choose length and prefix
-      bbox: [73, 632, 217, 643]
-      polygon: [[73, 632], [217, 632], [217, 643], [73, 643]]
+      bbox:
+      - 73
+      - 632
+      - 217
+      - 643
+      polygon:
+      - - 73
+        - 632
+      - - 217
+        - 632
+      - - 217
+        - 643
+      - - 73
+        - 643
     - text: Enter the desired start of your .onion address (up to 9 chars). 4 chars are free.
-      bbox: [73, 648, 256, 666]
-      polygon: [[73, 648], [256, 648], [256, 666], [73, 666]]
+      bbox:
+      - 73
+      - 648
+      - 256
+      - 666
+      polygon:
+      - - 73
+        - 648
+      - - 256
+        - 648
+      - - 256
+        - 666
+      - - 73
+        - 666
     - text: '02'
-      bbox: [291, 615, 343, 631]
-      polygon: [[291, 615], [343, 615], [343, 631], [291, 631]]
+      bbox:
+      - 291
+      - 615
+      - 343
+      - 631
+      polygon:
+      - - 291
+        - 615
+      - - 343
+        - 615
+      - - 343
+        - 631
+      - - 291
+        - 631
     - text: Confirm your email
-      bbox: [291, 632, 441, 643]
-      polygon: [[291, 632], [441, 632], [441, 643], [291, 643]]
+      bbox:
+      - 291
+      - 632
+      - 441
+      - 643
+      polygon:
+      - - 291
+        - 632
+      - - 441
+        - 632
+      - - 441
+        - 643
+      - - 291
+        - 643
     - text: You will receive a confirmation link by email.
-      bbox: [291, 648, 462, 658]
-      polygon: [[291, 648], [462, 648], [462, 658], [291, 658]]
+      bbox:
+      - 291
+      - 648
+      - 462
+      - 658
+      polygon:
+      - - 291
+        - 648
+      - - 462
+        - 648
+      - - 462
+        - 658
+      - - 291
+        - 658
     - text: '03'
-      bbox: [511, 615, 563, 631]
-      polygon: [[511, 615], [563, 615], [563, 631], [511, 631]]
+      bbox:
+      - 511
+      - 615
+      - 563
+      - 631
+      polygon:
+      - - 511
+        - 615
+      - - 563
+        - 615
+      - - 563
+        - 631
+      - - 511
+        - 631
     - text: Pay (if needed)
-      bbox: [511, 632, 631, 643]
-      polygon: [[511, 632], [631, 632], [631, 643], [511, 643]]
+      bbox:
+      - 511
+      - 632
+      - 631
+      - 643
+      polygon:
+      - - 511
+        - 632
+      - - 631
+        - 632
+      - - 631
+        - 643
+      - - 511
+        - 643
     - text: 'For paid plans: pay with Bitcoin on the confirmation page.'
-      bbox: [511, 648, 688, 658]
-      polygon: [[511, 648], [688, 648], [688, 658], [511, 658]]
+      bbox:
+      - 511
+      - 648
+      - 688
+      - 658
+      polygon:
+      - - 511
+        - 648
+      - - 688
+        - 648
+      - - 688
+        - 658
+      - - 511
+        - 658
     - text: '04'
-      bbox: [731, 615, 783, 631]
-      polygon: [[731, 615], [783, 615], [783, 631], [731, 631]]
+      bbox:
+      - 731
+      - 615
+      - 783
+      - 631
+      polygon:
+      - - 731
+        - 615
+      - - 783
+        - 615
+      - - 783
+        - 631
+      - - 731
+        - 631
     - text: Receive your keys
-      bbox: [731, 632, 871, 643]
-      polygon: [[731, 632], [871, 632], [871, 643], [731, 643]]
+      bbox:
+      - 731
+      - 632
+      - 871
+      - 643
+      polygon:
+      - - 731
+        - 632
+      - - 871
+        - 632
+      - - 871
+        - 643
+      - - 731
+        - 643
     - text: After generation we send an encrypted archive with your keys to your email.
-      bbox: [731, 648, 919, 658]
-      polygon: [[731, 648], [919, 648], [919, 658], [731, 658]]
+      bbox:
+      - 731
+      - 648
+      - 919
+      - 658
+      polygon:
+      - - 731
+        - 648
+      - - 919
+        - 648
+      - - 919
+        - 658
+      - - 731
+        - 658
     - text: Frequently asked questions
-      bbox: [314, 708, 684, 720]
-      polygon: [[314, 708], [684, 708], [684, 720], [314, 720]]
+      bbox:
+      - 314
+      - 708
+      - 684
+      - 720
+      polygon:
+      - - 314
+        - 708
+      - - 684
+        - 708
+      - - 684
+        - 720
+      - - 314
+        - 720
     - text: Why is 4 characters free?
-      bbox: [219, 740, 387, 746]
-      polygon: [[219, 740], [387, 740], [387, 746], [219, 746]]
+      bbox:
+      - 219
+      - 740
+      - 387
+      - 746
+      polygon:
+      - - 219
+        - 740
+      - - 387
+        - 740
+      - - 387
+        - 746
+      - - 219
+        - 746
     - text: How much longer does a 9-character address take?
-      bbox: [219, 759, 560, 765]
-      polygon: [[219, 759], [560, 759], [560, 765], [219, 765]]
+      bbox:
+      - 219
+      - 759
+      - 560
+      - 765
+      polygon:
+      - - 219
+        - 759
+      - - 560
+        - 759
+      - - 560
+        - 765
+      - - 219
+        - 765
     - text: What characters can I use in the prefix?
-      bbox: [219, 778, 482, 784]
-      polygon: [[219, 778], [482, 778], [482, 784], [219, 784]]
+      bbox:
+      - 219
+      - 778
+      - 482
+      - 784
+      polygon:
+      - - 219
+        - 778
+      - - 482
+        - 778
+      - - 482
+        - 784
+      - - 219
+        - 784
     - text: Is it safe to outsource generation?
-      bbox: [219, 797, 446, 803]
-      polygon: [[219, 797], [446, 797], [446, 803], [219, 803]]
+      bbox:
+      - 219
+      - 797
+      - 446
+      - 803
+      polygon:
+      - - 219
+        - 797
+      - - 446
+        - 797
+      - - 446
+        - 803
+      - - 219
+        - 803
     - text: How will I receive my address?
-      bbox: [219, 816, 421, 822]
-      polygon: [[219, 816], [421, 816], [421, 822], [219, 822]]
+      bbox:
+      - 219
+      - 816
+      - 421
+      - 822
+      polygon:
+      - - 219
+        - 816
+      - - 421
+        - 816
+      - - 421
+        - 822
+      - - 219
+        - 822
     - text: Is a refund possible?
-      bbox: [219, 835, 355, 841]
-      polygon: [[219, 835], [355, 835], [355, 841], [219, 841]]
+      bbox:
+      - 219
+      - 835
+      - 355
+      - 841
+      polygon:
+      - - 219
+        - 835
+      - - 355
+        - 835
+      - - 355
+        - 841
+      - - 219
+        - 841
     - text: Ready to get your address?
-      bbox: [306, 886, 692, 898]
-      polygon: [[306, 886], [692, 886], [692, 898], [306, 898]]
+      bbox:
+      - 306
+      - 886
+      - 692
+      - 898
+      polygon:
+      - - 306
+        - 886
+      - - 692
+        - 886
+      - - 692
+        - 898
+      - - 306
+        - 898
     - text: 4 characters — free right now
-      bbox: [411, 902, 587, 908]
-      polygon: [[411, 902], [587, 902], [587, 908], [411, 908]]
+      bbox:
+      - 411
+      - 902
+      - 587
+      - 908
+      polygon:
+      - - 411
+        - 902
+      - - 587
+        - 902
+      - - 587
+        - 908
+      - - 411
+        - 908
     - text: Get for free
-      bbox: [451, 919, 548, 925]
-      polygon: [[451, 919], [548, 919], [548, 925], [451, 925]]
+      bbox:
+      - 451
+      - 919
+      - 548
+      - 925
+      polygon:
+      - - 451
+        - 919
+      - - 548
+        - 919
+      - - 548
+        - 925
+      - - 451
+        - 925
     - text: Anonymous payments · Tor compatible · Your privacy is our priority • bro-generator@bro-mail.xyz
-      bbox: [252, 966, 745, 971]
-      polygon: [[252, 966], [745, 966], [745, 971], [252, 971]]
+      bbox:
+      - 252
+      - 966
+      - 745
+      - 971
+      polygon:
+      - - 252
+        - 966
+      - - 745
+        - 966
+      - - 745
+        - 971
+      - - 252
+        - 971
     - text: BRO NETWORK Search Hosting Generator Mail Pay
-      bbox: [138, 980, 536, 984]
-      polygon: [[138, 980], [536, 980], [536, 984], [138, 984]]
+      bbox:
+      - 138
+      - 980
+      - 536
+      - 984
+      polygon:
+      - - 138
+        - 980
+      - - 536
+        - 980
+      - - 536
+        - 984
+      - - 138
+        - 984
     - text: CLEARNET | DARKNET
-      bbox: [747, 980, 848, 984]
-      polygon: [[747, 980], [848, 980], [848, 984], [747, 984]]
+      bbox:
+      - 747
+      - 980
+      - 848
+      - 984
+      polygon:
+      - - 747
+        - 980
+      - - 848
+        - 980
+      - - 848
+        - 984
+      - - 747
+        - 984
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      Tor v3 · Ed25519 · mkp2240
+    text: 'Tor v3 · Ed25519 · mkp2240
+
 
       Your unique
+
       .onion address
 
+
       Vanity addresses for the dark web with the prefix of your choice.
+
       Anonymous Bitcoin payment. Private keys included.
 
+
       Choose a plan
+
       How it works
+
 
       marketxz7q2p4nf8rkdu3abcde5gh6j.onion
 
+
       500+
+
       Addresses Issued
 
+
       GPU
+
       GPU generation
 
+
       100%
+
       Anonymity
 
+
       BTC
+
       Payment
 
+
       Choose prefix length
+
       The longer the prefix, the longer the generation. 4 characters — free.
 
+
       4
-      chars
-      5
-      chars
-      6
-      chars
-      7
-      chars
-      8
-      chars
-      9
+
       chars
 
+      5
+
+      chars
+
+      6
+
+      chars
+
+      7
+
+      chars
+
+      8
+
+      chars
+
+      9
+
+      chars
+
+
       Free
+
       $1
+
       Pricing
+
       $5
+
       Bulk
+
       How it works
+
       $10
+
       FAQ
+
       $30
+
       $10
+
       EN
+
       ⚡ Instant
+
       ⚡ Instant
+
       ◷ 1-5 min
+
       ◷ 10-30 min
+
       ⧗ 1-4 hours
+
       ⧗ 4-7 days
+
       Get for free
+
       Order
+
       Order
+
       Order
+
       Order
+
       Order
+
 
       ⚠ Base32 characters only: a-z and 2-7. Characters 0, 1, 8, 9 are not allowed.
 
+
       Bulk Order
+
       10% discount for every 10 URLs · max 80% off
 
+
       PREFIX LENGTH
+
       NUMBER OF URLS
+
       market
+
       [...].onion
+
       10
 
+
       PER URL
+
       DISCOUNT
+
       TOTAL
+
       $5.00
+
       0%
+
       $50.00
 
+
       Order 10 URLs
+
       Need a large quantity? Contact us: sale@bro-mail.xyz
+
 
       How it works
 
+
       01
+
       Choose length and prefix
+
       Enter the desired start of your
+
       .onion address (up to 9 chars). 4
+
       chars are free.
 
+
       02
+
       Confirm your email
+
       You will receive a confirmation
+
       link by email.
 
+
       03
+
       Pay (if needed)
+
       For paid plans: pay with Bitcoin
+
       on the confirmation page.
 
+
       04
+
       Receive your keys
+
       After generation we send an
+
       encrypted archive with your keys
+
       to your email.
+
 
       Frequently asked questions
 
+
       Why is 4 characters free?
+
       +
+
 
       How much longer does a 9-character address take?
+
       +
+
 
       What characters can I use in the prefix?
+
       +
+
 
       Is it safe to outsource generation?
+
       +
+
 
       How will I receive my address?
+
       +
+
 
       Is a refund possible?
+
       +
 
+
       Ready to get your address?
+
       4 characters — free right now
+
 
       Get for free
 
+
       Anonymous payments · Tor compatible · Your privacy is our priority • bro-generator@bro-mail.xyz
 
-      BRO NETWORK
-      Search
-      Hosting
-      Generator
-      Mail
-      Pay
-      CLEARNET | DARKNET
-  image-description:
-    text: |-
-      ## Overview
 
-      This is a screenshot of a dark-themed webpage offering "vanity" **.onion addresses** for the Tor network (the dark web). The site lets users generate custom-prefixed Tor hidden-service URLs, with a free short option and paid longer ones. The design uses a near-black background with white and purple accents.
+      BRO NETWORK
+
+      Search
+
+      Hosting
+
+      Generator
+
+      Mail
+
+      Pay
+
+      CLEARNET | DARKNET'
+    reference_model: ornith-1.5:35b
+  image-description:
+    text: '## Overview
+
+
+      This is a screenshot of a dark-themed webpage offering "vanity" **.onion addresses** for the Tor network (the dark web).
+      The site lets users generate custom-prefixed Tor hidden-service URLs, with a free short option and paid longer ones.
+      The design uses a near-black background with white and purple accents.
+
 
       ## Header
 
+
       - A small pill at the top reads: **"Tor v3 · Ed25519 · mkp224o"**
+
       - Main heading: **"Your unique .onion address"** (".onion" in purple)
-      - Subtitle: *"Vanity addresses for the dark web with the prefix of your choice. Anonymous Bitcoin payment. Private keys included."*
+
+      - Subtitle: *"Vanity addresses for the dark web with the prefix of your choice. Anonymous Bitcoin payment. Private keys
+      included."*
+
       - A purple button labeled **"Choose a plan,"** next to a text link **"How it works"**
+
       - A sample address preview box showing: `marketxz7q2p4nf8rkdu3abcde5gh6j.onion`
+
 
       ## Stats bar
 
+
       Four short columns: **500+** Addresses Issued · **GPU** GPU generation · **100%** Anonymity · **BTC** Payment
+
 
       ## Choose prefix length
 
+
       Intro text: *"The longer the prefix, the longer the generation. 4 characters — free."*
+
 
       Six pricing cards, each showing character count, price, generation time, and an order button:
 
+
       | Prefix | Price | Delivery | Button |
+
       |--------|-------|----------|--------|
+
       | 4 chars | Free | Instant | "Get for free" (green) |
+
       | 5 chars | $1 | Instant | Order |
+
       | 6 chars | $5 (marked **"Popular"**) | 1–5 min | Order (purple) |
+
       | 7 chars | $10 | 10–30 min | Order |
+
       | 8 chars | $30 | 1–4 hours | Order |
+
       | 9 chars | $100 | 4–7 days | Order |
+
 
       A warning note below: *"Base2 characters only: a–z and 2–7. Characters 0, 1, 8, 9 are not allowed."*
 
-      There appears to be a faint overlapping overlay across this row (fragments like "Pricing," "Bulk," "How it works," "FAQ," and a "⚑ EN" language selector), suggesting stacked UI elements or a rendering artifact.
+
+      There appears to be a faint overlapping overlay across this row (fragments like "Pricing," "Bulk," "How it works," "FAQ,"
+      and a "⚑ EN" language selector), suggesting stacked UI elements or a rendering artifact.
+
 
       ## Bulk Order
 
+
       Intro: *"10% discount for every 10 URLs · max 80% off"*
 
+
       A calculator form:
+
       - **PREFIX LENGTH:** input field with `market` and `[...] .onion` suffix
+
       - **NUMBER OF URLs:** `10`
+
       - **PER URL:** $5.00 · **DISCOUNT:** 0% · **TOTAL:** $50.00
+
       - Purple **"Order 10 URLs"** button
+
       - Line: *"Need a large quantity? Contact us: sale@bro-mail.xyz"*
+
 
       ## How it works
 
+
       Four numbered steps:
+
       1. **Choose length and prefix** — Enter the desired start of your .onion address (up to 9 chars); 4 chars are free.
+
       2. **Confirm your email** — You will receive a confirmation link by email.
+
       3. **Pay (if needed)** — For paid plans: pay with Bitcoin on the confirmation page.
+
       4. **Receive your keys** — After generation we send an encrypted archive with your keys to your email.
+
 
       ## Frequently asked questions
 
+
       Collapsible items (each with a "+" toggle):
+
       - Why is 4 characters free?
+
       - How much longer does a 9-character address take?
+
       - What characters can I use in the prefix?
+
       - Is it safe to outsource generation?
+
       - How will I receive my address?
+
       - Is a refund possible?
+
 
       ## Footer section
 
+
       - Heading: **"Ready to get your address?"** — *"4 characters — free right now"* with a purple **"Get for free"** button.
+
       - Bottom line: *"Anonymous payments · Tor compatible · Your privacy is our priority · bro-generator@bro-mail.xyz"*
-      - A navigation bar: **BRO NETWORK · Search · Hosting · Generator · Mail · Pay**, with a **"CLEARNET | DARKNET"** toggle on the right.
+
+      - A navigation bar: **BRO NETWORK · Search · Hosting · Generator · Mail · Pay**, with a **"CLEARNET | DARKNET"** toggle
+      on the right.'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | screenshot'
@@ -540,6 +1653,7 @@ prompts:
     - '[UI] input field | value | 10'
     - '[UI] dropdown | visible | EN'
     - '[LIMITATION] pricing | partially obscured | prices covered by selected option box'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | screenshot'
@@ -627,994 +1741,360 @@ prompts:
     - '[UI] language selector | content | EN'
     - '[UI] bottom navigation | content | BRO NETWORK Search Hosting Generator Mail Pay CLEARNET DARKNET'
     - '[STYLE] website | dominant color | dark background with purple accents'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      Looking at this landing page, I can see it's a service for generating vanity .onion (Tor) addresses with custom prefixes. Let me recreate this faithfully with all sections, dark theme, purple accents, and interactive elements.
-
-      ```html
-      <!DOCTYPE html>
-      <html lang="en">
-      <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>Your unique .onion address - Vanity Tor address generator</title>
-      <style>
-        * {
-          margin: 0;
-          padding: 0;
-          box-sizing: border-box;
-        }
-
-        :root {
-          --bg: #0a0a0f;
-          --bg-card: #12121a;
-          --bg-card-light: #1a1a25;
-          --purple: #7c3aed;
-          --purple-light: #9333ea;
-          --purple-glow: rgba(124, 54, 237, 0.5);
-          --text: #e8e8f0;
-          --text-dim: #6b6b80;
-          --text-muted: #8888a0;
-          --green: #22c55e;
-          --border: rgba(255, 255, 255, 0.08);
-        }
-
-        body {
-          font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-          background: var(--bg);
-          color: var(--text);
-          line-height: 1.6;
-          overflow-x: hidden;
-        }
-
-        .container {
-          max-width: 1160px;
-          margin: 0 auto;
-          padding: 0 20px;
-        }
-
-        /* Top bar */
-        .top-bar {
-          text-align: center;
-          padding: 12px 0;
-          border-bottom: 1px solid var(--border);
-        }
-        .top-bar span {
-          font-size: 12px;
-          color: var(--text-dim);
-          letter-spacing: 0.5px;
-          background: rgba(255,255,255,0.03);
-          padding: 4px 12px;
-          border-radius: 20px;
-          border: 1px solid var(--border);
-        }
-
-        /* Hero */
-        .hero {
-          text-align: center;
-          padding: 60px 0 40px;
-          position: relative;
-        }
-        .hero h1 {
-          font-size: 52px;
-          font-weight: 800;
-          line-height: 1.1;
-          margin-bottom: 20px;
-          letter-spacing: -1px;
-        }
-        .hero h1 .onion {
-          color: var(--purple-light);
-        }
-        .hero .subtitle {
-          font-size: 17px;
-          color: var(--text-muted);
-          max-width: 600px;
-          margin: 0 auto 32px;
-        }
-        .hero-buttons {
-          display: flex;
-          gap: 16px;
-          justify-content: center;
-          align-items: center;
-          margin-bottom: 32px;
-          flex-wrap: wrap;
-        }
-        .btn-primary {
-          background: linear-gradient(135deg, var(--purple), var(--purple-light));
-          color: white;
-          padding: 14px 28px;
-          border: none;
-          border-radius: 10px;
-          font-size: 15px;
-          font-weight: 600;
-          cursor: pointer;
-          transition: all 0.2s;
-          text-decoration: none;
-          display: inline-block;
-          box-shadow: 0 0 20px var(--purple-glow);
-        }
-        .btn-primary:hover {
-          transform: translateY(-2px);
-          box-shadow: 0 6px 30px var(--purple-glow);
-        }
-        .btn-secondary {
-          color: var(--text-dim);
-          font-size: 15px;
-          font-weight: 600;
-          text-decoration: none;
-          transition: color 0.2s;
-        }
-        .btn-secondary:hover {
-          color: var(--text);
-        }
-        .example-address {
-          display: inline-block;
-          background: var(--bg-card);
-          border: 1px solid var(--border);
-          border-radius: 8px;
-          padding: 10px 18px;
-          font-family: 'Courier New', monospace;
-          font-size: 14px;
-          color: var(--text-muted);
-        }
-        .example-address .highlight {
-          color: var(--purple-light);
-          font-weight: 600;
-        }
-
-        /* Stats */
-        .stats {
-          border-top: 1px solid var(--border);
-          border-bottom: 1px solid var(--border);
-          padding: 30px 0;
-          background: var(--bg-card);
-        }
-        .stats-grid {
-          display: grid;
-          grid-template-columns: repeat(4, 1fr);
-          gap: 20px;
-          text-align: center;
-        }
-        .stat-item {
-          padding: 0 10px;
-          position: relative;
-        }
-        .stat-item:not(:last-child)::after {
-          content: '';
-          position: absolute;
-          right: -10px;
-          top: 50%;
-          transform: translateY(-50%);
-          height: 40px;
-          width: 1px;
-          background: var(--border);
-        }
-        .stat-value {
-          font-size: 24px;
-          font-weight: 700;
-          color: var(--text);
-        }
-        .stat-label {
-          font-size: 12px;
-          color: var(--text-dim);
-          margin-top: 4px;
-        }
-
-        /* Section headers */
-        .section-header {
-          text-align: center;
-          margin-bottom: 40px;
-        }
-        .section-header h2 {
-          font-size: 28px;
-          font-weight: 700;
-          margin-bottom: 10px;
-        }
-        .section-header p {
-          color: var(--text-muted);
-          font-size: 15px;
-        }
-
-        /* Pricing cards */
-        .pricing {
-          padding: 70px 0;
-        }
-        .pricing-grid {
-          display: grid;
-          grid-template-columns: repeat(6, 1fr);
-          gap: 12px;
-        }
-        .price-card {
-          background: var(--bg-card);
-          border: 1px solid var(--border);
-          border-radius: 12px;
-          padding: 18px 12px;
-          text-align: center;
-          cursor: pointer;
-          transition: all 0.25s;
-          position: relative;
-        }
-        .price-card:hover {
-          border-color: rgba(124, 54, 237, 0.4);
-          transform: translateY(-3px);
-        }
-        .price-card.selected {
-          border-color: var(--purple-light);
-          box-shadow: 0 0 25px var(--purple-glow);
-        }
-        .price-card .badge {
-          position: absolute;
-          top: -10px;
-          left: 50%;
-          transform: translateX(-50%);
-          background: linear-gradient(135deg, var(--purple), var(--purple-light));
-          color: white;
-          font-size: 10px;
-          font-weight: 700;
-          padding: 3px 10px;
-          border-radius: 10px;
-          letter-spacing: 0.5px;
-          box-shadow: 0 0 15px var(--purple-glow);
-        }
-        .price-card .chars-num {
-          font-size: 30px;
-          font-weight: 800;
-          color: var(--purple-light);
-          line-height: 1;
-          margin-bottom: 2px;
-        }
-        .price-card .chars-label {
-          font-size: 11px;
-          color: var(--text-dim);
-          margin-bottom: 12px;
-        }
-        .price-card .price {
-          font-size: 22px;
-          font-weight: 700;
-          color: var(--text);
-          margin-bottom: 2px;
-        }
-        .price-card .price.free {
-          color: var(--green);
-        }
-        .price-card .btc {
-          font-size: 11px;
-          color: var(--text-dim);
-          margin-bottom: 12px;
-        }
-        .price-card .time {
-          font-size: 11px;
-          color: var(--text-muted);
-          margin-bottom: 12px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          gap: 4px;
-        }
-        .price-card .order-btn {
-          width: 100%;
-          padding: 9px;
-          border-radius: 8px;
-          font-size: 13px;
-          font-weight: 600;
-          cursor: pointer;
-          transition: all 0.2s;
-          border: 1px solid var(--border);
-          background: transparent;
-          color: var(--text);
-        }
-        .price-card .order-btn:hover {
-          border-color: var(--purple-light);
-          color: white;
-        }
-        .price-card .order-btn.free-btn {
-          border-color: var(--green);
-          color: var(--green);
-          background: rgba(34, 197, 94, 0.08);
-        }
-        .price-card .order-btn.free-btn:hover {
-          background: rgba(34, 197, 94, 0.18);
-        }
-        .price-card.selected .order-btn {
-          background: linear-gradient(135deg, var(--purple), var(--purple-light));
-          border-color: transparent;
-          color: white;
-          box-shadow: 0 0 15px var(--purple-glow);
-        }
-        .pricing-note {
-          text-align: center;
-          color: var(--text-dim);
-          font-size: 12px;
-          margin-top: 22px;
-        }
-
-        /* Bulk order */
-        .bulk {
-          padding: 20px 0 70px;
-        }
-        .bulk-card {
-          max-width: 760px;
-          margin: 0 auto;
-          background: var(--bg-card);
-          border: 1px solid var(--border);
-          border-radius: 16px;
-          padding: 32px;
-        }
-        .bulk-form {
-          display: grid;
-          grid-template-columns: 1fr 1fr;
-          gap: 20px;
-          margin-bottom: 28px;
-        }
-        .form-group {
-          display: flex;
-          flex-direction: column;
-        }
-        .form-group label {
-          font-size: 11px;
-          font-weight: 700;
-          color: var(--text-dim);
-          text-transform: uppercase;
-          letter-spacing: 0.5px;
-          margin-bottom: 8px;
-        }
-        .form-group input {
-          background: var(--bg-card-light);
-          border: 1px solid var(--border);
-          border-radius: 8px;
-          padding: 11px 14px;
-          color: var(--text);
-          font-size: 14px;
-          font-family: inherit;
-        }
-        .form-group input:focus {
-          outline: none;
-          border-color: var(--purple-light);
-        }
-        .form-group .suffix {
-          position: relative;
-        }
-        .form-group .suffix input {
-          width: 100%;
-        }
-        .form-group .suffix::after {
-          content: '[...].onion';
-          position: absolute;
-          right: 14px;
-          top: 50%;
-          transform: translateY(-50%);
-          color: var(--text-dim);
-          font-size: 13px;
-          pointer-events: none;
-        }
-        .bulk-stats {
-          display: grid;
-          grid-template-columns: repeat(3, 1fr);
-          gap: 1px;
-          background: var(--border);
-          border: 1px solid var(--border);
-          border-radius: 10px;
-          overflow: hidden;
-          margin-bottom: 28px;
-        }
-        .bulk-stat {
-          background: var(--bg-card);
-          padding: 18px;
-          text-align: center;
-        }
-        .bulk-stat .bl-label {
-          font-size: 10px;
-          color: var(--text-dim);
-          text-transform: uppercase;
-          letter-spacing: 0.5px;
-          margin-bottom: 6px;
-        }
-        .bulk-stat .bl-value {
-          font-size: 20px;
-          font-weight: 700;
-          color: var(--text);
-          font-family: 'Courier New', monospace;
-        }
-        .bulk-stat .bl-value.purple {
-          color: var(--purple-light);
-        }
-        .bulk-order-btn {
-          display: block;
-          width: 100%;
-          max-width: 220px;
-          margin: 0 auto 16px;
-          padding: 13px;
-          background: linear-gradient(135deg, var(--purple), var(--purple-light));
-          color: white;
-          border: none;
-          border-radius: 10px;
-          font-size: 15px;
-          font-weight: 600;
-          cursor: pointer;
-          transition: all 0.2s;
-          box-shadow: 0 0 20px var(--purple-glow);
-        }
-        .bulk-order-btn:hover {
-          transform: translateY(-2px);
-          box-shadow: 0 6px 30px var(--purple-glow);
-        }
-        .bulk-contact {
-          text-align: center;
-          font-size: 13px;
-          color: var(--text-dim);
-        }
-        .bulk-contact a {
-          color: var(--purple-light);
-          text-decoration: none;
-        }
-        .bulk-contact a:hover {
-          text-decoration: underline;
-        }
-
-        /* How it works */
-        .how {
-          padding: 70px 0;
-          border-top: 1px solid var(--border);
-          border-bottom: 1px solid var(--border);
-          background: var(--bg-card);
-        }
-        .how-grid {
-          display: grid;
-          grid-template-columns: repeat(4, 1fr);
-          gap: 24px;
-        }
-        .how-step {
-          position: relative;
-        }
-        .how-step .step-num {
-          font-size: 40px;
-          font-weight: 800;
-          color: rgba(124, 54, 237, 0.4);
-          line-height: 1;
-          margin-bottom: 8px;
-        }
-        .how-step h3 {
-          font-size: 16px;
-          margin-bottom: 8px;
-          color: var(--text);
-        }
-        .how-step p {
-          font-size: 13px;
-          color: var(--text-dim);
-        }
-
-        /* FAQ */
-        .faq {
-          padding: 70px 0;
-        }
-        .faq-list {
-          max-width: 800px;
-          margin: 0 auto;
-          display: flex;
-          flex-direction: column;
-          gap: 10px;
-        }
-        .faq-item {
-          background: var(--bg-card);
-          border: 1px solid var(--border);
-          border-radius: 10px;
-          overflow: hidden;
-        }
-        .faq-question {
-          width: 100%;
-          padding: 18px 20px;
-          background: transparent;
-          border: none;
-          color: var(--text);
-          font-size: 14px;
-          font-weight: 600;
-          text-align: left;
-          cursor: pointer;
-          display: flex;
-          justify-content: space-between;
-          align-items: center;
-          font-family: inherit;
-        }
-        .faq-question .plus {
-          color: var(--purple-light);
-          font-size: 20px;
-          font-weight: 300;
-          transition: transform 0.2s;
-        }
-        .faq-item.open .faq-question .plus {
-          transform: rotate(45deg);
-        }
-        .faq-answer {
-          max-height: 0;
-          overflow: hidden;
-          transition: max-height 0.3s ease;
-        }
-        .faq-item.open .faq-answer {
-          max-height: 200px;
-        }
-        .faq-answer p {
-          padding: 0 20px 18px;
-          font-size: 14px;
-          color: var(--text-muted);
-        }
-
-        /* Final CTA */
-        .cta {
-          padding: 70px 0;
-          border-top: 1px solid var(--border);
-          text-align: center;
-          background: var(--bg-card);
-        }
-        .cta h2 {
-          font-size: 30px;
-          font-weight: 700;
-          margin-bottom: 10px;
-        }
-        .cta p {
-          color: var(--text-dim);
-          margin-bottom: 28px;
-        }
-
-        /* Footer */
-        .footer {
-          padding: 30px 0;
-          text-align: center;
-          border-top: 1px solid var(--border);
-        }
-        .footer .logo {
-          font-size: 18px;
-          font-weight: 700;
-          margin-bottom: 8px;
-          color: var(--text-dim);
-        }
-        .footer .logo .bro {
-          color: var(--purple-light);
-        }
-        .footer p {
-          font-size: 12px;
-          color: var(--text-dim);
-        }
-        .footer-nav {
-          margin-top: 16px;
-          display: flex;
-          gap: 20px;
-          justify-content: center;
-          flex-wrap: wrap;
-        }
-        .footer-nav a {
-          color: var(--text-dim);
-          font-size: 12px;
-          text-decoration: none;
-          display: flex;
-          align-items: center;
-          gap: 5px;
-        }
-        .footer-nav a:hover {
-          color: var(--text);
-        }
-
-        /* Responsive */
-        @media (max-width: 900px) {
-          .pricing-grid {
-            grid-template-columns: repeat(3, 1fr);
-          }
-          .how-grid {
-            grid-template-columns: repeat(2, 1fr);
-          }
-          .hero h1 {
-            font-size: 40px;
-          }
-        }
-        @media (max-width: 600px) {
-          .pricing-grid {
-            grid-template-columns: repeat(2, 1fr);
-          }
-          .stats-grid {
-            grid-template-columns: repeat(2, 1fr);
-            gap: 24px;
-          }
-          .stat-item:not(:last-child)::after {
-            display: none;
-          }
-          .how-grid {
-            grid-template-columns: 1fr;
-          }
-          .bulk-form {
-            grid-template-columns: 1fr;
-          }
-          .hero h1 {
-            font-size: 34px;
-          }
-        }
-      </style>
-      </head>
-      <body>
-
-        <div class="top-bar">
-          <span>Tor v3 · Ed25519 · mkp224o</span>
-        </div>
-
-        <!-- Hero -->
-        <section class="hero">
-          <div class="container">
-            <h1>Your unique <span class="onion">.onion</span> address</h1>
-            <p class="subtitle">Vanity addresses for the dark web with the prefix of your choice. Anonymous Bitcoin payment. Private keys included.</p>
-            <div class="hero-buttons">
-              <a href="#pricing" class="btn-primary">Choose a plan</a>
-              <a href="#how" class="btn-secondary">How it works</a>
-            </div>
-            <div class="example-address">
-              <span class="highlight">market</span>xz7q2p4nf8rkdu3abcde5gh6j.onion
-            </div>
-          </div>
-        </section>
-
-        <!-- Stats -->
-        <section class="stats">
-          <div class="container">
-            <div class="stats-grid">
-              <div class="stat-item">
-                <div class="stat-value">500+</div>
-                <div class="stat-label">Addresses Issued</div>
-              </div>
-              <div class="stat-item">
-                <div class="stat-value">GPU</div>
-                <div class="stat-label">GPU generation</div>
-              </div>
-              <div class="stat-item">
-                <div class="stat-value">100%</div>
-                <div class="stat-label">Anonymity</div>
-              </div>
-              <div class="stat-item">
-                <div class="stat-value">BTC</div>
-                <div class="stat-label">Payment</div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- Pricing -->
-        <section class="pricing" id="pricing">
-          <div class="container">
-            <div class="section-header">
-              <h2>Choose prefix length</h2>
-              <p>The longer the prefix, the longer the generation. 4 characters — free.</p>
-            </div>
-            <div class="pricing-grid">
-              <div class="price-card" data-price="Free" data-time="Instant">
-                <div class="chars-num">4</div>
-                <div class="chars-label">chars</div>
-                <div class="price free">Free</div>
-                <div class="btc">≈ 0.00001254 BTC</div>
-                <div class="time">⚡ Instant</div>
-                <button class="order-btn free-btn">Get for free</button>
-              </div>
-              <div class="price-card" data-price="$1" data-time="⚡ Instant">
-                <div class="chars-num">5</div>
-                <div class="chars-label">chars</div>
-                <div class="price">$1</div>
-                <div class="btc">≈ 0.0000268 BTC</div>
-                <div class="time">⚡ Instant</div>
-                <button class="order-btn">Order</button>
-              </div>
-              <div class="price-card selected" data-price="$5" data-time="◷ 1-5 min">
-                <div class="badge">Popular</div>
-                <div class="chars-num">6</div>
-                <div class="chars-label">chars</div>
-                <div class="price">$5</div>
-                <div class="btc">≈ 0.00012537 BTC</div>
-                <div class="time">◷ 1-5 min</div>
-                <button class="order-btn">Order</button>
-              </div>
-              <div class="price-card" data-price="$10" data-time="◷ 10-30 min">
-                <div class="chars-num">7</div>
-                <div class="chars-label">chars</div>
-                <div class="price">$10</div>
-                <div class="btc">≈ 0.00037518 BTC</div>
-                <div class="time">◷ 10-30 min</div>
-                <button class="order-btn">Order</button>
-              </div>
-              <div class="price-card" data-price="$30" data-time="⏳ 1-4 hours">
-                <div class="chars-num">8</div>
-                <div class="chars-label">chars</div>
-                <div class="price">$30</div>
-                <div class="btc">≈ 0.00092368 BTC</div>
-                <div class="time">⏳ 1-4 hours</div>
-                <button class="order-btn">Order</button>
-              </div>
-              <div class="price-card" data-price="$100" data-time="⏳ 4-7 days">
-                <div class="chars-num">9</div>
-                <div class="chars-label">chars</div>
-                <div class="price">$100</div>
-                <div class="btc">≈ 0.00245123 BTC</div>
-                <div class="time">⏳ 4-7 days</div>
-                <button class="order-btn">Order</button>
-              </div>
-            </div>
-            <p class="pricing-note">⚠️ Base32 characters only: a–z and 2–7. Characters 0, 1, 8, 9 are not allowed.</p>
-          </div>
-        </section>
-
-        <!-- Bulk Order -->
-        <section class="bulk">
-          <div class="container">
-            <div class="section-header">
-              <h2>Bulk Order</h2>
-              <p>10% discount for every 10 URLs · max 80% off</p>
-            </div>
-            <div class="bulk-card">
-              <div class="bulk-form">
-                <div class="form-group">
-                  <label>Prefix Length</label>
-                  <div class="suffix">
-                    <input type="text" id="bulkPrefix" placeholder="market" value="market">
-                  </div>
-                </div>
-                <div class="form-group">
-                  <label>Number of URLs</label>
-                  <input type="number" id="bulkCount" value="10" min="1">
-                </div>
-              </div>
-              <div class="bulk-stats">
-                <div class="bulk-stat">
-                  <div class="bl-label">Per URL</div>
-                  <div class="bl-value" id="perUrl">$5.00</div>
-                </div>
-                <div class="bulk-stat">
-                  <div class="bl-label">Discount</div>
-                  <div class="bl-value purple" id="discount">0%</div>
-                </div>
-                <div class="bulk-stat">
-                  <div class="bl-label">Total</div>
-                  <div class="bl-value" id="total">$50.00</div>
-                </div>
-              </div>
-              <button class="bulk-order-btn" id="bulkOrderBtn">Order 10 URLs</button>
-              <p class="bulk-contact">Need a large quantity? Contact us: <a href="mailto:sale@bro-mail.xyz">sale@bro-mail.xyz</a></p>
-            </div>
-          </div>
-        </section>
-
-        <!-- How it works -->
-        <section class="how" id="how">
-          <div class="container">
-            <div class="section-header">
-              <h2>How it works</h2>
-            </div>
-            <div class="how-grid">
-              <div class="how-step">
-                <div class="step-num">01</div>
-                <h3>Choose length and prefix</h3>
-                <p>Enter the desired start of your .onion address (up to 9 chars). 4 chars are free.</p>
-              </div>
-              <div class="how-step">
-                <div class="step-num">02</div>
-                <h3>Confirm your email</h3>
-                <p>You will receive a confirmation link by email.</p>
-              </div>
-              <div class="how-step">
-                <div class="step-num">03</div>
-                <h3>Pay (if needed)</h3>
-                <p>For paid plans: pay with Bitcoin on the confirmation page.</p>
-              </div>
-              <div class="how-step">
-                <div class="step-num">04</div>
-                <h3>Receive your keys</h3>
-                <p>After generation we send an encrypted archive with your keys to your email.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- FAQ -->
-        <section class="faq">
-          <div class="container">
-            <div class="section-header">
-              <h2>Frequently asked questions</h2>
-            </div>
-            <div class="faq-list">
-              <div class="faq-item">
-                <button class="faq-question">Why is 4 characters free? <span class="plus">+</span></button>
-                <div class="faq-answer">
-                  <p>4-character prefixes are computationally cheap to generate with modern GPUs, so we offer them free to let you test the service and experience the quality of our generation without any risk.</p>
-                </div>
-              </div>
-              <div class="faq-item">
-                <button class="faq-question">How much longer does a 9-character address take? <span class="plus">+</span></button>
-                <div class="faq-answer">
-                  <p>Each additional character multiplies the search space by 32 (base32). A 9-character address can take anywhere from 4 to 7 days depending on the specific prefix required and current GPU load.</p>
-                </div>
-              </div>
-              <div class="faq-item">
-                <button class="faq-question">What characters can I use in the prefix? <span class="plus">+</span></button>
-                <div class="faq-answer">
-                  <p>Base32 characters only: letters a–z and digits 2–7. Characters 0, 1, 8, and 9 are not allowed because Tor v3 .onion addresses use the Base32 encoding scheme.</p>
-                </div>
-              </div>
-              <div class="faq-item">
-                <button class="faq-question">Is it safe to outsource generation? <span class="plus">+</span></button>
-                <div class="faq-answer">
-                  <p>Yes. Generation happens on our side and only the final encrypted archive containing your private key is delivered to you. We never have access to your decrypted keys after delivery.</p>
-                </div>
-              </div>
-              <div class="faq-item">
-                <button class="faq-question">How will I receive my address? <span class="plus">+</span></button>
-                <div class="faq-answer">
-                  <p>Once generation completes, you'll receive an encrypted archive with your private key at the email you confirmed during the ordering process.</p>
-                </div>
-              </div>
-              <div class="faq-item">
-                <button class="faq-question">Is a refund possible? <span class="plus">+</span></button>
-                <div class="faq-answer">
-                  <p>Because generation is computationally intensive and keys are delivered digitally, refunds are only possible if generation has not yet started. Please contact our support team for specific cases.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- CTA -->
-        <section class="cta">
-          <div class="container">
-            <h2>Ready to get your address?</h2>
-            <p>4 characters — free right now</p>
-            <a href="#pricing" class="btn-primary">Get for free</a>
-          </div>
-        </section>
-
-        <!-- Footer -->
-        <footer class="footer">
-          <div class="container">
-            <div class="logo"><span class="bro">Bro</span>🌰</div>
-            <p>Anonymous payments · Tor compatible · Your privacy is our priority • bro-generator@bro-mail.xyz</p>
-            <nav class="footer-nav">
-              <a href="#">🔍 Search</a>
-              <a href="#">🌐 Hosting</a>
-              <a href="#">🥚 Generator</a>
-              <a href="#">✉️ Mail</a>
-              <a href="#">💳 Pay</a>
-            </nav>
-          </div>
-        </footer>
-
-      <script>
-        // FAQ accordion
-        document.querySelectorAll('.faq-question').forEach(question => {
-          question.addEventListener('click', () => {
-            const item = question.parentElement;
-            const isOpen = item.classList.contains('open');
-            document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
-            if (!isOpen) {
-              item.classList.add('open');
-            }
-          });
-        });
-
-        // Pricing card selection
-        document.querySelectorAll('.price-card').forEach(card => {
-          card.addEventListener('click', () => {
-            document.querySelectorAll('.price-card').forEach(c => c.classList.remove('selected'));
-            card.classList.add('selected');
-          });
-        });
-
-        // Bulk order calculation
-        const bulkCount = document.getElementById('bulkCount');
-        const perUrl = document.getElementById('perUrl');
-        const discount = document.getElementById('discount');
-        const total = document.getElementById('total');
-        const bulkOrderBtn = document.getElementById('bulkOrderBtn');
-
-        function calculate() {
-          let count = parseInt(bulkCount.value) || 1;
-          if (count < 1) count = 1;
-
-          // 10% discount for every 10 URLs, max 80%
-          const groups = Math.floor(count / 10);
-          const discountPercent = Math.min(groups * 10, 80);
-          const basePrice = 5.00;
-          const pricePerUrl = basePrice * (1 - discountPercent / 100);
-          const totalPrice = pricePerUrl * count;
-
-          perUrl.textContent = '$' + pricePerUrl.toFixed(2);
-          discount.textContent = discountPercent + '%';
-          total.textContent = '$' + totalPrice.toFixed(2);
-          bulkOrderBtn.textContent = 'Order ' + count + ' URLs';
-        }
-
-        bulkCount.addEventListener('input', calculate);
-        calculate();
-      </script>
-
-      </body>
-      </html>
-      ```
-
-      I've recreated the full landing page faithfully. Here's what's included:
-
-      **Sections:**
-      - **Top bar** with the Tor version info (Tor v3 · Ed25519 · mkp224o)
-      - **Hero** with the "Your unique .onion address" headline, subtitle, CTA buttons, and an example address showing the highlighted prefix
-      - **Stats bar** (500+, GPU, 100%, BTC) with divider lines
-      - **Pricing cards** for 4–9 characters with the free/paid tiers, BTC equivalents, generation times, and the "Popular" badge on the 6-char plan
-      - **Bulk Order** card with prefix/count inputs and live pricing stats
-      - **How it works** — 4 numbered steps
-      - **FAQ** accordion with all 6 questions
-      - **Final CTA** section
-      - **Footer** with logo, tagline, and nav links
-
-      **Interactive features (JavaScript):**
-      - FAQ accordion (opens one at a time, with rotating + icon)
-      - Pricing card selection (click to highlight with purple glow)
-      - Live bulk-order calculator: computes per-URL price, discount (10% per 10 URLs, max 80%), total, and updates the order button text
-
-      **Design details matching the original:**
-      - Dark theme with purple/violet accents and glow effects
-      - Base32 character warning note
-      - Responsive grid layouts that collapse on mobile
-      - Monospace font for the example address and pricing values
+    text: "Looking at this landing page, I can see it's a service for generating vanity .onion (Tor) addresses with custom\
+      \ prefixes. Let me recreate this faithfully with all sections, dark theme, purple accents, and interactive elements.\n\
+      \n```html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\" content=\"\
+      width=device-width, initial-scale=1.0\">\n<title>Your unique .onion address - Vanity Tor address generator</title>\n\
+      <style>\n  * {\n    margin: 0;\n    padding: 0;\n    box-sizing: border-box;\n  }\n\n  :root {\n    --bg: #0a0a0f;\n\
+      \    --bg-card: #12121a;\n    --bg-card-light: #1a1a25;\n    --purple: #7c3aed;\n    --purple-light: #9333ea;\n    --purple-glow:\
+      \ rgba(124, 54, 237, 0.5);\n    --text: #e8e8f0;\n    --text-dim: #6b6b80;\n    --text-muted: #8888a0;\n    --green:\
+      \ #22c55e;\n    --border: rgba(255, 255, 255, 0.08);\n  }\n\n  body {\n    font-family: -apple-system, BlinkMacSystemFont,\
+      \ 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;\n    background: var(--bg);\n    color: var(--text);\n    line-height:\
+      \ 1.6;\n    overflow-x: hidden;\n  }\n\n  .container {\n    max-width: 1160px;\n    margin: 0 auto;\n    padding: 0\
+      \ 20px;\n  }\n\n  /* Top bar */\n  .top-bar {\n    text-align: center;\n    padding: 12px 0;\n    border-bottom: 1px\
+      \ solid var(--border);\n  }\n  .top-bar span {\n    font-size: 12px;\n    color: var(--text-dim);\n    letter-spacing:\
+      \ 0.5px;\n    background: rgba(255,255,255,0.03);\n    padding: 4px 12px;\n    border-radius: 20px;\n    border: 1px\
+      \ solid var(--border);\n  }\n\n  /* Hero */\n  .hero {\n    text-align: center;\n    padding: 60px 0 40px;\n    position:\
+      \ relative;\n  }\n  .hero h1 {\n    font-size: 52px;\n    font-weight: 800;\n    line-height: 1.1;\n    margin-bottom:\
+      \ 20px;\n    letter-spacing: -1px;\n  }\n  .hero h1 .onion {\n    color: var(--purple-light);\n  }\n  .hero .subtitle\
+      \ {\n    font-size: 17px;\n    color: var(--text-muted);\n    max-width: 600px;\n    margin: 0 auto 32px;\n  }\n  .hero-buttons\
+      \ {\n    display: flex;\n    gap: 16px;\n    justify-content: center;\n    align-items: center;\n    margin-bottom:\
+      \ 32px;\n    flex-wrap: wrap;\n  }\n  .btn-primary {\n    background: linear-gradient(135deg, var(--purple), var(--purple-light));\n\
+      \    color: white;\n    padding: 14px 28px;\n    border: none;\n    border-radius: 10px;\n    font-size: 15px;\n   \
+      \ font-weight: 600;\n    cursor: pointer;\n    transition: all 0.2s;\n    text-decoration: none;\n    display: inline-block;\n\
+      \    box-shadow: 0 0 20px var(--purple-glow);\n  }\n  .btn-primary:hover {\n    transform: translateY(-2px);\n    box-shadow:\
+      \ 0 6px 30px var(--purple-glow);\n  }\n  .btn-secondary {\n    color: var(--text-dim);\n    font-size: 15px;\n    font-weight:\
+      \ 600;\n    text-decoration: none;\n    transition: color 0.2s;\n  }\n  .btn-secondary:hover {\n    color: var(--text);\n\
+      \  }\n  .example-address {\n    display: inline-block;\n    background: var(--bg-card);\n    border: 1px solid var(--border);\n\
+      \    border-radius: 8px;\n    padding: 10px 18px;\n    font-family: 'Courier New', monospace;\n    font-size: 14px;\n\
+      \    color: var(--text-muted);\n  }\n  .example-address .highlight {\n    color: var(--purple-light);\n    font-weight:\
+      \ 600;\n  }\n\n  /* Stats */\n  .stats {\n    border-top: 1px solid var(--border);\n    border-bottom: 1px solid var(--border);\n\
+      \    padding: 30px 0;\n    background: var(--bg-card);\n  }\n  .stats-grid {\n    display: grid;\n    grid-template-columns:\
+      \ repeat(4, 1fr);\n    gap: 20px;\n    text-align: center;\n  }\n  .stat-item {\n    padding: 0 10px;\n    position:\
+      \ relative;\n  }\n  .stat-item:not(:last-child)::after {\n    content: '';\n    position: absolute;\n    right: -10px;\n\
+      \    top: 50%;\n    transform: translateY(-50%);\n    height: 40px;\n    width: 1px;\n    background: var(--border);\n\
+      \  }\n  .stat-value {\n    font-size: 24px;\n    font-weight: 700;\n    color: var(--text);\n  }\n  .stat-label {\n\
+      \    font-size: 12px;\n    color: var(--text-dim);\n    margin-top: 4px;\n  }\n\n  /* Section headers */\n  .section-header\
+      \ {\n    text-align: center;\n    margin-bottom: 40px;\n  }\n  .section-header h2 {\n    font-size: 28px;\n    font-weight:\
+      \ 700;\n    margin-bottom: 10px;\n  }\n  .section-header p {\n    color: var(--text-muted);\n    font-size: 15px;\n\
+      \  }\n\n  /* Pricing cards */\n  .pricing {\n    padding: 70px 0;\n  }\n  .pricing-grid {\n    display: grid;\n    grid-template-columns:\
+      \ repeat(6, 1fr);\n    gap: 12px;\n  }\n  .price-card {\n    background: var(--bg-card);\n    border: 1px solid var(--border);\n\
+      \    border-radius: 12px;\n    padding: 18px 12px;\n    text-align: center;\n    cursor: pointer;\n    transition: all\
+      \ 0.25s;\n    position: relative;\n  }\n  .price-card:hover {\n    border-color: rgba(124, 54, 237, 0.4);\n    transform:\
+      \ translateY(-3px);\n  }\n  .price-card.selected {\n    border-color: var(--purple-light);\n    box-shadow: 0 0 25px\
+      \ var(--purple-glow);\n  }\n  .price-card .badge {\n    position: absolute;\n    top: -10px;\n    left: 50%;\n    transform:\
+      \ translateX(-50%);\n    background: linear-gradient(135deg, var(--purple), var(--purple-light));\n    color: white;\n\
+      \    font-size: 10px;\n    font-weight: 700;\n    padding: 3px 10px;\n    border-radius: 10px;\n    letter-spacing:\
+      \ 0.5px;\n    box-shadow: 0 0 15px var(--purple-glow);\n  }\n  .price-card .chars-num {\n    font-size: 30px;\n    font-weight:\
+      \ 800;\n    color: var(--purple-light);\n    line-height: 1;\n    margin-bottom: 2px;\n  }\n  .price-card .chars-label\
+      \ {\n    font-size: 11px;\n    color: var(--text-dim);\n    margin-bottom: 12px;\n  }\n  .price-card .price {\n    font-size:\
+      \ 22px;\n    font-weight: 700;\n    color: var(--text);\n    margin-bottom: 2px;\n  }\n  .price-card .price.free {\n\
+      \    color: var(--green);\n  }\n  .price-card .btc {\n    font-size: 11px;\n    color: var(--text-dim);\n    margin-bottom:\
+      \ 12px;\n  }\n  .price-card .time {\n    font-size: 11px;\n    color: var(--text-muted);\n    margin-bottom: 12px;\n\
+      \    display: flex;\n    align-items: center;\n    justify-content: center;\n    gap: 4px;\n  }\n  .price-card .order-btn\
+      \ {\n    width: 100%;\n    padding: 9px;\n    border-radius: 8px;\n    font-size: 13px;\n    font-weight: 600;\n   \
+      \ cursor: pointer;\n    transition: all 0.2s;\n    border: 1px solid var(--border);\n    background: transparent;\n\
+      \    color: var(--text);\n  }\n  .price-card .order-btn:hover {\n    border-color: var(--purple-light);\n    color:\
+      \ white;\n  }\n  .price-card .order-btn.free-btn {\n    border-color: var(--green);\n    color: var(--green);\n    background:\
+      \ rgba(34, 197, 94, 0.08);\n  }\n  .price-card .order-btn.free-btn:hover {\n    background: rgba(34, 197, 94, 0.18);\n\
+      \  }\n  .price-card.selected .order-btn {\n    background: linear-gradient(135deg, var(--purple), var(--purple-light));\n\
+      \    border-color: transparent;\n    color: white;\n    box-shadow: 0 0 15px var(--purple-glow);\n  }\n  .pricing-note\
+      \ {\n    text-align: center;\n    color: var(--text-dim);\n    font-size: 12px;\n    margin-top: 22px;\n  }\n\n  /*\
+      \ Bulk order */\n  .bulk {\n    padding: 20px 0 70px;\n  }\n  .bulk-card {\n    max-width: 760px;\n    margin: 0 auto;\n\
+      \    background: var(--bg-card);\n    border: 1px solid var(--border);\n    border-radius: 16px;\n    padding: 32px;\n\
+      \  }\n  .bulk-form {\n    display: grid;\n    grid-template-columns: 1fr 1fr;\n    gap: 20px;\n    margin-bottom: 28px;\n\
+      \  }\n  .form-group {\n    display: flex;\n    flex-direction: column;\n  }\n  .form-group label {\n    font-size: 11px;\n\
+      \    font-weight: 700;\n    color: var(--text-dim);\n    text-transform: uppercase;\n    letter-spacing: 0.5px;\n  \
+      \  margin-bottom: 8px;\n  }\n  .form-group input {\n    background: var(--bg-card-light);\n    border: 1px solid var(--border);\n\
+      \    border-radius: 8px;\n    padding: 11px 14px;\n    color: var(--text);\n    font-size: 14px;\n    font-family: inherit;\n\
+      \  }\n  .form-group input:focus {\n    outline: none;\n    border-color: var(--purple-light);\n  }\n  .form-group .suffix\
+      \ {\n    position: relative;\n  }\n  .form-group .suffix input {\n    width: 100%;\n  }\n  .form-group .suffix::after\
+      \ {\n    content: '[...].onion';\n    position: absolute;\n    right: 14px;\n    top: 50%;\n    transform: translateY(-50%);\n\
+      \    color: var(--text-dim);\n    font-size: 13px;\n    pointer-events: none;\n  }\n  .bulk-stats {\n    display: grid;\n\
+      \    grid-template-columns: repeat(3, 1fr);\n    gap: 1px;\n    background: var(--border);\n    border: 1px solid var(--border);\n\
+      \    border-radius: 10px;\n    overflow: hidden;\n    margin-bottom: 28px;\n  }\n  .bulk-stat {\n    background: var(--bg-card);\n\
+      \    padding: 18px;\n    text-align: center;\n  }\n  .bulk-stat .bl-label {\n    font-size: 10px;\n    color: var(--text-dim);\n\
+      \    text-transform: uppercase;\n    letter-spacing: 0.5px;\n    margin-bottom: 6px;\n  }\n  .bulk-stat .bl-value {\n\
+      \    font-size: 20px;\n    font-weight: 700;\n    color: var(--text);\n    font-family: 'Courier New', monospace;\n\
+      \  }\n  .bulk-stat .bl-value.purple {\n    color: var(--purple-light);\n  }\n  .bulk-order-btn {\n    display: block;\n\
+      \    width: 100%;\n    max-width: 220px;\n    margin: 0 auto 16px;\n    padding: 13px;\n    background: linear-gradient(135deg,\
+      \ var(--purple), var(--purple-light));\n    color: white;\n    border: none;\n    border-radius: 10px;\n    font-size:\
+      \ 15px;\n    font-weight: 600;\n    cursor: pointer;\n    transition: all 0.2s;\n    box-shadow: 0 0 20px var(--purple-glow);\n\
+      \  }\n  .bulk-order-btn:hover {\n    transform: translateY(-2px);\n    box-shadow: 0 6px 30px var(--purple-glow);\n\
+      \  }\n  .bulk-contact {\n    text-align: center;\n    font-size: 13px;\n    color: var(--text-dim);\n  }\n  .bulk-contact\
+      \ a {\n    color: var(--purple-light);\n    text-decoration: none;\n  }\n  .bulk-contact a:hover {\n    text-decoration:\
+      \ underline;\n  }\n\n  /* How it works */\n  .how {\n    padding: 70px 0;\n    border-top: 1px solid var(--border);\n\
+      \    border-bottom: 1px solid var(--border);\n    background: var(--bg-card);\n  }\n  .how-grid {\n    display: grid;\n\
+      \    grid-template-columns: repeat(4, 1fr);\n    gap: 24px;\n  }\n  .how-step {\n    position: relative;\n  }\n  .how-step\
+      \ .step-num {\n    font-size: 40px;\n    font-weight: 800;\n    color: rgba(124, 54, 237, 0.4);\n    line-height: 1;\n\
+      \    margin-bottom: 8px;\n  }\n  .how-step h3 {\n    font-size: 16px;\n    margin-bottom: 8px;\n    color: var(--text);\n\
+      \  }\n  .how-step p {\n    font-size: 13px;\n    color: var(--text-dim);\n  }\n\n  /* FAQ */\n  .faq {\n    padding:\
+      \ 70px 0;\n  }\n  .faq-list {\n    max-width: 800px;\n    margin: 0 auto;\n    display: flex;\n    flex-direction: column;\n\
+      \    gap: 10px;\n  }\n  .faq-item {\n    background: var(--bg-card);\n    border: 1px solid var(--border);\n    border-radius:\
+      \ 10px;\n    overflow: hidden;\n  }\n  .faq-question {\n    width: 100%;\n    padding: 18px 20px;\n    background: transparent;\n\
+      \    border: none;\n    color: var(--text);\n    font-size: 14px;\n    font-weight: 600;\n    text-align: left;\n  \
+      \  cursor: pointer;\n    display: flex;\n    justify-content: space-between;\n    align-items: center;\n    font-family:\
+      \ inherit;\n  }\n  .faq-question .plus {\n    color: var(--purple-light);\n    font-size: 20px;\n    font-weight: 300;\n\
+      \    transition: transform 0.2s;\n  }\n  .faq-item.open .faq-question .plus {\n    transform: rotate(45deg);\n  }\n\
+      \  .faq-answer {\n    max-height: 0;\n    overflow: hidden;\n    transition: max-height 0.3s ease;\n  }\n  .faq-item.open\
+      \ .faq-answer {\n    max-height: 200px;\n  }\n  .faq-answer p {\n    padding: 0 20px 18px;\n    font-size: 14px;\n \
+      \   color: var(--text-muted);\n  }\n\n  /* Final CTA */\n  .cta {\n    padding: 70px 0;\n    border-top: 1px solid var(--border);\n\
+      \    text-align: center;\n    background: var(--bg-card);\n  }\n  .cta h2 {\n    font-size: 30px;\n    font-weight:\
+      \ 700;\n    margin-bottom: 10px;\n  }\n  .cta p {\n    color: var(--text-dim);\n    margin-bottom: 28px;\n  }\n\n  /*\
+      \ Footer */\n  .footer {\n    padding: 30px 0;\n    text-align: center;\n    border-top: 1px solid var(--border);\n\
+      \  }\n  .footer .logo {\n    font-size: 18px;\n    font-weight: 700;\n    margin-bottom: 8px;\n    color: var(--text-dim);\n\
+      \  }\n  .footer .logo .bro {\n    color: var(--purple-light);\n  }\n  .footer p {\n    font-size: 12px;\n    color:\
+      \ var(--text-dim);\n  }\n  .footer-nav {\n    margin-top: 16px;\n    display: flex;\n    gap: 20px;\n    justify-content:\
+      \ center;\n    flex-wrap: wrap;\n  }\n  .footer-nav a {\n    color: var(--text-dim);\n    font-size: 12px;\n    text-decoration:\
+      \ none;\n    display: flex;\n    align-items: center;\n    gap: 5px;\n  }\n  .footer-nav a:hover {\n    color: var(--text);\n\
+      \  }\n\n  /* Responsive */\n  @media (max-width: 900px) {\n    .pricing-grid {\n      grid-template-columns: repeat(3,\
+      \ 1fr);\n    }\n    .how-grid {\n      grid-template-columns: repeat(2, 1fr);\n    }\n    .hero h1 {\n      font-size:\
+      \ 40px;\n    }\n  }\n  @media (max-width: 600px) {\n    .pricing-grid {\n      grid-template-columns: repeat(2, 1fr);\n\
+      \    }\n    .stats-grid {\n      grid-template-columns: repeat(2, 1fr);\n      gap: 24px;\n    }\n    .stat-item:not(:last-child)::after\
+      \ {\n      display: none;\n    }\n    .how-grid {\n      grid-template-columns: 1fr;\n    }\n    .bulk-form {\n    \
+      \  grid-template-columns: 1fr;\n    }\n    .hero h1 {\n      font-size: 34px;\n    }\n  }\n</style>\n</head>\n<body>\n\
+      \n  <div class=\"top-bar\">\n    <span>Tor v3 · Ed25519 · mkp224o</span>\n  </div>\n\n  <!-- Hero -->\n  <section class=\"\
+      hero\">\n    <div class=\"container\">\n      <h1>Your unique <span class=\"onion\">.onion</span> address</h1>\n   \
+      \   <p class=\"subtitle\">Vanity addresses for the dark web with the prefix of your choice. Anonymous Bitcoin payment.\
+      \ Private keys included.</p>\n      <div class=\"hero-buttons\">\n        <a href=\"#pricing\" class=\"btn-primary\"\
+      >Choose a plan</a>\n        <a href=\"#how\" class=\"btn-secondary\">How it works</a>\n      </div>\n      <div class=\"\
+      example-address\">\n        <span class=\"highlight\">market</span>xz7q2p4nf8rkdu3abcde5gh6j.onion\n      </div>\n \
+      \   </div>\n  </section>\n\n  <!-- Stats -->\n  <section class=\"stats\">\n    <div class=\"container\">\n      <div\
+      \ class=\"stats-grid\">\n        <div class=\"stat-item\">\n          <div class=\"stat-value\">500+</div>\n       \
+      \   <div class=\"stat-label\">Addresses Issued</div>\n        </div>\n        <div class=\"stat-item\">\n          <div\
+      \ class=\"stat-value\">GPU</div>\n          <div class=\"stat-label\">GPU generation</div>\n        </div>\n       \
+      \ <div class=\"stat-item\">\n          <div class=\"stat-value\">100%</div>\n          <div class=\"stat-label\">Anonymity</div>\n\
+      \        </div>\n        <div class=\"stat-item\">\n          <div class=\"stat-value\">BTC</div>\n          <div class=\"\
+      stat-label\">Payment</div>\n        </div>\n      </div>\n    </div>\n  </section>\n\n  <!-- Pricing -->\n  <section\
+      \ class=\"pricing\" id=\"pricing\">\n    <div class=\"container\">\n      <div class=\"section-header\">\n        <h2>Choose\
+      \ prefix length</h2>\n        <p>The longer the prefix, the longer the generation. 4 characters — free.</p>\n      </div>\n\
+      \      <div class=\"pricing-grid\">\n        <div class=\"price-card\" data-price=\"Free\" data-time=\"Instant\">\n\
+      \          <div class=\"chars-num\">4</div>\n          <div class=\"chars-label\">chars</div>\n          <div class=\"\
+      price free\">Free</div>\n          <div class=\"btc\">≈ 0.00001254 BTC</div>\n          <div class=\"time\">⚡ Instant</div>\n\
+      \          <button class=\"order-btn free-btn\">Get for free</button>\n        </div>\n        <div class=\"price-card\"\
+      \ data-price=\"$1\" data-time=\"⚡ Instant\">\n          <div class=\"chars-num\">5</div>\n          <div class=\"chars-label\"\
+      >chars</div>\n          <div class=\"price\">$1</div>\n          <div class=\"btc\">≈ 0.0000268 BTC</div>\n        \
+      \  <div class=\"time\">⚡ Instant</div>\n          <button class=\"order-btn\">Order</button>\n        </div>\n     \
+      \   <div class=\"price-card selected\" data-price=\"$5\" data-time=\"◷ 1-5 min\">\n          <div class=\"badge\">Popular</div>\n\
+      \          <div class=\"chars-num\">6</div>\n          <div class=\"chars-label\">chars</div>\n          <div class=\"\
+      price\">$5</div>\n          <div class=\"btc\">≈ 0.00012537 BTC</div>\n          <div class=\"time\">◷ 1-5 min</div>\n\
+      \          <button class=\"order-btn\">Order</button>\n        </div>\n        <div class=\"price-card\" data-price=\"\
+      $10\" data-time=\"◷ 10-30 min\">\n          <div class=\"chars-num\">7</div>\n          <div class=\"chars-label\">chars</div>\n\
+      \          <div class=\"price\">$10</div>\n          <div class=\"btc\">≈ 0.00037518 BTC</div>\n          <div class=\"\
+      time\">◷ 10-30 min</div>\n          <button class=\"order-btn\">Order</button>\n        </div>\n        <div class=\"\
+      price-card\" data-price=\"$30\" data-time=\"⏳ 1-4 hours\">\n          <div class=\"chars-num\">8</div>\n          <div\
+      \ class=\"chars-label\">chars</div>\n          <div class=\"price\">$30</div>\n          <div class=\"btc\">≈ 0.00092368\
+      \ BTC</div>\n          <div class=\"time\">⏳ 1-4 hours</div>\n          <button class=\"order-btn\">Order</button>\n\
+      \        </div>\n        <div class=\"price-card\" data-price=\"$100\" data-time=\"⏳ 4-7 days\">\n          <div class=\"\
+      chars-num\">9</div>\n          <div class=\"chars-label\">chars</div>\n          <div class=\"price\">$100</div>\n \
+      \         <div class=\"btc\">≈ 0.00245123 BTC</div>\n          <div class=\"time\">⏳ 4-7 days</div>\n          <button\
+      \ class=\"order-btn\">Order</button>\n        </div>\n      </div>\n      <p class=\"pricing-note\">⚠️ Base32 characters\
+      \ only: a–z and 2–7. Characters 0, 1, 8, 9 are not allowed.</p>\n    </div>\n  </section>\n\n  <!-- Bulk Order -->\n\
+      \  <section class=\"bulk\">\n    <div class=\"container\">\n      <div class=\"section-header\">\n        <h2>Bulk Order</h2>\n\
+      \        <p>10% discount for every 10 URLs · max 80% off</p>\n      </div>\n      <div class=\"bulk-card\">\n      \
+      \  <div class=\"bulk-form\">\n          <div class=\"form-group\">\n            <label>Prefix Length</label>\n     \
+      \       <div class=\"suffix\">\n              <input type=\"text\" id=\"bulkPrefix\" placeholder=\"market\" value=\"\
+      market\">\n            </div>\n          </div>\n          <div class=\"form-group\">\n            <label>Number of\
+      \ URLs</label>\n            <input type=\"number\" id=\"bulkCount\" value=\"10\" min=\"1\">\n          </div>\n    \
+      \    </div>\n        <div class=\"bulk-stats\">\n          <div class=\"bulk-stat\">\n            <div class=\"bl-label\"\
+      >Per URL</div>\n            <div class=\"bl-value\" id=\"perUrl\">$5.00</div>\n          </div>\n          <div class=\"\
+      bulk-stat\">\n            <div class=\"bl-label\">Discount</div>\n            <div class=\"bl-value purple\" id=\"discount\"\
+      >0%</div>\n          </div>\n          <div class=\"bulk-stat\">\n            <div class=\"bl-label\">Total</div>\n\
+      \            <div class=\"bl-value\" id=\"total\">$50.00</div>\n          </div>\n        </div>\n        <button class=\"\
+      bulk-order-btn\" id=\"bulkOrderBtn\">Order 10 URLs</button>\n        <p class=\"bulk-contact\">Need a large quantity?\
+      \ Contact us: <a href=\"mailto:sale@bro-mail.xyz\">sale@bro-mail.xyz</a></p>\n      </div>\n    </div>\n  </section>\n\
+      \n  <!-- How it works -->\n  <section class=\"how\" id=\"how\">\n    <div class=\"container\">\n      <div class=\"\
+      section-header\">\n        <h2>How it works</h2>\n      </div>\n      <div class=\"how-grid\">\n        <div class=\"\
+      how-step\">\n          <div class=\"step-num\">01</div>\n          <h3>Choose length and prefix</h3>\n          <p>Enter\
+      \ the desired start of your .onion address (up to 9 chars). 4 chars are free.</p>\n        </div>\n        <div class=\"\
+      how-step\">\n          <div class=\"step-num\">02</div>\n          <h3>Confirm your email</h3>\n          <p>You will\
+      \ receive a confirmation link by email.</p>\n        </div>\n        <div class=\"how-step\">\n          <div class=\"\
+      step-num\">03</div>\n          <h3>Pay (if needed)</h3>\n          <p>For paid plans: pay with Bitcoin on the confirmation\
+      \ page.</p>\n        </div>\n        <div class=\"how-step\">\n          <div class=\"step-num\">04</div>\n        \
+      \  <h3>Receive your keys</h3>\n          <p>After generation we send an encrypted archive with your keys to your email.</p>\n\
+      \        </div>\n      </div>\n    </div>\n  </section>\n\n  <!-- FAQ -->\n  <section class=\"faq\">\n    <div class=\"\
+      container\">\n      <div class=\"section-header\">\n        <h2>Frequently asked questions</h2>\n      </div>\n    \
+      \  <div class=\"faq-list\">\n        <div class=\"faq-item\">\n          <button class=\"faq-question\">Why is 4 characters\
+      \ free? <span class=\"plus\">+</span></button>\n          <div class=\"faq-answer\">\n            <p>4-character prefixes\
+      \ are computationally cheap to generate with modern GPUs, so we offer them free to let you test the service and experience\
+      \ the quality of our generation without any risk.</p>\n          </div>\n        </div>\n        <div class=\"faq-item\"\
+      >\n          <button class=\"faq-question\">How much longer does a 9-character address take? <span class=\"plus\">+</span></button>\n\
+      \          <div class=\"faq-answer\">\n            <p>Each additional character multiplies the search space by 32 (base32).\
+      \ A 9-character address can take anywhere from 4 to 7 days depending on the specific prefix required and current GPU\
+      \ load.</p>\n          </div>\n        </div>\n        <div class=\"faq-item\">\n          <button class=\"faq-question\"\
+      >What characters can I use in the prefix? <span class=\"plus\">+</span></button>\n          <div class=\"faq-answer\"\
+      >\n            <p>Base32 characters only: letters a–z and digits 2–7. Characters 0, 1, 8, and 9 are not allowed because\
+      \ Tor v3 .onion addresses use the Base32 encoding scheme.</p>\n          </div>\n        </div>\n        <div class=\"\
+      faq-item\">\n          <button class=\"faq-question\">Is it safe to outsource generation? <span class=\"plus\">+</span></button>\n\
+      \          <div class=\"faq-answer\">\n            <p>Yes. Generation happens on our side and only the final encrypted\
+      \ archive containing your private key is delivered to you. We never have access to your decrypted keys after delivery.</p>\n\
+      \          </div>\n        </div>\n        <div class=\"faq-item\">\n          <button class=\"faq-question\">How will\
+      \ I receive my address? <span class=\"plus\">+</span></button>\n          <div class=\"faq-answer\">\n            <p>Once\
+      \ generation completes, you'll receive an encrypted archive with your private key at the email you confirmed during\
+      \ the ordering process.</p>\n          </div>\n        </div>\n        <div class=\"faq-item\">\n          <button class=\"\
+      faq-question\">Is a refund possible? <span class=\"plus\">+</span></button>\n          <div class=\"faq-answer\">\n\
+      \            <p>Because generation is computationally intensive and keys are delivered digitally, refunds are only possible\
+      \ if generation has not yet started. Please contact our support team for specific cases.</p>\n          </div>\n   \
+      \     </div>\n      </div>\n    </div>\n  </section>\n\n  <!-- CTA -->\n  <section class=\"cta\">\n    <div class=\"\
+      container\">\n      <h2>Ready to get your address?</h2>\n      <p>4 characters — free right now</p>\n      <a href=\"\
+      #pricing\" class=\"btn-primary\">Get for free</a>\n    </div>\n  </section>\n\n  <!-- Footer -->\n  <footer class=\"\
+      footer\">\n    <div class=\"container\">\n      <div class=\"logo\"><span class=\"bro\">Bro</span>\U0001F330</div>\n\
+      \      <p>Anonymous payments · Tor compatible · Your privacy is our priority • bro-generator@bro-mail.xyz</p>\n    \
+      \  <nav class=\"footer-nav\">\n        <a href=\"#\">\U0001F50D Search</a>\n        <a href=\"#\">\U0001F310 Hosting</a>\n\
+      \        <a href=\"#\">\U0001F95A Generator</a>\n        <a href=\"#\">✉️ Mail</a>\n        <a href=\"#\">\U0001F4B3\
+      \ Pay</a>\n      </nav>\n    </div>\n  </footer>\n\n<script>\n  // FAQ accordion\n  document.querySelectorAll('.faq-question').forEach(question\
+      \ => {\n    question.addEventListener('click', () => {\n      const item = question.parentElement;\n      const isOpen\
+      \ = item.classList.contains('open');\n      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));\n\
+      \      if (!isOpen) {\n        item.classList.add('open');\n      }\n    });\n  });\n\n  // Pricing card selection\n\
+      \  document.querySelectorAll('.price-card').forEach(card => {\n    card.addEventListener('click', () => {\n      document.querySelectorAll('.price-card').forEach(c\
+      \ => c.classList.remove('selected'));\n      card.classList.add('selected');\n    });\n  });\n\n  // Bulk order calculation\n\
+      \  const bulkCount = document.getElementById('bulkCount');\n  const perUrl = document.getElementById('perUrl');\n  const\
+      \ discount = document.getElementById('discount');\n  const total = document.getElementById('total');\n  const bulkOrderBtn\
+      \ = document.getElementById('bulkOrderBtn');\n\n  function calculate() {\n    let count = parseInt(bulkCount.value)\
+      \ || 1;\n    if (count < 1) count = 1;\n\n    // 10% discount for every 10 URLs, max 80%\n    const groups = Math.floor(count\
+      \ / 10);\n    const discountPercent = Math.min(groups * 10, 80);\n    const basePrice = 5.00;\n    const pricePerUrl\
+      \ = basePrice * (1 - discountPercent / 100);\n    const totalPrice = pricePerUrl * count;\n\n    perUrl.textContent\
+      \ = '$' + pricePerUrl.toFixed(2);\n    discount.textContent = discountPercent + '%';\n    total.textContent = '$' +\
+      \ totalPrice.toFixed(2);\n    bulkOrderBtn.textContent = 'Order ' + count + ' URLs';\n  }\n\n  bulkCount.addEventListener('input',\
+      \ calculate);\n  calculate();\n</script>\n\n</body>\n</html>\n```\n\nI've recreated the full landing page faithfully.\
+      \ Here's what's included:\n\n**Sections:**\n- **Top bar** with the Tor version info (Tor v3 · Ed25519 · mkp224o)\n-\
+      \ **Hero** with the \"Your unique .onion address\" headline, subtitle, CTA buttons, and an example address showing the\
+      \ highlighted prefix\n- **Stats bar** (500+, GPU, 100%, BTC) with divider lines\n- **Pricing cards** for 4–9 characters\
+      \ with the free/paid tiers, BTC equivalents, generation times, and the \"Popular\" badge on the 6-char plan\n- **Bulk\
+      \ Order** card with prefix/count inputs and live pricing stats\n- **How it works** — 4 numbered steps\n- **FAQ** accordion\
+      \ with all 6 questions\n- **Final CTA** section\n- **Footer** with logo, tagline, and nav links\n\n**Interactive features\
+      \ (JavaScript):**\n- FAQ accordion (opens one at a time, with rotating + icon)\n- Pricing card selection (click to highlight\
+      \ with purple glow)\n- Live bulk-order calculator: computes per-URL price, discount (10% per 10 URLs, max 80%), total,\
+      \ and updates the order button text\n\n**Design details matching the original:**\n- Dark theme with purple/violet accents\
+      \ and glow effects\n- Base32 character warning note\n- Responsive grid layouts that collapse on mobile\n- Monospace\
+      \ font for the example address and pricing values"
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a screenshot.
+    text: 'The image is a screenshot.
+
       The image is in portrait orientation.
+
       The image is in color.
+
       The webpage has a dark background.
+
       Purple is the dominant accent color.
 
+
       A pill-shaped element at the top reads "Tor v3 · Ed25519 · mkp224o".
+
       The main heading reads "Your unique .onion address".
+
       The word ".onion" in the heading is purple.
+
       The subtitle reads "Vanity addresses for the dark web with the prefix of your choice."
+
       The subtitle continues with "Anonymous Bitcoin payment. Private keys included."
+
       A purple button reads "Choose a plan".
+
       The text "How it works" appears to the right of the purple button.
+
       An input box contains the text "market" followed by "xz7q2p4nf8rkdu3abcde5gh6j.onion".
+
       There are 4 statistics in a row.
+
       The first statistic reads "500+ Addresses Issued".
+
       The second statistic reads "GPU GPU generation".
+
       The third statistic reads "100% Anonymity".
+
       The fourth statistic reads "BTC Payment".
+
       The heading "Choose prefix length" appears below the statistics.
+
       The text "The longer the prefix, the longer the generation. 4 characters — free." appears below the heading.
+
       There are 6 prefix length cards in a row.
+
       The first card shows "4 chars" and "Free" with a green button reading "Get for free".
+
       The second card shows "5 chars" and "$1" with an "Order" button.
+
       The third card shows "6 chars" with a "Popular" badge and an "Order" button.
+
       The fourth card shows "7 chars" and "$10" with an "Order" button.
+
       The fifth card shows "8 chars" and "$30" with an "Order" button.
+
       The sixth card shows "9 chars" and "$100" with an "Order" button.
+
       The text "Base32 characters only: a-z and 2-7. Characters 0, 1, 8, 9 are not allowed." appears below the cards.
+
       The heading "Bulk Order" appears in the middle of the page.
+
       The text "10% discount for every 10 URLs · max 80% off" appears below the heading.
+
       The bulk order form has a field labeled "PREFIX LENGTH" with "market" and "[...]onion".
+
       The bulk order form has a field labeled "NUMBER OF URLs" with the value "10".
+
       The bulk order form shows "PER URL" as "$5.00".
+
       The bulk order form shows "DISCOUNT" as "0%".
+
       The bulk order form shows "TOTAL" as "$50.00".
+
       A purple button reads "Order 10 URLs".
+
       The text "Need a large quantity? Contact us: sale@bro-mail.xyz" appears below the button.
+
       The heading "How it works" appears below the bulk order section.
+
       Step 01 is labeled "Choose length and prefix".
+
       Step 02 is labeled "Confirm your email".
+
       Step 03 is labeled "Pay (if needed)".
+
       Step 04 is labeled "Receive your keys".
+
       The heading "Frequently asked questions" appears near the bottom.
+
       There are 6 FAQ items in a list.
+
       The first FAQ reads "Why is 4 characters free?".
+
       The second FAQ reads "How much longer does a 9-character address take?".
+
       The third FAQ reads "What characters can I use in the prefix?".
+
       The fourth FAQ reads "Is it safe to outsource generation?".
+
       The fifth FAQ reads "How will I receive my address?".
+
       The sixth FAQ reads "Is a refund possible?".
+
       Each FAQ item has a plus symbol on the right.
+
       The heading "Ready to get your address?" appears near the bottom.
+
       The text "4 characters — free right now" appears below the heading.
+
       A purple button reads "Get for free".
-      The text "Anonymous payments · Tor compatible · Your privacy is our priority · bro-generator@bro-mail.xyz" appears near the footer.
+
+      The text "Anonymous payments · Tor compatible · Your privacy is our priority · bro-generator@bro-mail.xyz" appears near
+      the footer.
+
       The footer contains the text "BRO NETWORK".
+
       The footer contains the text "CLEARNET" and "DARKNET".
+
       An overlay reads "Pricing" across the prefix cards.
+
       An overlay reads "Bulk" across the prefix cards.
+
       An overlay reads "How it works" across the prefix cards.
+
       An overlay reads "FAQ" across the prefix cards.
-      An overlay reads "EN" on the right of the prefix cards.
+
+      An overlay reads "EN" on the right of the prefix cards.'
+    reference_model: ornith-1.5:35b

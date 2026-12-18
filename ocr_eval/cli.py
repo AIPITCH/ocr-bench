@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import sys
 from pathlib import Path
@@ -77,7 +78,7 @@ def _metric_setup(args) -> tuple[list, Normalization]:
 
 # --------------------------------------------------------------------------- commands
 def cmd_evaluate(args) -> int:
-    from .engine import Settings, evaluate
+    from .engine import Settings, evaluate, merge_evaluation
     from .render import write_all
 
     _load_plugins(args)
@@ -97,6 +98,25 @@ def cmd_evaluate(args) -> int:
     sys.stderr.write("####\nRun report(s): {}\nGround truth: {}\nMetrics: {}\n####\n".format(
         ", ".join(args.result_file), f"{len(gt.sources)} files, {len(gt.images)} images, {len(gt.raw_entries)} entries",
         ", ".join(m.name for m in metrics)))
+    target = None
+    if args.target:
+        if not (args.add_new or args.update_existing):
+            raise ValueError("--target requires --add-new and/or --update-existing")
+        if args.name or args.output or len(reports) != 1 or args.target.suffix != ".json":
+            raise ValueError("use --target FILE.json with one run report and without -o or -n")
+        target = json.loads(args.target.read_text(encoding="utf-8"))
+        if not isinstance(target, dict) or target.get("tool", {}).get("name") != "ocr-eval":
+            raise ValueError("--target must be an existing evaluation JSON report")
+        if target["inputs"]["ground_truth"]["sha256"] != gt.sha256:
+            raise ValueError("ground truth differs from --target")
+        existing = {(s["model"], s["prompt"], s["file"], s["iteration"]) for s in target["samples"]}
+        incoming = {(r.model, r.prompt, r.file, r.iteration) for r in reports[0].results}
+        if not args.add_new:
+            settings.sample_keys = incoming & existing
+        elif not args.update_existing:
+            settings.sample_keys = incoming - existing
+    elif args.add_new or args.update_existing:
+        raise ValueError("--add-new and --update-existing require --target FILE.json")
     data = evaluate(reports, gt, metrics, settings)
     if not data["samples"]:
         c = data["counts"]
@@ -104,7 +124,14 @@ def cmd_evaluate(args) -> int:
                          "{} with draft references only, {} with a changed image.\n".format(
                              c.get("no_ground_truth", 0), c.get("draft_only", 0), c.get("hash_mismatch", 0)))
     stem = args.name or "{}_comparison{}".format("+".join(r.run_id for r in reports), "_dry_run" if args.dry_run else "")
-    paths = write_all(data, Path(args.output), stem)
+    if target is not None:
+        if not data["samples"]:
+            sys.stderr.write("No matching samples; target unchanged.\n")
+            return 0
+        merge_evaluation(target, data, gt, reports, settings)
+        paths = write_all(data, args.target.parent, args.target.stem)
+    else:
+        paths = write_all(data, Path(args.output or "eval_results"), stem)
     for w in data["warnings"]:
         sys.stderr.write("warning: " + w + "\n")
     for kind, p in paths.items():
@@ -301,6 +328,8 @@ def cmd_init(args) -> int:
                     model, fname, p, fmt.name, "; ".join(draft.notes)))
             # an answer without structured data (free text, unparsable JSON) is kept as plain text
             entry = fmt.skeleton(draft) if draft is None or draft.data else {"text": draft.text}
+            if draft is not None:
+                entry["reference_model"] = model
             entries[p] = {**entry, "draft": True} if as_draft else entry
         if entries or not convert:
             images.append({"file": fname, "sha256": info.get("filehash"), "prompts": entries})
@@ -380,7 +409,10 @@ def build_parser() -> argparse.ArgumentParser:
     e.add_argument("-d", "--dry-run", action="store_true", help="write mock metric values without scoring")
     e.add_argument("-f", "--result-file", nargs="+", required=True, help="run_results/<ts>_run_results.json (one or more)")
     e.add_argument("-g", "--ground-truth", nargs="+", required=True, help="ground-truth file(s) or directory(ies)")
-    e.add_argument("-o", "--output", default="eval_results", help="output directory (default: eval_results)")
+    e.add_argument("-o", "--output", help="output directory (default: eval_results)")
+    e.add_argument("--target", type=Path, metavar="FILE.json", help="existing comparison JSON to update in place")
+    e.add_argument("--add-new", action="store_true", help="add missing samples to --target")
+    e.add_argument("--update-existing", action="store_true", help="replace matching samples in --target")
     e.add_argument("-n", "--name", help="output file stem (default: <run ids>_comparison)")
     e.add_argument("-M", "--metric", action="append", help="metric to run, repeatable (default: {})".format(
         ", ".join(DEFAULT_METRICS)))

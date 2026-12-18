@@ -54,7 +54,7 @@ DEFAULT_PROMPT_FORMATS = {
     "empty": "text",
 }
 
-ENTRY_COMMON_KEYS = {"same_as", "draft", "notes", "language", "format"}
+ENTRY_COMMON_KEYS = {"same_as", "draft", "notes", "language", "format", "reference_model"}
 IMAGE_KEYS = {"file", "sha256", "prompts", "notes", "language", "tags"}
 
 
@@ -93,6 +93,7 @@ class GroundTruth:
     prompt_specs: dict[str, PromptSpec]
     images: dict[str, dict]                       # file -> image header (sha256, language, ...)
     raw_entries: dict[tuple[str, str], tuple[Any, Path]]  # (file, prompt) -> (raw entry, source)
+    reference_models: set[str] = field(default_factory=set)
     errors: list[str] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
 
@@ -183,6 +184,7 @@ def load_ground_truth(paths: list[str | Path] | str | Path) -> GroundTruth:
     specs: dict[str, PromptSpec] = {}
     images: dict[str, dict] = {}
     entries: dict[tuple[str, str], tuple[Any, Path]] = {}
+    reference_models = set()
     errors: list[str] = []
     warnings: list[str] = []
 
@@ -240,9 +242,13 @@ def load_ground_truth(paths: list[str | Path] | str | Path) -> GroundTruth:
                         src, fname, prompt, entries[key][1]))
                     continue
                 entries[key] = (entry, src)
+                for ref in entry if isinstance(entry, list) else [entry]:
+                    model = ref.get("reference_model") if isinstance(ref, dict) else None
+                    if isinstance(model, str) and model:
+                        reference_models.add(model)
 
     gt = GroundTruth(sources=sources, sha256=h.hexdigest(), prompt_specs=specs, images=images,
-                     raw_entries=entries, errors=errors, warnings=warnings)
+                     raw_entries=entries, reference_models=reference_models, errors=errors, warnings=warnings)
     gt.errors += validate(gt)
     return gt
 

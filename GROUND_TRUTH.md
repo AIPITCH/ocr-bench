@@ -61,8 +61,26 @@ Keys every reference may have:
 | `draft: true` | not checked by a human yet: ignored by `evaluate` unless `--include-drafts` (`validate-gt --accept-drafts` removes the markers) |
 | `format` | override the prompt's format for this reference (e.g. plain `text` for a JSON prompt) |
 | `language`, `notes` | informative |
+| `reference_model` | exact name of the model that supplied this answer, used for report labels |
 
 The other keys depend on the output format of the prompt.
+
+## Setting the reference model
+
+Use the exact model name from the run report. Select only files whose unlabelled
+answers came from that model. Preview the changes, then apply them in place:
+
+```bash
+./convert_gt.py -g ground_truth/ --model ornith-1.5:35b --dry-run
+./convert_gt.py -g ground_truth/ --model ornith-1.5:35b
+./compare.py validate-gt -g ground_truth/
+```
+
+`-g` accepts files or directories (recursive YAML and JSON). The tool fills
+missing `reference_model` fields, including individual alternatives, and leaves
+named answers and `same_as` links alone. Back up files first: rewriting YAML
+normalizes formatting and removes comments. Generate a new evaluation after
+conversion because changing the files changes the ground-truth hash.
 
 ## Output formats
 
@@ -163,6 +181,9 @@ step, convert the run report instead (see COMPARE.md):
 ```bash
 ./compare.py report-to-gt -f run_results/1764686400_run_results.json -o ground_truth/ --model glm-ocr:latest
 ```
+
+`report-to-gt` and `init-gt --from-model` record the source model in the
+optional `reference_model` field of each model answer.
 
 To merge model answers without replacing whole files, use
 `report-to-gt --update-existing` for changed answers and/or `--add-new`

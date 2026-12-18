@@ -5,147 +5,480 @@ prompts:
   json-bboxes:
     items:
     - text: '28'
-      bbox: [464, 48, 489, 65]
-      polygon: [[464, 48], [489, 48], [489, 65], [464, 65]]
+      bbox:
+      - 464
+      - 48
+      - 489
+      - 65
+      polygon:
+      - - 464
+        - 48
+      - - 489
+        - 48
+      - - 489
+        - 65
+      - - 464
+        - 65
     - text: '2'
-      bbox: [225, 103, 236, 118]
-      polygon: [[225, 103], [236, 103], [236, 118], [225, 118]]
+      bbox:
+      - 225
+      - 103
+      - 236
+      - 118
+      polygon:
+      - - 225
+        - 103
+      - - 236
+        - 103
+      - - 236
+        - 118
+      - - 225
+        - 118
     - text: '1'
-      bbox: [225, 141, 233, 156]
-      polygon: [[225, 141], [233, 141], [233, 156], [225, 156]]
+      bbox:
+      - 225
+      - 141
+      - 233
+      - 156
+      polygon:
+      - - 225
+        - 141
+      - - 233
+        - 141
+      - - 233
+        - 156
+      - - 225
+        - 156
     - text: '3'
-      bbox: [715, 160, 725, 174]
-      polygon: [[715, 160], [725, 160], [725, 174], [715, 174]]
+      bbox:
+      - 715
+      - 160
+      - 725
+      - 174
+      polygon:
+      - - 715
+        - 160
+      - - 725
+        - 160
+      - - 725
+        - 174
+      - - 715
+        - 174
     - text: '6'
-      bbox: [808, 237, 818, 251]
-      polygon: [[808, 237], [818, 237], [818, 251], [808, 251]]
+      bbox:
+      - 808
+      - 237
+      - 818
+      - 251
+      polygon:
+      - - 808
+        - 237
+      - - 818
+        - 237
+      - - 818
+        - 251
+      - - 808
+        - 251
     - text: '4'
-      bbox: [131, 295, 142, 309]
-      polygon: [[131, 295], [142, 295], [142, 309], [131, 309]]
+      bbox:
+      - 131
+      - 295
+      - 142
+      - 309
+      polygon:
+      - - 131
+        - 295
+      - - 142
+        - 295
+      - - 142
+        - 309
+      - - 131
+        - 309
     - text: '5'
-      bbox: [266, 297, 276, 311]
-      polygon: [[266, 297], [276, 297], [276, 311], [266, 311]]
+      bbox:
+      - 266
+      - 297
+      - 276
+      - 311
+      polygon:
+      - - 266
+        - 297
+      - - 276
+        - 297
+      - - 276
+        - 311
+      - - 266
+        - 311
     - text: '1'
-      bbox: [417, 297, 425, 311]
-      polygon: [[417, 297], [425, 297], [425, 311], [417, 311]]
+      bbox:
+      - 417
+      - 297
+      - 425
+      - 311
+      polygon:
+      - - 417
+        - 297
+      - - 425
+        - 297
+      - - 425
+        - 311
+      - - 417
+        - 311
     - text: Изображение 89, 90. Двигатель.
-      bbox: [335, 365, 655, 380]
-      polygon: [[335, 365], [655, 365], [655, 380], [335, 380]]
+      bbox:
+      - 335
+      - 365
+      - 655
+      - 380
+      polygon:
+      - - 335
+        - 365
+      - - 655
+        - 365
+      - - 655
+        - 380
+      - - 335
+        - 380
     - text: 1-гнездо для штока кнопки, 2-капсуль-детонатор лучевого действия, 3-отверстие для
-      bbox: [78, 385, 855, 400]
-      polygon: [[78, 385], [855, 385], [855, 400], [78, 400]]
+      bbox:
+      - 78
+      - 385
+      - 855
+      - 400
+      polygon:
+      - - 78
+        - 385
+      - - 855
+        - 385
+      - - 855
+        - 400
+      - - 78
+        - 400
     - text: штока соленоида, 4-колпачок пружины движка, 5-пружина движка, 6-фиксатор движка.
-      bbox: [78, 403, 868, 418]
-      polygon: [[78, 403], [868, 403], [868, 418], [78, 418]]
+      bbox:
+      - 78
+      - 403
+      - 868
+      - 418
+      polygon:
+      - - 78
+        - 403
+      - - 868
+        - 403
+      - - 868
+        - 418
+      - - 78
+        - 418
     - text: 91. Положение движка в канале каркаса взведенного взрывателя.
-      bbox: [183, 635, 777, 650]
-      polygon: [[183, 635], [777, 635], [777, 650], [183, 650]]
+      bbox:
+      - 183
+      - 635
+      - 777
+      - 650
+      polygon:
+      - - 183
+        - 635
+      - - 777
+        - 635
+      - - 777
+        - 650
+      - - 183
+        - 650
     - text: '2'
-      bbox: [310, 686, 320, 700]
-      polygon: [[310, 686], [320, 686], [320, 700], [310, 700]]
+      bbox:
+      - 310
+      - 686
+      - 320
+      - 700
+      polygon:
+      - - 310
+        - 686
+      - - 320
+        - 686
+      - - 320
+        - 700
+      - - 310
+        - 700
     - text: '3'
-      bbox: [548, 686, 558, 700]
-      polygon: [[548, 686], [558, 686], [558, 700], [548, 700]]
+      bbox:
+      - 548
+      - 686
+      - 558
+      - 700
+      polygon:
+      - - 548
+        - 686
+      - - 558
+        - 686
+      - - 558
+        - 700
+      - - 548
+        - 700
     - text: '5'
-      bbox: [775, 684, 785, 698]
-      polygon: [[775, 684], [785, 684], [785, 698], [775, 698]]
+      bbox:
+      - 775
+      - 684
+      - 785
+      - 698
+      polygon:
+      - - 775
+        - 684
+      - - 785
+        - 684
+      - - 785
+        - 698
+      - - 775
+        - 698
     - text: '1'
-      bbox: [402, 820, 410, 834]
-      polygon: [[402, 820], [410, 820], [410, 834], [402, 834]]
+      bbox:
+      - 402
+      - 820
+      - 410
+      - 834
+      polygon:
+      - - 402
+        - 820
+      - - 410
+        - 820
+      - - 410
+        - 834
+      - - 402
+        - 834
     - text: '4'
-      bbox: [573, 834, 582, 848]
-      polygon: [[573, 834], [582, 834], [582, 848], [573, 848]]
+      bbox:
+      - 573
+      - 834
+      - 582
+      - 848
+      polygon:
+      - - 573
+        - 834
+      - - 582
+        - 834
+      - - 582
+        - 848
+      - - 573
+        - 848
     - text: 92. Вид канала каркаса при обособленном движке.
-      bbox: [242, 851, 717, 866]
-      polygon: [[242, 851], [717, 851], [717, 866], [242, 866]]
+      bbox:
+      - 242
+      - 851
+      - 717
+      - 866
+      polygon:
+      - - 242
+        - 851
+      - - 717
+        - 851
+      - - 717
+        - 866
+      - - 242
+        - 866
     - text: 1-шток пиротехнического стопора, 2-шток кнопки, 3-запрессовка
-      bbox: [168, 871, 792, 886]
-      polygon: [[168, 871], [792, 871], [792, 886], [168, 886]]
+      bbox:
+      - 168
+      - 871
+      - 792
+      - 886
+      polygon:
+      - - 168
+        - 871
+      - - 792
+        - 871
+      - - 792
+        - 886
+      - - 168
+        - 886
     - text: пиротехнического усилителя самоликвидатора, 4-канал с электроподжигателем
-      bbox: [82, 886, 826, 901]
-      polygon: [[82, 886], [826, 886], [826, 901], [82, 901]]
+      bbox:
+      - 82
+      - 886
+      - 826
+      - 901
+      polygon:
+      - - 82
+        - 886
+      - - 826
+        - 886
+      - - 826
+        - 901
+      - - 82
+        - 901
     - text: ЕА2, 5-шток соленоида.
-      bbox: [383, 901, 525, 916]
-      polygon: [[383, 901], [525, 901], [525, 916], [383, 916]]
+      bbox:
+      - 383
+      - 901
+      - 525
+      - 916
+      polygon:
+      - - 383
+        - 901
+      - - 525
+        - 901
+      - - 525
+        - 916
+      - - 383
+        - 916
     - text: t.me/skaz_engineera
-      bbox: [123, 962, 344, 980]
-      polygon: [[123, 962], [344, 962], [344, 980], [123, 980]]
+      bbox:
+      - 123
+      - 962
+      - 344
+      - 980
+      polygon:
+      - - 123
+        - 962
+      - - 344
+        - 962
+      - - 344
+        - 980
+      - - 123
+        - 980
     - text: t.me/combat_engineer
-      bbox: [645, 962, 875, 980]
-      polygon: [[645, 962], [875, 962], [875, 980], [645, 980]]
+      bbox:
+      - 645
+      - 962
+      - 875
+      - 980
+      polygon:
+      - - 645
+        - 962
+      - - 875
+        - 962
+      - - 875
+        - 980
+      - - 645
+        - 980
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      28
+    text: '28
+
 
       Изображение 89, 90. Двигатель.
+
       1-гнездо для штока кнопки, 2-капсуль-детонатор лучевого действия, 3-отверстие для
+
       штока соленоида, 4-копачок пружины движка, 5-пружина движка, 6-фиксатор движка.
+
 
       91. Положение движка в канала каркаса взведенного взрывателя.
 
+
       92. Вид канала каркаса при обособленном движке.
+
       1-шток пиротехнического стопора, 2-шток кнопки, 3-запрессовка
+
       пиротехнического усилителя самоликвидатора, 4-канал с электроподжигателем
+
       ЕА2, 5-шток соленоида.
 
-      [WATERMARK] t.me/skaz_engineera
-      [WATERMARK] t.me/combat_engineer
-  image-description:
-    text: |-
-      ## Overview
 
-      This is page 28 of a technical document containing four labeled photographs of a small metallic mechanical/pyrotechnic assembly (referred to as a "двигатель," or "engine/motor"), shown both assembled and disassembled, with parts numbered in red and described in Russian captions. A yellow measuring tape appears behind the top two images for scale. A faint watermark of a cat's face is visible in the upper-right corner, and two Telegram links appear at the bottom.
+      [WATERMARK] t.me/skaz_engineera
+
+      [WATERMARK] t.me/combat_engineer'
+    reference_model: ornith-1.5:35b
+  image-description:
+    text: '## Overview
+
+
+      This is page 28 of a technical document containing four labeled photographs of a small metallic mechanical/pyrotechnic
+      assembly (referred to as a "двигатель," or "engine/motor"), shown both assembled and disassembled, with parts numbered
+      in red and described in Russian captions. A yellow measuring tape appears behind the top two images for scale. A faint
+      watermark of a cat''s face is visible in the upper-right corner, and two Telegram links appear at the bottom.
+
 
       ## Image sections (top to bottom)
 
+
       **Top photograph — Engine assembled**
+
       A polished rectangular metal block rests above a yellow ruler. Red arrows point to three labeled features:
+
       - **1** — a small cylindrical bump on the surface
+
       - **2** — a circular recessed capsule with a porous/mesh-like center
+
       - **3** — a deeper circular depression/hole
 
+
       **Second photograph — Engine disassembled**
+
       Four components are laid out on the yellow ruler:
+
       - **4** — a small solid metal cylinder (cap)
+
       - **5** — a coiled metal spring
+
       - **1** — the metal block now shown with a notch cut into its side
+
       - **6** — a small dark rectangular piece sitting atop the block
+
 
       The ruler shows centimeter markings (visible numbers 2–9).
 
+
       **Third photograph (91)**
-      The internal mechanism seated inside a rectangular channel machined into a metal frame: the metal slide block, a coiled spring, and the end cap are all visible within the recess.
+
+      The internal mechanism seated inside a rectangular channel machined into a metal frame: the metal slide block, a coiled
+      spring, and the end cap are all visible within the recess.
+
 
       **Fourth photograph (92)**
+
       The empty frame channel shown with five labeled features:
+
       - **1** — a small notch/stem near the bottom
+
       - **2** — a short reddish cylindrical stem
+
       - **3** — a circular recessed hole
+
       - **4** — the channel itself (arrow pointing into the cavity)
+
       - **5** — a circular component with concentric rings
+
 
       Two round mounting holes are visible at either end of the channel.
 
+
       ## Captions and labels (transcribed in original order)
+
 
       **Page number:** 28
 
-      **Изображение 89, 90. Двигатель.**
-      *1-гнездо для штока кнопки, 2-капсуль-детонатор лучевого действия, 3-отверстие для штока солоида, 4-колчпрукпжииы двиика, 5-пружина двиика, 6-фиксатор двиика.*
 
-      *(Note: the rendering of this caption contains unusual characters, e.g. "солоида," "колчпрукпжииы двиика," which appear garbled/stylized.)*
+      **Изображение 89, 90. Двигатель.**
+
+      *1-гнездо для штока кнопки, 2-капсуль-детонатор лучевого действия, 3-отверстие для штока солоида, 4-колчпрукпжииы двиика,
+      5-пружина двиика, 6-фиксатор двиика.*
+
+
+      *(Note: the rendering of this caption contains unusual characters, e.g. "солоида," "колчпрукпжииы двиика," which appear
+      garbled/stylized.)*
+
 
       **91. Положение движа в канале каркаса взведенного взрывателя.**
 
+
       **92. Вид канала каркаса при обособленном движке.**
-      *1-шток пиротехнического стопора, 2-шток кнопки, 3-запрессовка пиротехнического усилителя самоликвидатора, 4-канал с электроподжигателем ЕА2, 5-шток солоида.*
+
+      *1-шток пиротехнического стопора, 2-шток кнопки, 3-запрессовка пиротехнического усилителя самоликвидатора, 4-канал с
+      электроподжигателем ЕА2, 5-шток солоида.*
+
 
       ## Footer
+
       - Left: `t.me/skaz_engineera`
+
       - Right: `t.me/combat_engineer`
 
+
       ## Note on limitations
-      The document describes components of what appears to be an armed detonator/pyrotechnic device. I have described only the visible forms, labels, and text; I have not inferred the device's function beyond what the captions state, and some caption text appears distorted by the font.
+
+      The document describes components of what appears to be an armed detonator/pyrotechnic device. I have described only
+      the visible forms, labels, and text; I have not inferred the device''s function beyond what the captions state, and
+      some caption text appears distorted by the font.'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | scanned document'
@@ -184,6 +517,7 @@ prompts:
     - '[POSITION] logo | location | top-right'
     - '[POSITION] watermark 1 | location | bottom-left'
     - '[POSITION] watermark 2 | location | bottom-right'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | photograph'
@@ -232,48 +566,90 @@ prompts:
       усилителя самоликидатор, 4-канав с электропонжигателем EA2, 5-шток соноленида.'
     - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
     - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      This appears to be a page from a technical manual (in Russian) describing the internal components of a detonator/self-destruct firing mechanism — likely for a munition or warhead. Here's a general overview of what the document shows:
+    text: 'This appears to be a page from a technical manual (in Russian) describing the internal components of a detonator/self-destruct
+      firing mechanism — likely for a munition or warhead. Here''s a general overview of what the document shows:
+
 
       **Image 89, 90 (Двигатель / Actuator):**
+
       - Shows the assembled and disassembled engine/actuator assembly
-      - Components include a detonator capsule (капсуль-детонатор), a solenoid plunger socket, a spring, a plunger cap, and a slider fixator
+
+      - Components include a detonator capsule (капсуль-детонатор), a solenoid plunger socket, a spring, a plunger cap, and
+      a slider fixator
+
 
       **Image 91:**
+
       - Shows the slider in its "fired/armed" position within the frame channel
 
+
       **Image 92:**
+
       - Shows the frame channel with the slider removed
-      - Labels a pyrotechnic stop, button plunger, self-destruct pyrotechnic booster press-fit, an electro-initiator channel (EA2), and a solenoid plunger
+
+      - Labels a pyrotechnic stop, button plunger, self-destruct pyrotechnic booster press-fit, an electro-initiator channel
+      (EA2), and a solenoid plunger
+
 
       I can tell this is documentation for an explosive initiation and self-destruct (самоликвидатор) mechanism.
 
-      What would you like to know about this? I'm happy to help with general context — for example, the historical or technical background of such mechanisms, how these documents fit into weapons systems, or the general engineering principles of pyrotechnic initiation. Just let me know what you're actually looking for.
+
+      What would you like to know about this? I''m happy to help with general context — for example, the historical or technical
+      background of such mechanisms, how these documents fit into weapons systems, or the general engineering principles of
+      pyrotechnic initiation. Just let me know what you''re actually looking for.'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a technical illustration.
+    text: 'The image is a technical illustration.
+
       The image is in portrait orientation.
+
       The image is in color.
+
       The page number 28 appears at the top of the page.
+
       There are four rectangular sub-images arranged vertically.
+
       Red arrows point to numbered components in the sub-images.
+
       The first sub-image shows an assembled metal component with parts 1, 2 and 3.
+
       A yellow ruler with black markings appears below the first sub-image.
+
       The second sub-image shows disassembled parts 4, 5, 1 and 6.
+
       A yellow ruler with black markings appears below the second sub-image.
+
       Part 4 is a small cylindrical cap.
+
       Part 5 is a coil spring.
+
       Part 6 is a small fixator.
+
       The caption below the second sub-image reads "Изображение 89, 90. Двигатель."
-      The explanatory text reads "1-гнездо для штока кнопки, 2-капсуль-детонатор лучевого действия, 3-отверстие для штока солоноида, 4-колпачок пружины движка, 5-пружина движка, 6-фиксатор движка."
+
+      The explanatory text reads "1-гнездо для штока кнопки, 2-капсуль-детонатор лучевого действия, 3-отверстие для штока
+      солоноида, 4-колпачок пружины движка, 5-пружина движка, 6-фиксатор движка."
+
       The third sub-image shows a metal block seated in a channel.
+
       The caption below the third sub-image reads "91. Положение движка в каналe каркаса взведенного взрывателя."
+
       The fourth sub-image shows a channel frame with parts 1, 2, 3, 4 and 5.
+
       The caption below the fourth sub-image reads "92. Вид канала каркаса при обособленном движке."
-      The explanatory text reads "1-сток пиротехнического стопора, 2-стоки кнопки, 3-запрессовка пиротехнического усилителя самоликвидатора, 4-канал с электроподжигателем EA2, 5-сток солоноида."
+
+      The explanatory text reads "1-сток пиротехнического стопора, 2-стоки кнопки, 3-запрессовка пиротехнического усилителя
+      самоликвидатора, 4-канал с электроподжигателем EA2, 5-сток солоноида."
+
       A faint cat watermark appears in the top-right corner of the page.
+
       A watermark in the bottom-left reads "t.me/skaz_engineera".
+
       A watermark in the bottom-right reads "t.me/combat_engineer".
+
       The components have a metallic silver appearance.
-      The image has a white background.
+
+      The image has a white background.'
+    reference_model: ornith-1.5:35b

@@ -5,129 +5,464 @@ prompts:
   json-bboxes:
     items:
     - text: '16'
-      bbox: [461, 48, 489, 62]
-      polygon: [[461, 48], [489, 48], [489, 62], [461, 62]]
+      bbox:
+      - 461
+      - 48
+      - 489
+      - 62
+      polygon:
+      - - 461
+        - 48
+      - - 489
+        - 48
+      - - 489
+        - 62
+      - - 461
+        - 62
     - text: 50. Основной детонатор.
-      bbox: [405, 210, 592, 225]
-      polygon: [[405, 210], [592, 210], [592, 225], [405, 225]]
+      bbox:
+      - 405
+      - 210
+      - 592
+      - 225
+      polygon:
+      - - 405
+        - 210
+      - - 592
+        - 210
+      - - 592
+        - 225
+      - - 405
+        - 225
     - text: Гермоэлемент (см. Изображение 51) представляет собой стальной стакан с
-      bbox: [125, 240, 945, 258]
-      polygon: [[125, 240], [945, 240], [945, 258], [125, 258]]
+      bbox:
+      - 125
+      - 240
+      - 945
+      - 258
+      polygon:
+      - - 125
+        - 240
+      - - 945
+        - 240
+      - - 945
+        - 258
+      - - 125
+        - 258
     - text: винтовой крышкой (наружный диаметр – 42 мм, длина (без учета толщины стенки
-      bbox: [72, 263, 945, 280]
-      polygon: [[72, 263], [945, 263], [945, 280], [72, 280]]
+      bbox:
+      - 72
+      - 263
+      - 945
+      - 280
+      polygon:
+      - - 72
+        - 263
+      - - 945
+        - 263
+      - - 945
+        - 280
+      - - 72
+        - 280
     - text: основания в которую он вварен) – 435 мм), снаряженный восалительным зарядом
-      bbox: [72, 285, 945, 303]
-      polygon: [[72, 285], [945, 285], [945, 303], [72, 303]]
+      bbox:
+      - 72
+      - 285
+      - 945
+      - 303
+      polygon:
+      - - 72
+        - 285
+      - - 945
+        - 285
+      - - 945
+        - 303
+      - - 72
+        - 303
     - text: массой 760 г. Заряд героамента (см. изображение 52) – порошкообразное вещество
-      bbox: [72, 308, 945, 325]
-      polygon: [[72, 308], [945, 308], [945, 325], [72, 325]]
+      bbox:
+      - 72
+      - 308
+      - 945
+      - 325
+      polygon:
+      - - 72
+        - 308
+      - - 945
+        - 308
+      - - 945
+        - 325
+      - - 72
+        - 325
     - text: серого цвета, в которой входит перхорат бария и порошок алюминия.
-      bbox: [72, 328, 852, 345]
-      polygon: [[72, 328], [852, 328], [852, 345], [72, 345]]
+      bbox:
+      - 72
+      - 328
+      - 852
+      - 345
+      polygon:
+      - - 72
+        - 328
+      - - 852
+        - 328
+      - - 852
+        - 345
+      - - 72
+        - 345
     - text: 51. Стакан гермоэлемента и крышка,
-      bbox: [110, 553, 462, 570]
-      polygon: [[110, 553], [462, 553], [462, 570], [110, 570]]
+      bbox:
+      - 110
+      - 553
+      - 462
+      - 570
+      polygon:
+      - - 110
+        - 553
+      - - 462
+        - 553
+      - - 462
+        - 570
+      - - 110
+        - 570
     - text: которой он закрывается.
-      bbox: [175, 573, 400, 590]
-      polygon: [[175, 573], [400, 573], [400, 590], [175, 590]]
+      bbox:
+      - 175
+      - 573
+      - 400
+      - 590
+      polygon:
+      - - 175
+        - 573
+      - - 400
+        - 573
+      - - 400
+        - 590
+      - - 175
+        - 590
     - text: Изображение 52. Зажигательный заряд
-      bbox: [512, 553, 868, 570]
-      polygon: [[512, 553], [868, 553], [868, 570], [512, 570]]
+      bbox:
+      - 512
+      - 553
+      - 868
+      - 570
+      polygon:
+      - - 512
+        - 553
+      - - 868
+        - 553
+      - - 868
+        - 570
+      - - 512
+        - 570
     - text: гермоэлемента.
-      bbox: [605, 573, 758, 590]
-      polygon: [[605, 573], [758, 573], [758, 590], [605, 590]]
+      bbox:
+      - 605
+      - 573
+      - 758
+      - 590
+      polygon:
+      - - 605
+        - 573
+      - - 758
+        - 573
+      - - 758
+        - 590
+      - - 605
+        - 590
     - text: На боковой поверхности корпус有 2 прилива (см. Изображение 53), в
-      bbox: [125, 620, 945, 638]
-      polygon: [[125, 620], [945, 620], [945, 638], [125, 638]]
+      bbox:
+      - 125
+      - 620
+      - 945
+      - 638
+      polygon:
+      - - 125
+        - 620
+      - - 945
+        - 620
+      - - 945
+        - 638
+      - - 125
+        - 638
     - text: полостях которых готовы поражающие элементы (стальные шарики
-      bbox: [72, 643, 945, 660]
-      polygon: [[72, 643], [945, 643], [945, 660], [72, 660]]
+      bbox:
+      - 72
+      - 643
+      - 945
+      - 660
+      polygon:
+      - - 72
+        - 643
+      - - 945
+        - 643
+      - - 945
+        - 660
+      - - 72
+        - 660
     - text: диаметром 9 мм). Приливы закрыты дугообразными алюминиевыми крышками (см.
-      bbox: [72, 665, 945, 682]
-      polygon: [[72, 665], [945, 665], [945, 682], [72, 682]]
+      bbox:
+      - 72
+      - 665
+      - 945
+      - 682
+      polygon:
+      - - 72
+        - 665
+      - - 945
+        - 665
+      - - 945
+        - 682
+      - - 72
+        - 682
     - text: рисунок 54).
-      bbox: [72, 685, 190, 702]
-      polygon: [[72, 685], [190, 685], [190, 702], [72, 702]]
+      bbox:
+      - 72
+      - 685
+      - 190
+      - 702
+      polygon:
+      - - 72
+        - 685
+      - - 190
+        - 685
+      - - 190
+        - 702
+      - - 72
+        - 702
     - text: 53. Расположение приливов с готовыми
-      bbox: [85, 835, 438, 852]
-      polygon: [[85, 835], [438, 835], [438, 852], [85, 852]]
+      bbox:
+      - 85
+      - 835
+      - 438
+      - 852
+      polygon:
+      - - 85
+        - 835
+      - - 438
+        - 835
+      - - 438
+        - 852
+      - - 85
+        - 852
     - text: поражающими элементами на боковой
-      bbox: [105, 855, 418, 872]
-      polygon: [[105, 855], [418, 855], [418, 872], [105, 872]]
+      bbox:
+      - 105
+      - 855
+      - 418
+      - 872
+      polygon:
+      - - 105
+        - 855
+      - - 418
+        - 855
+      - - 418
+        - 872
+      - - 105
+        - 872
     - text: поверхности боевой части.
-      bbox: [190, 875, 332, 892]
-      polygon: [[190, 875], [332, 875], [332, 892], [190, 892]]
+      bbox:
+      - 190
+      - 875
+      - 332
+      - 892
+      polygon:
+      - - 190
+        - 875
+      - - 332
+        - 875
+      - - 332
+        - 892
+      - - 190
+        - 892
     - text: Изображение 54. Полость прилива с
-      bbox: [542, 835, 868, 852]
-      polygon: [[542, 835], [868, 835], [868, 852], [542, 852]]
+      bbox:
+      - 542
+      - 835
+      - 868
+      - 852
+      polygon:
+      - - 542
+        - 835
+      - - 868
+        - 835
+      - - 868
+        - 852
+      - - 542
+        - 852
     - text: готовыми поражающими
-      bbox: [542, 855, 700, 872]
-      polygon: [[542, 855], [700, 855], [700, 872], [542, 872]]
+      bbox:
+      - 542
+      - 855
+      - 700
+      - 872
+      polygon:
+      - - 542
+        - 855
+      - - 700
+        - 855
+      - - 700
+        - 872
+      - - 542
+        - 872
     - text: элементами и крыка которой она
-      bbox: [542, 875, 868, 892]
-      polygon: [[542, 875], [868, 875], [868, 892], [542, 892]]
+      bbox:
+      - 542
+      - 875
+      - 868
+      - 892
+      polygon:
+      - - 542
+        - 875
+      - - 868
+        - 875
+      - - 868
+        - 892
+      - - 542
+        - 892
     - text: закрывается.
-      bbox: [542, 895, 658, 912]
-      polygon: [[542, 895], [658, 895], [658, 912], [542, 912]]
+      bbox:
+      - 542
+      - 895
+      - 658
+      - 912
+      polygon:
+      - - 542
+        - 895
+      - - 658
+        - 895
+      - - 658
+        - 912
+      - - 542
+        - 912
     - text: t.me/skaz_engineera
-      bbox: [125, 968, 345, 988]
-      polygon: [[125, 968], [345, 968], [345, 988], [125, 988]]
+      bbox:
+      - 125
+      - 968
+      - 345
+      - 988
+      polygon:
+      - - 125
+        - 968
+      - - 345
+        - 968
+      - - 345
+        - 988
+      - - 125
+        - 988
     - text: t.me/combat_engineer
-      bbox: [628, 968, 875, 988]
-      polygon: [[628, 968], [875, 968], [875, 988], [628, 988]]
+      bbox:
+      - 628
+      - 968
+      - 875
+      - 988
+      polygon:
+      - - 628
+        - 968
+      - - 875
+        - 968
+      - - 875
+        - 988
+      - - 628
+        - 988
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      16
+    text: '16
+
 
       50. Основной детонатор.
 
-      Гермоэлемент (см. Изображение 51) представляет собой стальной стакан с винтовой крышкой (наружный диаметр – 42 мм, длина (без учета толщины стенки основания в которую он вварен) – 435 мм), снаряженный воспалительным зарядом массой 760 г. Заряд гермоамента (см. изображение 52) – порошкообразное вещество серого цвета, в состав которой входит перхлорат бария и порошок алюминия.
+
+      Гермоэлемент (см. Изображение 51) представляет собой стальной стакан с винтовой крышкой (наружный диаметр – 42 мм, длина
+      (без учета толщины стенки основания в которую он вварен) – 435 мм), снаряженный воспалительным зарядом массой 760 г.
+      Заряд гермоамента (см. изображение 52) – порошкообразное вещество серого цвета, в состав которой входит перхлорат бария
+      и порошок алюминия.
+
 
       51. Стакан гермоэлемента и крышка, которой он закрывается.
 
+
       Изображение 52. Зажигательный заряд гермоэлемента.
 
-      На боковой поверхности корпуса имеются 2 прилива (см. Изображение 53), в полостях которых расположены готовые поражающие элементы (стальные шарики диаметром 9 мм). Приливы закрыты дугообразными алюминиевыми крышками (см. рисунок 54).
+
+      На боковой поверхности корпуса имеются 2 прилива (см. Изображение 53), в полостях которых расположены готовые поражающие
+      элементы (стальные шарики диаметром 9 мм). Приливы закрыты дугообразными алюминиевыми крышками (см. рисунок 54).
+
 
       53. Расположение приливов с готовыми поражающими элементами на боковой поверхности боевой части.
 
+
       Изображение 54. Полость прилива с готовыми поражающими элементами и крышка которой она закрывается.
 
-      t.me/skaz_engineera
-      t.me/combat_engineer
-  image-description:
-    text: |-
-      ## Overview
 
-      This is a scanned page (page 16) from a Russian-language technical document describing components of what appears to be an explosive or pyrotechnic device. The page combines explanatory text with four numbered photographs (Images 50, 51, 52, 53, 54) arranged in a top-to-bottom layout, each accompanied by a caption. Two Telegram URLs appear at the bottom.
+      t.me/skaz_engineera
+
+      t.me/combat_engineer'
+    reference_model: ornith-1.5:35b
+  image-description:
+    text: '## Overview
+
+
+      This is a scanned page (page 16) from a Russian-language technical document describing components of what appears to
+      be an explosive or pyrotechnic device. The page combines explanatory text with four numbered photographs (Images 50,
+      51, 52, 53, 54) arranged in a top-to-bottom layout, each accompanied by a caption. Two Telegram URLs appear at the bottom.
+
 
       ## Page Structure
 
-      **Image 50 (top):** A caption reads "50. Основной детонатор." (Main detonator). The photograph shows a long, cylindrical object lying horizontally on a dark, asphalt-like surface. It appears to be constructed from rolled paper/cardboard material with faded reddish-pink coloring. The object is in two sections: a shorter left section ending in a pointed, folded tip, and a longer right section. A metric ruler is placed beneath it for scale.
+
+      **Image 50 (top):** A caption reads "50. Основной детонатор." (Main detonator). The photograph shows a long, cylindrical
+      object lying horizontally on a dark, asphalt-like surface. It appears to be constructed from rolled paper/cardboard
+      material with faded reddish-pink coloring. The object is in two sections: a shorter left section ending in a pointed,
+      folded tip, and a longer right section. A metric ruler is placed beneath it for scale.
+
 
       **First text block** (following Image 50):
 
-      > Гермоэлемент (см. Изображение 51) представляет собой стальной стакан с винтовой крышкой (наружный диаметр – 42 мм, длина (без учета толщины стенки в которую он вварен) – 435 мм), снаряженный воспалительным зарядом массой 760 г. Заряд гермоамента (см. изображение 52) – порошкообразное вещество серого цвета, в состав которой входит перхрат бария и порошок алюминия.
+
+      > Гермоэлемент (см. Изображение 51) представляет собой стальной стакан с винтовой крышкой (наружный диаметр – 42 мм,
+      длина (без учета толщины стенки в которую он вварен) – 435 мм), снаряженный воспалительным зарядом массой 760 г. Заряд
+      гермоамента (см. изображение 52) – порошкообразное вещество серого цвета, в состав которой входит перхрат бария и порошок
+      алюминия.
+
 
       **Images 51 and 52 (middle row):** Two side-by-side photographs.
 
-      - **Image 51** shows a steel cup viewed from above (revealing a dark hollow interior) alongside its circular screw lid, both resting on a light surface with a ruler below. Caption: "51. Стакан гермоэлемента и крышка, которой он закрывается." (Cup of the hermetic element and the lid with which it is closed.)
-      - **Image 52** shows a pile of fine gray powder on a white background. Caption: "Изображение 52. Зажигательный заряд гермоэлемента." (Igniting charge of the hermetic element.)
+
+      - **Image 51** shows a steel cup viewed from above (revealing a dark hollow interior) alongside its circular screw lid,
+      both resting on a light surface with a ruler below. Caption: "51. Стакан гермоэлемента и крышка, которой он закрывается."
+      (Cup of the hermetic element and the lid with which it is closed.)
+
+      - **Image 52** shows a pile of fine gray powder on a white background. Caption: "Изображение 52. Зажигательный заряд
+      гермоэлемента." (Igniting charge of the hermetic element.)
+
 
       **Second text block** (following the middle images):
 
-      > На боковой поверхности корпуса имеются 2 прилива (см. Изображение 53), в полостях которых расположены готовые поражающие элементы (стальные шарики диаметром 9 мм). Приливы закрыты дугообразными алюминиевыми крышками (см. рисунок 54).
+
+      > На боковой поверхности корпуса имеются 2 прилива (см. Изображение 53), в полостях которых расположены готовые поражающие
+      элементы (стальные шарики диаметром 9 мм). Приливы закрыты дугообразными алюминиевыми крышками (см. рисунок 54).
+
 
       **Images 53 and 54 (bottom row):** Two side-by-side photographs.
 
-      - **Image 53** shows a pale blue-gray cylindrical body with two rectangular bosses (protrusions) on its side; the number "228" is stenciled on the left end. Caption: "53. Расположение приливов с готовыми поражающими элементами на боковой поверхности боевой части." (Location of the bosses with ready-made damaging elements on the side surface of the warhead.)
-      - **Image 54** shows the interior of a boss cavity with a curved, white aluminum lid/cap removed and displayed below it. Caption: "Изображение 54. Полость прилива с готовыми поражающими элементами и крыка которой она закрывается." (Cavity of the boss with ready-made damaging elements and the lid with which it is closed.)
+
+      - **Image 53** shows a pale blue-gray cylindrical body with two rectangular bosses (protrusions) on its side; the number
+      "228" is stenciled on the left end. Caption: "53. Расположение приливов с готовыми поражающими элементами на боковой
+      поверхности боевой части." (Location of the bosses with ready-made damaging elements on the side surface of the warhead.)
+
+      - **Image 54** shows the interior of a boss cavity with a curved, white aluminum lid/cap removed and displayed below
+      it. Caption: "Изображение 54. Полость прилива с готовыми поражающими элементами и крыка которой она закрывается." (Cavity
+      of the boss with ready-made damaging elements and the lid with which it is closed.)
+
 
       ## Notes on Text
 
-      - A few apparent typos are present in the original, transcribed here as shown: "гермоамента" (likely "гермоэлемента") and "перхрат бария" (likely "перхорат бария," barium perchlorate).
-      - The footer contains two watermarks: "t.me/skaz_engineera" (left) and "t.me/combate_engineer" (right).
+
+      - A few apparent typos are present in the original, transcribed here as shown: "гермоамента" (likely "гермоэлемента")
+      and "перхрат бария" (likely "перхорат бария," barium perchlorate).
+
+      - The footer contains two watermarks: "t.me/skaz_engineera" (left) and "t.me/combate_engineer" (right).'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | scanned document'
@@ -174,63 +509,119 @@ prompts:
     - '[COUNT] lid | number | 1'
     - '[COUNT] powder pile | number | 1'
     - '[COUNT] cylinder | number | 1'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | photograph'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      This appears to be a page from an intelligence or forensic documentation report (likely from a conflict zone) describing components of an improvised explosive device. Here's a translation of the Russian text:
+    text: 'This appears to be a page from an intelligence or forensic documentation report (likely from a conflict zone) describing
+      components of an improvised explosive device. Here''s a translation of the Russian text:
+
 
       ---
+
 
       **Image 50. Main detonator.**
 
-      **The hermetic element** (see Image 51) is a steel cup with a screw cap (outer diameter – 42 mm, length without accounting for the wall thickness into which it is welded – 435 mm), fitted with an igniting charge weighing 760 g. The HM-4 charge (see image 52) is a gray powder substance, composed of barium perchlorate and aluminum powder.
+
+      **The hermetic element** (see Image 51) is a steel cup with a screw cap (outer diameter – 42 mm, length without accounting
+      for the wall thickness into which it is welded – 435 mm), fitted with an igniting charge weighing 760 g. The HM-4 charge
+      (see image 52) is a gray powder substance, composed of barium perchlorate and aluminum powder.
+
 
       **Image 51.** Cup of the hermetic element and the cap by which it is sealed.
 
+
       **Image 52.** Igniting charge of the hermetic element.
 
-      On the side surface of the body there are 2 protrusions/ribs (see Image 53), in the cavities of which are located ready-made damaging elements (steel balls 9 mm in diameter). The protrusions are covered with arc-shaped aluminum caps (see figure 54).
+
+      On the side surface of the body there are 2 protrusions/ribs (see Image 53), in the cavities of which are located ready-made
+      damaging elements (steel balls 9 mm in diameter). The protrusions are covered with arc-shaped aluminum caps (see figure
+      54).
+
 
       **Image 53.** Location of protrusions with ready damaging elements on the side surface of the warhead.
 
+
       **Image 54.** Cavity of the protrusion with ready damaging elements and the cap by which it is sealed.
+
 
       ---
 
-      **Context:** This document describes construction details of what appears to be an IED (improvised explosive device) or similar munition. Key technical details include:
+
+      **Context:** This document describes construction details of what appears to be an IED (improvised explosive device)
+      or similar munition. Key technical details include:
+
       - **Barium perchlorate + aluminum powder** — a thermite-style pyrotechnic composition used as an igniter
+
       - **Steel balls (9mm)** — fragmentation "shrapnel" as the blast effect
+
       - The device uses a screw-sealed steel container design
 
-      Is there a specific aspect you'd like me to explain or analyze further? For example, the chemistry of the igniter charge, the device design, or the source attribution?
+
+      Is there a specific aspect you''d like me to explain or analyze further? For example, the chemistry of the igniter charge,
+      the device design, or the source attribution?'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a page from a document.
+    text: 'The image is a page from a document.
+
       The image is in color.
+
       The page number 16 is at the top of the page.
+
       There are 5 images on the page.
+
       Image 50 is at the top of the page.
+
       Image 50 shows two cylindrical objects side by side.
+
       The left cylindrical object in image 50 has orange material.
+
       The right cylindrical object in image 50 has pink material.
+
       Image 50 has a ruler at the bottom.
+
       The caption under image 50 reads "50. Основной детонатор."
-      The body text block above image 51 reads "Гермоэлемент (см. Изображение 51) представляет собой стальной стакан с винтовой крышкой (наружный диаметр – 42 мм, длина (без учета толщины основания в которую он вварен) – 435 мм), снаряженный восполнительным зарядом массой 760 г. Заряд гермоамента (см. изображение 52) – порошкообразное вещество серого цвета, в состав которой входит перхлрат бария и粉末 алюминия."
+
+      The body text block above image 51 reads "Гермоэлемент (см. Изображение 51) представляет собой стальной стакан с винтовой
+      крышкой (наружный диаметр – 42 мм, длина (без учета толщины основания в которую он вварен) – 435 мм), снаряженный восполнительным
+      зарядом массой 760 г. Заряд гермоамента (см. изображение 52) – порошкообразное вещество серого цвета, в состав которой
+      входит перхлрат бария и粉末 алюминия."
+
       Image 51 is in the middle-left of the page.
+
       Image 51 shows a cylindrical cup and a round lid.
+
       Image 51 has a ruler at the bottom.
+
       The caption under image 51 reads "51. Стакан гермоэлемента и крышка, которой он закрывается."
+
       Image 52 is in the middle-right of the page.
+
       Image 52 shows a pile of gray powder.
+
       The caption next to image 52 reads "Изображение 52. Зажигательный заряд гермоэлемента."
-      The body text block above image 53 reads "На боковой поверхности корпуса имеются 2 прилива (см. Изображение 53), в полостях которых расположены готовыми поражающими элементами (стальные шарики диаметром 9 мм). Приливы закрыты дугообразными алюминиевыми крышками (см. рисунок 54)."
+
+      The body text block above image 53 reads "На боковой поверхности корпуса имеются 2 прилива (см. Изображение 53), в полостях
+      которых расположены готовыми поражающими элементами (стальные шарики диаметром 9 мм). Приливы закрыты дугообразными
+      алюминиевыми крышками (см. рисунок 54)."
+
       Image 53 is at the bottom-left of the page.
+
       Image 53 shows a white cylindrical object.
-      The caption under image 53 reads "53. Расположение приливов с готовыми поражающими элементами на боковой поверхности боевой части."
+
+      The caption under image 53 reads "53. Расположение приливов с готовыми поражающими элементами на боковой поверхности
+      боевой части."
+
       Image 54 is at the bottom-right of the page.
+
       Image 54 shows a close-up of a cylindrical object with a white arc.
-      The caption next to image 54 reads "Изображение 54. Полость прилива с готовыми поражающими элементами и крышка которой она закрывается."
+
+      The caption next to image 54 reads "Изображение 54. Полость прилива с готовыми поражающими элементами и крышка которой
+      она закрывается."
+
       The URL at the bottom-left of the page reads "t.me/skaz_engineera".
-      The URL at the bottom-right of the page reads "t.me/combat_engineer".
+
+      The URL at the bottom-right of the page reads "t.me/combat_engineer".'
+    reference_model: ornith-1.5:35b

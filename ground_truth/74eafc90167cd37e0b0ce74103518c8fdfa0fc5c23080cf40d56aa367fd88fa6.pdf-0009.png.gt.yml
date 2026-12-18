@@ -5,101 +5,344 @@ prompts:
   json-bboxes:
     items:
     - text: 7. Аналіз висот.
-      bbox: [118, 125, 297, 152]
-      polygon: [[118, 125], [297, 125], [297, 152], [118, 152]]
+      bbox:
+      - 118
+      - 125
+      - 297
+      - 152
+      polygon:
+      - - 118
+        - 125
+      - - 297
+        - 125
+      - - 297
+        - 152
+      - - 118
+        - 152
     - text: Для власного радіо-маскування FPV екіпажі використовують навкошні низини або
-      bbox: [118, 160, 906, 180]
-      polygon: [[118, 160], [906, 160], [906, 180], [118, 180]]
+      bbox:
+      - 118
+      - 160
+      - 906
+      - 180
+      polygon:
+      - - 118
+        - 160
+      - - 906
+        - 160
+      - - 906
+        - 180
+      - - 118
+        - 180
     - text: висоти, густі лісові смуги, що закривають вас від ворога. Перешкоди використовуюмо на свою
-      bbox: [118, 180, 905, 199]
-      polygon: [[118, 180], [905, 180], [905, 199], [118, 199]]
+      bbox:
+      - 118
+      - 180
+      - 905
+      - 199
+      polygon:
+      - - 118
+        - 180
+      - - 905
+        - 180
+      - - 905
+        - 199
+      - - 118
+        - 199
     - text: користь, щоб відлетіти від себе далі і не дати ворогу засіки місце базування. Також при
-      bbox: [118, 201, 905, 220]
-      polygon: [[118, 201], [905, 201], [905, 220], [118, 220]]
+      bbox:
+      - 118
+      - 201
+      - 905
+      - 220
+      polygon:
+      - - 118
+        - 201
+      - - 905
+        - 201
+      - - 905
+        - 220
+      - - 118
+        - 220
     - text: цьому використовується найменша потужність відео-передавача на дроні. Рель можна
-      bbox: [118, 221, 905, 240]
-      polygon: [[118, 221], [905, 221], [905, 240], [118, 240]]
+      bbox:
+      - 118
+      - 221
+      - 905
+      - 240
+      polygon:
+      - - 118
+        - 221
+      - - 905
+        - 221
+      - - 905
+        - 240
+      - - 118
+        - 240
     - text: знайти на топоосновах з позначенням висот горизонталями – генштаб, OSM
-      bbox: [118, 242, 905, 260]
-      polygon: [[118, 242], [905, 242], [905, 260], [118, 260]]
+      bbox:
+      - 118
+      - 242
+      - 905
+      - 260
+      polygon:
+      - - 118
+        - 242
+      - - 905
+        - 242
+      - - 905
+        - 260
+      - - 118
+        - 260
     - text: (Open Street Map). Або використовувати інструмент ФУНКЦІЇ/Карта Висот. Видно, що
-      bbox: [118, 262, 905, 280]
-      polygon: [[118, 262], [905, 262], [905, 280], [118, 280]]
+      bbox:
+      - 118
+      - 262
+      - 905
+      - 280
+      polygon:
+      - - 118
+        - 262
+      - - 905
+        - 262
+      - - 905
+        - 280
+      - - 118
+        - 280
     - text: від точки зльоту краще рухатися вздовж дороги і потім вздовж річки. І тільки коли почнемо
-      bbox: [118, 281, 905, 300]
-      polygon: [[118, 281], [905, 281], [905, 300], [118, 300]]
+      bbox:
+      - 118
+      - 281
+      - 905
+      - 300
+      polygon:
+      - - 118
+        - 281
+      - - 905
+        - 281
+      - - 905
+        - 300
+      - - 118
+        - 300
     - text: втрачати якість відео і зв'язку, то піднімаємо висоту польоту і потужність VTx.
-      bbox: [118, 302, 905, 320]
-      polygon: [[118, 302], [905, 302], [905, 320], [118, 320]]
+      bbox:
+      - 118
+      - 302
+      - 905
+      - 320
+      polygon:
+      - - 118
+        - 302
+      - - 905
+        - 302
+      - - 905
+        - 320
+      - - 118
+        - 320
     - text: Сцена 2
-      bbox: [215, 348, 257, 362]
-      polygon: [[215, 348], [257, 348], [257, 362], [215, 362]]
+      bbox:
+      - 215
+      - 348
+      - 257
+      - 362
+      polygon:
+      - - 215
+        - 348
+      - - 257
+        - 348
+      - - 257
+        - 362
+      - - 215
+        - 362
     - text: ФУНКЦІЇ КАРТОП ТОП
-      bbox: [703, 348, 849, 362]
-      polygon: [[703, 348], [849, 348], [849, 362], [703, 362]]
+      bbox:
+      - 703
+      - 348
+      - 849
+      - 362
+      polygon:
+      - - 703
+        - 348
+      - - 849
+        - 348
+      - - 849
+        - 362
+      - - 703
+        - 362
     - text: '14:1'
-      bbox: [83, 456, 107, 475]
-      polygon: [[83, 456], [107, 456], [107, 475], [83, 475]]
+      bbox:
+      - 83
+      - 456
+      - 107
+      - 475
+      polygon:
+      - - 83
+        - 456
+      - - 107
+        - 456
+      - - 107
+        - 475
+      - - 83
+        - 475
     - text: КСП 1
-      bbox: [335, 640, 381, 658]
-      polygon: [[335, 640], [381, 640], [381, 658], [335, 658]]
+      bbox:
+      - 335
+      - 640
+      - 381
+      - 658
+      polygon:
+      - - 335
+        - 640
+      - - 381
+        - 640
+      - - 381
+        - 658
+      - - 335
+        - 658
     - text: Закрити
-      bbox: [477, 650, 527, 668]
-      polygon: [[477, 650], [527, 650], [527, 668], [477, 668]]
+      bbox:
+      - 477
+      - 650
+      - 527
+      - 668
+      polygon:
+      - - 477
+        - 650
+      - - 527
+        - 650
+      - - 527
+        - 668
+      - - 477
+        - 668
     - text: 'x: 56-94597 y: 56-69693 h: 160'
-      bbox: [100, 658, 318, 672]
-      polygon: [[100, 658], [318, 658], [318, 672], [100, 672]]
+      bbox:
+      - 100
+      - 658
+      - 318
+      - 672
+      polygon:
+      - - 100
+        - 658
+      - - 318
+        - 658
+      - - 318
+        - 672
+      - - 100
+        - 672
     - text: 1 КМ
-      bbox: [890, 658, 915, 672]
-      polygon: [[890, 658], [915, 658], [915, 672], [890, 672]]
+      bbox:
+      - 890
+      - 658
+      - 915
+      - 672
+      polygon:
+      - - 890
+        - 658
+      - - 915
+        - 658
+      - - 915
+        - 672
+      - - 890
+        - 672
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      7. Аналіз висот.
+    text: '7. Аналіз висот.
 
-      Для власного радіо-маскування FPV екіпажі використовують навколишні низини або висоти, густі ліосмуги, що закривають вас від ворога. Перешкоди використовуємо на свою користь, щоб відлетіти від себе далі і не дати ворогу засікти місце базування. Також при цьому використовується найменша потужність відео-передавача на дроні. Рельф можна знайти на топоосновах з позначенням висот горизонталями – генштаб, OSM (Open Street Map). Або використовувати інструмент ФУНКЦІЇ/Карта Висот. Видно, що від точки зльоту краще рухатися вздовж дороги і потім вздовж річки. І тільки коли почнемо втрачати якість відео і зв'язку, то піднімаємо висоту польоту і потужність VTx.
+
+      Для власного радіо-маскування FPV екіпажі використовують навколишні низини або висоти, густі ліосмуги, що закривають
+      вас від ворога. Перешкоди використовуємо на свою користь, щоб відлетіти від себе далі і не дати ворогу засікти місце
+      базування. Також при цьому використовується найменша потужність відео-передавача на дроні. Рельф можна знайти на топоосновах
+      з позначенням висот горизонталями – генштаб, OSM (Open Street Map). Або використовувати інструмент ФУНКЦІЇ/Карта Висот.
+      Видно, що від точки зльоту краще рухатися вздовж дороги і потім вздовж річки. І тільки коли почнемо втрачати якість
+      відео і зв''язку, то піднімаємо висоту польоту і потужність VTx.
+
 
       Сцена 2
+
       ФУНКЦІЇ КАРТА ТОПО
+
       14.1
+
       x: 56-94597 y: 56-69693 h: 160
+
       КСП 1
+
       Закрити
+
       1 КМ
 
-      [WATERMARK] BREGINA
-      [WATERMARK] BEREGINA
-      [WATERMARK] BEREGINA
-      [WATERMARK] BEREGINA
-      [WATERMARK] REG
-      [WATERMARK] BEREG
-      [WATERMARK] BEREG
-      [WATERMARK] BEREGINA
-  image-description:
-    text: |-
-      ## Overview
 
-      This is a page from a Ukrainian-language instructional document, likely a training manual for FPV (first-person-view) drone operators. It contains a titled text section followed by an embedded screenshot of a mapping/terrain-analysis application interface. A faint diagonal "BEREGIN" watermark is repeated across the entire page.
+      [WATERMARK] BREGINA
+
+      [WATERMARK] BEREGINA
+
+      [WATERMARK] BEREGINA
+
+      [WATERMARK] BEREGINA
+
+      [WATERMARK] REG
+
+      [WATERMARK] BEREG
+
+      [WATERMARK] BEREG
+
+      [WATERMARK] BEREGINA'
+    reference_model: ornith-1.5:35b
+  image-description:
+    text: '## Overview
+
+
+      This is a page from a Ukrainian-language instructional document, likely a training manual for FPV (first-person-view)
+      drone operators. It contains a titled text section followed by an embedded screenshot of a mapping/terrain-analysis
+      application interface. A faint diagonal "BEREGIN" watermark is repeated across the entire page.
+
 
       ## Document text
 
-      **Header:** A thin yellow-and-gray horizontal rule with a shield-shaped logo (containing a stylized eye/bird emblem) centered at the top.
+
+      **Header:** A thin yellow-and-gray horizontal rule with a shield-shaped logo (containing a stylized eye/bird emblem)
+      centered at the top.
+
 
       **Section title:**
+
       > 7. Аналіз висот.
 
-      **Body paragraph** (transcribed, with watermark-obscured sections noted):
-      > Для власного радіо-маскування FPV екіпажі використовують навколишні низини або висоти, густі лісосмуги, що закривають вас від ворога. Перешкоди використовуйм[е?] на свою користь, щоб відлетіти від себе далі і не дати ворогу засіки місце базування. Також при цьому використовується найменша потужність відео-передавача на дроні. Рельф можно знайти на топоосновах з позначенням висот горизонталями — генштаб, OSM (Open Street Map). Або використовувати інструмент ФУНКЦІЇ/Карта Висот. Видно, що від точки зльоту краще рухатися вздовж дороги і потім вздовж річки. І тільки коли почнемо втрачати якість відео і зв'язку, то піднімаємо висоту польоту і потужність VTx.
 
-      Some words are partially obscured by the "BEREGIN" watermark (marked with "[?]"). The text is about radio-masking techniques for FPV crews, using terrain (lowlands, heights, forest belts) to hide from the enemy, using minimum video transmitter power, and reading relief from topo maps with contour lines, then following roads and rivers before gaining altitude as video/link quality degrades.
+      **Body paragraph** (transcribed, with watermark-obscured sections noted):
+
+      > Для власного радіо-маскування FPV екіпажі використовують навколишні низини або висоти, густі лісосмуги, що закривають
+      вас від ворога. Перешкоди використовуйм[е?] на свою користь, щоб відлетіти від себе далі і не дати ворогу засіки місце
+      базування. Також при цьому використовується найменша потужність відео-передавача на дроні. Рельф можно знайти на топоосновах
+      з позначенням висот горизонталями — генштаб, OSM (Open Street Map). Або використовувати інструмент ФУНКЦІЇ/Карта Висот.
+      Видно, що від точки зльоту краще рухатися вздовж дороги і потім вздовж річки. І тільки коли почнемо втрачати якість
+      відео і зв''язку, то піднімаємо висоту польоту і потужність VTx.
+
+
+      Some words are partially obscured by the "BEREGIN" watermark (marked with "[?]"). The text is about radio-masking techniques
+      for FPV crews, using terrain (lowlands, heights, forest belts) to hide from the enemy, using minimum video transmitter
+      power, and reading relief from topo maps with contour lines, then following roads and rivers before gaining altitude
+      as video/link quality degrades.
+
 
       ## Embedded screenshot
 
+
       A screenshot of a map application, titled "Сцена 2" (Scene 2) in the top-left. The interface includes:
 
-      - **Top toolbar:** icons for a menu, a person/scene selector ("Сцена 2"), a comment bubble, a search icon, and menu labels "ФУНКЦІЇ КАРТА ТОПО" plus a weapon/drone icon and a three-dot menu.
+
+      - **Top toolbar:** icons for a menu, a person/scene selector ("Сцена 2"), a comment bubble, a search icon, and menu
+      labels "ФУНКЦІЇ КАРТА ТОПО" plus a weapon/drone icon and a three-dot menu.
+
       - **Left toolbar:** zoom +/− buttons, measurement/ruler, pin, target/crosshair, and map-view icons.
-      - **Map display:** A colored terrain/height map where red areas indicate higher elevation and blue areas lower elevation. A yellow flight path with an arrow is drawn across it, plus a red crosshair at the center and a triangle marker labeled "КСП 1."
-      - **Bottom bar:** coordinate readout "х: 56-94597 у: 56-69693 h: 160," a gray "Закрити" (Close) button, and a "1 км" scale bar in the bottom-right corner.
+
+      - **Map display:** A colored terrain/height map where red areas indicate higher elevation and blue areas lower elevation.
+      A yellow flight path with an arrow is drawn across it, plus a red crosshair at the center and a triangle marker labeled
+      "КСП 1."
+
+      - **Bottom bar:** coordinate readout "х: 56-94597 у: 56-69693 h: 160," a gray "Закрити" (Close) button, and a "1 км"
+      scale bar in the bottom-right corner.'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | mixed'
@@ -139,6 +382,7 @@ prompts:
     - '[WATERMARK] watermark | content | BEREGINA'
     - '[SETTING] screenshot | environment | map application interface'
     - '[STYLE] image | medium | document with embedded screenshot'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | screenshot'
@@ -166,62 +410,111 @@ prompts:
     - '[TEXT] map coordinate | content | x: 56-94597 y: 56-69693 h: 160'
     - '[TEXT] map scale | content | 1 км'
     - '[WATERMARK] watermark 1 | content | BEREGINA'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      It looks like you've shared a page from what appears to be a training document about FPV drone operations, written in Ukrainian. Here's what I can identify:
+    text: 'It looks like you''ve shared a page from what appears to be a training document about FPV drone operations, written
+      in Ukrainian. Here''s what I can identify:
+
 
       ## Content overview
 
+
       **Section 7: "Аналіз висот" (Altitude/Elevation Analysis)**
+
 
       The text covers operational security techniques for FPV crews, including:
 
+
       - **Radio masking** — using surrounding lowlands, heights, and dense forest strips to hide from enemy detection
+
       - **Using obstacles strategically** — to distance yourself from the launch point and avoid revealing your base location
+
       - **Minimizing VTx (video transmitter) power** to reduce signal detectability
-      - **Reading terrain** via topo-maps with elevation contours (genstab, OSM/Open Street Map) or the "ФУНКЦІЇ/Карта Висот" (Functions/Altitude Map) tool
-      - **Route planning** — traveling along roads and rivers early, then gaining altitude and increasing VTx power only when video/signal quality degrades
+
+      - **Reading terrain** via topo-maps with elevation contours (genstab, OSM/Open Street Map) or the "ФУНКЦІЇ/Карта Висот"
+      (Functions/Altitude Map) tool
+
+      - **Route planning** — traveling along roads and rivers early, then gaining altitude and increasing VTx power only when
+      video/signal quality degrades
+
 
       **Screenshot details:**
+
       - A mapping app showing terrain elevation (red = higher, blue = lower)
+
       - A polygon selection tool with a route marked by yellow arrows
+
       - A point labeled **"КСП 1"**
+
       - Coordinates: `x: 56-94597 y: 56-69693 h: 160`
+
       - A **"Закрити" (Close)** button and a 1 km scale bar
+
 
       There are diagonal **"BREGINA BEREGE"** watermarks across the page.
 
+
       ---
 
-      Is there something specific you'd like help with? For example, I could:
+
+      Is there something specific you''d like help with? For example, I could:
+
       - Translate the text to another language
+
       - Explain any of the techniques in more detail
+
       - Discuss the mapping tool shown
 
-      Just let me know what you need.
+
+      Just let me know what you need.'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a document page combining text and an embedded screenshot.
+    text: 'The image is a document page combining text and an embedded screenshot.
+
       The image is in color.
+
       The image is in portrait orientation.
+
       A decorative line with a shield emblem runs across the top of the page.
+
       The shield emblem is at the top-center of the page.
+
       The watermark "BEREGIN" is repeated diagonally across the page.
+
       The heading reads "7. Аналіз висот."
+
       The heading is below the decorative line at the top of the page.
+
       The body text is written in Ukrainian.
-      The body text reads "Для власного радіо-маскування FPV екіпажі використовують навколишні низини або висоти, густі ліосмуги, що закривають вас від ворога."
+
+      The body text reads "Для власного радіо-маскування FPV екіпажі використовують навколишні низини або висоти, густі ліосмуги,
+      що закривають вас від ворога."
+
       The body text mentions OSM (Open Street Map).
+
       A single embedded screenshot of a map interface is below the body text.
+
       The screenshot occupies the lower half of the page.
+
       The text "Сцена 2" is near the top-left of the screenshot.
+
       The text "ФУНКЦІЇ КАРТА ТОПО" is at the top-right of the screenshot.
+
       A row of small icons is on the left edge of the screenshot.
+
       A purple polygon is in the center of the map.
+
       A yellow line with arrowheads crosses the map.
+
       A red crosshair is in the center of the map.
+
       The text "КСП 1" is near the bottom-left of the map.
+
       The button "Закрити" is at the bottom of the map.
+
       The text "x: 56-94597 y: 56-69693 h: 160" is at the bottom-left of the map.
+
       The text "1 КМ" is at the bottom-right of the map.
-      The map shows terrain with red and blue coloration.
+
+      The map shows terrain with red and blue coloration.'
+    reference_model: ornith-1.5:35b

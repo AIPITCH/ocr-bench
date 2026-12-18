@@ -5,302 +5,1090 @@ prompts:
   json-bboxes:
     items:
     - text: 2. Додаємо Цілі на Сцену.
-      bbox: [130, 112, 418, 138]
-      polygon: [130, 112, 418, 112, 418, 138, 130, 138]
+      bbox:
+      - 130
+      - 112
+      - 418
+      - 138
+      polygon:
+      - 130
+      - 112
+      - 418
+      - 112
+      - 418
+      - 138
+      - 130
+      - 138
     - text: Спочатку через меню
-      bbox: [115, 150, 358, 170]
-      polygon: [115, 150, 358, 150, 358, 170, 115, 170]
+      bbox:
+      - 115
+      - 150
+      - 358
+      - 170
+      polygon:
+      - 115
+      - 150
+      - 358
+      - 150
+      - 358
+      - 170
+      - 115
+      - 170
     - text: ФУНКЦІЇ «Перейти на координати» в розділі «Пошук»
-      bbox: [115, 174, 560, 194]
-      polygon: [115, 174, 560, 174, 560, 194, 115, 194]
+      bbox:
+      - 115
+      - 174
+      - 560
+      - 194
+      polygon:
+      - 115
+      - 174
+      - 560
+      - 174
+      - 560
+      - 194
+      - 115
+      - 194
     - text: вводимо координати в текстовому вигляді,
-      bbox: [115, 197, 560, 217]
-      polygon: [115, 197, 560, 197, 560, 217, 115, 217]
+      bbox:
+      - 115
+      - 197
+      - 560
+      - 217
+      polygon:
+      - 115
+      - 197
+      - 560
+      - 197
+      - 560
+      - 217
+      - 115
+      - 217
     - text: натискаємо «Пошук», текст розпізнається як
-      bbox: [115, 221, 560, 241]
-      polygon: [115, 221, 560, 221, 560, 241, 115, 241]
+      bbox:
+      - 115
+      - 221
+      - 560
+      - 241
+      polygon:
+      - 115
+      - 221
+      - 560
+      - 221
+      - 560
+      - 241
+      - 115
+      - 241
     - text: координати формату УСК-2000. Натискаємо кнопку
-      bbox: [115, 245, 560, 265]
-      polygon: [115, 245, 560, 245, 560, 265, 115, 265]
+      bbox:
+      - 115
+      - 245
+      - 560
+      - 265
+      polygon:
+      - 115
+      - 245
+      - 560
+      - 245
+      - 560
+      - 265
+      - 115
+      - 265
     - text: «Перейти». Курсор кропивы на карті переміщається на
-      bbox: [115, 269, 560, 289]
-      polygon: [115, 269, 560, 269, 560, 289, 115, 289]
+      bbox:
+      - 115
+      - 269
+      - 560
+      - 289
+      polygon:
+      - 115
+      - 269
+      - 560
+      - 269
+      - 560
+      - 289
+      - 115
+      - 289
     - text: задані координати. За замовчанням нові об'єкти, що
-      bbox: [115, 293, 560, 313]
-      polygon: [115, 293, 560, 293, 560, 313, 115, 313]
+      bbox:
+      - 115
+      - 293
+      - 560
+      - 313
+      polygon:
+      - 115
+      - 293
+      - 560
+      - 293
+      - 560
+      - 313
+      - 115
+      - 313
     - text: додаються на сцену встановлюються по координатам
-      bbox: [115, 317, 560, 337]
-      polygon: [115, 317, 560, 317, 560, 337, 115, 337]
+      bbox:
+      - 115
+      - 317
+      - 560
+      - 337
+      polygon:
+      - 115
+      - 317
+      - 560
+      - 317
+      - 560
+      - 337
+      - 115
+      - 337
     - text: курсора. Але об'єкт можно створить будь де на карті,
-      bbox: [115, 341, 560, 361]
-      polygon: [115, 341, 560, 341, 560, 361, 115, 361]
+      bbox:
+      - 115
+      - 341
+      - 560
+      - 361
+      polygon:
+      - 115
+      - 341
+      - 560
+      - 341
+      - 560
+      - 361
+      - 115
+      - 361
     - text: 'а потім змінити її координати при редагуванні:'
-      bbox: [115, 365, 470, 385]
-      polygon: [115, 365, 470, 365, 470, 385, 115, 385]
+      bbox:
+      - 115
+      - 365
+      - 470
+      - 385
+      polygon:
+      - 115
+      - 365
+      - 470
+      - 365
+      - 470
+      - 385
+      - 115
+      - 385
     - text: Координати
-      bbox: [108, 395, 218, 418]
-      polygon: [108, 395, 218, 395, 218, 418, 108, 418]
+      bbox:
+      - 108
+      - 395
+      - 218
+      - 418
+      polygon:
+      - 108
+      - 395
+      - 218
+      - 395
+      - 218
+      - 418
+      - 108
+      - 418
     - text: 'X: 56-98697'
-      bbox: [108, 428, 268, 448]
-      polygon: [108, 428, 268, 428, 268, 448, 108, 448]
+      bbox:
+      - 108
+      - 428
+      - 268
+      - 448
+      polygon:
+      - 108
+      - 428
+      - 268
+      - 428
+      - 268
+      - 448
+      - 108
+      - 448
     - text: 'Y: 56-70642'
-      bbox: [108, 451, 268, 471]
-      polygon: [108, 451, 268, 451, 268, 471, 108, 471]
+      bbox:
+      - 108
+      - 451
+      - 268
+      - 471
+      polygon:
+      - 108
+      - 451
+      - 268
+      - 451
+      - 268
+      - 471
+      - 108
+      - 471
     - text: 'h: 160 м'
-      bbox: [108, 474, 218, 494]
-      polygon: [108, 474, 218, 474, 218, 494, 108, 494]
+      bbox:
+      - 108
+      - 474
+      - 218
+      - 494
+      polygon:
+      - 108
+      - 474
+      - 218
+      - 474
+      - 218
+      - 494
+      - 108
+      - 494
     - text: ВЗЯТИ З
-      bbox: [430, 418, 522, 440]
-      polygon: [430, 418, 522, 418, 522, 440, 430, 440]
+      bbox:
+      - 430
+      - 418
+      - 522
+      - 440
+      polygon:
+      - 430
+      - 418
+      - 522
+      - 418
+      - 522
+      - 440
+      - 430
+      - 440
     - text: КУРСОРА
-      bbox: [430, 442, 522, 464]
-      polygon: [430, 442, 522, 442, 522, 464, 430, 464]
+      bbox:
+      - 430
+      - 442
+      - 522
+      - 464
+      polygon:
+      - 430
+      - 442
+      - 522
+      - 442
+      - 522
+      - 464
+      - 430
+      - 464
     - text: взяти скоійовані
-      bbox: [430, 468, 530, 488]
-      polygon: [430, 468, 530, 468, 530, 488, 430, 488]
+      bbox:
+      - 430
+      - 468
+      - 530
+      - 488
+      polygon:
+      - 430
+      - 468
+      - 530
+      - 468
+      - 530
+      - 488
+      - 430
+      - 488
     - text: ФУНКЦІЇ КАРТА ТОПО
-      bbox: [615, 148, 782, 166]
-      polygon: [615, 148, 782, 148, 782, 166, 615, 166]
+      bbox:
+      - 615
+      - 148
+      - 782
+      - 166
+      polygon:
+      - 615
+      - 148
+      - 782
+      - 148
+      - 782
+      - 166
+      - 615
+      - 166
     - text: Координати
-      bbox: [660, 178, 742, 200]
-      polygon: [660, 178, 742, 178, 742, 200, 660, 200]
+      bbox:
+      - 660
+      - 178
+      - 742
+      - 200
+      polygon:
+      - 660
+      - 178
+      - 742
+      - 178
+      - 742
+      - 200
+      - 660
+      - 200
     - text: 'Y: 56'
-      bbox: [660, 218, 708, 235]
-      polygon: [660, 218, 708, 218, 708, 235, 660, 235]
+      bbox:
+      - 660
+      - 218
+      - 708
+      - 235
+      polygon:
+      - 660
+      - 218
+      - 708
+      - 218
+      - 708
+      - 235
+      - 660
+      - 235
     - text: Перейти
-      bbox: [706, 248, 758, 265]
-      polygon: [706, 248, 758, 248, 758, 265, 706, 265]
+      bbox:
+      - 706
+      - 248
+      - 758
+      - 265
+      polygon:
+      - 706
+      - 248
+      - 758
+      - 248
+      - 758
+      - 265
+      - 706
+      - 265
     - text: 'Кодовані координати:'
-      bbox: [660, 278, 792, 295]
-      polygon: [660, 278, 792, 278, 792, 295, 660, 295]
+      bbox:
+      - 660
+      - 278
+      - 792
+      - 295
+      polygon:
+      - 660
+      - 278
+      - 792
+      - 278
+      - 792
+      - 295
+      - 660
+      - 295
     - text: 'WGS84 (десяткові):'
-      bbox: [660, 303, 782, 320]
-      polygon: [660, 303, 782, 303, 782, 320, 660, 320]
+      bbox:
+      - 660
+      - 303
+      - 782
+      - 320
+      polygon:
+      - 660
+      - 303
+      - 782
+      - 303
+      - 782
+      - 320
+      - 660
+      - 320
     - text: 'WGS84 (град, хв, сек):'
-      bbox: [660, 328, 792, 345]
-      polygon: [660, 328, 792, 328, 792, 345, 660, 345]
+      bbox:
+      - 660
+      - 328
+      - 792
+      - 345
+      polygon:
+      - 660
+      - 328
+      - 792
+      - 328
+      - 792
+      - 345
+      - 660
+      - 345
     - text: UTM
-      bbox: [660, 353, 692, 370]
-      polygon: [660, 353, 692, 353, 692, 370, 660, 370]
+      bbox:
+      - 660
+      - 353
+      - 692
+      - 370
+      polygon:
+      - 660
+      - 353
+      - 692
+      - 353
+      - 692
+      - 370
+      - 660
+      - 370
     - text: 'Равлик:'
-      bbox: [660, 378, 712, 395]
-      polygon: [660, 378, 712, 378, 712, 395, 660, 395]
+      bbox:
+      - 660
+      - 378
+      - 712
+      - 395
+      polygon:
+      - 660
+      - 378
+      - 712
+      - 378
+      - 712
+      - 395
+      - 660
+      - 395
     - text: Пошук
-      bbox: [660, 403, 702, 420]
-      polygon: [660, 403, 702, 403, 702, 420, 660, 420]
+      bbox:
+      - 660
+      - 403
+      - 702
+      - 420
+      polygon:
+      - 660
+      - 403
+      - 702
+      - 403
+      - 702
+      - 420
+      - 660
+      - 420
     - text: 56-98697, 56-70642
-      bbox: [660, 433, 792, 450]
-      polygon: [660, 433, 792, 433, 792, 450, 660, 450]
+      bbox:
+      - 660
+      - 433
+      - 792
+      - 450
+      polygon:
+      - 660
+      - 433
+      - 792
+      - 433
+      - 792
+      - 450
+      - 660
+      - 450
     - text: Пошук
-      bbox: [706, 463, 752, 480]
-      polygon: [706, 463, 752, 463, 752, 480, 706, 480]
+      bbox:
+      - 706
+      - 463
+      - 752
+      - 480
+      polygon:
+      - 706
+      - 463
+      - 752
+      - 463
+      - 752
+      - 480
+      - 706
+      - 480
     - text: Далі через меню Арта/Бойовий Порядок/Цілі додаємо всі цілі і вводимі їх
-      bbox: [108, 533, 562, 553]
-      polygon: [108, 533, 562, 533, 562, 553, 108, 553]
+      bbox:
+      - 108
+      - 533
+      - 562
+      - 553
+      polygon:
+      - 108
+      - 533
+      - 562
+      - 533
+      - 562
+      - 553
+      - 108
+      - 553
     - text: характеристики (тип, стан, характер, фотографії, тощо).
-      bbox: [108, 558, 470, 578]
-      polygon: [108, 558, 470, 558, 470, 578, 108, 578]
+      bbox:
+      - 108
+      - 558
+      - 470
+      - 578
+      polygon:
+      - 108
+      - 558
+      - 470
+      - 558
+      - 470
+      - 578
+      - 108
+      - 578
     - text: ФУНКЦІЇ КАРТА ТОПО
-      bbox: [95, 598, 232, 615]
-      polygon: [95, 598, 232, 598, 232, 615, 95, 615]
+      bbox:
+      - 95
+      - 598
+      - 232
+      - 615
+      polygon:
+      - 95
+      - 598
+      - 232
+      - 598
+      - 232
+      - 615
+      - 95
+      - 615
     - text: Бойовий порядок
-      bbox: [108, 621, 200, 642]
-      polygon: [108, 621, 200, 621, 200, 642, 108, 642]
+      bbox:
+      - 108
+      - 621
+      - 200
+      - 642
+      polygon:
+      - 108
+      - 621
+      - 200
+      - 621
+      - 200
+      - 642
+      - 108
+      - 642
     - text: Вогневі позиції
-      bbox: [108, 650, 198, 667]
-      polygon: [108, 650, 198, 650, 198, 667, 108, 667]
+      bbox:
+      - 108
+      - 650
+      - 198
+      - 667
+      polygon:
+      - 108
+      - 650
+      - 198
+      - 650
+      - 198
+      - 667
+      - 108
+      - 667
     - text: КСП
-      bbox: [108, 675, 138, 692]
-      polygon: [108, 675, 138, 675, 138, 692, 108, 692]
+      bbox:
+      - 108
+      - 675
+      - 138
+      - 692
+      polygon:
+      - 108
+      - 675
+      - 138
+      - 675
+      - 138
+      - 692
+      - 108
+      - 692
     - text: Цілі
-      bbox: [108, 700, 142, 717]
-      polygon: [108, 700, 142, 700, 142, 717, 108, 717]
+      bbox:
+      - 108
+      - 700
+      - 142
+      - 717
+      polygon:
+      - 108
+      - 700
+      - 142
+      - 700
+      - 142
+      - 717
+      - 108
+      - 717
     - text: Орієнтири
-      bbox: [108, 724, 176, 741]
-      polygon: [108, 724, 176, 724, 176, 741, 108, 741]
+      bbox:
+      - 108
+      - 724
+      - 176
+      - 741
+      polygon:
+      - 108
+      - 724
+      - 176
+      - 724
+      - 176
+      - 741
+      - 108
+      - 741
     - text: ФУНКЦІЇ КАРТА ТОПО
-      bbox: [388, 598, 522, 615]
-      polygon: [388, 598, 522, 598, 522, 615, 388, 615]
+      bbox:
+      - 388
+      - 598
+      - 522
+      - 615
+      polygon:
+      - 388
+      - 598
+      - 522
+      - 598
+      - 522
+      - 615
+      - 388
+      - 615
     - text: Ціль
-      bbox: [445, 621, 472, 638]
-      polygon: [445, 621, 472, 621, 472, 638, 445, 638]
+      bbox:
+      - 445
+      - 621
+      - 472
+      - 638
+      polygon:
+      - 445
+      - 621
+      - 472
+      - 621
+      - 472
+      - 638
+      - 445
+      - 638
     - text: Змін. позн.
-      bbox: [482, 648, 556, 665]
-      polygon: [482, 648, 556, 648, 556, 665, 482, 665]
+      bbox:
+      - 482
+      - 648
+      - 556
+      - 665
+      polygon:
+      - 482
+      - 648
+      - 556
+      - 648
+      - 556
+      - 665
+      - 482
+      - 665
     - text: Тип цілі
-      bbox: [438, 672, 482, 689]
-      polygon: [438, 672, 482, 672, 482, 689, 438, 689]
+      bbox:
+      - 438
+      - 672
+      - 482
+      - 689
+      polygon:
+      - 438
+      - 672
+      - 482
+      - 672
+      - 482
+      - 689
+      - 438
+      - 689
     - text: Бронтехн..
-      bbox: [502, 672, 556, 689]
-      polygon: [502, 672, 556, 672, 556, 689, 502, 689]
+      bbox:
+      - 502
+      - 672
+      - 556
+      - 689
+      polygon:
+      - 502
+      - 672
+      - 556
+      - 672
+      - 556
+      - 689
+      - 502
+      - 689
     - text: Номер
-      bbox: [438, 697, 478, 714]
-      polygon: [438, 697, 478, 697, 478, 714, 438, 714]
+      bbox:
+      - 438
+      - 697
+      - 478
+      - 714
+      polygon:
+      - 438
+      - 697
+      - 478
+      - 697
+      - 478
+      - 714
+      - 438
+      - 714
     - text: цц_BT_1
-      bbox: [502, 697, 546, 714]
-      polygon: [502, 697, 546, 697, 546, 714, 502, 714]
+      bbox:
+      - 502
+      - 697
+      - 546
+      - 714
+      polygon:
+      - 502
+      - 697
+      - 546
+      - 697
+      - 546
+      - 714
+      - 502
+      - 714
     - text: 'Характер:'
-      bbox: [438, 722, 486, 739]
-      polygon: [438, 722, 486, 722, 486, 739, 438, 739]
+      bbox:
+      - 438
+      - 722
+      - 486
+      - 739
+      polygon:
+      - 438
+      - 722
+      - 486
+      - 722
+      - 486
+      - 739
+      - 438
+      - 739
     - text: 'Опис:'
-      bbox: [438, 746, 466, 763]
-      polygon: [438, 746, 466, 746, 466, 763, 438, 763]
+      bbox:
+      - 438
+      - 746
+      - 466
+      - 763
+      polygon:
+      - 438
+      - 746
+      - 466
+      - 746
+      - 466
+      - 763
+      - 438
+      - 763
     - text: Стан
-      bbox: [438, 770, 468, 787]
-      polygon: [438, 770, 468, 770, 468, 787, 438, 787]
+      bbox:
+      - 438
+      - 770
+      - 468
+      - 787
+      polygon:
+      - 438
+      - 770
+      - 468
+      - 770
+      - 468
+      - 787
+      - 438
+      - 787
     - text: Полоджена, н..
-      bbox: [502, 770, 576, 787]
-      polygon: [502, 770, 576, 770, 576, 787, 502, 787]
+      bbox:
+      - 502
+      - 770
+      - 576
+      - 787
+      polygon:
+      - 502
+      - 770
+      - 576
+      - 770
+      - 576
+      - 787
+      - 502
+      - 787
     - text: Координати
-      bbox: [438, 794, 512, 811]
-      polygon: [438, 794, 512, 794, 512, 811, 438, 811]
+      bbox:
+      - 438
+      - 794
+      - 512
+      - 811
+      polygon:
+      - 438
+      - 794
+      - 512
+      - 794
+      - 512
+      - 811
+      - 438
+      - 811
     - text: 'X: 56-98697'
-      bbox: [438, 820, 512, 837]
-      polygon: [438, 820, 512, 820, 512, 837, 438, 837]
+      bbox:
+      - 438
+      - 820
+      - 512
+      - 837
+      polygon:
+      - 438
+      - 820
+      - 512
+      - 820
+      - 512
+      - 837
+      - 438
+      - 837
     - text: 'Y: 56-70642'
-      bbox: [438, 844, 512, 861]
-      polygon: [438, 844, 512, 844, 512, 861, 438, 861]
+      bbox:
+      - 438
+      - 844
+      - 512
+      - 861
+      polygon:
+      - 438
+      - 844
+      - 512
+      - 844
+      - 512
+      - 861
+      - 438
+      - 861
     - text: 'h: 160 м'
-      bbox: [438, 868, 502, 885]
-      polygon: [438, 868, 502, 868, 502, 885, 438, 885]
+      bbox:
+      - 438
+      - 868
+      - 502
+      - 885
+      polygon:
+      - 438
+      - 868
+      - 502
+      - 868
+      - 502
+      - 885
+      - 438
+      - 885
     - text: Укрита / броньована
-      bbox: [438, 892, 546, 909]
-      polygon: [438, 892, 546, 892, 546, 909, 438, 909]
+      bbox:
+      - 438
+      - 892
+      - 546
+      - 909
+      polygon:
+      - 438
+      - 892
+      - 546
+      - 892
+      - 546
+      - 909
+      - 438
+      - 909
     - text: ФУНКЦІЇ КАРТА ТОПО
-      bbox: [708, 598, 842, 615]
-      polygon: [708, 598, 842, 598, 842, 615, 708, 615]
+      bbox:
+      - 708
+      - 598
+      - 842
+      - 615
+      polygon:
+      - 708
+      - 598
+      - 842
+      - 598
+      - 842
+      - 615
+      - 708
+      - 615
     - text: Бойовий порядок
-      bbox: [738, 625, 812, 642]
-      polygon: [738, 625, 812, 625, 812, 642, 738, 642]
+      bbox:
+      - 738
+      - 625
+      - 812
+      - 642
+      polygon:
+      - 738
+      - 625
+      - 812
+      - 625
+      - 812
+      - 642
+      - 738
+      - 642
     - text: Вогневі позиції
-      bbox: [738, 650, 812, 667]
-      polygon: [738, 650, 812, 650, 812, 667, 738, 667]
+      bbox:
+      - 738
+      - 650
+      - 812
+      - 667
+      polygon:
+      - 738
+      - 650
+      - 812
+      - 650
+      - 812
+      - 667
+      - 738
+      - 667
     - text: КСП
-      bbox: [738, 675, 768, 692]
-      polygon: [738, 675, 768, 675, 768, 692, 738, 692]
+      bbox:
+      - 738
+      - 675
+      - 768
+      - 692
+      polygon:
+      - 738
+      - 675
+      - 768
+      - 675
+      - 768
+      - 692
+      - 738
+      - 692
     - text: Цілі
-      bbox: [738, 700, 772, 717]
-      polygon: [738, 700, 772, 700, 772, 717, 738, 717]
+      bbox:
+      - 738
+      - 700
+      - 772
+      - 717
+      polygon:
+      - 738
+      - 700
+      - 772
+      - 700
+      - 772
+      - 717
+      - 738
+      - 717
     - text: цц_BT_1
-      bbox: [752, 724, 792, 741]
-      polygon: [752, 724, 792, 724, 792, 741, 752, 741]
+      bbox:
+      - 752
+      - 724
+      - 792
+      - 741
+      polygon:
+      - 752
+      - 724
+      - 792
+      - 724
+      - 792
+      - 741
+      - 752
+      - 741
     - text: цц_BT_2
-      bbox: [752, 748, 792, 765]
-      polygon: [752, 748, 792, 748, 792, 765, 752, 765]
+      bbox:
+      - 752
+      - 748
+      - 792
+      - 765
+      polygon:
+      - 752
+      - 748
+      - 792
+      - 748
+      - 792
+      - 765
+      - 752
+      - 765
     - text: цц_BT_3
-      bbox: [752, 772, 792, 789]
-      polygon: [752, 772, 792, 772, 792, 789, 752, 789]
+      bbox:
+      - 752
+      - 772
+      - 792
+      - 789
+      polygon:
+      - 752
+      - 772
+      - 792
+      - 772
+      - 792
+      - 789
+      - 752
+      - 789
     - text: Орієнтири
-      bbox: [738, 796, 806, 813]
-      polygon: [738, 796, 806, 796, 806, 813, 738, 813]
+      bbox:
+      - 738
+      - 796
+      - 806
+      - 813
+      polygon:
+      - 738
+      - 796
+      - 806
+      - 796
+      - 806
+      - 813
+      - 738
+      - 813
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      2. Додаємо Цілі на Сцену.
+    text: '2. Додаємо Цілі на Сцену.
 
-      Спочатку через меню ФУНКЦІЇ «Перейти на координати» в розділі «Пошук» вводимо координати в текстовому вигляді, натискаємо «Пошук», текст розпізнається як координати формату УСК-2000. Натискаємо кнопку «Перейти». Курсор кропивы на карті переміщається на задання координати. За замовчанням нові об'єкти, що додаються на сцену встановлюються по координатам курсора. Але об'єкт можна створити будь де на карті, а потім змінити його координати при редагуванні:
+
+      Спочатку через меню ФУНКЦІЇ «Перейти на координати» в розділі «Пошук» вводимо координати в текстовому вигляді, натискаємо
+      «Пошук», текст розпізнається як координати формату УСК-2000. Натискаємо кнопку «Перейти». Курсор кропивы на карті переміщається
+      на задання координати. За замовчанням нові об''єкти, що додаються на сцену встановлюються по координатам курсора. Але
+      об''єкт можна створити будь де на карті, а потім змінити його координати при редагуванні:
+
 
       Координати
+
       X: 56-98697
+
       Y: 56-70642
+
       h: 160 м
+
       ВЗЯТИ З КУРСОРА
+
       взяты скоійовані
 
+
       [WATERMARK] ФУНКЦІЇ КАРТА ТОПО
+
       Координати
+
       Y: 56 ...
+
       Перейти
+
       Кодовані координати:
+
       WGS84 (десякові):
+
       WGS84 (град, хв, сек):
+
       UTM
+
       Равлик:
-      Пошук
-      56-98697, 56-70642
+
       Пошук
 
-      Далі через меню Арта/Бойовий Порядок/Цілі додаємо всі цілі і вводимо їх характеристики (тип, стан, характер, фотографії, тощо).
+      56-98697, 56-70642
+
+      Пошук
+
+
+      Далі через меню Арта/Бойовий Порядок/Цілі додаємо всі цілі і вводимо їх характеристики (тип, стан, характер, фотографії,
+      тощо).
+
 
       [WATERMARK] ФУНКЦІЇ КАРТА ТОПО
+
       Бойовий порядок
+
       Вогневі позиції +
+
       КСП +
+
       Цілі +
+
       Оріентири +
 
+
       [WATERMARK] ФУНКЦІЇ КАРТА ТОПО
+
       Ціль
+
       Змін. позн.
+
       Тип цілі Бронетехн..
+
       Номер цц_BT_1
+
       Характер: ...
+
       Опис ...
+
       Стан Пошкоджена, н...
+
       Координати
+
       X: 56-98697
+
       Y: 56-70642
+
       h: 160 м
+
       Укрита / броньована
 
+
       [WATERMARK] ФУНКЦІЇ КАРТА ТОПО
+
       Бойовий порядок
+
       Вогневі позиції +
+
       КСП +
+
       Цілі
+
       ці_BT_1
+
       ці_BT_2
+
       ці_BT_3
-      Оріентири +
+
+      Оріентири +'
+    reference_model: ornith-1.5:35b
   image-description:
-    text: |-
-      ## Overview
-
-      This is a page from a Ukrainian-language tutorial/handbook explaining how to add targets ("Цілі") to a scene in a mapping application. It combines instructional text with several smartphone-app screenshots annotated with red boxes and arrows to show the navigation sequence. A faint diagonal watermark reading "Bерегия REGION" (Berehynia REGION) repeats across the page, and there is a shield-and-eye logo at the top center.
-
-      ## Instructional Text
-
-      **Section heading:** "2. Додаємо Цілі на Сцену." (2. Adding Targets to the Scene)
-
-      **Paragraph:**
-      "Спочатку через меню ФУНКЦІЇ «Перейти на координати» в розділі «Пошук» вводимо координати в текстовому вигляді, натискаємо «Пошук», текст розпізнається як координати формату УСК-2000. Натискаємо кнопку «Перейти». Курсор кропивы на карті переміщається на задані координати. За замовчанням нові об'єкти, що додаються на сцену встановлюються по координатам курсора. Але об'єкт можна створити будь де на карті, а потім змінити його координати при редагуванні:"
-
-      **Coordinate box (left side):**
-      ```
-      Координати
-      X: 56-98697
-      Y: 56-70642
-      h: 160 м
-      ```
-      - Next to it, red text annotation reads "ВЗЯТИ З КУРСОРА" (Take from cursor).
-      - Green text below reads "взяти скопіровані" (copied).
-
-      **Second paragraph:**
-      "Далі через меню Арта/Бойовий Порядок/Цілі додаємо всі цілі і вводимо їх характеристики (тип, стан, характер, фотографії, тощо)."
-
-      ## Screenshots and Annotations
-
-      **Top-right screenshot — Coordinate menu:**
-      - Top tab bar: "ФУНКЦІЇ КАРТА ТОПО"
-      - "Координати" (Coordinates) tab is highlighted in a red box.
-      - Fields shown: Y: 56; buttons "Перейти" (Go, highlighted), "Кодовані координати:", "WGS84 (десякові):", "WGS84 (град, хв, сек):", "UTM", "Равлик:"
-      - "Пошук" (Search) section highlighted, containing the value "56-98697, 56-70642" and a "Пошук" button.
-      - Red arrows trace a path: from "Координати" → "Перейти" → the search field → "Пошук" button.
-
-      **Bottom row — Three screenshots showing target menu navigation:**
-
-      1. **Left:** Tab bar with a gun icon highlighted; "Бойовий порядок" (Combat order) highlighted; list shows "Вогневі позиції", "КСП", "Цілі" (with a red "+" highlighted), "Орієнтири". Red arrows point to the "+" button.
-
-      2. **Center:** "Ціль" (Target) tab highlighted. Fields: "Змін. позн."; "Тип цілі: Бронтетехн.." (Target type: Armor tech.); "Номер: цц_БТ_1"; "Характер: ..."; "Опис: ..."; "Стан: Пошкоджена, н..." (Status: Damaged, n...); "Координати" box (X: 56-98697, Y: 56-70642, h: 160 м); "Урита / броньована" (partially readable).
-
-      3. **Right:** Shows the "Цілі" list expanded and highlighted, containing entries:
-         - цц_БТ_1
-         - цц_БТ_2
-         - цц_БТ_3
-         (Each with small icon buttons alongside.)
-
-      ## Notes
-
-      The arrows and red boxes indicate a step-by-step workflow: open Coordinates → enter/search → take from cursor, then navigate to Combat order → Targets to add and configure each target. Text in some fields (e.g., "Урита / броньована", "Пошкоджена, н...") is partially cut off and marked [unclear] where not fully legible.
+    text: "## Overview\n\nThis is a page from a Ukrainian-language tutorial/handbook explaining how to add targets (\"Цілі\"\
+      ) to a scene in a mapping application. It combines instructional text with several smartphone-app screenshots annotated\
+      \ with red boxes and arrows to show the navigation sequence. A faint diagonal watermark reading \"Bерегия REGION\" (Berehynia\
+      \ REGION) repeats across the page, and there is a shield-and-eye logo at the top center.\n\n## Instructional Text\n\n\
+      **Section heading:** \"2. Додаємо Цілі на Сцену.\" (2. Adding Targets to the Scene)\n\n**Paragraph:**\n\"Спочатку через\
+      \ меню ФУНКЦІЇ «Перейти на координати» в розділі «Пошук» вводимо координати в текстовому вигляді, натискаємо «Пошук»,\
+      \ текст розпізнається як координати формату УСК-2000. Натискаємо кнопку «Перейти». Курсор кропивы на карті переміщається\
+      \ на задані координати. За замовчанням нові об'єкти, що додаються на сцену встановлюються по координатам курсора. Але\
+      \ об'єкт можна створити будь де на карті, а потім змінити його координати при редагуванні:\"\n\n**Coordinate box (left\
+      \ side):**\n```\nКоординати\nX: 56-98697\nY: 56-70642\nh: 160 м\n```\n- Next to it, red text annotation reads \"ВЗЯТИ\
+      \ З КУРСОРА\" (Take from cursor).\n- Green text below reads \"взяти скопіровані\" (copied).\n\n**Second paragraph:**\n\
+      \"Далі через меню Арта/Бойовий Порядок/Цілі додаємо всі цілі і вводимо їх характеристики (тип, стан, характер, фотографії,\
+      \ тощо).\"\n\n## Screenshots and Annotations\n\n**Top-right screenshot — Coordinate menu:**\n- Top tab bar: \"ФУНКЦІЇ\
+      \ КАРТА ТОПО\"\n- \"Координати\" (Coordinates) tab is highlighted in a red box.\n- Fields shown: Y: 56; buttons \"Перейти\"\
+      \ (Go, highlighted), \"Кодовані координати:\", \"WGS84 (десякові):\", \"WGS84 (град, хв, сек):\", \"UTM\", \"Равлик:\"\
+      \n- \"Пошук\" (Search) section highlighted, containing the value \"56-98697, 56-70642\" and a \"Пошук\" button.\n- Red\
+      \ arrows trace a path: from \"Координати\" → \"Перейти\" → the search field → \"Пошук\" button.\n\n**Bottom row — Three\
+      \ screenshots showing target menu navigation:**\n\n1. **Left:** Tab bar with a gun icon highlighted; \"Бойовий порядок\"\
+      \ (Combat order) highlighted; list shows \"Вогневі позиції\", \"КСП\", \"Цілі\" (with a red \"+\" highlighted), \"Орієнтири\"\
+      . Red arrows point to the \"+\" button.\n\n2. **Center:** \"Ціль\" (Target) tab highlighted. Fields: \"Змін. позн.\"\
+      ; \"Тип цілі: Бронтетехн..\" (Target type: Armor tech.); \"Номер: цц_БТ_1\"; \"Характер: ...\"; \"Опис: ...\"; \"Стан:\
+      \ Пошкоджена, н...\" (Status: Damaged, n...); \"Координати\" box (X: 56-98697, Y: 56-70642, h: 160 м); \"Урита / броньована\"\
+      \ (partially readable).\n\n3. **Right:** Shows the \"Цілі\" list expanded and highlighted, containing entries:\n   -\
+      \ цц_БТ_1\n   - цц_БТ_2\n   - цц_БТ_3\n   (Each with small icon buttons alongside.)\n\n## Notes\n\nThe arrows and red\
+      \ boxes indicate a step-by-step workflow: open Coordinates → enter/search → take from cursor, then navigate to Combat\
+      \ order → Targets to add and configure each target. Text in some fields (e.g., \"Урита / броньована\", \"Пошкоджена,\
+      \ н...\") is partially cut off and marked [unclear] where not fully legible."
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | screenshot'
@@ -378,6 +1166,7 @@ prompts:
     - '[STYLE] dominant color | palette | black, white, red, green'
     - '[STYLE] layout | content | screenshots with annotations'
     - '[LIMITATION] document | text | partially overlapped by watermark'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | document'
@@ -427,85 +1216,156 @@ prompts:
     - '[UI] add button | location | right'
     - '[UI] coordinate display | content | 56-98697'
     - '[LIMITATION] image | resolution | high'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      I can see you've shared what appears to be a user manual or guide document in Ukrainian. Here's what it contains:
+    text: 'I can see you''ve shared what appears to be a user manual or guide document in Ukrainian. Here''s what it contains:
+
 
       ## Overview
-      This is **Section 2: "Додаємо Цілі на Сцену"** (Adding Targets to the Scene) — a guide for a tactical/military mapping application.
+
+      This is **Section 2: "Додаємо Цілі на Сцену"** (Adding Targets to the Scene) — a guide for a tactical/military mapping
+      application.
+
 
       ## What the document explains
 
+
       **Main workflow described:**
-      1. Navigate through the **ФУНКЦІЇ (Functions)** menu → **«Перейти на координати»** (Go to coordinates) in the **«Пошук»** (Search) section
+
+      1. Navigate through the **ФУНКЦІЇ (Functions)** menu → **«Перейти на координати»** (Go to coordinates) in the **«Пошук»**
+      (Search) section
+
       2. Enter coordinates in text form (shown being recognized as **УСК-2000** format — a Ukrainian coordinate system)
+
       3. Press **«Пошук»** (Search) → then **«Перейти»** (Go)
+
       4. The cursor moves to the specified coordinates
+
       5. New objects added to the scene are placed at cursor coordinates, but coordinates can be edited later
 
+
       ## Screenshots shown
+
       - A **coordinate panel** (Координати) displaying X, Y, and height (h: 160 м) values
+
       - A **search interface** with coordinate input field (`56-98697, 56-70642`)
+
       - The **Арта/Бойовий Порядок/Цілі** (Artillery/Fight Order/Targets) menu tree
+
       - A **target management list** showing entries like `цц_BT_1`, `цц_BT_2`, `цц_BT_3`
 
-      There's also a red annotation **"ВЗЯТИ З КУРСОРА"** (Take from cursor) pointing to a coordinate-copy button.
+
+      There''s also a red annotation **"ВЗЯТИ З КУРСОРА"** (Take from cursor) pointing to a coordinate-copy button.
+
 
       ---
 
+
       **How can I help you with this?** For example, I could:
+
       - Translate the text into English
+
       - Explain any part of the workflow in more detail
+
       - Summarize the document
+
       - Help with something specific related to this application
 
-      What would you like?
+
+      What would you like?'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a mixed document combining text and screenshots.
+    text: 'The image is a mixed document combining text and screenshots.
+
       The image is in portrait orientation.
+
       The image is in color.
+
       A watermark with diagonal text repeats across the image.
+
       The watermark reads "BEREHIN".
+
       A shield logo with an eye is at the top center of the image.
+
       The title at the top reads "2. Додаємо Цілі на Сцену."
+
       A paragraph of Ukrainian text is below the title.
+
       A second paragraph of Ukrainian text is below the middle of the image.
+
       A coordinates panel is on the left of the middle of the image.
+
       The coordinates panel has the heading "Координати".
+
       The coordinates panel shows "X: 56-98697".
+
       The coordinates panel shows "Y: 56-70642".
+
       The coordinates panel shows "h: 160 м".
+
       A red box surrounds the target icon in the coordinates panel.
+
       A green box surrounds the clipboard icon in the coordinates panel.
+
       The text "ВЗЯТИ З КУРСОРА" is red.
+
       The text "ВЗЯТИ З КУРСОРА" is to the right of the coordinates panel.
+
       The text "взяти скопійовані" is green.
+
       The text "взяти скопійовані" is below the text "ВЗЯТИ З КУРСОРА".
+
       A large app screenshot is on the right of the middle of the image.
+
       The large app screenshot has a top bar with "ФУНСЦІЇ", "КАРТА", "ТОПО".
+
       A red box surrounds "ФУНСЦІЇ" in the large app screenshot.
+
       A red box surrounds the heading "Координати" in the large app screenshot.
+
       The large app screenshot shows "Y: 56".
+
       A red box surrounds the button "Перейти" in the large app screenshot.
+
       The large app screenshot shows "WGS84 (десяткові)".
+
       The large app screenshot shows "WGS84 (град, хв, сек)".
+
       The large app screenshot shows "UTM".
+
       A red box surrounds the text "Пошук" in the large app screenshot.
+
       The large app screenshot shows "56-98697, 56-70642".
+
       A red box surrounds the button "Пошук" in the large app screenshot.
+
       Red arrows connect elements in the large app screenshot.
+
       There are 3 app screenshots at the bottom of the image.
+
       Screenshot 1 is at the bottom-left of the image.
+
       Screenshot 1 has the heading "Бойовий порядок".
+
       A red box surrounds "Бойовий порядок" in screenshot 1.
+
       Screenshot 2 is at the bottom-center of the image.
+
       Screenshot 2 shows a green map.
+
       Screenshot 2 has the heading "Ціль".
+
       A red box surrounds "Ціль" in screenshot 2.
+
       Screenshot 2 shows "Номер цц_BT_1".
+
       Screenshot 3 is at the bottom-right of the image.
+
       Screenshot 3 shows "цц_BT_1".
+
       Screenshot 3 shows "цц_BT_2".
+
       Screenshot 3 shows "цц_BT_3".
-      A red box surrounds the target list in screenshot 3.
+
+      A red box surrounds the target list in screenshot 3.'
+    reference_model: ornith-1.5:35b

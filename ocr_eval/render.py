@@ -50,6 +50,14 @@ def _ground_truth(g):
     return f"Ground truth: {count} file(s), {g['images']} image(s), {g['entries']} entries"
 
 
+def _model(name, g, as_html=False):
+    reference = name in g.get("reference_models", [])
+    if as_html:
+        attr = ' class="reference" title="Ground-truth model"' if reference else ""
+        return "<code{}>{}</code>".format(attr, _h(name))
+    return "`{}`{}".format(_esc(name), " **GT**" if reference else "")
+
+
 def _resources(data, *, as_html=False):
     resources = data.get("resources")
     if not resources:
@@ -61,6 +69,8 @@ def _resources(data, *, as_html=False):
             section_id = title.lower().replace(" ", "-")
             out.append(f'<h2 id="{section_id}">{title}</h2><p>{_h(note)}</p>')
             def cell(i, j, value):
+                if headers[j] == "Model":
+                    return "<td>{}</td>".format(_model(value, data["inputs"]["ground_truth"], True))
                 style = colors[j][i] if colors and j in colors else ""
                 return f"<td{style}>{_h(value)}</td>"
             out.append(_table([f"<th>{_h(h)}</th>" for h in headers],
@@ -69,7 +79,10 @@ def _resources(data, *, as_html=False):
         else:
             out.extend(["## " + title, "", note, "", "| " + " | ".join(headers) + " |",
                         "|" + "---|" * len(headers)])
-            out.extend("| " + " | ".join(map(_esc, row)) + " |" for row in rows)
+            for row in rows:
+                cells = [_model(x, data["inputs"]["ground_truth"]) if h == "Model" else _esc(x)
+                         for h, x in zip(headers, row)]
+                out.append("| " + " | ".join(cells) + " |")
             out.append("")
 
     def gib(n):
@@ -113,6 +126,8 @@ def render_markdown(data: dict) -> str:
             r["path"], r["run_id"], len(r["models"]), len(r["prompts"]), r["files"]))
     g = inp["ground_truth"]
     out.append("- " + _ground_truth(g))
+    if g.get("reference_models"):
+        out.append("- **GT** = ground-truth model: " + ", ".join("`{}`".format(_esc(m)) for m in g["reference_models"]))
     out.append("- Generated: {} by ocr-eval {}".format(data["generated_at"], data["tool"]["version"]))
     st = data["settings"]
     out.append("- Failed runs (error/timeout): {}".format(
@@ -162,7 +177,7 @@ def render_markdown(data: dict) -> str:
         out.append("| " + " | ".join(head) + " |")
         out.append("|" + "---|" * len(head))
         for r in rows:
-            cells = [str(r.get("rank", {}).get(first["name"], "-")) if first else "-", "`{}`".format(_esc(r["model"])),
+            cells = [str(r.get("rank", {}).get(first["name"], "-")) if first else "-", _model(r["model"], g),
                      "{}/{}".format(r["files"], r["files_with_ground_truth"]), _pct(r["ok_rate"]),
                      _pct(r["format_ok_rate"])]
             for m in metrics:
@@ -184,7 +199,7 @@ def render_markdown(data: dict) -> str:
         if len(files) > 0:
             out += ["Per image ({}; ± = spread over iterations):".format(
                 " / ".join("{} {}".format(m["label"], m["primary"]) for m in metrics)), ""]
-            out.append("| Image | " + " | ".join("`{}`".format(_esc(m)) for m in models) + " |")
+            out.append("| Image | " + " | ".join(_model(m, g) for m in models) + " |")
             out.append("|---|" + "---|" * len(models))
             cell = {(p["file"], p["model"]): p for p in data["per_file"] if p["prompt"] == prompt}
             for f in files:
@@ -274,7 +289,11 @@ def render_html(data: dict) -> str:
         out.append("<li>Run report <code>{}</code> (run {}, {} model(s), {} prompt(s), {} file(s))</li>".format(
             _h(r["path"]), _h(r["run_id"]), len(r["models"]), len(r["prompts"]), r["files"]))
     g = inp["ground_truth"]
-    out.append("<li>" + _h(_ground_truth(g)) + "</li></ul>")
+    out.append("<li>" + _h(_ground_truth(g)) + "</li>")
+    if g.get("reference_models"):
+        out.append("<li>Ground-truth model: " + ", ".join(_model(m, g, True) for m in g["reference_models"])
+                   + " (GT marks the reference in all tables)</li>")
+    out.append("</ul>")
 
     out.append('<div class="cards" role="group" aria-label="Coverage">')
     for key, label in (("results", "Results in run(s)"), ("evaluated", "Evaluated"), ("no_ground_truth", "No ground truth"),
@@ -311,7 +330,7 @@ def render_html(data: dict) -> str:
         for r, time_color in zip(rows, times):
             coverage = r["files"] / r["files_with_ground_truth"] if r["files_with_ground_truth"] else None
             cells = ["<td>{}</td>".format(r.get("rank", {}).get(first["name"], "-") if first else "-"),
-                     '<td class="l"><code>{}</code></td>'.format(_h(r["model"]))]
+                     '<td class="l">{}</td>'.format(_model(r["model"], g, True))]
             for m in metrics:
                 for v in m["values"]:
                     s = r["scores"].get(m["name"], {}).get(v, {})
@@ -355,7 +374,7 @@ def render_html(data: dict) -> str:
                 trs.append("<tr>" + "".join(tds) + "</tr>")
             out.append('<details class="matrix"><summary>Scores by image</summary><p>{} · ⚠ indicates a failed iteration.</p>'.format(
                 _h(" / ".join("{} {}".format(m["label"], m["primary"]) for m in metrics))))
-            out.append(_table(['<th class="l">Image</th>'] + ['<th><code>{}</code></th>'.format(_h(m)) for m in models],
+            out.append(_table(['<th class="l">Image</th>'] + ['<th>{}</th>'.format(_model(m, g, True)) for m in models],
                               trs) + "</details>")
 
         # samples: one row per run result, with the beginning of the answer
@@ -365,7 +384,7 @@ def render_html(data: dict) -> str:
         head += ['<th class="l">Answer (beginning)</th>', '<th class="l">Notes</th>']
         trs = []
         for s in samples:
-            tds = ['<td class="l"><code>{}</code></td>'.format(_h(s["model"])), '<td class="l"><code>{}</code></td>'.format(
+            tds = ['<td class="l">{}</td>'.format(_model(s["model"], g, True)), '<td class="l"><code>{}</code></td>'.format(
                 _h(s["file"])), "<td>{}</td>".format(_h(s["iteration"])),
                 '<td class="l{}">{}{}</td>'.format("" if s["status"] == "ok" else " bad", _h(s["status"]),
                                                    "" if s.get("format_ok") is not False else ' <span class="bad">(format)</span>')]

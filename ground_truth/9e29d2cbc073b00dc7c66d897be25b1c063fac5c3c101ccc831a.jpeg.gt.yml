@@ -5,116 +5,371 @@ prompts:
   json-bboxes:
     items:
     - text: '21:05'
-      bbox: [28, 18, 137, 32]
-      polygon: [[28, 18], [137, 18], [137, 32], [28, 32]]
+      bbox:
+      - 28
+      - 18
+      - 137
+      - 32
+      polygon:
+      - - 28
+        - 18
+      - - 137
+        - 18
+      - - 137
+        - 32
+      - - 28
+        - 32
     - text: ANVIL
-      bbox: [106, 65, 601, 141]
-      polygon: [[106, 65], [601, 65], [601, 141], [106, 141]]
+      bbox:
+      - 106
+      - 65
+      - 601
+      - 141
+      polygon:
+      - - 106
+        - 65
+      - - 601
+        - 65
+      - - 601
+        - 141
+      - - 106
+        - 141
     - text: v1.0
-      bbox: [618, 123, 681, 138]
-      polygon: [[618, 123], [681, 123], [681, 138], [618, 138]]
+      bbox:
+      - 618
+      - 123
+      - 681
+      - 138
+      polygon:
+      - - 618
+        - 123
+      - - 681
+        - 123
+      - - 681
+        - 138
+      - - 618
+        - 138
     - text: github.com/zblack57/anvil
-      bbox: [166, 143, 490, 158]
-      polygon: [[166, 143], [490, 143], [490, 158], [166, 158]]
+      bbox:
+      - 166
+      - 143
+      - 490
+      - 158
+      polygon:
+      - - 166
+        - 143
+      - - 490
+        - 143
+      - - 490
+        - 158
+      - - 166
+        - 158
     - text: '[OK] LOAD TEST COMPLETED'
-      bbox: [219, 197, 548, 213]
-      polygon: [[219, 197], [548, 197], [548, 213], [219, 213]]
+      bbox:
+      - 219
+      - 197
+      - 548
+      - 213
+      polygon:
+      - - 219
+        - 197
+      - - 548
+        - 197
+      - - 548
+        - 213
+      - - 219
+        - 213
     - text: 'Total Requests : 626'
-      bbox: [227, 222, 540, 237]
-      polygon: [[227, 222], [540, 222], [540, 237], [227, 237]]
+      bbox:
+      - 227
+      - 222
+      - 540
+      - 237
+      polygon:
+      - - 227
+        - 222
+      - - 540
+        - 222
+      - - 540
+        - 237
+      - - 227
+        - 237
     - text: 'Successful : 626 (100.0%)'
-      bbox: [177, 238, 572, 253]
-      polygon: [[177, 238], [572, 238], [572, 253], [177, 253]]
+      bbox:
+      - 177
+      - 238
+      - 572
+      - 253
+      polygon:
+      - - 177
+        - 238
+      - - 572
+        - 238
+      - - 572
+        - 253
+      - - 177
+        - 253
     - text: 'Failed : 0'
-      bbox: [243, 254, 483, 269]
-      polygon: [[243, 254], [483, 254], [483, 269], [243, 269]]
+      bbox:
+      - 243
+      - 254
+      - 483
+      - 269
+      polygon:
+      - - 243
+        - 254
+      - - 483
+        - 254
+      - - 483
+        - 269
+      - - 243
+        - 269
     - text: 'Transient Errors : 0'
-      bbox: [214, 270, 512, 285]
-      polygon: [[214, 270], [512, 270], [512, 285], [214, 285]]
+      bbox:
+      - 214
+      - 270
+      - 512
+      - 285
+      polygon:
+      - - 214
+        - 270
+      - - 512
+        - 270
+      - - 512
+        - 285
+      - - 214
+        - 285
     - text: 'Avg Latency : 1.763359386s'
-      bbox: [152, 286, 566, 301]
-      polygon: [[152, 286], [566, 286], [566, 301], [152, 301]]
+      bbox:
+      - 152
+      - 286
+      - 566
+      - 301
+      polygon:
+      - - 152
+        - 286
+      - - 566
+        - 286
+      - - 566
+        - 301
+      - - 152
+        - 301
     - text: 'Min / Max : 433.382189ms / 14.7301998425'
-      bbox: [59, 302, 700, 317]
-      polygon: [[59, 302], [700, 302], [700, 317], [59, 317]]
+      bbox:
+      - 59
+      - 302
+      - 700
+      - 317
+      polygon:
+      - - 59
+        - 302
+      - - 700
+        - 302
+      - - 700
+        - 317
+      - - 59
+        - 317
     - text: Press [q] to exit
-      bbox: [267, 342, 490, 357]
-      polygon: [[267, 342], [490, 342], [490, 357], [267, 357]]
+      bbox:
+      - 267
+      - 342
+      - 490
+      - 357
+      polygon:
+      - - 267
+        - 342
+      - - 490
+        - 342
+      - - 490
+        - 357
+      - - 267
+        - 357
     - text: ESC
-      bbox: [40, 860, 99, 878]
-      polygon: [[40, 860], [99, 860], [99, 878], [40, 878]]
+      bbox:
+      - 40
+      - 860
+      - 99
+      - 878
+      polygon:
+      - - 40
+        - 860
+      - - 99
+        - 860
+      - - 99
+        - 878
+      - - 40
+        - 878
     - text: CTRL
-      bbox: [315, 860, 406, 878]
-      polygon: [[315, 860], [406, 860], [406, 878], [315, 878]]
+      bbox:
+      - 315
+      - 860
+      - 406
+      - 878
+      polygon:
+      - - 315
+        - 860
+      - - 406
+        - 860
+      - - 406
+        - 878
+      - - 315
+        - 878
     - text: ALT
-      bbox: [454, 860, 520, 878]
-      polygon: [[454, 860], [520, 860], [520, 878], [454, 878]]
+      bbox:
+      - 454
+      - 860
+      - 520
+      - 878
+      polygon:
+      - - 454
+        - 860
+      - - 520
+        - 860
+      - - 520
+        - 878
+      - - 454
+        - 878
     - text: INS
-      bbox: [40, 898, 99, 916]
-      polygon: [[40, 898], [99, 898], [99, 916], [40, 916]]
+      bbox:
+      - 40
+      - 898
+      - 99
+      - 916
+      polygon:
+      - - 40
+        - 898
+      - - 99
+        - 898
+      - - 99
+        - 916
+      - - 40
+        - 916
     - text: END
-      bbox: [172, 898, 250, 916]
-      polygon: [[172, 898], [250, 898], [250, 916], [172, 916]]
+      bbox:
+      - 172
+      - 898
+      - 250
+      - 916
+      polygon:
+      - - 172
+        - 898
+      - - 250
+        - 898
+      - - 250
+        - 916
+      - - 172
+        - 916
     - text: SHIFT
-      bbox: [298, 898, 400, 916]
-      polygon: [[298, 898], [400, 898], [400, 916], [298, 916]]
+      bbox:
+      - 298
+      - 898
+      - 400
+      - 916
+      polygon:
+      - - 298
+        - 898
+      - - 400
+        - 898
+      - - 400
+        - 916
+      - - 298
+        - 916
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      21:05
+    text: '21:05
+
 
       ANVIL v1.0
+
       github.com/zblack57/anvil
 
+
       [OK] LOAD TEST COMPLETED
+
       Total Requests : 626
+
       Successful : 626 (100.0%)
+
       Failed : 0
+
       Transient Errors : 0
+
       Avg Latency : 1.763359386s
+
       Min / Max : 433.382189ms / 14.730199842s
+
 
       Press [q] to exit
 
-      ESC CTRL ALT
-      INS END SHIFT
-  image-description:
-    text: |-
-      ## Overview
 
-      This is a vertical screenshot of a smartphone displaying a terminal-style application called "ANVIL" (v1.0) running a load test. The app is set against a wallpaper of a glowing golden eagle in flight, and a virtual on-screen keyboard occupies the bottom of the display.
+      ESC CTRL ALT
+
+      INS END SHIFT'
+    reference_model: ornith-1.5:35b
+  image-description:
+    text: '## Overview
+
+
+      This is a vertical screenshot of a smartphone displaying a terminal-style application called "ANVIL" (v1.0) running
+      a load test. The app is set against a wallpaper of a glowing golden eagle in flight, and a virtual on-screen keyboard
+      occupies the bottom of the display.
+
 
       ## Status Bar (top)
 
-      The Android status bar shows the time **21:05**, along with notification, connectivity (5G, VoLTE), signal strength, and a battery icon at **90%**.
+
+      The Android status bar shows the time **21:05**, along with notification, connectivity (5G, VoLTE), signal strength,
+      and a battery icon at **90%**.
+
 
       ## Terminal Content
 
+
       At the top, the application title appears in a blocky, pixelated cyan font:
+
 
       **ANVIL** — with **v1.0** to its right, and the URL **github.com/zblack57/anvil** below.
 
+
       A green rectangular box contains the load test results:
 
+
       ```
+
       [OK] LOAD TEST COMPLETED
+
       Total Requests : 626
+
       Successful     : 626 (100.0%)
+
       Failed         : 0
+
       Transient Errors : 0
 
+
       Avg Latency    : 1.763359386s
+
       Min / Max      : 433.382189ms / 14.730199842s
+
       ```
+
 
       Below the box, faint text reads: **"Press [q] to exit"**.
 
+
       ## Background
 
-      The wallpaper depicts an eagle (resembling an eagle) with wings spread, rendered in warm golden and amber tones with glowing particle effects and radiating light behind it, against a dark background.
+
+      The wallpaper depicts an eagle (resembling an eagle) with wings spread, rendered in warm golden and amber tones with
+      glowing particle effects and radiating light behind it, against a dark background.
+
 
       ## Virtual Keyboard (bottom)
 
-      A black on-screen keyboard shows two rows of keys: **ESC, CTRL, ALT** and **INS, END, SHIFT**, along with navigation arrows and symbols. Standard Android navigation buttons (square, circle, triangle) appear at the very bottom.
+
+      A black on-screen keyboard shows two rows of keys: **ESC, CTRL, ALT** and **INS, END, SHIFT**, along with navigation
+      arrows and symbols. Standard Android navigation buttons (square, circle, triangle) appear at the very bottom.'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | screenshot'
@@ -168,6 +423,7 @@ prompts:
     - '[UI] navigation button | content | triangle'
     - '[UI] battery | percentage | 90'
     - '[UI] network | type | 5G'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | screenshot'
@@ -216,81 +472,149 @@ prompts:
     - '[TEXT] keyboard | content | SHIFT'
     - '[UI] keyboard | type | virtual'
     - '[UI] navigation bar | location | bottom'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      This is a screenshot showing **ANVIL v1.0**, a load testing tool from `github.com/zblack57/anvil`.
+    text: 'This is a screenshot showing **ANVIL v1.0**, a load testing tool from `github.com/zblack57/anvil`.
+
 
       ## Load Test Results
 
+
       The test completed successfully with these metrics:
 
+
       | Metric | Value |
+
       |--------|-------|
+
       | **Total Requests** | 626 |
+
       | **Successful** | 626 (100.0%) |
+
       | **Failed** | 0 |
+
       | **Transient Errors** | 0 |
+
       | **Avg Latency** | 1.76 seconds |
+
       | **Min Latency** | 433 ms |
+
       | **Max Latency** | ~14.7 seconds |
 
-      The results look good—100% success rate with zero failures. Though the max latency of ~14.7s is quite high compared to the average, which might be worth investigating if that's a production target.
+
+      The results look good—100% success rate with zero failures. Though the max latency of ~14.7s is quite high compared
+      to the average, which might be worth investigating if that''s a production target.
+
 
       ## A few observations
 
-      - The app is running in what looks like a **terminal emulator** on Android (given the on-screen keyboard with ESC/CTRL/ALT/INS/END/SHIFT keys).
+
+      - The app is running in what looks like a **terminal emulator** on Android (given the on-screen keyboard with ESC/CTRL/ALT/INS/END/SHIFT
+      keys).
+
       - The background is a striking **glowing golden eagle** artwork.
+
       - Latency units are mixed (seconds vs milliseconds) in the display—minor formatting inconsistency in the tool itself.
 
-      Is there something specific you'd like help with? For example:
+
+      Is there something specific you''d like help with? For example:
+
       - Interpreting these results
+
       - Troubleshooting the high max latency
+
       - Understanding how the tool works
-      - Something else entirely?
+
+      - Something else entirely?'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a screenshot.
+    text: 'The image is a screenshot.
+
       The image is in portrait orientation.
+
       The image is in color.
+
       There is 1 eagle in the image.
+
       The eagle is golden in color.
+
       The eagle is in the center of the image.
-      The eagle's head faces the right edge of the image.
-      The eagle's wings are spread.
+
+      The eagle''s head faces the right edge of the image.
+
+      The eagle''s wings are spread.
+
       There is 1 ANVIL logo.
+
       The ANVIL logo is blue.
+
       The ANVIL logo is at the top of the image.
+
       The title at the top reads "ANVIL".
+
       The version label reads "v1.0".
+
       The version label is to the right of the ANVIL logo.
+
       The URL reads "github.com/zblack57/anvil".
+
       The URL is below the ANVIL logo.
+
       There is 1 green box.
+
       The green box is in the upper-center of the image.
+
       The box reads "[OK] LOAD TEST COMPLETED".
+
       The box reads "Total Requests : 626".
+
       The box reads "Successful : 626 (100.0%)".
+
       The box reads "Failed : 0".
+
       The box reads "Transient Errors : 0".
+
       The box reads "Avg Latency : 1.763359386s".
+
       The box reads "Min / Max : 433.382189ms / 14.730199842s".
+
       The press prompt reads "Press [q] to exit".
+
       The press prompt is below the green box.
+
       The status bar is at the top of the image.
+
       The status bar reads "21:05".
+
       The battery percentage reads "90".
+
       The network indicator reads "5G".
+
       There is 1 virtual keyboard at the bottom of the image.
+
       The keyboard has an ESC key.
+
       The keyboard has a CTRL key.
+
       The keyboard has an ALT key.
+
       The keyboard has an INS key.
+
       The keyboard has an END key.
+
       The keyboard has a SHIFT key.
+
       The keyboard has arrow keys.
+
       The keyboard has a minus key.
+
       The keyboard has a colon key.
+
       There is 1 navigation bar at the very bottom of the image.
+
       The navigation bar has a square icon.
+
       The navigation bar has a circle icon.
-      The navigation bar has a triangle icon.
+
+      The navigation bar has a triangle icon.'
+    reference_model: ornith-1.5:35b

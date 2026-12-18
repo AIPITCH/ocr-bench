@@ -5,103 +5,324 @@ prompts:
   json-bboxes:
     items:
     - text: Вижу БПЛА! Что делать?
-      bbox: [60, 33, 587, 55]
-      polygon: [60, 33, 587, 33, 587, 55, 60, 55]
+      bbox:
+      - 60
+      - 33
+      - 587
+      - 55
+      polygon:
+      - 60
+      - 33
+      - 587
+      - 33
+      - 587
+      - 55
+      - 60
+      - 55
     - text: СООБЩИ!
-      bbox: [55, 122, 450, 158]
-      polygon: [55, 122, 450, 122, 450, 158, 55, 158]
+      bbox:
+      - 55
+      - 122
+      - 450
+      - 158
+      polygon:
+      - 55
+      - 122
+      - 450
+      - 122
+      - 450
+      - 158
+      - 55
+      - 158
     - text: ЧЕГО СТОИШЬ?
-      bbox: [50, 158, 687, 240]
-      polygon: [50, 158, 687, 158, 687, 240, 50, 240]
+      bbox:
+      - 50
+      - 158
+      - 687
+      - 240
+      polygon:
+      - 50
+      - 158
+      - 687
+      - 158
+      - 687
+      - 240
+      - 50
+      - 240
     - text: Если слыщите звук летящего БПЛА или
-      bbox: [55, 306, 802, 328]
-      polygon: [55, 306, 802, 306, 802, 328, 55, 328]
+      bbox:
+      - 55
+      - 306
+      - 802
+      - 328
+      polygon:
+      - 55
+      - 306
+      - 802
+      - 306
+      - 802
+      - 328
+      - 55
+      - 328
     - text: видите его (прям уверены), лучше звоните
-      bbox: [55, 335, 896, 358]
-      polygon: [55, 335, 896, 335, 896, 358, 55, 358]
+      bbox:
+      - 55
+      - 335
+      - 896
+      - 358
+      polygon:
+      - 55
+      - 335
+      - 896
+      - 335
+      - 896
+      - 358
+      - 55
+      - 358
     - text: 'на 112 и без паники сообщите:'
-      bbox: [55, 363, 635, 385]
-      polygon: [55, 363, 635, 363, 635, 385, 55, 385]
+      bbox:
+      - 55
+      - 363
+      - 635
+      - 385
+      polygon:
+      - 55
+      - 363
+      - 635
+      - 363
+      - 635
+      - 385
+      - 55
+      - 385
     - text: – Я *такой-то*. Нахожусь по адресу *такому*.
-      bbox: [55, 410, 904, 433]
-      polygon: [55, 410, 904, 410, 904, 433, 55, 433]
+      bbox:
+      - 55
+      - 410
+      - 904
+      - 433
+      polygon:
+      - 55
+      - 410
+      - 904
+      - 410
+      - 904
+      - 433
+      - 55
+      - 433
     - text: Вижу беспилотник, который летит *туда*.
-      bbox: [55, 440, 825, 462]
-      polygon: [55, 440, 825, 440, 825, 462, 55, 462]
+      bbox:
+      - 55
+      - 440
+      - 825
+      - 462
+      polygon:
+      - 55
+      - 440
+      - 825
+      - 440
+      - 825
+      - 462
+      - 55
+      - 462
     - text: (скажите ориентир или часть света)
-      bbox: [55, 468, 618, 490]
-      polygon: [55, 468, 618, 468, 618, 490, 55, 490]
+      bbox:
+      - 55
+      - 468
+      - 618
+      - 490
+      polygon:
+      - 55
+      - 468
+      - 618
+      - 468
+      - 618
+      - 490
+      - 55
+      - 490
     - text: Так вы будете куда полезнее, чем если
-      bbox: [55, 515, 792, 537]
-      polygon: [55, 515, 792, 515, 792, 537, 55, 537]
+      bbox:
+      - 55
+      - 515
+      - 792
+      - 537
+      polygon:
+      - 55
+      - 515
+      - 792
+      - 515
+      - 792
+      - 537
+      - 55
+      - 537
     - text: выложите кадры в сторис.
-      bbox: [55, 542, 552, 564]
-      polygon: [55, 542, 552, 542, 552, 564, 55, 564]
+      bbox:
+      - 55
+      - 542
+      - 552
+      - 564
+      polygon:
+      - 55
+      - 542
+      - 552
+      - 542
+      - 552
+      - 564
+      - 55
+      - 564
     - text: М
-      bbox: [778, 110, 868, 175]
-      polygon: [778, 110, 868, 110, 868, 175, 778, 175]
+      bbox:
+      - 778
+      - 110
+      - 868
+      - 175
+      polygon:
+      - 778
+      - 110
+      - 868
+      - 110
+      - 868
+      - 175
+      - 778
+      - 175
     - text: СЛУЖБА
-      bbox: [680, 828, 888, 905]
-      polygon: [680, 828, 888, 828, 888, 905, 680, 905]
+      bbox:
+      - 680
+      - 828
+      - 888
+      - 905
+      polygon:
+      - 680
+      - 828
+      - 888
+      - 828
+      - 888
+      - 905
+      - 680
+      - 905
     - text: '112'
-      bbox: [778, 885, 846, 928]
-      polygon: [778, 885, 846, 885, 846, 928, 778, 928]
+      bbox:
+      - 778
+      - 885
+      - 846
+      - 928
+      polygon:
+      - 778
+      - 885
+      - 846
+      - 885
+      - 846
+      - 928
+      - 778
+      - 928
     - text: asghroom
-      bbox: [178, 942, 958, 972]
-      polygon: [178, 942, 958, 942, 958, 972, 178, 972]
+      bbox:
+      - 178
+      - 942
+      - 958
+      - 972
+      polygon:
+      - 178
+      - 942
+      - 958
+      - 942
+      - 958
+      - 972
+      - 178
+      - 972
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      Вижу БПЛА! Что делать?
+    text: 'Вижу БПЛА! Что делать?
+
 
       сообщи!
+
       ЧЕГО СТОИШЬ?
+
 
       Если слышите звук летящего БПЛА или видите его (прям уверены), лучше позвоните на 112 и без паники сообщите:
 
+
       – Я *такой-то*. Нахожусь по адресу *такому*. Вижу беспилотник, который летит *туда*. (скажите ориентир или часть света)
+
 
       Так вы будете куда полезнее, чем если выложите кадры в сторис.
 
+
       СЛУЖБА
+
       112
 
-      ashroom
-  image-description:
-    text: |-
-      ## Overview
 
-      This is a Russian-language public information poster (infographic) advising citizens on what to do if they spot a drone (БПЛА = unmanned aerial vehicle). The design combines bold headline text at top with a blue-tinted photograph of an emergency-operator at a multi-monitor workstation at the bottom.
+      ashroom'
+    reference_model: ornith-1.5:35b
+  image-description:
+    text: '## Overview
+
+
+      This is a Russian-language public information poster (infographic) advising citizens on what to do if they spot a drone
+      (БПЛА = unmanned aerial vehicle). The design combines bold headline text at top with a blue-tinted photograph of an
+      emergency-operator at a multi-monitor workstation at the bottom.
+
 
       ## Text content (transcribed in reading order)
 
+
       **Top line:**
+
       > Вижу БПЛА! Что делать?
+
       > *(I see a drone! What to do?)*
 
+
       **Main headline (large blue letters):**
+
       > СООБЩИ!
+
       > ЧЕГО СТОИШЬ?
+
       > *(REPORT! What are you waiting for!)*
 
+
       **Body instructions:**
+
       > Если слыжите звук летящего БПЛА или видите его (прям уверены), лучше позвоните на 112 и без паники сообщите:
+
       >
+
       > – Я *такой-to*. Нахожусь по адресу *такому*. Вижу беспилотник, который летит *туда*. (скажите ориентир или часть света)
+
       >
+
       > Так вы будете куда полезнее, чем если выложите кадры в сторис.
 
-      **Translation:** *"If you hear the sound of a flying drone or see it (you're sure of it), it's better to call 112 and report without panic:*
-      *- I'm *such-and-such*. I'm at the address *such-and-such*. I see a drone flying *there*. (name a landmark or direction)*
-      *You'll be far more useful than if you post the footage in your stories."*
+
+      **Translation:** *"If you hear the sound of a flying drone or see it (you''re sure of it), it''s better to call 112
+      and report without panic:*
+
+      *- I''m *such-and-such*. I''m at the address *such-and-such*. I see a drone flying *there*. (name a landmark or direction)*
+
+      *You''ll be far more useful than if you post the footage in your stories."*
+
 
       ## Visual elements
 
-      - **Logo (top right):** A circular black badge containing a rainbow-colored stylized "M" with two small dots beneath it, giving it a cat-face appearance. A blue diagonal band crosses the corner behind it.
-      - **Photograph (bottom):** A man viewed from the side/rear, wearing glasses and a dark jacket with **"СЛУЖБА 112"** ("Service 112" — Russia's unified emergency line) printed in white on the back. He sits at a desk working at a bank of three computer monitors displaying data/interface screens, with a keyboard, papers, and a radio/telephone visible.
-      - **Watermark:** The text "ashroom" appears faintly along the very bottom edge.
-      - **Color/style:** The whole image uses a cool blue-and-cream palette; the photograph is heavily tinted blue to match the graphic.
 
-      **Note on text:** Some characters in the printed body appear slightly irregular or stylized (e.g., "слыжите" instead of "слышите," "прям"), so I've transcribed them as they visually appear in the image rather than correcting them.
+      - **Logo (top right):** A circular black badge containing a rainbow-colored stylized "M" with two small dots beneath
+      it, giving it a cat-face appearance. A blue diagonal band crosses the corner behind it.
+
+      - **Photograph (bottom):** A man viewed from the side/rear, wearing glasses and a dark jacket with **"СЛУЖБА 112"**
+      ("Service 112" — Russia''s unified emergency line) printed in white on the back. He sits at a desk working at a bank
+      of three computer monitors displaying data/interface screens, with a keyboard, papers, and a radio/telephone visible.
+
+      - **Watermark:** The text "ashroom" appears faintly along the very bottom edge.
+
+      - **Color/style:** The whole image uses a cool blue-and-cream palette; the photograph is heavily tinted blue to match
+      the graphic.
+
+
+      **Note on text:** Some characters in the printed body appear slightly irregular or stylized (e.g., "слыжите" instead
+      of "слышите," "прям"), so I''ve transcribed them as they visually appear in the image rather than correcting them.'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | mixed'
@@ -136,6 +357,7 @@ prompts:
     - '[TEXT] jacket text | content | СЛУЖБА 112'
     - '[TEXT] watermark | content | ashroom'
     - '[LIMITATION] jacket text | readability | partially obscured by fabric fold'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | photograph'
@@ -176,69 +398,123 @@ prompts:
     - '[WATERMARK] watermark 1 | content | ashrooom'
     - '[STYLE] image | dominant color | blue'
     - '[STYLE] image | medium | poster'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      This is a **Russian-language public safety poster** advising citizens on what to do if they spot a drone (БПЛА = беспилотный летательный аппарат, i.e., UAV). Here's a full breakdown:
+    text: 'This is a **Russian-language public safety poster** advising citizens on what to do if they spot a drone (БПЛА
+      = беспилотный летательный аппарат, i.e., UAV). Here''s a full breakdown:
+
 
       ## Translation
 
+
       **Top line:** *"Вижу БПЛА! Что делать?"*
+
       → "I see a drone! What do I do?"
 
+
       **Main heading:** *"СООБЩИ! ЧЕГО СТОИШЬ?"*
+
       → "REPORT IT! What are you worth?"
 
+
       **Body text:**
-      > "If you hear the sound of a flying drone or see it (you're really sure), call **112** and report without panicking:
+
+      > "If you hear the sound of a flying drone or see it (you''re really sure), call **112** and report without panicking:
+
       >
-      > – I'm *[such-and-such]*. I'm located at *[such-and-such]* address. I see a drone flying *[there]*.
+
+      > – I''m *[such-and-such]*. I''m located at *[such-and-such]* address. I see a drone flying *[there]*.
+
       > *(name a landmark or compass direction)*
+
       >
-      > You'll be much more useful this way than if you just post footage in your Instagram stories."
+
+      > You''ll be much more useful this way than if you just post footage in your Instagram stories."
+
 
       **Bottom:** *"ashroom"* — likely the design studio or account that created it.
 
+
       ## Key points of the message
 
+
       - **Call 112** (the unified emergency number used in Russia, Ukraine, and much of Europe).
-      - Give **specific details**: your name, exact address, and the drone's direction of travel (using a landmark or compass point).
+
+      - Give **specific details**: your name, exact address, and the drone''s direction of travel (using a landmark or compass
+      point).
+
       - Stay **calm** while reporting.
-      - The poster deliberately contrasts a real, actionable report with the common habit of just filming and posting to social media ("сторис" = stories), which the creators argue is far less useful.
+
+      - The poster deliberately contrasts a real, actionable report with the common habit of just filming and posting to social
+      media ("сторис" = stories), which the creators argue is far less useful.
+
 
       ## Visual context
 
-      The photo shows an operator at a control desk with multiple monitors, wearing a vest marked **"СЛУЖБА 112"** ("112 Service" — the emergency dispatch center), reinforcing the message that calling in is the effective action.
+
+      The photo shows an operator at a control desk with multiple monitors, wearing a vest marked **"СЛУЖБА 112"** ("112 Service"
+      — the emergency dispatch center), reinforcing the message that calling in is the effective action.
+
 
       ---
 
-      This kind of campaign is common in **Ukraine** given ongoing drone activity — it's a reminder to channel concern into concrete, useful reports to emergency services rather than viral content.
 
-      Would you like me to explain any part in more detail, or help with something related to this?
+      This kind of campaign is common in **Ukraine** given ongoing drone activity — it''s a reminder to channel concern into
+      concrete, useful reports to emergency services rather than viral content.
+
+
+      Would you like me to explain any part in more detail, or help with something related to this?'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a poster or infographic.
+    text: 'The image is a poster or infographic.
+
       The image is in portrait orientation.
+
       The image is in color.
+
       The dominant color of the image is blue.
+
       The image is in Russian.
+
       A logo is in the top-right corner of the image.
+
       The logo is a black circle.
+
       The logo contains a rainbow-colored letter M.
+
       The logo contains two white eyes.
+
       There is one man in the image.
+
       The man is sitting at a desk.
+
       The man faces the left of the image.
+
       The man wears a dark jacket.
-      The text "СЛУЖБА 112" is printed on the back of the man's jacket.
+
+      The text "СЛУЖБА 112" is printed on the back of the man''s jacket.
+
       There are 3 computer monitors visible.
+
       The monitors are on the desk.
-      The man's hand is on a mouse.
+
+      The man''s hand is on a mouse.
+
       A keyboard is on the desk.
+
       The heading at the top of the image reads "Вижу БПЛА! Что делать?".
+
       The large blue text reads "СООБЩИ!".
+
       The large blue text reads "ЧЕГО СТОИШЬ?".
+
       The body text instructs the reader to call 112 if they hear or see a drone.
+
       The body text contains the number 112.
+
       The body text contains the placeholder words written in asterisks.
+
       The text at the bottom of the image reads "ashroom".
-      The letters of the bottom text are spaced apart.
+
+      The letters of the bottom text are spaced apart.'
+    reference_model: ornith-1.5:35b

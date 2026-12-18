@@ -5,77 +5,223 @@ prompts:
   json-bboxes:
     items:
     - text: BERLING
-      bbox: [246, 331, 335, 365]
-      polygon: [[246, 331], [335, 331], [335, 365], [246, 365]]
+      bbox:
+      - 246
+      - 331
+      - 335
+      - 365
+      polygon:
+      - - 246
+        - 331
+      - - 335
+        - 331
+      - - 335
+        - 365
+      - - 246
+        - 365
     - text: '[WATERMARK] P Promenade'
-      bbox: [368, 378, 424, 394]
-      polygon: [[368, 378], [424, 378], [424, 394], [368, 394]]
+      bbox:
+      - 368
+      - 378
+      - 424
+      - 394
+      polygon:
+      - - 368
+        - 378
+      - - 424
+        - 378
+      - - 424
+        - 394
+      - - 368
+        - 394
     - text: '[WATERMARK] P Opéra'
-      bbox: [368, 404, 407, 419]
-      polygon: [[368, 404], [407, 404], [407, 419], [368, 419]]
+      bbox:
+      - 368
+      - 404
+      - 407
+      - 419
+      polygon:
+      - - 368
+        - 404
+      - - 407
+        - 404
+      - - 407
+        - 419
+      - - 368
+        - 419
     - text: Rapperswil
-      bbox: [385, 445, 424, 457]
-      polygon: [[385, 445], [424, 445], [424, 457], [385, 457]]
+      bbox:
+      - 385
+      - 445
+      - 424
+      - 457
+      polygon:
+      - - 385
+        - 445
+      - - 424
+        - 445
+      - - 424
+        - 457
+      - - 385
+        - 457
     - text: Forch
-      bbox: [385, 461, 408, 473]
-      polygon: [[385, 461], [408, 461], [408, 473], [385, 473]]
+      bbox:
+      - 385
+      - 461
+      - 408
+      - 473
+      polygon:
+      - - 385
+        - 461
+      - - 408
+        - 461
+      - - 408
+        - 473
+      - - 385
+        - 473
     - text: Zoo
-      bbox: [385, 478, 398, 489]
-      polygon: [[385, 478], [398, 478], [398, 489], [385, 489]]
+      bbox:
+      - 385
+      - 478
+      - 398
+      - 489
+      polygon:
+      - - 385
+        - 478
+      - - 398
+        - 478
+      - - 398
+        - 489
+      - - 385
+        - 489
     - text: Uni-Spital
-      bbox: [385, 490, 424, 501]
-      polygon: [[385, 490], [424, 490], [424, 501], [385, 501]]
+      bbox:
+      - 385
+      - 490
+      - 424
+      - 501
+      polygon:
+      - - 385
+        - 490
+      - - 424
+        - 490
+      - - 424
+        - 501
+      - - 385
+        - 501
     - text: Kunsth Zürich
-      bbox: [370, 515, 419, 528]
-      polygon: [[370, 515], [419, 515], [419, 528], [370, 528]]
+      bbox:
+      - 370
+      - 515
+      - 419
+      - 528
+      polygon:
+      - - 370
+        - 515
+      - - 419
+        - 515
+      - - 419
+        - 528
+      - - 370
+        - 528
     - text: Schauspiel
-      bbox: [370, 530, 419, 542]
-      polygon: [[370, 530], [419, 530], [419, 542], [370, 542]]
+      bbox:
+      - 370
+      - 530
+      - 419
+      - 542
+      polygon:
+      - - 370
+        - 530
+      - - 419
+        - 530
+      - - 419
+        - 542
+      - - 370
+        - 542
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      BERLING
-      Promenade
-      Opéra
-      Rapperswil
-      Forch
-      Zoo
-      Uni-Spital
-      Kunsthaus Zürich
-      Schauspi
-  image-description:
-    text: |-
-      ## Overview
+    text: 'BERLING
 
-      This is a black-and-white photograph capturing a layered street scene as seen through a pane of glass. The image is dominated by overlapping reflections: the real exterior street scene (buildings, signs, people) is superimposed over what appears to be the interior of a vehicle or enclosed space, producing a translucent, multi-dimensional effect. Vertical window frames or mullions divide the composition into several panels.
+      Promenade
+
+      Opéra
+
+      Rapperswil
+
+      Forch
+
+      Zoo
+
+      Uni-Spital
+
+      Kunsthaus Zürich
+
+      Schauspi'
+    reference_model: ornith-1.5:35b
+  image-description:
+    text: '## Overview
+
+
+      This is a black-and-white photograph capturing a layered street scene as seen through a pane of glass. The image is
+      dominated by overlapping reflections: the real exterior street scene (buildings, signs, people) is superimposed over
+      what appears to be the interior of a vehicle or enclosed space, producing a translucent, multi-dimensional effect. Vertical
+      window frames or mullions divide the composition into several panels.
+
 
       ## Reflections and Street Scene
 
-      Through the glass, a European urban street is visible, identifiable as Zurich, Switzerland, based on the directional signage:
+
+      Through the glass, a European urban street is visible, identifiable as Zurich, Switzerland, based on the directional
+      signage:
+
 
       **Building sign:** A light-colored building in the upper-left bears large lettering reading **"BLERLING."**
 
+
       **Directional road signs** (stacked on a pole, each with arrows):
+
       - Left arrow, parking symbol (P), **"Promenade"**
+
       - Left arrow, parking symbol (P), **"Opéra"**
+
       - Left arrow, **"Rapperswil"**
+
       - **"Forch"**
+
       - **"Zoo"**
+
       - **"Uni-Spital"** followed by a star symbol
+
       - Below these, a sign partially reading **"Kunsthaus Zürich"** and **"Schauspielhaus"**
 
-      **Other signage:** A square pedestrian-crossing sign showing a walking figure in a triangle is mounted on a pole toward the center-right.
+
+      **Other signage:** A square pedestrian-crossing sign showing a walking figure in a triangle is mounted on a pole toward
+      the center-right.
+
 
       **Background:** Buildings with rows of windows, along with leafy trees, fill the distance behind the signs.
 
+
       ## Foreground and Figures
 
-      - **Silhouetted people** appear in the lower portion, walking along what looks like a walkway or platform behind a ribbed railing. Their dark forms are partly transparent, showing the layered reflections.
+
+      - **Silhouetted people** appear in the lower portion, walking along what looks like a walkway or platform behind a ribbed
+      railing. Their dark forms are partly transparent, showing the layered reflections.
+
       - A **person in a light shirt** is visible toward the lower left, and another figure walks near the center-right.
-      - Structural elements—including a curved metal handrail and the interior framework—suggest the viewpoint is from inside a tram, bus, or glass-enclosed walkway.
+
+      - Structural elements—including a curved metal handrail and the interior framework—suggest the viewpoint is from inside
+      a tram, bus, or glass-enclosed walkway.
+
 
       ## Composition Notes
 
-      The glass surface creates multiple ghosted images that blend the street outside with the space behind the glass. The strong vertical lines of the window frames segment the scene into tall panels, and the interplay of opaque and translucent layers gives the photograph a dreamlike, fragmented quality.
+
+      The glass surface creates multiple ghosted images that blend the street outside with the space behind the glass. The
+      strong vertical lines of the window frames segment the scene into tall panels, and the interplay of opaque and translucent
+      layers gives the photograph a dreamlike, fragmented quality.'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | photograph'
@@ -106,6 +252,7 @@ prompts:
     - '[SETTING] scene | time of day | daytime'
     - '[SETTING] scene | lighting | bright'
     - '[LIMITATION] image | subject | overlapping reflections limit clarity'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | photograph'
@@ -139,64 +286,81 @@ prompts:
     - '[TEXT] street sign 4 | location | center'
     - '[SETTING] environment | location type | urban street'
     - '[SETTING] lighting | value | daylight'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      This is a striking black-and-white photograph built entirely around **reflections and transparency**, likely taken through the window of a moving tram or bus. The layered effect creates a rich, somewhat dreamlike double image.
-
-      ## What I can make out
-
-      **The street scene (reflected or seen through the glass):**
-      - A building near the top-left bears the sign **"BERLING"** (partially obscured by reflections)
-      - A cluster of **directional street signs** pointing to destinations including:
-        - Promenade / Opéra (with parking symbols)
-        - Rapperswil, Forch, Zoo, Uni-Spital
-        - Kunsthaus, Schauspielhaus
-      - A **pedestrian crossing sign** (triangle with a walking figure)
-
-      The place names—**Rapperswil, Forch, Uni-Spital, Kunsthaus, Schauspielhaus**—strongly suggest this is in **Zurich, Switzerland** (or the greater Zurich area).
-
-      **The interior / other reflections:**
-      - The curved shapes near the lower-left look like a **steering wheel and dashboard**, supporting the idea this was shot from inside a tram or bus
-      - A figure appears to be at the controls (possibly the driver)
-      - Vertical mullions or window frames divide the composition into panels
-      - Trees and neighboring buildings appear in the background reflections
-
-      **People:**
-      - Silhouetted figures walk along the street below, plus a few reflected figures on the right side
-
-      ## Compositional notes
-
-      The image is essentially a **collage of overlapping planes**—the real street, the reflected street, and the vehicle interior all coexist in one frame. This layering obscures what's "real" versus "reflected," which is what makes it visually interesting. The monochrome treatment and the grid of window frames add a graphic, almost abstract quality.
-
-      Is there something specific you'd like to know about it—like identifying the location, discussing the photographic technique, or interpreting the mood?
+    text: "This is a striking black-and-white photograph built entirely around **reflections and transparency**, likely taken\
+      \ through the window of a moving tram or bus. The layered effect creates a rich, somewhat dreamlike double image.\n\n\
+      ## What I can make out\n\n**The street scene (reflected or seen through the glass):**\n- A building near the top-left\
+      \ bears the sign **\"BERLING\"** (partially obscured by reflections)\n- A cluster of **directional street signs** pointing\
+      \ to destinations including:\n  - Promenade / Opéra (with parking symbols)\n  - Rapperswil, Forch, Zoo, Uni-Spital\n\
+      \  - Kunsthaus, Schauspielhaus\n- A **pedestrian crossing sign** (triangle with a walking figure)\n\nThe place names—**Rapperswil,\
+      \ Forch, Uni-Spital, Kunsthaus, Schauspielhaus**—strongly suggest this is in **Zurich, Switzerland** (or the greater\
+      \ Zurich area).\n\n**The interior / other reflections:**\n- The curved shapes near the lower-left look like a **steering\
+      \ wheel and dashboard**, supporting the idea this was shot from inside a tram or bus\n- A figure appears to be at the\
+      \ controls (possibly the driver)\n- Vertical mullions or window frames divide the composition into panels\n- Trees and\
+      \ neighboring buildings appear in the background reflections\n\n**People:**\n- Silhouetted figures walk along the street\
+      \ below, plus a few reflected figures on the right side\n\n## Compositional notes\n\nThe image is essentially a **collage\
+      \ of overlapping planes**—the real street, the reflected street, and the vehicle interior all coexist in one frame.\
+      \ This layering obscures what's \"real\" versus \"reflected,\" which is what makes it visually interesting. The monochrome\
+      \ treatment and the grid of window frames add a graphic, almost abstract quality.\n\nIs there something specific you'd\
+      \ like to know about it—like identifying the location, discussing the photographic technique, or interpreting the mood?"
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a photograph.
+    text: 'The image is a photograph.
+
       The image is in grayscale.
+
       The image is in portrait orientation.
+
       The image shows a reflection in a glass window.
+
       The glass window is divided into multiple vertical panes.
+
       A building is reflected in the glass.
+
       The reflected building has several windows.
+
       A sign on the reflected building reads "BERLING".
+
       The "BERLING" sign is in the upper-left of the image.
+
       A stack of directional street signs is in the center of the image.
+
       One street sign reads "Promenade".
+
       One street sign reads "Opéra".
+
       One street sign reads "Rapperswil".
+
       One street sign reads "Forch".
+
       One street sign reads "Zoo".
+
       One street sign reads "Uni-Spital".
+
       One street sign reads "Kunsthaus Zürich".
+
       One street sign reads "Schauspielhaus".
+
       A pedestrian crossing sign is in the center-right of the image.
+
       There are several people visible as reflections or silhouettes.
+
       Person 1 is a dark silhouette in the bottom-left of the image.
+
       Person 2 is a lighter figure in the lower-left of the image.
+
       Person 3 is a dark silhouette in the center of the image.
+
       Person 4 is a dark silhouette in the center-right of the image.
+
       Person 4 appears to be walking.
+
       Person 5 wears a light-colored shirt on the right side of the image.
+
       Trees are reflected in the glass.
+
       The scene takes place during the daytime.
-      The scene takes place in an urban street environment.
+
+      The scene takes place in an urban street environment.'
+    reference_model: ornith-1.5:35b

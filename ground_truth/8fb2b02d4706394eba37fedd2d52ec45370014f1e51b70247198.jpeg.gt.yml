@@ -5,141 +5,442 @@ prompts:
   json-bboxes:
     items:
     - text: https://clb.ac.il/
-      bbox: [268, 60, 560, 117]
-      polygon: [268, 60, 560, 60, 560, 117, 268, 117]
+      bbox:
+      - 268
+      - 60
+      - 560
+      - 117
+      polygon:
+      - 268
+      - 60
+      - 560
+      - 60
+      - 560
+      - 117
+      - 268
+      - 117
     - text: '1'
-      bbox: [808, 68, 826, 104]
-      polygon: [808, 68, 826, 68, 826, 104, 808, 104]
+      bbox:
+      - 808
+      - 68
+      - 826
+      - 104
+      polygon:
+      - 808
+      - 68
+      - 826
+      - 68
+      - 826
+      - 104
+      - 808
+      - 104
     - text: Bad gateway
-      bbox: [33, 229, 233, 278]
-      polygon: [33, 229, 233, 229, 233, 278, 33, 278]
+      bbox:
+      - 33
+      - 229
+      - 233
+      - 278
+      polygon:
+      - 33
+      - 229
+      - 233
+      - 229
+      - 233
+      - 278
+      - 33
+      - 278
     - text: Error code 502
-      bbox: [247, 245, 327, 266]
-      polygon: [247, 245, 327, 245, 327, 266, 247, 266]
+      bbox:
+      - 247
+      - 245
+      - 327
+      - 266
+      polygon:
+      - 247
+      - 245
+      - 327
+      - 245
+      - 327
+      - 266
+      - 247
+      - 266
     - text: Visit cloudflare.com for more information.
-      bbox: [33, 285, 335, 308]
-      polygon: [33, 285, 335, 285, 335, 308, 33, 308]
+      bbox:
+      - 33
+      - 285
+      - 335
+      - 308
+      polygon:
+      - 33
+      - 285
+      - 335
+      - 285
+      - 335
+      - 308
+      - 33
+      - 308
     - text: 2026-08-02 12:43:05 UTC
-      bbox: [33, 321, 213, 342]
-      polygon: [33, 321, 213, 321, 213, 342, 33, 342]
+      bbox:
+      - 33
+      - 321
+      - 213
+      - 342
+      polygon:
+      - 33
+      - 321
+      - 213
+      - 321
+      - 213
+      - 342
+      - 33
+      - 342
     - text: '[WATERMARK] FREE PALESTINE'
-      bbox: [582, 366, 850, 428]
-      polygon: [582, 366, 850, 366, 850, 428, 582, 428]
+      bbox:
+      - 582
+      - 366
+      - 850
+      - 428
+      polygon:
+      - 582
+      - 366
+      - 850
+      - 366
+      - 850
+      - 428
+      - 582
+      - 428
     - text: '[WATERMARK] STAND WITH PALESTINE'
-      bbox: [585, 428, 845, 456]
-      polygon: [585, 428, 845, 428, 845, 456, 585, 456]
+      bbox:
+      - 585
+      - 428
+      - 845
+      - 456
+      polygon:
+      - 585
+      - 428
+      - 845
+      - 428
+      - 845
+      - 456
+      - 585
+      - 456
     - text: You
-      bbox: [153, 607, 180, 627]
-      polygon: [153, 607, 180, 607, 180, 627, 153, 627]
+      bbox:
+      - 153
+      - 607
+      - 180
+      - 627
+      polygon:
+      - 153
+      - 607
+      - 180
+      - 607
+      - 180
+      - 627
+      - 153
+      - 627
     - text: Browser
-      bbox: [108, 652, 202, 678]
-      polygon: [108, 652, 202, 652, 202, 678, 108, 678]
+      bbox:
+      - 108
+      - 652
+      - 202
+      - 678
+      polygon:
+      - 108
+      - 652
+      - 202
+      - 652
+      - 202
+      - 678
+      - 108
+      - 678
     - text: Working
-      bbox: [108, 688, 200, 718]
-      polygon: [108, 688, 200, 688, 200, 718, 108, 718]
+      bbox:
+      - 108
+      - 688
+      - 200
+      - 718
+      polygon:
+      - 108
+      - 688
+      - 200
+      - 688
+      - 200
+      - 718
+      - 108
+      - 718
     - text: Tokyo
-      bbox: [482, 607, 520, 627]
-      polygon: [482, 607, 520, 607, 520, 627, 482, 627]
+      bbox:
+      - 482
+      - 607
+      - 520
+      - 627
+      polygon:
+      - 482
+      - 607
+      - 520
+      - 607
+      - 520
+      - 627
+      - 482
+      - 627
     - text: Cloudflare
-      bbox: [447, 652, 555, 678]
-      polygon: [447, 652, 555, 652, 555, 678, 447, 678]
+      bbox:
+      - 447
+      - 652
+      - 555
+      - 678
+      polygon:
+      - 447
+      - 652
+      - 555
+      - 652
+      - 555
+      - 678
+      - 447
+      - 678
     - text: Working
-      bbox: [453, 688, 545, 718]
-      polygon: [453, 688, 545, 688, 545, 718, 453, 718]
+      bbox:
+      - 453
+      - 688
+      - 545
+      - 718
+      polygon:
+      - 453
+      - 688
+      - 545
+      - 688
+      - 545
+      - 718
+      - 453
+      - 718
     - text: clb.ac.il
-      bbox: [803, 607, 858, 627]
-      polygon: [803, 607, 858, 607, 858, 627, 803, 627]
+      bbox:
+      - 803
+      - 607
+      - 858
+      - 627
+      polygon:
+      - 803
+      - 607
+      - 858
+      - 607
+      - 858
+      - 627
+      - 803
+      - 627
     - text: Host
-      bbox: [810, 652, 858, 678]
-      polygon: [810, 652, 858, 652, 858, 678, 810, 678]
+      bbox:
+      - 810
+      - 652
+      - 858
+      - 678
+      polygon:
+      - 810
+      - 652
+      - 858
+      - 652
+      - 858
+      - 678
+      - 810
+      - 678
     - text: Error
-      bbox: [813, 688, 858, 718]
-      polygon: [813, 688, 858, 688, 858, 718, 813, 718]
+      bbox:
+      - 813
+      - 688
+      - 858
+      - 718
+      polygon:
+      - 813
+      - 688
+      - 858
+      - 688
+      - 858
+      - 718
+      - 813
+      - 718
     - text: What happened?
-      bbox: [33, 823, 256, 868]
-      polygon: [33, 823, 256, 823, 256, 868, 33, 868]
+      bbox:
+      - 33
+      - 823
+      - 256
+      - 868
+      polygon:
+      - 33
+      - 823
+      - 256
+      - 823
+      - 256
+      - 868
+      - 33
+      - 868
     - text: The web server reported a bad gateway error.
-      bbox: [33, 880, 357, 902]
-      polygon: [33, 880, 357, 880, 357, 902, 33, 902]
+      bbox:
+      - 33
+      - 880
+      - 357
+      - 902
+      polygon:
+      - 33
+      - 880
+      - 357
+      - 880
+      - 357
+      - 902
+      - 33
+      - 902
     - text: What can I do?
-      bbox: [500, 823, 700, 868]
-      polygon: [500, 823, 700, 823, 700, 868, 500, 868]
+      bbox:
+      - 500
+      - 823
+      - 700
+      - 868
+      polygon:
+      - 500
+      - 823
+      - 700
+      - 823
+      - 700
+      - 868
+      - 500
+      - 868
     - text: Please try again in a few minutes.
-      bbox: [500, 880, 740, 902]
-      polygon: [500, 880, 740, 880, 740, 902, 500, 902]
+      bbox:
+      - 500
+      - 880
+      - 740
+      - 902
+      polygon:
+      - 500
+      - 880
+      - 740
+      - 880
+      - 740
+      - 902
+      - 500
+      - 902
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      https://clb.ac.il/
+    text: 'https://clb.ac.il/
+
       1
 
+
       Bad gateway
+
       Error code 502
+
       Visit cloudflare.com for more information.
+
       2026-08-02 12:43:05 UTC
 
+
       [WATERMARK] FREE PALESTINE
+
       STAND WITH PALESTINE
 
+
       You
+
       Browser
+
       Working
+
 
       Tokyo
+
       Cloudflare
+
       Working
 
+
       clb.ac.il
+
       Host
+
       Error
 
+
       What happened?
+
       The web server reported a bad gateway error.
 
-      What can I do?
-      Please try again in a few minutes.
-  image-description:
-    text: |-
-      ## Overview
 
-      This is a screenshot of a web browser displaying a Cloudflare "Bad gateway" (HTTP 502) error page for the site **https://clb.ac.il/**. A graphic featuring a Palestinian flag with political text is overlaid on the upper-right portion of the page.
+      What can I do?
+
+      Please try again in a few minutes.'
+    reference_model: ornith-1.5:35b
+  image-description:
+    text: '## Overview
+
+
+      This is a screenshot of a web browser displaying a Cloudflare "Bad gateway" (HTTP 502) error page for the site **https://clb.ac.il/**.
+      A graphic featuring a Palestinian flag with political text is overlaid on the upper-right portion of the page.
+
 
       ## Browser Interface (top)
 
-      - A dark purple address bar containing the URL `https://clb.ac.il/`, preceded by a shield icon with a checkmark (indicating a secure connection).
+
+      - A dark purple address bar containing the URL `https://clb.ac.il/`, preceded by a shield icon with a checkmark (indicating
+      a secure connection).
+
       - A trash/delete icon on the far left and a three-dot menu icon on the far right.
+
       - A tab counter showing the number "1".
+
 
       ## Error Page Content
 
+
       The main body is a white Cloudflare error page with the following text:
 
+
       - **Heading:** "Bad gateway"
+
       - **Badge:** "Error code 502"
+
       - **Instruction:** "Visit cloudflare.com for more information."
+
       - **Timestamp:** "2026-08-02 12:43:05 UTC"
+
 
       ### Status diagram
 
+
       Three icons arranged horizontally illustrate the request path, each with a status label:
 
+
       1. **You** — a browser window icon with a green checkmark; labeled "Browser" / "Working" (green text).
+
       2. **Tokyo** — a cloud icon with a green checkmark; labeled "Cloudflare" / "Working" (green text).
+
       3. **clb.ac.il** — a server icon with a red "X"; labeled "Host" / "Error" (red text).
+
 
       This indicates the browser and Cloudflare (Tokyo node) are functioning, but the destination host is failing.
 
+
       ### Explanatory sections
 
+
       - **"What happened?"** — "The web server reported a bad gateway error."
+
       - **"What can I do?"** — "Please try again in a few minutes."
+
 
       ## Overlaid graphic (upper right)
 
+
       A rectangular image is placed over the page, showing:
 
-      - A Palestinian flag (red triangle on the hoist side with black, white, and green horizontal stripes) rendered in a rough brushstroke style on a black flagpole.
+
+      - A Palestinian flag (red triangle on the hoist side with black, white, and green horizontal stripes) rendered in a
+      rough brushstroke style on a black flagpole.
+
       - The text **"FREE PALESTINE"** — "FREE" in red and "PALESTINE" in green.
-      - Below it, the text **"STAND WITH PALESTINE"** in black.
+
+      - Below it, the text **"STAND WITH PALESTINE"** in black.'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | screenshot'
@@ -180,6 +481,7 @@ prompts:
     - '[POSITION] tokyo cloudflare section | location | center'
     - '[POSITION] clb.ac.il host section | location | right'
     - '[COUNT] status icon | number | 3'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | screenshot'
@@ -234,71 +536,100 @@ prompts:
     - '[TEXT] flag text | color | red and green'
     - '[WATERMARK] watermark 1 | content | [unclear] (uncertain)'
     - '[STYLE] flag image | medium | brush stroke'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      This is a screenshot of a **Cloudflare 502 Bad Gateway error page** for the website `https://clb.ac.il/`.
-
-      **What the page shows:**
-
-      - **Error:** Bad gateway (Error code 502)
-      - **Timestamp:** 2026-08-02 12:43:05 UTC
-      - **Connection flow diagram:**
-        - You (Browser) → **Working** ✅
-        - Tokyo (Cloudflare) → **Working** ✅
-        - clb.ac.il (Host) → **Error** ❌
-
-      **What a 502 error means:**
-      A 502 Bad Gateway occurs when a server acting as a gateway or proxy receives an invalid response from an upstream server. In this case, Cloudflare's Tokyo node connected fine, but the host server for `clb.ac.il` failed to respond properly (it may be down, overloaded, or misconfigured). The page advises trying again in a few minutes.
-
-      **Note:** There's a "FREE PALESTINE / STAND WITH PALESTINE" image with the Palestinian flag superimposed over the screenshot.
-
-      ---
-
-      A few things I can clarify if helpful:
-      - `clb.ac.il` appears to be an Israeli academic institution's domain (`.il` = Israel, `.ac` = academic)
-      - The 502 error itself is just a technical issue and isn't necessarily related to anything political
-
-      Is there something specific you'd like to know—like troubleshooting the error, or something about what's shown?
+    text: "This is a screenshot of a **Cloudflare 502 Bad Gateway error page** for the website `https://clb.ac.il/`.\n\n**What\
+      \ the page shows:**\n\n- **Error:** Bad gateway (Error code 502)\n- **Timestamp:** 2026-08-02 12:43:05 UTC\n- **Connection\
+      \ flow diagram:**\n  - You (Browser) → **Working** ✅\n  - Tokyo (Cloudflare) → **Working** ✅\n  - clb.ac.il (Host) →\
+      \ **Error** ❌\n\n**What a 502 error means:**\nA 502 Bad Gateway occurs when a server acting as a gateway or proxy receives\
+      \ an invalid response from an upstream server. In this case, Cloudflare's Tokyo node connected fine, but the host server\
+      \ for `clb.ac.il` failed to respond properly (it may be down, overloaded, or misconfigured). The page advises trying\
+      \ again in a few minutes.\n\n**Note:** There's a \"FREE PALESTINE / STAND WITH PALESTINE\" image with the Palestinian\
+      \ flag superimposed over the screenshot.\n\n---\n\nA few things I can clarify if helpful:\n- `clb.ac.il` appears to\
+      \ be an Israeli academic institution's domain (`.il` = Israel, `.ac` = academic)\n- The 502 error itself is just a technical\
+      \ issue and isn't necessarily related to anything political\n\nIs there something specific you'd like to know—like troubleshooting\
+      \ the error, or something about what's shown?"
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a screenshot.
+    text: 'The image is a screenshot.
+
       The image is in landscape orientation.
+
       The image is in color.
+
       The top of the image shows a dark browser toolbar.
+
       A trash can icon is in the top-left of the toolbar.
+
       The URL bar reads "https://clb.ac.il/".
+
       A shield icon with a checkmark is next to the URL.
+
       The tab shows the number 1.
+
       A three-dot menu icon is in the top-right of the toolbar.
+
       The heading "Bad gateway" is below the toolbar.
+
       A badge reads "Error code 502".
+
       The text "Visit cloudflare.com for more information." appears below the heading.
+
       The timestamp "2026-08-02 12:43:05 UTC" is below the instruction.
+
       An icon of a browser represents You in the status flow.
+
       The label "You" is under the browser icon.
+
       The word "Browser" is under "You".
+
       The word "Working" is in green under "Browser".
+
       A green circle with a checkmark is on the browser icon.
+
       An icon of a cloud represents Tokyo in the status flow.
+
       The label "Tokyo" is under the cloud icon.
+
       The word "Cloudflare" is under "Tokyo".
+
       The word "Working" is in green under "Cloudflare".
+
       A green circle with a checkmark is on the cloud icon.
+
       An icon of a server represents clb.ac.il in the status flow.
+
       The label "clb.ac.il" is under the server icon.
+
       The word "Host" is under "clb.ac.il".
+
       The word "Error" is in red under "Host".
+
       A red circle with an X is on the server icon.
+
       There are 2 green checkmarks in the status flow.
+
       There is 1 red X in the status flow.
+
       A Palestinian flag is overlaid in the top-right of the image.
+
       The flag has red, black, white, and green horizontal stripes.
+
       The flag is on a black flagpole.
+
       The text "FREE PALESTINE" is below the flag.
+
       The word "FREE" is in red.
+
       The word "PALESTINE" is in green.
+
       The text "STAND WITH PALESTINE" is below "FREE PALESTINE".
+
       The heading "What happened?" is in the bottom-left of the image.
+
       The text "The web server reported a bad gateway error." is under "What happened?".
+
       The heading "What can I do?" is in the bottom-right of the image.
-      The text "Please try again in a few minutes." is under "What can I do?".
+
+      The text "Please try again in a few minutes." is under "What can I do?".'
+    reference_model: ornith-1.5:35b

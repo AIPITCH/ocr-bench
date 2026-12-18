@@ -46,210 +46,609 @@ prompts:
     - '[POSITION] caption 2 | relative position | below ruler 3'
     - '[SETTING] environment | location type | document page'
     - '[SETTING] lighting | type | even indoor lighting'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | photograph'
+    reference_model: ornith-1.5:35b
   json-bboxes:
     items:
     - text: '40'
-      bbox: [442, 52, 463, 64]
-      polygon: [[442, 52], [463, 52], [463, 64], [442, 64]]
+      bbox:
+      - 442
+      - 52
+      - 463
+      - 64
+      polygon:
+      - - 442
+        - 52
+      - - 463
+        - 52
+      - - 463
+        - 64
+      - - 442
+        - 64
     - text: инициирующего импульса его электродетонатора и инициирования основного
-      bbox: [107, 74, 948, 90]
-      polygon: [[107, 74], [948, 74], [948, 90], [107, 90]]
+      bbox:
+      - 107
+      - 74
+      - 948
+      - 90
+      polygon:
+      - - 107
+        - 74
+      - - 948
+        - 74
+      - - 948
+        - 90
+      - - 107
+        - 90
     - text: детонатора боевой части.
-      bbox: [107, 90, 360, 106]
-      polygon: [[107, 90], [360, 90], [360, 106], [107, 106]]
+      bbox:
+      - 107
+      - 90
+      - 360
+      - 106
+      polygon:
+      - - 107
+        - 90
+      - - 360
+        - 90
+      - - 360
+        - 106
+      - - 107
+        - 106
     - text: Изображение 121, 122. Дополнительный детонатор.
-      bbox: [238, 308, 711, 325]
-      polygon: [[238, 308], [711, 308], [711, 325], [238, 325]]
+      bbox:
+      - 238
+      - 308
+      - 711
+      - 325
+      polygon:
+      - - 238
+        - 308
+      - - 711
+        - 308
+      - - 711
+        - 325
+      - - 238
+        - 325
     - text: Принцип действия взрывателя
-      bbox: [329, 345, 667, 365]
-      polygon: [[329, 345], [667, 345], [667, 365], [329, 365]]
+      bbox:
+      - 329
+      - 345
+      - 667
+      - 365
+      polygon:
+      - - 329
+        - 345
+      - - 667
+        - 345
+      - - 667
+        - 365
+      - - 329
+        - 365
     - text: При включении бортого аккумулятора в питающую сеть (переключением
-      bbox: [107, 375, 948, 390]
-      polygon: [[107, 375], [948, 375], [948, 390], [107, 390]]
+      bbox:
+      - 107
+      - 375
+      - 948
+      - 390
+      polygon:
+      - - 107
+        - 375
+      - - 948
+        - 375
+      - - 948
+        - 390
+      - - 107
+        - 390
     - text: тумблера на пульте БПЛА) на разъем 1 узла питания поступает электрический ток. Во
-      bbox: [107, 393, 948, 408]
-      polygon: [[107, 393], [948, 393], [948, 408], [107, 408]]
+      bbox:
+      - 107
+      - 393
+      - 948
+      - 408
+      polygon:
+      - - 107
+        - 393
+      - - 948
+        - 393
+      - - 948
+        - 408
+      - - 107
+        - 408
     - text: время полета БПЛА на необходимом участке траектории через узел взведения на
-      bbox: [107, 411, 948, 426]
-      polygon: [[107, 411], [948, 411], [948, 426], [107, 426]]
+      bbox:
+      - 107
+      - 411
+      - 948
+      - 426
+      polygon:
+      - - 107
+        - 411
+      - - 948
+        - 411
+      - - 948
+        - 426
+      - - 107
+        - 426
     - text: контакты 2 и 3 предохранительно-исполнительного механизма поступает
-      bbox: [107, 428, 948, 443]
-      polygon: [[107, 428], [948, 428], [948, 443], [107, 443]]
+      bbox:
+      - 107
+      - 428
+      - 948
+      - 443
+      polygon:
+      - - 107
+        - 428
+      - - 948
+        - 428
+      - - 948
+        - 443
+      - - 107
+        - 443
     - text: электрический ток, приводящий к срабыванию электподжигателя
-      bbox: [107, 446, 948, 461]
-      polygon: [[107, 446], [948, 446], [948, 461], [107, 461]]
+      bbox:
+      - 107
+      - 446
+      - 948
+      - 461
+      polygon:
+      - - 107
+        - 446
+      - - 948
+        - 446
+      - - 948
+        - 461
+      - - 107
+        - 461
     - text: пиротехнического механизма дального взведения. 9. После выгорания заряда
-      bbox: [107, 463, 948, 478]
-      polygon: [[107, 463], [948, 463], [948, 478], [107, 478]]
+      bbox:
+      - 107
+      - 463
+      - 948
+      - 478
+      polygon:
+      - - 107
+        - 463
+      - - 948
+        - 463
+      - - 948
+        - 478
+      - - 107
+        - 478
     - text: пиротехнического стопора его шток под действием пружины утапливается в полость
-      bbox: [107, 481, 948, 496]
-      polygon: [[107, 481], [948, 481], [948, 496], [107, 496]]
+      bbox:
+      - 107
+      - 481
+      - 948
+      - 496
+      polygon:
+      - - 107
+        - 481
+      - - 948
+        - 481
+      - - 948
+        - 496
+      - - 107
+        - 496
     - text: корпуса и освобождает двигатель. Двигатель, под действием пружины, перемещается
-      bbox: [107, 498, 948, 513]
-      polygon: [[107, 498], [948, 498], [948, 513], [107, 513]]
+      bbox:
+      - 107
+      - 498
+      - 948
+      - 513
+      polygon:
+      - - 107
+        - 498
+      - - 948
+        - 498
+      - - 948
+        - 513
+      - - 107
+        - 513
     - text: в соответствующее крайнее положение и становится своим отверстием напротив
-      bbox: [107, 516, 948, 531]
-      polygon: [[107, 516], [948, 516], [948, 531], [107, 531]]
+      bbox:
+      - 107
+      - 516
+      - 948
+      - 531
+      polygon:
+      - - 107
+        - 516
+      - - 948
+        - 516
+      - - 948
+        - 531
+      - - 107
+        - 531
     - text: электродетонатора, при этом размыкается выключатель дального взвода (контакты
-      bbox: [107, 533, 948, 548]
-      polygon: [[107, 533], [948, 533], [948, 548], [107, 548]]
+      bbox:
+      - 107
+      - 533
+      - 948
+      - 548
+      polygon:
+      - - 107
+        - 533
+      - - 948
+        - 533
+      - - 948
+        - 548
+      - - 107
+        - 548
     - text: электродетонатора, которые были до этого укорочены двигателем, размыкаются).
-      bbox: [107, 551, 948, 566]
-      polygon: [[107, 551], [948, 551], [948, 566], [107, 566]]
+      bbox:
+      - 107
+      - 551
+      - 948
+      - 566
+      polygon:
+      - - 107
+        - 551
+      - - 948
+        - 551
+      - - 948
+        - 566
+      - - 107
+        - 566
     - text: Двигатель фиксируется в крайнем положении механическим подпружиненным
-      bbox: [107, 568, 948, 583]
-      polygon: [[107, 568], [948, 568], [948, 583], [107, 583]]
+      bbox:
+      - 107
+      - 568
+      - 948
+      - 583
+      polygon:
+      - - 107
+        - 568
+      - - 948
+        - 568
+      - - 948
+        - 583
+      - - 107
+        - 583
     - text: стопором (см. 123). Вид элементов взведёного предупрежительно-исполнительного
-      bbox: [107, 586, 948, 601]
-      polygon: [[107, 586], [948, 586], [948, 601], [107, 601]]
+      bbox:
+      - 107
+      - 586
+      - 948
+      - 601
+      polygon:
+      - - 107
+        - 586
+      - - 948
+        - 586
+      - - 948
+        - 601
+      - - 107
+        - 601
     - text: механизма приведен на изображении 123.
-      bbox: [107, 603, 488, 618]
-      polygon: [[107, 603], [488, 603], [488, 618], [107, 618]]
+      bbox:
+      - 107
+      - 603
+      - 488
+      - 618
+      polygon:
+      - - 107
+        - 603
+      - - 488
+        - 603
+      - - 488
+        - 618
+      - - 107
+        - 618
     - text: 123. Положение элементов несводимого (слева) и взведёного предупрежительно-
-      bbox: [129, 858, 874, 875]
-      polygon: [[129, 858], [874, 858], [874, 875], [129, 875]]
+      bbox:
+      - 129
+      - 858
+      - 874
+      - 875
+      polygon:
+      - - 129
+        - 858
+      - - 874
+        - 858
+      - - 874
+        - 875
+      - - 129
+        - 875
     - text: исполнительного механизма.1-сторона.
-      bbox: [318, 875, 670, 892]
-      polygon: [[318, 875], [670, 875], [670, 892], [318, 892]]
+      bbox:
+      - 318
+      - 875
+      - 670
+      - 892
+      polygon:
+      - - 318
+        - 875
+      - - 670
+        - 875
+      - - 670
+        - 892
+      - - 318
+        - 892
     - text: t.me/skaz_engineera
-      bbox: [107, 978, 343, 992]
-      polygon: [[107, 978], [343, 978], [343, 992], [107, 992]]
+      bbox:
+      - 107
+      - 978
+      - 343
+      - 992
+      polygon:
+      - - 107
+        - 978
+      - - 343
+        - 978
+      - - 343
+        - 992
+      - - 107
+        - 992
     - text: t.me/combat_engineer
-      bbox: [655, 978, 891, 992]
-      polygon: [[655, 978], [891, 978], [891, 992], [655, 992]]
+      bbox:
+      - 655
+      - 978
+      - 891
+      - 992
+      polygon:
+      - - 655
+        - 978
+      - - 891
+        - 978
+      - - 891
+        - 992
+      - - 655
+        - 992
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      40
+    text: '40
+
       инициирующего импульса его электродетонатора и инициирования основного
+
       детонатора боевой части.
+
 
       Изображение 121, 122. Дополнительный детонатор.
 
+
       Принцип действия взрывателя
+
       При включении бортового аккумулятора в питающую сеть (переключением
+
       тумблера на пульте БПЛА) на разъём 1 узла питания поступает электрический ток. Во
+
       время полёта БПЛА на необходимом участке траектории через узел взведения на
+
       контакты 2 и 3 предохранительно-исполнительного механизма поступает
+
       электрический ток, приводящий к сраыванию электродвигателя
+
       пиротехнических механизмах дальнего взведения. 9. После выгорания заряда
+
       пиротехнического стопора его шток под действием пружины утапливается в полость
+
       корпуса и освобождает двигатель. Двигатель, под действием пружины, перемещается
+
       в соответствующее крайнее положение и становится своим отверстием напротив
+
       электродетонатора, при этом размыкается выключатель дальнего взвода (контакты
+
       электродетонатора, которые были до этого укорочены двигателем, размыкаются).
+
       Двигатель фиксируется в крайнем положении механическим подпружиненным
+
       стопором (см. 123). Вид элементов взведенного предупредительно-исполнительного
+
       механизма приведен на изображении 123.
 
+
       123. Положение элементов несводимого (слева) и взведенного предупредительно-
+
       исполнительного механизма.1-стопор.
+
 
       1
 
-      [WATERMARK] t.me/skaz_engineera
-      [WATERMARK] t.me/combat_engineer
-  image-description:
-    text: |-
-      ## Overview
 
-      This is a scanned page (page 40) of a Russian-language technical manual documenting small explosive/detonator components and their operating principles. The page alternates between photographs (with scale rulers) and Russian text. It includes a section heading, a body paragraph, three figure captions, and footer URLs.
+      [WATERMARK] t.me/skaz_engineera
+
+      [WATERMARK] t.me/combat_engineer'
+    reference_model: ornith-1.5:35b
+  image-description:
+    text: '## Overview
+
+
+      This is a scanned page (page 40) of a Russian-language technical manual documenting small explosive/detonator components
+      and their operating principles. The page alternates between photographs (with scale rulers) and Russian text. It includes
+      a section heading, a body paragraph, three figure captions, and footer URLs.
+
 
       ## Visual Elements
 
-      **Top figures (labeled 121 and 122):** Two photos of an "additional detonator" (Дополнительный детонатор).
-      - **Left (121):** A side view of an olive-green cylindrical component with a flat disc-shaped top and a faint purple/magenta ring near the upper edge. It rests above a yellow ruler (visible marks 3–7 cm), indicating the body is roughly 2.5–3 cm across.
-      - **Right (122):** A top-down (or bottom) view of the same part, showing concentric metallic rings around a small pink/red center dot. Handwritten text "А-24-19" appears along the right edge. It spans about 4 cm on the ruler.
 
-      **Bottom figure (123):** Two side-by-side photographs of an internal mechanism housed in a translucent circular casing, with internal metallic contacts, a spring, and wiring visible.
-      - The **left** view is labeled the disarmed state; the **right** view shows the armed state, with a red circle and arrow pointing to a component labeled "**1**" (the stopper/стопор).
+      **Top figures (labeled 121 and 122):** Two photos of an "additional detonator" (Дополнительный детонатор).
+
+      - **Left (121):** A side view of an olive-green cylindrical component with a flat disc-shaped top and a faint purple/magenta
+      ring near the upper edge. It rests above a yellow ruler (visible marks 3–7 cm), indicating the body is roughly 2.5–3
+      cm across.
+
+      - **Right (122):** A top-down (or bottom) view of the same part, showing concentric metallic rings around a small pink/red
+      center dot. Handwritten text "А-24-19" appears along the right edge. It spans about 4 cm on the ruler.
+
+
+      **Bottom figure (123):** Two side-by-side photographs of an internal mechanism housed in a translucent circular casing,
+      with internal metallic contacts, a spring, and wiring visible.
+
+      - The **left** view is labeled the disarmed state; the **right** view shows the armed state, with a red circle and arrow
+      pointing to a component labeled "**1**" (the stopper/стопор).
+
       - A yellow ruler below (marks 2–9 cm) indicates the housing is about 7 cm wide.
+
 
       ## Transcribed Text
 
+
       **Header / page top (sentence fragment continuing from the previous page):**
+
       > иницирующего импульса его электродетонатора и иницирования основного детонатора боевой части.
 
+
       **Caption (figures 121, 122):**
+
       > Изображение 121, 122. Дополнительный детонатор.
 
+
       **Section heading:**
+
       > Принцип действия взрывателя
 
+
       **Body paragraph:**
-      > При включении бортового аккумулятора в питающую сеть (переключением тумблера на пульте БПЛА) на разъем 1 узла питания поступает электрический ток. Во время полета БПЛА на необходимом участке траектории через узел взведения на контакты 2 и 3 предохранительно-исполнительного механизма поступает электрический ток, приводящий к срабыванию электровоспламенителя пиротехнического механизма дального взведения. 9. После выгорания заряда пиротехнического стопора его шток под действием пружины утопливается в полость корпуса и освобождает двигатель. Двигатель, под действием пружины, перемещается в соответствующее крайнее положение и становится своим отверстием напротив электродетонатора, при этом размыкается выключатель дального взвода (контакты электродетонатора, которые были до этого укорочены двигателем, размыкаются). Двигатель фиксируется в крайнем положении механическим podpружиненным стопором (см. 123). Вид элементов взедного предупреждительно-исполнительного механизма приведён на изображении 123.
+
+      > При включении бортового аккумулятора в питающую сеть (переключением тумблера на пульте БПЛА) на разъем 1 узла питания
+      поступает электрический ток. Во время полета БПЛА на необходимом участке траектории через узел взведения на контакты
+      2 и 3 предохранительно-исполнительного механизма поступает электрический ток, приводящий к срабыванию электровоспламенителя
+      пиротехнического механизма дального взведения. 9. После выгорания заряда пиротехнического стопора его шток под действием
+      пружины утопливается в полость корпуса и освобождает двигатель. Двигатель, под действием пружины, перемещается в соответствующее
+      крайнее положение и становится своим отверстием напротив электродетонатора, при этом размыкается выключатель дального
+      взвода (контакты электродетонатора, которые были до этого укорочены двигателем, размыкаются). Двигатель фиксируется
+      в крайнем положении механическим podpружиненным стопором (см. 123). Вид элементов взедного предупреждительно-исполнительного
+      механизма приведён на изображении 123.
+
 
       **Caption (figure 123):**
+
       > 123. Положение элементов несводимого (слева) и взведенного предупреждительно-исполнительного механизма. 1-стопор.
+
 
       **Footer:** two Telegram URLs — `t.me/skaz_engineera` (left) and `t.me/combat_engineer` (right).
 
+
       ## Notes
-      - Several words in the body text appear misspelled or truncated in the source (e.g., "иницирования," "подпружиненным," "взедного," "несводимого"), transcribed as printed.
-      - The text describes an electrically armed pyrotechnic fuze sequence used in an unmanned aerial vehicle (БПЛА) system.
+
+      - Several words in the body text appear misspelled or truncated in the source (e.g., "иницирования," "подпружиненным,"
+      "взедного," "несводимого"), transcribed as printed.
+
+      - The text describes an electrically armed pyrotechnic fuze sequence used in an unmanned aerial vehicle (БПЛА) system.'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      This appears to be a page from an open-source technical analysis document (note the "combat_engineer" Telegram watermark) describing the fuze/arming mechanism of a UAV warhead. Since you haven't asked a specific question, let me offer a translation and overview of what's on the page, and you can tell me what you'd like to focus on.
+    text: 'This appears to be a page from an open-source technical analysis document (note the "combat_engineer" Telegram
+      watermark) describing the fuze/arming mechanism of a UAV warhead. Since you haven''t asked a specific question, let
+      me offer a translation and overview of what''s on the page, and you can tell me what you''d like to focus on.
+
 
       ## What the page describes
 
-      **Top section (Images 121–122):** A "additional detonator" (дополнительный детонатор) — a small cylindrical component. The caption notes its role in receiving an initiating impulse and triggering the main warhead detonator.
+
+      **Top section (Images 121–122):** A "additional detonator" (дополнительный детонатор) — a small cylindrical component.
+      The caption notes its role in receiving an initiating impulse and triggering the main warhead detonator.
+
 
       **Middle section — "Principle of fuze operation" (Принцип действия взрывателя):**
 
+
       The text describes, in sequence:
-      1. The onboard battery is connected to the power circuit via a switch on the UAV control panel, sending current to connector 1.
-      2. During flight, at the required point along the trajectory, current reaches contacts 2 and 3 of a "safety-execution mechanism" through an arming unit.
+
+      1. The onboard battery is connected to the power circuit via a switch on the UAV control panel, sending current to connector
+      1.
+
+      2. During flight, at the required point along the trajectory, current reaches contacts 2 and 3 of a "safety-execution
+      mechanism" through an arming unit.
+
       3. This triggers a **pyrotechnic** element ("far arming" stage) that burns through a stop.
+
       4. A spring-driven piston then releases/moves the engine to align an opening opposite the electric detonator.
-      5. This mechanical movement also opens an electrical safety switch (breaking the shorts that had been holding the detonator contacts closed).
+
+      5. This mechanical movement also opens an electrical safety switch (breaking the shorts that had been holding the detonator
+      contacts closed).
+
       6. A spring-loaded mechanical stop locks the engine in place.
+
 
       **Bottom (Image 123):** Compares the mechanism in "disarmed" (left) vs. "armed" (right) states, with stop #1 indicated.
 
+
       ## A couple of things worth noting
 
-      - This is describing a **multi-stage safety/arming sequence** (electrical → pyrotechnic → mechanical → electrical), which is standard practice in fuze design to prevent accidental detonation.
-      - The description is conceptual/sequential rather than a build guide — it explains the *order of operations*, not component recipes or specifications.
+
+      - This is describing a **multi-stage safety/arming sequence** (electrical → pyrotechnic → mechanical → electrical),
+      which is standard practice in fuze design to prevent accidental detonation.
+
+      - The description is conceptual/sequential rather than a build guide — it explains the *order of operations*, not component
+      recipes or specifications.
+
 
       **What would you like me to help with?** For example:
+
       - A fuller line-by-line translation
+
       - Explanation of the safety/arming concepts
+
       - Context on how this compares to standard fuze designs
 
-      Just let me know your goal.
+
+      Just let me know your goal.'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a scanned document page.
+    text: 'The image is a scanned document page.
+
       The image is in portrait orientation.
+
       The image is in color.
+
       The page number 40 appears at the top of the page.
+
       The page contains Russian text.
+
       The page contains three photographs.
+
       There are 2 photographs in the top row.
+
       Photograph 1 shows a side view of a cylindrical detonator.
+
       Photograph 1 shows a flat disc on top of the detonator.
+
       The detonator has a purple ring below the top disc.
+
       The detonator has a matte gray-green cylindrical body.
+
       Photograph 2 shows a top view of the detonator.
+
       The top view has a circular olive-green surface with worn patches.
+
       The detonator has a silver center in the top view.
+
       The text 4-24-19 is written vertically on the right edge of the top view.
+
       A pink dot is in the center of the top view.
+
       A yellow ruler is below photograph 1.
+
       A yellow ruler is below photograph 2.
+
       The ruler below photograph 1 shows the numbers 3 through 7.
+
       A caption below the top row reads "Изображение 121, 122. Дополнительный detonator."
+
       The heading reads "Принцип действия взывателя".
+
       A long paragraph of body text appears below the heading.
+
       Photograph 3 shows two views of an internal mechanism.
+
       The left view shows a closed mechanism.
+
       The right view shows an armed mechanism with exposed internal components.
+
       A red arrow labeled 1 points to a component in the right view.
+
       A yellow ruler is below photograph 3.
+
       The ruler below photograph 3 shows the numbers 2 through 9.
-      A caption below the bottom photograph reads "123. Положение элементов несводимого (слева) и взведенного предупредительно-исполнительного механизма.1-сторон."
+
+      A caption below the bottom photograph reads "123. Положение элементов несводимого (слева) и взведенного предупредительно-исполнительного
+      механизма.1-сторон."
+
       A watermark reads "t.me/skaz_engineera" in the bottom-left corner.
-      A watermark reads "t.me/combat_engineer" in the bottom-right corner.
+
+      A watermark reads "t.me/combat_engineer" in the bottom-right corner.'
+    reference_model: ornith-1.5:35b

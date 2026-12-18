@@ -23,17 +23,19 @@ report order. The model's `workers` field records the request limit, not the
 number of GPUs physically used. With parallel requests, individual timings
 overlap; compare throughput using the model's total `run_time_spent`.
 
-Each processing line starts with a random 32-bit ID, e.g. `[task 09fa27bc]`.
+Each processing line starts with a random 32-bit ID and progress, e.g. `[task 09fa27bc] [50%]`.
+Progress counts completed tasks (including errors and timeouts) across all
+selected models, iterations, prompts and files after PDF conversion.
 The matching JSON result stores `"task_id": "09fa27bc"` as eight lowercase
 hex digits, including leading zeros. IDs are unique within a run across all models.
 Setup and model summaries have no task ID.
 
 ```text
-[task 09fa27bc] Processing page.png with trocr-printed@ocr_hub (prompt: empty, iteration: 1/1)
-[task a73c4e10] Processing scan.png with trocr-printed@ocr_hub (prompt: empty, iteration: 1/1)
-[task 09fa27bc] Time spent on this image: 0:00:02.000456
-[task a73c4e10] Timeout!
-[task a73c4e10] Time spent on this image: 0:04:00.000123
+[task 09fa27bc] [0%] Processing page.png with trocr-printed@ocr_hub (prompt: empty, iteration: 1/1)
+[task a73c4e10] [0%] Processing scan.png with trocr-printed@ocr_hub (prompt: empty, iteration: 1/1)
+[task 09fa27bc] [50%] Time spent on this image: 0:00:02.000456
+[task a73c4e10] [50%] Timeout!
+[task a73c4e10] [100%] Time spent on this image: 0:04:00.000123
 ```
 
 - Hub: use the ready worker count from `/health`, or one for backends

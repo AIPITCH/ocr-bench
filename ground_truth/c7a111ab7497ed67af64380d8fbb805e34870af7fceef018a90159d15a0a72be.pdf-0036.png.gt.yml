@@ -5,187 +5,654 @@ prompts:
   json-bboxes:
     items:
     - text: '37'
-      bbox: [492, 29, 519, 40]
-      polygon: [[492, 29], [519, 29], [519, 40], [492, 40]]
+      bbox:
+      - 492
+      - 29
+      - 519
+      - 40
+      polygon:
+      - - 492
+        - 29
+      - - 519
+        - 29
+      - - 519
+        - 40
+      - - 492
+        - 40
     - text: и т.д. То же касается обнаженных элементов электрической цепи взывателя,
-      bbox: [55, 45, 740, 56]
-      polygon: [[55, 45], [740, 45], [740, 56], [55, 56]]
+      bbox:
+      - 55
+      - 45
+      - 740
+      - 56
+      polygon:
+      - - 55
+        - 45
+      - - 740
+        - 45
+      - - 740
+        - 56
+      - - 55
+        - 56
     - text: у которого разрушен корпус.
-      bbox: [55, 59, 336, 70]
-      polygon: [[55, 59], [336, 59], [336, 70], [55, 70]]
+      bbox:
+      - 55
+      - 59
+      - 336
+      - 70
+      polygon:
+      - - 55
+        - 59
+      - - 336
+        - 59
+      - - 336
+        - 70
+      - - 55
+        - 70
     - text: Следует учитывать, что если в результате бокового удара по взывателю
-      bbox: [102, 74, 748, 85]
-      polygon: [[102, 74], [748, 74], [748, 85], [102, 85]]
+      bbox:
+      - 102
+      - 74
+      - 748
+      - 85
+      polygon:
+      - - 102
+        - 74
+      - - 748
+        - 74
+      - - 748
+        - 85
+      - - 102
+        - 85
     - text: (при падении БЧ, падении конструкций на нее и др.) взыватель был
-      bbox: [55, 88, 748, 99]
-      polygon: [[55, 88], [748, 88], [748, 99], [55, 99]]
+      bbox:
+      - 55
+      - 88
+      - 748
+      - 99
+      polygon:
+      - - 55
+        - 88
+      - - 748
+        - 88
+      - - 748
+        - 99
+      - - 55
+        - 99
     - text: деформирован возможна ситуация осечки, то есть жало ударного механизма
-      bbox: [55, 103, 748, 114]
-      polygon: [[55, 103], [748, 103], [748, 114], [55, 114]]
+      bbox:
+      - 55
+      - 103
+      - 748
+      - 114
+      polygon:
+      - - 55
+        - 103
+      - - 748
+        - 103
+      - - 748
+        - 114
+      - - 55
+        - 114
     - text: накололо капсуля-детонатора, но тот не взорвался, а жало находится в массе
-      bbox: [55, 118, 748, 127]
-      polygon: [[55, 118], [748, 118], [748, 127], [55, 127]]
+      bbox:
+      - 55
+      - 118
+      - 748
+      - 127
+      polygon:
+      - - 55
+        - 118
+      - - 748
+        - 118
+      - - 748
+        - 127
+      - - 55
+        - 127
     - text: капсулы. жало от капсуля-детонатора. В такой ситуации не исключен взрыв
-      bbox: [55, 132, 748, 143]
-      polygon: [[55, 132], [748, 132], [748, 143], [55, 143]]
+      bbox:
+      - 55
+      - 132
+      - 748
+      - 143
+      polygon:
+      - - 55
+        - 132
+      - - 748
+        - 132
+      - - 748
+        - 143
+      - - 55
+        - 143
     - text: капсуля-детонатора в движке в результате движенияжала в массе капсульного
-      bbox: [55, 147, 748, 158]
-      polygon: [[55, 147], [748, 147], [748, 158], [55, 158]]
+      bbox:
+      - 55
+      - 147
+      - 748
+      - 158
+      polygon:
+      - - 55
+        - 147
+      - - 748
+        - 147
+      - - 748
+        - 158
+      - - 55
+        - 158
     - text: состава при попытке выкрутить деформированный взыватель.
-      bbox: [55, 161, 548, 172]
-      polygon: [[55, 161], [548, 161], [548, 172], [55, 172]]
+      bbox:
+      - 55
+      - 161
+      - 548
+      - 172
+      polygon:
+      - - 55
+        - 161
+      - - 548
+        - 161
+      - - 548
+        - 172
+      - - 55
+        - 172
     - text: Учитывая изложенные особенности, при работе с боевой частью, в
-      bbox: [102, 174, 748, 186]
-      polygon: [[102, 174], [748, 174], [748, 186], [102, 186]]
+      bbox:
+      - 102
+      - 174
+      - 748
+      - 186
+      polygon:
+      - - 102
+        - 174
+      - - 748
+        - 174
+      - - 748
+        - 186
+      - - 102
+        - 186
     - text: зажигательном стакане который находится взыватель данного типа в
-      bbox: [55, 188, 748, 200]
-      polygon: [[55, 188], [748, 188], [748, 200], [55, 200]]
+      bbox:
+      - 55
+      - 188
+      - 748
+      - 200
+      polygon:
+      - - 55
+        - 188
+      - - 748
+        - 188
+      - - 748
+        - 200
+      - - 55
+        - 200
     - text: деформированном состоянии, обособление взывателя не допускается.
-      bbox: [55, 203, 650, 214]
-      polygon: [[55, 203], [650, 203], [650, 214], [55, 214]]
+      bbox:
+      - 55
+      - 203
+      - 650
+      - 214
+      polygon:
+      - - 55
+        - 203
+      - - 650
+        - 203
+      - - 650
+        - 214
+      - - 55
+        - 214
     - text: При транспортировке следует разместить БЖД в транспортном средстве
-      bbox: [102, 218, 748, 229]
-      polygon: [[102, 218], [748, 218], [748, 229], [102, 229]]
+      bbox:
+      - 102
+      - 218
+      - 748
+      - 229
+      polygon:
+      - - 102
+        - 218
+      - - 748
+        - 218
+      - - 748
+        - 229
+      - - 102
+        - 229
     - text: поперек направления движения и зафиксировать от перемещения.
-      bbox: [55, 233, 611, 243]
-      polygon: [[55, 233], [611, 233], [611, 243], [55, 243]]
+      bbox:
+      - 55
+      - 233
+      - 611
+      - 243
+      polygon:
+      - - 55
+        - 233
+      - - 611
+        - 233
+      - - 611
+        - 243
+      - - 55
+        - 243
     - text: Электронный взыватель с предохранительно-исполнительным
-      bbox: [102, 247, 748, 258]
-      polygon: [[102, 247], [748, 247], [748, 258], [102, 258]]
+      bbox:
+      - 102
+      - 247
+      - 748
+      - 258
+      polygon:
+      - - 102
+        - 247
+      - - 748
+        - 247
+      - - 748
+        - 258
+      - - 102
+        - 258
     - text: механизмом НУ-17(см. 113) применяется для снаряжения ослочно-
-      bbox: [55, 261, 748, 272]
-      polygon: [[55, 261], [748, 261], [748, 272], [55, 272]]
+      bbox:
+      - 55
+      - 261
+      - 748
+      - 272
+      polygon:
+      - - 55
+        - 261
+      - - 748
+        - 261
+      - - 748
+        - 272
+      - - 55
+        - 272
     - text: термобарической боевой части ТББЧ-50М и ослочно-термобарической боевой
-      bbox: [55, 276, 748, 287]
-      polygon: [[55, 276], [748, 276], [748, 287], [55, 287]]
+      bbox:
+      - 55
+      - 276
+      - 748
+      - 287
+      polygon:
+      - - 55
+        - 276
+      - - 748
+        - 276
+      - - 748
+        - 287
+      - - 55
+        - 287
     - text: части повышенной мощности БПЛА «Герань-2».
-      bbox: [55, 290, 486, 301]
-      polygon: [[55, 290], [486, 290], [486, 301], [55, 301]]
+      bbox:
+      - 55
+      - 290
+      - 486
+      - 301
+      polygon:
+      - - 55
+        - 290
+      - - 486
+        - 290
+      - - 486
+        - 301
+      - - 55
+        - 301
     - text: '4'
-      bbox: [226, 314, 238, 324]
-      polygon: [[226, 314], [238, 314], [238, 324], [226, 324]]
+      bbox:
+      - 226
+      - 314
+      - 238
+      - 324
+      polygon:
+      - - 226
+        - 314
+      - - 238
+        - 314
+      - - 238
+        - 324
+      - - 226
+        - 324
     - text: '5'
-      bbox: [568, 317, 582, 328]
-      polygon: [[568, 317], [582, 317], [582, 328], [568, 328]]
+      bbox:
+      - 568
+      - 317
+      - 582
+      - 328
+      polygon:
+      - - 568
+        - 317
+      - - 582
+        - 317
+      - - 582
+        - 328
+      - - 568
+        - 328
     - text: '3'
-      bbox: [247, 339, 259, 349]
-      polygon: [[247, 339], [259, 339], [259, 349], [247, 349]]
+      bbox:
+      - 247
+      - 339
+      - 259
+      - 349
+      polygon:
+      - - 247
+        - 339
+      - - 259
+        - 339
+      - - 259
+        - 349
+      - - 247
+        - 349
     - text: '2'
-      bbox: [211, 360, 223, 371]
-      polygon: [[211, 360], [223, 360], [223, 371], [211, 371]]
+      bbox:
+      - 211
+      - 360
+      - 223
+      - 371
+      polygon:
+      - - 211
+        - 360
+      - - 223
+        - 360
+      - - 223
+        - 371
+      - - 211
+        - 371
     - text: НУ-17
-      bbox: [353, 363, 385, 372]
-      polygon: [[353, 363], [385, 363], [385, 372], [353, 372]]
+      bbox:
+      - 353
+      - 363
+      - 385
+      - 372
+      polygon:
+      - - 353
+        - 363
+      - - 385
+        - 363
+      - - 385
+        - 372
+      - - 353
+        - 372
     - text: '1'
-      bbox: [270, 439, 282, 449]
-      polygon: [[270, 439], [282, 439], [282, 449], [270, 449]]
+      bbox:
+      - 270
+      - 439
+      - 282
+      - 449
+      polygon:
+      - - 270
+        - 439
+      - - 282
+        - 439
+      - - 282
+        - 449
+      - - 270
+        - 449
     - text: '6'
-      bbox: [575, 433, 588, 443]
-      polygon: [[575, 433], [588, 433], [588, 443], [575, 443]]
+      bbox:
+      - 575
+      - 433
+      - 588
+      - 443
+      polygon:
+      - - 575
+        - 433
+      - - 588
+        - 433
+      - - 588
+        - 443
+      - - 575
+        - 443
     - text: Изображение 113. Электронный взыватель с предупреждающе-исполнительным
-      bbox: [118, 461, 740, 468]
-      polygon: [[118, 461], [740, 461], [740, 468], [118, 468]]
+      bbox:
+      - 118
+      - 461
+      - 740
+      - 468
+      polygon:
+      - - 118
+        - 461
+      - - 740
+        - 461
+      - - 740
+        - 468
+      - - 118
+        - 468
     - text: механизмом НУ-17.
-      bbox: [400, 474, 550, 485]
-      polygon: [[400, 474], [550, 474], [550, 485], [400, 485]]
+      bbox:
+      - 400
+      - 474
+      - 550
+      - 485
+      polygon:
+      - - 400
+        - 474
+      - - 550
+        - 474
+      - - 550
+        - 485
+      - - 400
+        - 485
     - text: 1-крышка основного детонатора боевой части, 2-гайка, 3-предохранительно-
-      bbox: [130, 489, 900, 500]
-      polygon: [[130, 489], [900, 489], [900, 500], [130, 500]]
+      bbox:
+      - 130
+      - 489
+      - 900
+      - 500
+      polygon:
+      - - 130
+        - 489
+      - - 900
+        - 489
+      - - 900
+        - 500
+      - - 130
+        - 500
     - text: исполнительный механизм НУ-17, 4-кабель предохранительно-исполнительного механизма,
-      bbox: [130, 503, 955, 514]
-      polygon: [[130, 503], [955, 503], [955, 514], [130, 514]]
+      bbox:
+      - 130
+      - 503
+      - 955
+      - 514
+      polygon:
+      - - 130
+        - 503
+      - - 955
+        - 503
+      - - 955
+        - 514
+      - - 130
+        - 514
     - text: 5-кабель узла питания, 6-уел питания.
-      bbox: [360, 518, 660, 529]
-      polygon: [[360, 518], [660, 518], [660, 529], [360, 529]]
+      bbox:
+      - 360
+      - 518
+      - 660
+      - 529
+      polygon:
+      - - 360
+        - 518
+      - - 660
+        - 518
+      - - 660
+        - 529
+      - - 360
+        - 529
     - text: t.me/skaz_engineera
-      bbox: [94, 956, 266, 967]
-      polygon: [[94, 956], [266, 956], [266, 967], [94, 967]]
+      bbox:
+      - 94
+      - 956
+      - 266
+      - 967
+      polygon:
+      - - 94
+        - 956
+      - - 266
+        - 956
+      - - 266
+        - 967
+      - - 94
+        - 967
     - text: t.me/combate_engineer
-      bbox: [501, 956, 690, 967]
-      polygon: [[501, 956], [690, 956], [690, 967], [501, 967]]
+      bbox:
+      - 501
+      - 956
+      - 690
+      - 967
+      polygon:
+      - - 501
+        - 956
+      - - 690
+        - 956
+      - - 690
+        - 967
+      - - 501
+        - 967
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      37
+    text: '37
+
 
       и т.д. То же касается обнаженных элементов электрической цепи взывателя,
+
       у которого разрушен корпус.
 
+
       Следует учитывать, что если в результате бокового удара по взывателю
+
       (при падении БЧ, падении конструкций на нее и др.) взыватель был
+
       деформирован возможна ситуация осечки, то есть жало ударного механизма
+
       наколола капсуль-детонатор, но тот не взорвался, а жало находится в массе
+
       капсулы. жало от капсуля-детонатора. В такой ситуации не исключен взрыв
+
       капсуля-детонатора в движке в результате движенияжала в массе капсульного
+
       состава при попытке выкрутить деформированный взыватель.
 
+
       Учитывая изложенные особенности, при работе с боевой частью, в
+
       зажигательном стакане которой находится взыватель данного типа в
+
       деформированном состоянии, обособление взывателя не допускается.
+
       При транспортировке следует разместить БЖД в транспортном средстве
+
       поперек направления движения и зафиксировать от перемещения.
 
+
       Электронный взыватель с предохранительно-исполнительным
+
       механизмом НУ-17(см. 113) применяется для снаряжения осколично-
+
       термобарической боевой части ТББЧ-50М и осколично-термобарической боевой
+
       части повышенной мощности БПЛА «Герань-2».
 
+
       Изображение 113. Электронный взыватель с предупреждительно-исполнительным
+
       механизмом НУ-17.
+
       1-крышка основного детонатора боевой части, 2-гайка, 3-предoхранительно-
+
       исполнительный механизмом НУ-17, 4-кабель предохранительно-исполнительного механизма,
+
       5-кабель узла питания, 6-уел питания.
 
-      [WATERMARK] t.me/skaz_engineera
-      [WATERMARK] t.me/combat_engineer
-  image-description:
-    text: |-
-      ## Overview
 
-      This is a scanned page (page 37) from a Russian-language technical/military document. It contains a block of body text, a labeled photograph of an electronic detonator assembly (labeled "Image 113"), and a legend explaining the numbered parts. Faint watermarks at the bottom reference two Telegram channels.
+      [WATERMARK] t.me/skaz_engineera
+
+      [WATERMARK] t.me/combat_engineer'
+    reference_model: ornith-1.5:35b
+  image-description:
+    text: '## Overview
+
+
+      This is a scanned page (page 37) from a Russian-language technical/military document. It contains a block of body text,
+      a labeled photograph of an electronic detonator assembly (labeled "Image 113"), and a legend explaining the numbered
+      parts. Faint watermarks at the bottom reference two Telegram channels.
+
 
       ## Body Text
 
+
       The visible paragraph text (transcribed in reading order):
 
-      > и т.д. То же касается обнаженных элементов электрической цепи взрывателя, у которого разрушен корпус.
-      >
-      > Следует учитывать, что если в результате бокового удара по взрывателю (при падении БЧ, падении конструкций на нее и др.) взрыватель был деформирован возможна ситуация осечки, то есть жало ударного механизма накололо капсуль-детонатор, но тот не взорвался, а жало находится в массе капсулы. жало от капсуля-детонатора. В такой ситуации не исключен взрыв капсуля-детонатора в движке в результате движенияжала в массе капсульного состава при попытке выкрутить деформированный взрыватель.
-      >
-      > Учитывая изложенные особенности, при работе с боевой частью, в зажигательном стакане которой находится взрыватель данного типа в деформированном состоянии, обособление взрывателя не допускается.
-      >
-      > При транспортировке следует разместить БЖД в транспортном средстве поперек направления движения и зафиксировать от перемещения.
-      >
-      > Электронный взрыватель с предохранительно-исполнительным механизмом НУ-17(см. 113) применяется для снаряжения осколенно-термобарической боевой части ТББЧ-50М и осколенно-термобарической боевой части повышенной мощности БПЛА «Герань-2».
 
-      Note: The text contains some apparent scanning/typographical artifacts (e.g., stray spaces and run-together words such as "движенияжала"), which are reproduced as they appear.
+      > и т.д. То же касается обнаженных элементов электрической цепи взрывателя, у которого разрушен корпус.
+
+      >
+
+      > Следует учитывать, что если в результате бокового удара по взрывателю (при падении БЧ, падении конструкций на нее
+      и др.) взрыватель был деформирован возможна ситуация осечки, то есть жало ударного механизма накололо капсуль-детонатор,
+      но тот не взорвался, а жало находится в массе капсулы. жало от капсуля-детонатора. В такой ситуации не исключен взрыв
+      капсуля-детонатора в движке в результате движенияжала в массе капсульного состава при попытке выкрутить деформированный
+      взрыватель.
+
+      >
+
+      > Учитывая изложенные особенности, при работе с боевой частью, в зажигательном стакане которой находится взрыватель
+      данного типа в деформированном состоянии, обособление взрывателя не допускается.
+
+      >
+
+      > При транспортировке следует разместить БЖД в транспортном средстве поперек направления движения и зафиксировать от
+      перемещения.
+
+      >
+
+      > Электронный взрыватель с предохранительно-исполнительным механизмом НУ-17(см. 113) применяется для снаряжения осколенно-термобарической
+      боевой части ТББЧ-50М и осколенно-термобарической боевой части повышенной мощности БПЛА «Герань-2».
+
+
+      Note: The text contains some apparent scanning/typographical artifacts (e.g., stray spaces and run-together words such
+      as "движенияжала"), which are reproduced as they appear.
+
 
       ## Image (Image 113)
 
+
       A photograph on a plain white background showing:
-      - A round, metallic, disc-shaped component on the left (the detonator assembly). Its center bears printed text "НУ-17" and a line beneath it reading "3…19" (a date/batch code).
+
+      - A round, metallic, disc-shaped component on the left (the detonator assembly). Its center bears printed text "НУ-17"
+      and a line beneath it reading "3…19" (a date/batch code).
+
       - A plain white rectangular box on the right (the power unit).
+
       - A black cable with a metal connector linking the two components.
+
       - A yellow ruler placed along the bottom edge, provided for scale (centimeter markings visible).
 
+
       Red arrows with red numerals point to six parts:
+
       - **1** → the lower rim/edge of the round component
+
       - **2** → a nut (гайка)
+
       - **3** → the central disc of the round component (the НУ-17 mechanism)
+
       - **4** → the cable near the connector
+
       - **5** → the cable leading to the white box
+
       - **6** → the white box itself
+
 
       ## Caption and Legend
 
+
       **Caption:** "Изображение 113. Электронный взрыватель с предупреждительно-исполнительным механизмом НУ-17."
 
-      **Legend:** "1-крышка основного детонатора боевой части, 2-гайка, 3-предохранительно-исполнительный механизм НУ-17, 4-кабель предохранительно-исполнительного механизма, 5-кабель узла питания, 6-уел питания."
 
-      (Note: the caption title reads "пред红…" while the legend uses "предохранительно-исполнительный," and item 6 appears as "уел питания," likely "узел питания"; these are transcribed as printed.)
+      **Legend:** "1-крышка основного детонатора боевой части, 2-гайка, 3-предохранительно-исполнительный механизм НУ-17,
+      4-кабель предохранительно-исполнительного механизма, 5-кабель узла питания, 6-уел питания."
+
+
+      (Note: the caption title reads "пред红…" while the legend uses "предохранительно-исполнительный," and item 6 appears
+      as "уел питания," likely "узел питания"; these are transcribed as printed.)
+
 
       ## Watermark
 
-      Along the bottom edge, faint pink text reads "t.me/skaz_engineera" (left) and "t.me/combat_engineer" (right).
+
+      Along the bottom edge, faint pink text reads "t.me/skaz_engineera" (left) and "t.me/combat_engineer" (right).'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | scanned document'
@@ -223,6 +690,7 @@ prompts:
     - '[TEXT] device marking | content | НУ-17'
     - '[TEXT] watermark | content | t.me/skaz_engineera'
     - '[TEXT] watermark | content | t.me/combat_engineer'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | scanned document'
@@ -266,6 +734,7 @@ prompts:
     - '[TEXT] detonator marking | content | НУ-17'
     - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
     - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+    reference_model: ornith-1.5:35b
   empty:
     text: "This appears to be a page from a Russian-language technical/military manual about detonators and explosive ordnance\
       \ handling. There's no specific question, so let me share what I can see in the document:\n\n## Summary of the content\n\
@@ -285,29 +754,54 @@ prompts:
       \ technical analysis, academic research, or understanding a document you've received—I'm happy to help. \n\nWhat would\
       \ you like to do with this page? For example, I could:\n- Provide a more complete line-by-line translation\n- Explain\
       \ any specific technical concepts\n- Discuss the broader context of the document\n\nJust let me know what you need."
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a scanned document page.
+    text: 'The image is a scanned document page.
+
       The image is in color.
+
       The page is numbered 37.
+
       The number 37 is at the top center of the page.
+
       The page contains Russian-language body text in the upper half.
+
       There is a photograph in the lower half of the page.
+
       The photograph shows an electronic detonator device.
+
       The device has a circular silver component on the left.
+
       The device has a rectangular white component on the right.
+
       A black cable connects the two components.
+
       There is a yellow ruler at the bottom of the photograph.
+
       The photograph has 6 red numbered labels with arrows.
+
       Label 1 points to the bottom-left of the circular component.
+
       Label 2 points to the middle of the circular component.
+
       Label 3 points to the upper-center of the circular component.
+
       Label 4 points to the cable on the upper-left.
+
       Label 5 points to the cable on the upper-right.
+
       Label 6 points to the bottom-right of the rectangular component.
+
       The circular component has the text "НУ-17" printed on it.
+
       The circular component has the text "3-21.19" printed on it.
-      The caption below the photograph reads "Изображение 113. Электронный взрыватель с предупредительно-исполнительным механизмом НУ-17."
+
+      The caption below the photograph reads "Изображение 113. Электронный взрыватель с предупредительно-исполнительным механизмом
+      НУ-17."
+
       The caption lists the numbered parts of the device.
+
       The text "t.me/skaz_engineera" is at the bottom-left of the page.
-      The text "t.me/combat_engineer" is at the bottom-right of the page.
+
+      The text "t.me/combat_engineer" is at the bottom-right of the page.'
+    reference_model: ornith-1.5:35b

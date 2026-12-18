@@ -41,268 +41,696 @@ prompts:
     - '[DATA] detonator mass | value | 165 г'
     - '[DATA] pellet mass | value | 50 г'
     - '[DATA] total mass | value | 4,4 кг'
+    reference_model: ornith-1.5:35b
   image-facts-json:
-    text: |-
-      {"facts": [
-        {"category": "type", "subject": "image", "attribute": "kind", "value": "scanned document", "certainty": "observed"},
-        {"category": "type", "subject": "image", "attribute": "orientation", "value": "landscape", "certainty": "observed"},
-        {"category": "type", "subject": "image", "attribute": "color", "value": "color", "certainty": "observed"},
-        {"category": "object", "subject": "photo 1", "attribute": "color", "value": "light green", "certainty": "observed"},
-        {"category": "object", "subject": "photo 2", "attribute": "color", "value": "light green", "certainty": "observed"},
-        {"category": "object", "subject": "photo 3", "attribute": "color", "value": "light green", "certainty": "observed"},
-        {"category": "object", "subject": "label 1", "attribute": "color", "value": "red", "certainty": "observed"},
-        {"category": "object", "subject": "label 2", "attribute": "color", "value": "red", "certainty": "observed"},
-        {"category": "object", "subject": "label 3", "attribute": "color", "value": "red", "certainty": "observed"},
-        {"category": "object", "subject": "label 4", "attribute": "color", "value": "red", "certainty": "observed"},
-        {"category": "count", "subject": "photo", "attribute": "number", "value": "3", "certainty": "observed"},
-        {"category": "count", "subject": "label", "attribute": "number", "value": "4", "certainty": "observed"},
-        {"category": "position", "subject": "caption", "attribute": "location", "value": "below photos, center", "certainty": "observed"},
-        {"category": "position", "subject": "cylinder text", "attribute": "location", "value": "in photo 1", "certainty": "observed"},
-        {"category": "position", "subject": "dimensions", "attribute": "location", "value": "middle of page", "certainty": "observed"},
-        {"category": "position", "subject": "detonator paragraph", "attribute": "location", "value": "middle of page", "certainty": "observed"},
-        {"category": "position", "subject": "hermoelement paragraph", "attribute": "location", "value": "lower-middle of page", "certainty": "observed"},
-        {"category": "position", "subject": "label 1", "attribute": "location", "value": "center of photo 2", "certainty": "observed"},
-        {"category": "position", "subject": "label 2", "attribute": "location", "value": "top of photo 2", "certainty": "observed"},
-        {"category": "position", "subject": "label 3", "attribute": "location", "value": "bottom of photo 2", "certainty": "observed"},
-        {"category": "position", "subject": "label 4", "attribute": "location", "value": "center of photo 3", "certainty": "observed"},
-        {"category": "position", "subject": "main charge paragraph", "attribute": "location", "value": "middle of page", "certainty": "observed"},
-        {"category": "position", "subject": "main paragraph", "attribute": "location", "value": "top of page", "certainty": "observed"},
-        {"category": "position", "subject": "page number", "attribute": "location", "value": "top-center", "certainty": "observed"},
-        {"category": "position", "subject": "photo 1", "attribute": "location", "value": "top-center", "certainty": "observed"},
-        {"category": "position", "subject": "photo 2", "attribute": "location", "value": "bottom-left", "certainty": "observed"},
-        {"category": "position", "subject": "photo 3", "attribute": "location", "value": "bottom-right", "certainty": "observed"},
-        {"category": "position", "subject": "photo 2 text", "attribute": "location", "value": "in photo 2", "certainty": "observed"},
-        {"category": "position", "subject": "sub-caption", "attribute": "location", "value": "below caption", "certainty": "observed"},
-        {"category": "position", "subject": "url left", "attribute": "location", "value": "bottom-left", "certainty": "observed"},
-        {"category": "position", "subject": "url right", "attribute": "location", "value": "bottom-right", "certainty": "observed"},
-        {"category": "text", "subject": "caption", "attribute": "content", "value": "\u0419\u0437\u0438\u043c\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u0435 15-17. \u0411\u043e\u0435\u0432\u043e\u043f \u0447\u0430\u0441\u0442\u0438 \u201c\u0411\u0421\u0422-52\u201d.", "certainty": "observed"},
-        {"category": "text", "subject": "cylinder text", "attribute": "content", "value": "\u0411\u0421\u0422-52 [unclear]", "certainty": "uncertain"},
-        {"category": "text", "subject": "dimensions", "attribute": "content", "value": "\u0414\u0438\u0430\u043c\u0435\u0442\u0440 \u0431\u043e\u0435\u0432\u043e\u0439 \u0447\u0430\u0441\u0442\u0438 \u2013 300 \u043c\u043c, \u0434\u043b\u0438\u043d\u0430 \u2013 394 \u043c\u043c.", "certainty": "observed"},
-        {"category": "text", "subject": "detonator paragraph", "attribute": "content", "value": "\u0414\u0435\u0442\u043e\u043d\u0430\u0442\u043e\u0440 \u2013 \u0446\u0438\u043b\u0438\u043d\u0434\u0440\u0438\u0447\u0435\u0441\u043a\u0430 \u0448\u0430\u0448\u043a\u0430 \u0433\u0435\u043a\u043e\u0441\u043e\u044d\u0433\u043d \u043c\u0430\u0441\u0441\u043e\u0439 165 \u0433.", "certainty": "observed"},
-        {"category": "text", "subject": "hermoelement paragraph", "attribute": "content", "value": "\u0413\u0435\u0440\u043c\u043e\u044d\u043b\u0435\u043c\u0435\u043d\u0442 (\u0441\u043c. \u0419\u0437\u0438\u043c\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u0435 19) \u2013 \u0438\u0437\u0434\u0435\u043b\u0438\u0435, \u0441\u043e\u0441\u0442\u043e\u0440\u0449\u0435\u0435 \u0438\u0437 \u0437\u0430\u0440\u044f\u0434\u0430 \u0438 \u0446\u0438\u043b\u0438\u043d\u0434\u0440\u0438\u0447\u0435\u0441\u043a\u043e\u0433\u043e \u043a\u0440\u043f\u0443\u0441\u0430 \u0441 \u043a\u0440\u044b\u0448\u043a\u0430\u043c\u0438, \u043e\u0434\u043d\u0430 \u0438\u0437 \u043a\u043e\u0442\u043e\u0440\u044b\u0445 \u0438\u043c\u0435\u0435\u0442 \u0448\u0442\u043e\u043a \u0441 \u0440\u0435\u0437\u044c\u0431\u043e\u0439 \u0434\u043b\u044f \u0432\u043a\u0440\u0443\u0447\u0438\u0432\u0430\u043d\u0438\u044f \u0432 \u0440\u0435\u0437\u044c\u0431\u043e\u0432\u0435 \u043e\u0442\u0432\u0435\u0440\u0441\u0442\u0438\u0435 \u0432 \u043a\u0440\u044b\u0448\u043a\u0435 \u0431\u043e\u0435\u0432\u043e\u0439 \u0447\u0430\u0441\u0442\u0438. \u0417\u0430\u0440\u044f\u0434 \u043e\u0434\u043d\u043e\u0433\u043e \u0433\u0435\u0440\u043c\u043e\u044d\u043b\u0435\u043c\u0435\u043d\u0442\u0430 \u0441\u043e\u0441\u0442\u043e\u0441\u0442 \u0438\u0437 \u043e\u0434\u0438\u043d\u0430\u0434\u0446\u0430\u0442\u0438 \u043e\u0434\u0438\u043d\u0430\u0434\u0446\u043e\u0432\u043a\u044b\u0445 \u043f\u043e \u0440\u0430\u0437\u0440\u0435\u043c\u0430\u043c\u0443 \u0438 \u043c\u0430\u0441\u0441\u0435 \u0446\u0438\u043b\u0438\u043d\u0434\u0440\u0438\u0447\u0435\u0441\u043a\u0438\u0445 \u0448\u0430\u0448\u043a\u0430\u043a \u0437\u0430\u0436\u0438\u0433\u0430\u0442\u043d\u043e\u0433\u043e \u0437\u0430\u0440\u044f\u0434\u0430 (\u0441\u043c. \u0419\u0437\u0438\u043c\u043e\u0431\u0440\u0430\u0436\u0435\u043d\u0438\u0435 20, 21). \u0412\u0435\u0441 \u0448\u0430\u0448\u043a\u0438 \u2013 50 \u0433. \u0417\u0430\u0440\u044f\u0434 \u0433\u0435\u0440\u043c\u043e\u044d\u043b\u0435\u043c\u0435\u043d\u0442\u0430 \u2013 \u0432\u0435\u0449\u0435\u0441\u0442\u0432\u043e \u0432 \u0441\u043e\u0441\u0442\u0430\u0432 \u043a\u043e\u0442\u043e\u0440\u0433\u043e \u0432\u0445\u043e\u0434\u0438\u0442: \u043f\u0435\u0440\u0445\u043b\u043e\u0440\u0430\u0442 \u0431\u0430\u0440\u0438\u0430, \u043f\u043e\u0440\u043e\u0448\u043e\u043a \u0442\u0438\u0442\u0430\u043d\u0430, \u043f\u043e\u0440\u043e\u0448\u043e\u043a \u0446\u0438\u0440\u043e\u043d\u0438\u044f. \u041e\u0431\u0449\u0430\u044f \u043c\u0430\u0441\u0441\u0430 \u0437\u0430\u0440\u044f\u0434\u0430 8 \u0433\u0435\u0440\u043c\u043e\u044d\u043b\u0435\u043c\u0435\u043d\u0442\u043e\u0432 \u0441\u043e\u0441\u0442\u043e\u0432\u0440\u0430\u0442\u044b\u0432\u0430 4,4 \u043a\u0433.", "certainty": "observed"},
-        {"category": "text", "subject": "label 1", "attribute": "content", "value": "1", "certainty": "observed"},
-        {"category": "text", "subject": "label 2", "attribute": "content", "value": "2", "certainty": "observed"},
-        {"category": "text", "subject": "label 3", "attribute": "content", "value": "3", "certainty": "observed"},
-        {"category": "text", "subject": "label 4", "attribute": "content", "value": "4", "certainty": "observed"},
-        {"category": "text", "subject": "main charge paragraph", "attribute": "content", "value": "\u041e\u0441\u043d\u043e\u0432\u043d\u043e\u0433\u043e \u0437\u0430\u0440\u044f\u0434 \u2013 \u043f\u043b\u0430\u0441\u0442\u0438\u0437\u043e\u043b\u043d\u043e\u0435 \u0431\u0440\u0438\u0437\u0430\u043d\u0442\u043d\u043e\u0435 \u0432\u0437\u0440\u044b\u0432\u0447\u0430\u0442\u043e\u0435 \u0432\u0435\u0449\u0435\u0441\u0442\u0432\u043e, \u0432 \u0441\u043e\u0441\u0442\u0430\u0432 \u043a\u043e\u0442\u043e\u0440\u0433\u043e \u043e\u043a\u0442\u043e\u0433\u0435\u043d, \u043f\u0435\u0440\u0445\u043b\u043e\u0440\u0430\u0442 \u0431\u0430\u0440\u0438\u0430, \u043f\u043e\u0440\u043e\u0448\u043e\u043a \u0430\u043b\u044e\u043c\u0438\u043d\u043f\u044f, \u044d\u0442\u0438\u043b\u0435\u043d\u0433\u043b\u0438\u043a\u043e\u043b\u044c\u0434\u0438\u043d\u0438\u0442\u0440\u0430\u0442 (\u043f\u0440\u0435\u0434\u043f\u043e\u043b\u043e\u0436\u043e\u0436\u0435\u043b\u0438\u0442\u0435 \u043a\u043e\u043c\u043f\u043e\u043d\u0435\u043d\u0442 \u0432\u0435\u0449\u0435\u0441\u0442\u0432\u043e \u041b\u0414-70). \u041c\u0430\u0441\u0441\u0430 \u0440\u0430\u0437\u0440\u044b\u0432\u043d\u043e\u0433\u043e \u0437\u0430\u0440\u044f\u0434\u0430 35,4\u043a\u0433.", "certainty": "observed"},
-        {"category": "text", "subject": "main paragraph", "attribute": "content", "value": "\u0424\u0443\u0433\u0430\u0441\u043d\u043e\u0435 \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0435 \u0435\u0441\u043f\u0440\u0438\u043e\u043d\u044f\u0435\u0442\u0441\u044f \u0441\u0432\u043e\u0439\u0441\u0442\u0432\u0430\u043c\u0438 \u043e\u0431\u0435\u0441\u043f\u0440\u0438\u043e\u043d\u043e\u0433\u043e \u0437\u0430\u0440\u044f\u0434\u0430 \u0431\u043e\u0435\u0432\u043e\u0439 \u0447\u0430\u0441\u0442\u0438, \u0437\u0430\u0436\u0438\u0433\u0430\u0442\u043d\u043e\u0435 \u0441\u0432\u043e\u0439\u0441\u0442\u0432\u0430\u043c\u0438 \u0437\u0430\u0440\u044f\u0434\u043e\u0432 \u0433\u0435\u0440\u043c\u043e\u044d\u043b\u0435\u043c\u0435\u043d\u0442\u043e\u0432 \u0438 \u0441\u0432\u043e\u0439\u0441\u0442\u0432\u0430\u043c\u0438 \u0437\u0430\u0436\u0438\u0433\u0430\u0442\u043d\u043e\u0433\u043e \u0437\u0430\u0440\u044f\u0434\u0430 \u0432 \u043a\u0443\u043c\u0443\u043b\u044f\u0442\u0438\u0432\u043d\u043e\u0439 \u0432\u044b\u0435\u043c\u043a\u0435 \u0431\u043e\u0435\u0432\u043e\u0439 \u0447\u0430\u0441\u0442\u0438.", "certainty": "observed"},
-        {"category": "text", "subject": "page number", "attribute": "content", "value": "6", "certainty": "observed"},
-        {"category": "text", "subject": "photo 2 text", "attribute": "content", "value": "[unclear]", "certainty": "uncertain"},
-        {"category": "text", "subject": "sub-caption", "attribute": "content", "value": "1-\u0437\u0430\u0441\u043f\u043b\u0430\u0437\u0438\u0442\u0435\u043b\u044c\u043d\u044b\u0439 \u0441\u0442\u0430\u043a\u0430\u043n (\u0437\u0430\u0437\u0440\u043a\u0440\u044b\u0442\u044b\u0439 \u043f\u0440\u043e\u043a\u043b\u0430\u0434\u043a\u043e\u0439), 2, 3-\u0437\u0430\u043b\u0438\u0432\u043d\u044b\u0435 \u0433\u043e\u0440\u043b\u043e\u0432\u0438\u043d\u044b, 4-\u043a\u0440\u044b\u0448\u043a\u0430 \u043a\u0443\u043c\u0443\u043b\u044f\u0442\u0438\u0432\u043d\u043e\u0439 \u0432\u044b\u0435\u043c\u043a\u0438.", "certainty": "observed"},
-        {"category": "text", "subject": "url left", "attribute": "content", "value": "t.me/skaz_engineera", "certainty": "observed"},
-        {"category": "text", "subject": "url right", "attribute": "content", "value": "t.me/combat_engineer", "certainty": "observed"}
-      ]}
+    text: "{\"facts\": [\n  {\"category\": \"type\", \"subject\": \"image\", \"attribute\": \"kind\", \"value\": \"scanned\
+      \ document\", \"certainty\": \"observed\"},\n  {\"category\": \"type\", \"subject\": \"image\", \"attribute\": \"orientation\"\
+      , \"value\": \"landscape\", \"certainty\": \"observed\"},\n  {\"category\": \"type\", \"subject\": \"image\", \"attribute\"\
+      : \"color\", \"value\": \"color\", \"certainty\": \"observed\"},\n  {\"category\": \"object\", \"subject\": \"photo\
+      \ 1\", \"attribute\": \"color\", \"value\": \"light green\", \"certainty\": \"observed\"},\n  {\"category\": \"object\"\
+      , \"subject\": \"photo 2\", \"attribute\": \"color\", \"value\": \"light green\", \"certainty\": \"observed\"},\n  {\"\
+      category\": \"object\", \"subject\": \"photo 3\", \"attribute\": \"color\", \"value\": \"light green\", \"certainty\"\
+      : \"observed\"},\n  {\"category\": \"object\", \"subject\": \"label 1\", \"attribute\": \"color\", \"value\": \"red\"\
+      , \"certainty\": \"observed\"},\n  {\"category\": \"object\", \"subject\": \"label 2\", \"attribute\": \"color\", \"\
+      value\": \"red\", \"certainty\": \"observed\"},\n  {\"category\": \"object\", \"subject\": \"label 3\", \"attribute\"\
+      : \"color\", \"value\": \"red\", \"certainty\": \"observed\"},\n  {\"category\": \"object\", \"subject\": \"label 4\"\
+      , \"attribute\": \"color\", \"value\": \"red\", \"certainty\": \"observed\"},\n  {\"category\": \"count\", \"subject\"\
+      : \"photo\", \"attribute\": \"number\", \"value\": \"3\", \"certainty\": \"observed\"},\n  {\"category\": \"count\"\
+      , \"subject\": \"label\", \"attribute\": \"number\", \"value\": \"4\", \"certainty\": \"observed\"},\n  {\"category\"\
+      : \"position\", \"subject\": \"caption\", \"attribute\": \"location\", \"value\": \"below photos, center\", \"certainty\"\
+      : \"observed\"},\n  {\"category\": \"position\", \"subject\": \"cylinder text\", \"attribute\": \"location\", \"value\"\
+      : \"in photo 1\", \"certainty\": \"observed\"},\n  {\"category\": \"position\", \"subject\": \"dimensions\", \"attribute\"\
+      : \"location\", \"value\": \"middle of page\", \"certainty\": \"observed\"},\n  {\"category\": \"position\", \"subject\"\
+      : \"detonator paragraph\", \"attribute\": \"location\", \"value\": \"middle of page\", \"certainty\": \"observed\"},\n\
+      \  {\"category\": \"position\", \"subject\": \"hermoelement paragraph\", \"attribute\": \"location\", \"value\": \"\
+      lower-middle of page\", \"certainty\": \"observed\"},\n  {\"category\": \"position\", \"subject\": \"label 1\", \"attribute\"\
+      : \"location\", \"value\": \"center of photo 2\", \"certainty\": \"observed\"},\n  {\"category\": \"position\", \"subject\"\
+      : \"label 2\", \"attribute\": \"location\", \"value\": \"top of photo 2\", \"certainty\": \"observed\"},\n  {\"category\"\
+      : \"position\", \"subject\": \"label 3\", \"attribute\": \"location\", \"value\": \"bottom of photo 2\", \"certainty\"\
+      : \"observed\"},\n  {\"category\": \"position\", \"subject\": \"label 4\", \"attribute\": \"location\", \"value\": \"\
+      center of photo 3\", \"certainty\": \"observed\"},\n  {\"category\": \"position\", \"subject\": \"main charge paragraph\"\
+      , \"attribute\": \"location\", \"value\": \"middle of page\", \"certainty\": \"observed\"},\n  {\"category\": \"position\"\
+      , \"subject\": \"main paragraph\", \"attribute\": \"location\", \"value\": \"top of page\", \"certainty\": \"observed\"\
+      },\n  {\"category\": \"position\", \"subject\": \"page number\", \"attribute\": \"location\", \"value\": \"top-center\"\
+      , \"certainty\": \"observed\"},\n  {\"category\": \"position\", \"subject\": \"photo 1\", \"attribute\": \"location\"\
+      , \"value\": \"top-center\", \"certainty\": \"observed\"},\n  {\"category\": \"position\", \"subject\": \"photo 2\"\
+      , \"attribute\": \"location\", \"value\": \"bottom-left\", \"certainty\": \"observed\"},\n  {\"category\": \"position\"\
+      , \"subject\": \"photo 3\", \"attribute\": \"location\", \"value\": \"bottom-right\", \"certainty\": \"observed\"},\n\
+      \  {\"category\": \"position\", \"subject\": \"photo 2 text\", \"attribute\": \"location\", \"value\": \"in photo 2\"\
+      , \"certainty\": \"observed\"},\n  {\"category\": \"position\", \"subject\": \"sub-caption\", \"attribute\": \"location\"\
+      , \"value\": \"below caption\", \"certainty\": \"observed\"},\n  {\"category\": \"position\", \"subject\": \"url left\"\
+      , \"attribute\": \"location\", \"value\": \"bottom-left\", \"certainty\": \"observed\"},\n  {\"category\": \"position\"\
+      , \"subject\": \"url right\", \"attribute\": \"location\", \"value\": \"bottom-right\", \"certainty\": \"observed\"\
+      },\n  {\"category\": \"text\", \"subject\": \"caption\", \"attribute\": \"content\", \"value\": \"\\u0419\\u0437\\u0438\\\
+      u043c\\u043e\\u0431\\u0440\\u0430\\u0436\\u0435\\u043d\\u0438\\u0435 15-17. \\u0411\\u043e\\u0435\\u0432\\u043e\\u043f\
+      \ \\u0447\\u0430\\u0441\\u0442\\u0438 \\u201c\\u0411\\u0421\\u0422-52\\u201d.\", \"certainty\": \"observed\"},\n  {\"\
+      category\": \"text\", \"subject\": \"cylinder text\", \"attribute\": \"content\", \"value\": \"\\u0411\\u0421\\u0422-52\
+      \ [unclear]\", \"certainty\": \"uncertain\"},\n  {\"category\": \"text\", \"subject\": \"dimensions\", \"attribute\"\
+      : \"content\", \"value\": \"\\u0414\\u0438\\u0430\\u043c\\u0435\\u0442\\u0440 \\u0431\\u043e\\u0435\\u0432\\u043e\\\
+      u0439 \\u0447\\u0430\\u0441\\u0442\\u0438 \\u2013 300 \\u043c\\u043c, \\u0434\\u043b\\u0438\\u043d\\u0430 \\u2013 394\
+      \ \\u043c\\u043c.\", \"certainty\": \"observed\"},\n  {\"category\": \"text\", \"subject\": \"detonator paragraph\"\
+      , \"attribute\": \"content\", \"value\": \"\\u0414\\u0435\\u0442\\u043e\\u043d\\u0430\\u0442\\u043e\\u0440 \\u2013 \\\
+      u0446\\u0438\\u043b\\u0438\\u043d\\u0434\\u0440\\u0438\\u0447\\u0435\\u0441\\u043a\\u0430 \\u0448\\u0430\\u0448\\u043a\\\
+      u0430 \\u0433\\u0435\\u043a\\u043e\\u0441\\u043e\\u044d\\u0433\\u043d \\u043c\\u0430\\u0441\\u0441\\u043e\\u0439 165\
+      \ \\u0433.\", \"certainty\": \"observed\"},\n  {\"category\": \"text\", \"subject\": \"hermoelement paragraph\", \"\
+      attribute\": \"content\", \"value\": \"\\u0413\\u0435\\u0440\\u043c\\u043e\\u044d\\u043b\\u0435\\u043c\\u0435\\u043d\\\
+      u0442 (\\u0441\\u043c. \\u0419\\u0437\\u0438\\u043c\\u043e\\u0431\\u0440\\u0430\\u0436\\u0435\\u043d\\u0438\\u0435 19)\
+      \ \\u2013 \\u0438\\u0437\\u0434\\u0435\\u043b\\u0438\\u0435, \\u0441\\u043e\\u0441\\u0442\\u043e\\u0440\\u0449\\u0435\\\
+      u0435 \\u0438\\u0437 \\u0437\\u0430\\u0440\\u044f\\u0434\\u0430 \\u0438 \\u0446\\u0438\\u043b\\u0438\\u043d\\u0434\\\
+      u0440\\u0438\\u0447\\u0435\\u0441\\u043a\\u043e\\u0433\\u043e \\u043a\\u0440\\u043f\\u0443\\u0441\\u0430 \\u0441 \\\
+      u043a\\u0440\\u044b\\u0448\\u043a\\u0430\\u043c\\u0438, \\u043e\\u0434\\u043d\\u0430 \\u0438\\u0437 \\u043a\\u043e\\\
+      u0442\\u043e\\u0440\\u044b\\u0445 \\u0438\\u043c\\u0435\\u0435\\u0442 \\u0448\\u0442\\u043e\\u043a \\u0441 \\u0440\\\
+      u0435\\u0437\\u044c\\u0431\\u043e\\u0439 \\u0434\\u043b\\u044f \\u0432\\u043a\\u0440\\u0443\\u0447\\u0438\\u0432\\u0430\\\
+      u043d\\u0438\\u044f \\u0432 \\u0440\\u0435\\u0437\\u044c\\u0431\\u043e\\u0432\\u0435 \\u043e\\u0442\\u0432\\u0435\\\
+      u0440\\u0441\\u0442\\u0438\\u0435 \\u0432 \\u043a\\u0440\\u044b\\u0448\\u043a\\u0435 \\u0431\\u043e\\u0435\\u0432\\\
+      u043e\\u0439 \\u0447\\u0430\\u0441\\u0442\\u0438. \\u0417\\u0430\\u0440\\u044f\\u0434 \\u043e\\u0434\\u043d\\u043e\\\
+      u0433\\u043e \\u0433\\u0435\\u0440\\u043c\\u043e\\u044d\\u043b\\u0435\\u043c\\u0435\\u043d\\u0442\\u0430 \\u0441\\u043e\\\
+      u0441\\u0442\\u043e\\u0441\\u0442 \\u0438\\u0437 \\u043e\\u0434\\u0438\\u043d\\u0430\\u0434\\u0446\\u0430\\u0442\\u0438\
+      \ \\u043e\\u0434\\u0438\\u043d\\u0430\\u0434\\u0446\\u043e\\u0432\\u043a\\u044b\\u0445 \\u043f\\u043e \\u0440\\u0430\\\
+      u0437\\u0440\\u0435\\u043c\\u0430\\u043c\\u0443 \\u0438 \\u043c\\u0430\\u0441\\u0441\\u0435 \\u0446\\u0438\\u043b\\\
+      u0438\\u043d\\u0434\\u0440\\u0438\\u0447\\u0435\\u0441\\u043a\\u0438\\u0445 \\u0448\\u0430\\u0448\\u043a\\u0430\\u043a\
+      \ \\u0437\\u0430\\u0436\\u0438\\u0433\\u0430\\u0442\\u043d\\u043e\\u0433\\u043e \\u0437\\u0430\\u0440\\u044f\\u0434\\\
+      u0430 (\\u0441\\u043c. \\u0419\\u0437\\u0438\\u043c\\u043e\\u0431\\u0440\\u0430\\u0436\\u0435\\u043d\\u0438\\u0435 20,\
+      \ 21). \\u0412\\u0435\\u0441 \\u0448\\u0430\\u0448\\u043a\\u0438 \\u2013 50 \\u0433. \\u0417\\u0430\\u0440\\u044f\\\
+      u0434 \\u0433\\u0435\\u0440\\u043c\\u043e\\u044d\\u043b\\u0435\\u043c\\u0435\\u043d\\u0442\\u0430 \\u2013 \\u0432\\\
+      u0435\\u0449\\u0435\\u0441\\u0442\\u0432\\u043e \\u0432 \\u0441\\u043e\\u0441\\u0442\\u0430\\u0432 \\u043a\\u043e\\\
+      u0442\\u043e\\u0440\\u0433\\u043e \\u0432\\u0445\\u043e\\u0434\\u0438\\u0442: \\u043f\\u0435\\u0440\\u0445\\u043b\\\
+      u043e\\u0440\\u0430\\u0442 \\u0431\\u0430\\u0440\\u0438\\u0430, \\u043f\\u043e\\u0440\\u043e\\u0448\\u043e\\u043a \\\
+      u0442\\u0438\\u0442\\u0430\\u043d\\u0430, \\u043f\\u043e\\u0440\\u043e\\u0448\\u043e\\u043a \\u0446\\u0438\\u0440\\\
+      u043e\\u043d\\u0438\\u044f. \\u041e\\u0431\\u0449\\u0430\\u044f \\u043c\\u0430\\u0441\\u0441\\u0430 \\u0437\\u0430\\\
+      u0440\\u044f\\u0434\\u0430 8 \\u0433\\u0435\\u0440\\u043c\\u043e\\u044d\\u043b\\u0435\\u043c\\u0435\\u043d\\u0442\\\
+      u043e\\u0432 \\u0441\\u043e\\u0441\\u0442\\u043e\\u0432\\u0440\\u0430\\u0442\\u044b\\u0432\\u0430 4,4 \\u043a\\u0433.\"\
+      , \"certainty\": \"observed\"},\n  {\"category\": \"text\", \"subject\": \"label 1\", \"attribute\": \"content\", \"\
+      value\": \"1\", \"certainty\": \"observed\"},\n  {\"category\": \"text\", \"subject\": \"label 2\", \"attribute\": \"\
+      content\", \"value\": \"2\", \"certainty\": \"observed\"},\n  {\"category\": \"text\", \"subject\": \"label 3\", \"\
+      attribute\": \"content\", \"value\": \"3\", \"certainty\": \"observed\"},\n  {\"category\": \"text\", \"subject\": \"\
+      label 4\", \"attribute\": \"content\", \"value\": \"4\", \"certainty\": \"observed\"},\n  {\"category\": \"text\", \"\
+      subject\": \"main charge paragraph\", \"attribute\": \"content\", \"value\": \"\\u041e\\u0441\\u043d\\u043e\\u0432\\\
+      u043d\\u043e\\u0433\\u043e \\u0437\\u0430\\u0440\\u044f\\u0434 \\u2013 \\u043f\\u043b\\u0430\\u0441\\u0442\\u0438\\\
+      u0437\\u043e\\u043b\\u043d\\u043e\\u0435 \\u0431\\u0440\\u0438\\u0437\\u0430\\u043d\\u0442\\u043d\\u043e\\u0435 \\u0432\\\
+      u0437\\u0440\\u044b\\u0432\\u0447\\u0430\\u0442\\u043e\\u0435 \\u0432\\u0435\\u0449\\u0435\\u0441\\u0442\\u0432\\u043e,\
+      \ \\u0432 \\u0441\\u043e\\u0441\\u0442\\u0430\\u0432 \\u043a\\u043e\\u0442\\u043e\\u0440\\u0433\\u043e \\u043e\\u043a\\\
+      u0442\\u043e\\u0433\\u0435\\u043d, \\u043f\\u0435\\u0440\\u0445\\u043b\\u043e\\u0440\\u0430\\u0442 \\u0431\\u0430\\\
+      u0440\\u0438\\u0430, \\u043f\\u043e\\u0440\\u043e\\u0448\\u043e\\u043a \\u0430\\u043b\\u044e\\u043c\\u0438\\u043d\\\
+      u043f\\u044f, \\u044d\\u0442\\u0438\\u043b\\u0435\\u043d\\u0433\\u043b\\u0438\\u043a\\u043e\\u043b\\u044c\\u0434\\u0438\\\
+      u043d\\u0438\\u0442\\u0440\\u0430\\u0442 (\\u043f\\u0440\\u0435\\u0434\\u043f\\u043e\\u043b\\u043e\\u0436\\u043e\\u0436\\\
+      u0435\\u043b\\u0438\\u0442\\u0435 \\u043a\\u043e\\u043c\\u043f\\u043e\\u043d\\u0435\\u043d\\u0442 \\u0432\\u0435\\u0449\\\
+      u0435\\u0441\\u0442\\u0432\\u043e \\u041b\\u0414-70). \\u041c\\u0430\\u0441\\u0441\\u0430 \\u0440\\u0430\\u0437\\u0440\\\
+      u044b\\u0432\\u043d\\u043e\\u0433\\u043e \\u0437\\u0430\\u0440\\u044f\\u0434\\u0430 35,4\\u043a\\u0433.\", \"certainty\"\
+      : \"observed\"},\n  {\"category\": \"text\", \"subject\": \"main paragraph\", \"attribute\": \"content\", \"value\"\
+      : \"\\u0424\\u0443\\u0433\\u0430\\u0441\\u043d\\u043e\\u0435 \\u0434\\u0435\\u0439\\u0441\\u0442\\u0432\\u0438\\u0435\
+      \ \\u0435\\u0441\\u043f\\u0440\\u0438\\u043e\\u043d\\u044f\\u0435\\u0442\\u0441\\u044f \\u0441\\u0432\\u043e\\u0439\\\
+      u0441\\u0442\\u0432\\u0430\\u043c\\u0438 \\u043e\\u0431\\u0435\\u0441\\u043f\\u0440\\u0438\\u043e\\u043d\\u043e\\u0433\\\
+      u043e \\u0437\\u0430\\u0440\\u044f\\u0434\\u0430 \\u0431\\u043e\\u0435\\u0432\\u043e\\u0439 \\u0447\\u0430\\u0441\\\
+      u0442\\u0438, \\u0437\\u0430\\u0436\\u0438\\u0433\\u0430\\u0442\\u043d\\u043e\\u0435 \\u0441\\u0432\\u043e\\u0439\\\
+      u0441\\u0442\\u0432\\u0430\\u043c\\u0438 \\u0437\\u0430\\u0440\\u044f\\u0434\\u043e\\u0432 \\u0433\\u0435\\u0440\\u043c\\\
+      u043e\\u044d\\u043b\\u0435\\u043c\\u0435\\u043d\\u0442\\u043e\\u0432 \\u0438 \\u0441\\u0432\\u043e\\u0439\\u0441\\u0442\\\
+      u0432\\u0430\\u043c\\u0438 \\u0437\\u0430\\u0436\\u0438\\u0433\\u0430\\u0442\\u043d\\u043e\\u0433\\u043e \\u0437\\u0430\\\
+      u0440\\u044f\\u0434\\u0430 \\u0432 \\u043a\\u0443\\u043c\\u0443\\u043b\\u044f\\u0442\\u0438\\u0432\\u043d\\u043e\\u0439\
+      \ \\u0432\\u044b\\u0435\\u043c\\u043a\\u0435 \\u0431\\u043e\\u0435\\u0432\\u043e\\u0439 \\u0447\\u0430\\u0441\\u0442\\\
+      u0438.\", \"certainty\": \"observed\"},\n  {\"category\": \"text\", \"subject\": \"page number\", \"attribute\": \"\
+      content\", \"value\": \"6\", \"certainty\": \"observed\"},\n  {\"category\": \"text\", \"subject\": \"photo 2 text\"\
+      , \"attribute\": \"content\", \"value\": \"[unclear]\", \"certainty\": \"uncertain\"},\n  {\"category\": \"text\", \"\
+      subject\": \"sub-caption\", \"attribute\": \"content\", \"value\": \"1-\\u0437\\u0430\\u0441\\u043f\\u043b\\u0430\\\
+      u0437\\u0438\\u0442\\u0435\\u043b\\u044c\\u043d\\u044b\\u0439 \\u0441\\u0442\\u0430\\u043a\\u0430\\u043n (\\u0437\\\
+      u0430\\u0437\\u0440\\u043a\\u0440\\u044b\\u0442\\u044b\\u0439 \\u043f\\u0440\\u043e\\u043a\\u043b\\u0430\\u0434\\u043a\\\
+      u043e\\u0439), 2, 3-\\u0437\\u0430\\u043b\\u0438\\u0432\\u043d\\u044b\\u0435 \\u0433\\u043e\\u0440\\u043b\\u043e\\u0432\\\
+      u0438\\u043d\\u044b, 4-\\u043a\\u0440\\u044b\\u0448\\u043a\\u0430 \\u043a\\u0443\\u043c\\u0443\\u043b\\u044f\\u0442\\\
+      u0438\\u0432\\u043d\\u043e\\u0439 \\u0432\\u044b\\u0435\\u043c\\u043a\\u0438.\", \"certainty\": \"observed\"},\n  {\"\
+      category\": \"text\", \"subject\": \"url left\", \"attribute\": \"content\", \"value\": \"t.me/skaz_engineera\", \"\
+      certainty\": \"observed\"},\n  {\"category\": \"text\", \"subject\": \"url right\", \"attribute\": \"content\", \"value\"\
+      : \"t.me/combat_engineer\", \"certainty\": \"observed\"}\n]}"
+    reference_model: ornith-1.5:35b
   json-bboxes:
     items:
     - text: '6'
-      bbox: [594, 52, 609, 70]
-      polygon: [594, 52, 609, 52, 609, 70, 594, 70]
+      bbox:
+      - 594
+      - 52
+      - 609
+      - 70
+      polygon:
+      - 594
+      - 52
+      - 609
+      - 52
+      - 609
+      - 70
+      - 594
+      - 70
     - text: Фугасное действие обеспечивается свойствами основного заряда боевой части,
-      bbox: [99, 81, 946, 99]
-      polygon: [99, 81, 946, 81, 946, 99, 99, 99]
+      bbox:
+      - 99
+      - 81
+      - 946
+      - 99
+      polygon:
+      - 99
+      - 81
+      - 946
+      - 81
+      - 946
+      - 99
+      - 99
+      - 99
     - text: зажигательное свойствами зарядов гермоэлементов и свойствами зажигательного
-      bbox: [66, 102, 932, 119]
-      polygon: [66, 102, 932, 102, 932, 119, 66, 119]
+      bbox:
+      - 66
+      - 102
+      - 932
+      - 119
+      polygon:
+      - 66
+      - 102
+      - 932
+      - 102
+      - 932
+      - 119
+      - 66
+      - 119
     - text: заряда в кумулятивной выемке боевой части.
-      bbox: [66, 122, 524, 138]
-      polygon: [66, 122, 524, 122, 524, 138, 66, 138]
+      bbox:
+      - 66
+      - 122
+      - 524
+      - 138
+      polygon:
+      - 66
+      - 122
+      - 524
+      - 122
+      - 524
+      - 138
+      - 66
+      - 138
     - text: '[WATERMARK] БСТ-52 ДУММО 1-УФ-26 320 11,3кг'
-      bbox: [655, 200, 681, 256]
-      polygon: [655, 200, 681, 200, 681, 256, 655, 256]
+      bbox:
+      - 655
+      - 200
+      - 681
+      - 256
+      polygon:
+      - 655
+      - 200
+      - 681
+      - 200
+      - 681
+      - 256
+      - 655
+      - 256
     - text: '[WATERMARK] БСТ-52 1Ф-1-26 320 11,3кг'
-      bbox: [300, 206, 322, 252]
-      polygon: [300, 206, 322, 206, 322, 252, 300, 252]
+      bbox:
+      - 300
+      - 206
+      - 322
+      - 252
+      polygon:
+      - 300
+      - 206
+      - 322
+      - 206
+      - 322
+      - 252
+      - 300
+      - 252
     - text: Изображение 15-17. Боевая часть "БСТ-52".
-      bbox: [308, 626, 708, 642]
-      polygon: [308, 626, 708, 626, 708, 642, 308, 642]
+      bbox:
+      - 308
+      - 626
+      - 708
+      - 642
+      polygon:
+      - 308
+      - 626
+      - 708
+      - 626
+      - 708
+      - 642
+      - 308
+      - 642
     - text: 1-восалительный стакан (закрытый прокладкой), 2, 3-заливные горловины, 4-крышка кумулятивной выемки.
-      bbox: [66, 647, 935, 663]
-      polygon: [66, 647, 935, 647, 935, 663, 66, 663]
+      bbox:
+      - 66
+      - 647
+      - 935
+      - 663
+      polygon:
+      - 66
+      - 647
+      - 935
+      - 647
+      - 935
+      - 663
+      - 66
+      - 663
     - text: Диаметр боевой части – 300 мм, длина – 394 мм.
-      bbox: [128, 674, 618, 691]
-      polygon: [128, 674, 618, 674, 618, 691, 128, 691]
+      bbox:
+      - 128
+      - 674
+      - 618
+      - 691
+      polygon:
+      - 128
+      - 674
+      - 618
+      - 674
+      - 618
+      - 691
+      - 128
+      - 691
     - text: Основной заряд – пластизольное бризантное взрывчатое вещество, в состав
-      bbox: [128, 696, 943, 713]
-      polygon: [128, 696, 943, 696, 943, 713, 128, 713]
+      bbox:
+      - 128
+      - 696
+      - 943
+      - 713
+      polygon:
+      - 128
+      - 696
+      - 943
+      - 696
+      - 943
+      - 713
+      - 128
+      - 713
     - text: которого входит октоген, перхлорат бария, порошок алюминия,
-      bbox: [64, 718, 940, 735]
-      polygon: [64, 718, 940, 718, 940, 735, 64, 735]
+      bbox:
+      - 64
+      - 718
+      - 940
+      - 735
+      polygon:
+      - 64
+      - 718
+      - 940
+      - 718
+      - 940
+      - 735
+      - 64
+      - 735
     - text: этиленгликольдинитрат (предположительно компонент вещества ЛД-70). Масса
-      bbox: [64, 740, 945, 757]
-      polygon: [64, 740, 945, 740, 945, 757, 64, 757]
+      bbox:
+      - 64
+      - 740
+      - 945
+      - 757
+      polygon:
+      - 64
+      - 740
+      - 945
+      - 740
+      - 945
+      - 757
+      - 64
+      - 757
     - text: разрывного заряда 35,4кг.
-      bbox: [64, 763, 330, 779]
-      polygon: [64, 763, 330, 763, 330, 779, 64, 779]
+      bbox:
+      - 64
+      - 763
+      - 330
+      - 779
+      polygon:
+      - 64
+      - 763
+      - 330
+      - 763
+      - 330
+      - 779
+      - 64
+      - 779
     - text: Детонатор – цилиндрическая шашка гексоэгр массой 165 г.
-      bbox: [128, 783, 722, 800]
-      polygon: [128, 783, 722, 783, 722, 800, 128, 800]
+      bbox:
+      - 128
+      - 783
+      - 722
+      - 800
+      polygon:
+      - 128
+      - 783
+      - 722
+      - 783
+      - 722
+      - 800
+      - 128
+      - 800
     - text: Гермоэлемент (см. изображение 19) – изделие, состоящее из заряда и
-      bbox: [128, 805, 943, 822]
-      polygon: [128, 805, 943, 805, 943, 822, 128, 822]
+      bbox:
+      - 128
+      - 805
+      - 943
+      - 822
+      polygon:
+      - 128
+      - 805
+      - 943
+      - 805
+      - 943
+      - 822
+      - 128
+      - 822
     - text: циндрического корпуса с крышками, одна из которых имеет шток с резьбой для
-      bbox: [64, 828, 943, 845]
-      polygon: [64, 828, 943, 828, 943, 845, 64, 845]
+      bbox:
+      - 64
+      - 828
+      - 943
+      - 845
+      polygon:
+      - 64
+      - 828
+      - 943
+      - 828
+      - 943
+      - 845
+      - 64
+      - 845
     - text: вкручивания в резьбовое отверстие в крышке боевой части. Заряд одного
-      bbox: [64, 850, 943, 867]
-      polygon: [64, 850, 943, 850, 943, 867, 64, 867]
+      bbox:
+      - 64
+      - 850
+      - 943
+      - 867
+      polygon:
+      - 64
+      - 850
+      - 943
+      - 850
+      - 943
+      - 867
+      - 64
+      - 867
     - text: гермоэлемента состоит из одиннадцати одинаковых по размерам и массе
-      bbox: [64, 872, 943, 889]
-      polygon: [64, 872, 943, 872, 943, 889, 64, 889]
+      bbox:
+      - 64
+      - 872
+      - 943
+      - 889
+      polygon:
+      - 64
+      - 872
+      - 943
+      - 872
+      - 943
+      - 889
+      - 64
+      - 889
     - text: циндрических шашек зажигательного заряда (см. Изображение 20, 21). Вес шашки –
-      bbox: [64, 895, 943, 912]
-      polygon: [64, 895, 943, 895, 943, 912, 64, 912]
+      bbox:
+      - 64
+      - 895
+      - 943
+      - 912
+      polygon:
+      - 64
+      - 895
+      - 943
+      - 895
+      - 943
+      - 912
+      - 64
+      - 912
     - text: '50 г. Заряд гермоэлемента – вещество в состав которого входит: перхлорат бария,'
-      bbox: [64, 917, 943, 934]
-      polygon: [64, 917, 943, 917, 943, 934, 64, 934]
+      bbox:
+      - 64
+      - 917
+      - 943
+      - 934
+      polygon:
+      - 64
+      - 917
+      - 943
+      - 917
+      - 943
+      - 934
+      - 64
+      - 934
     - text: порошок титана, порошок циркония. Общая масса заряда 8 гермоэлементов составляет
-      bbox: [64, 939, 943, 956]
-      polygon: [64, 939, 943, 939, 943, 956, 64, 956]
+      bbox:
+      - 64
+      - 939
+      - 943
+      - 956
+      polygon:
+      - 64
+      - 939
+      - 943
+      - 939
+      - 943
+      - 956
+      - 64
+      - 956
     - text: 4,4 кг.
-      bbox: [64, 959, 140, 975]
-      polygon: [64, 959, 140, 959, 140, 975, 64, 975]
+      bbox:
+      - 64
+      - 959
+      - 140
+      - 975
+      polygon:
+      - 64
+      - 959
+      - 140
+      - 959
+      - 140
+      - 975
+      - 64
+      - 975
     - text: t.me/skaz_engineera
-      bbox: [138, 979, 342, 995]
-      polygon: [138, 979, 342, 979, 342, 995, 138, 995]
+      bbox:
+      - 138
+      - 979
+      - 342
+      - 995
+      polygon:
+      - 138
+      - 979
+      - 342
+      - 979
+      - 342
+      - 995
+      - 138
+      - 995
     - text: t.me/combat_engineer
-      bbox: [632, 979, 862, 995]
-      polygon: [632, 979, 862, 979, 862, 995, 632, 995]
+      bbox:
+      - 632
+      - 979
+      - 862
+      - 995
+      polygon:
+      - 632
+      - 979
+      - 862
+      - 979
+      - 862
+      - 995
+      - 632
+      - 995
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      6
+    text: '6
 
-      Фугасное действие обеспечивается свойствами основного заряда боевой части, зажигательное свойствами зарядов гермоэлементов и зажигательного заряда в кумулятивной выемке боевой части.
+
+      Фугасное действие обеспечивается свойствами основного заряда боевой части, зажигательное свойствами зарядов гермоэлементов
+      и зажигательного заряда в кумулятивной выемке боевой части.
+
 
       БСТ-52
+
       М-1-26
+
       246
+
       51-246
 
+
       БСТ 52 ДУО
+
       1-УФ-26
+
       320
+
       14.5м
 
+
       2
+
       ЗАТЕСЛЕНИЕ
+
       1
+
       3
+
       4
+
 
       Изображение 15-17. Боевая часть "БСТ-52".
 
+
       1-восполнительный стакан (закрытый прокладкой), 2, 3-заливные горловины, 4-крышка кумулятивной выемки.
 
+
       Диаметр боевой части – 300 мм, длина – 394 мм.
-      Основной заряд – пластизольное бризантное взрывчатое вещество, в состав которого входит октоген, перхлорат бария, порошок алюминия, этиленгликольдинитрат (предположительно компонент вещества ЛД-70). Масса разрывного заряда 35,4кг.
+
+      Основной заряд – пластизольное бризантное взрывчатое вещество, в состав которого входит октоген, перхлорат бария, порошок
+      алюминия, этиленгликольдинитрат (предположительно компонент вещества ЛД-70). Масса разрывного заряда 35,4кг.
+
       Детонатор – цилиндрическая шашка гексоэгн массой 165 г.
-      Гермоэлемент (см. изображение 19) – изделие, состоящее из заряда и цилиндрического корпуса с крышками, одна из которых имеет шток с резьбой для вкручивания в резьбовое отверстие в крышке боевой части. Заряд одного гермоэлемента состоит из elevenнадцати одинаковых по размерам и массе цилиндрических шашек зажигательного заряда (см. Изображение 20, 21). Вес шашки – 50 г. Заряд гермоэлемента – вещество в состав которого входит: перхлорат бария, порошок титана, порошок циркония. Общая масса заряда 8 гермоэлементов составляет 4,4 кг.
+
+      Гермоэлемент (см. изображение 19) – изделие, состоящее из заряда и цилиндрического корпуса с крышками, одна из которых
+      имеет шток с резьбой для вкручивания в резьбовое отверстие в крышке боевой части. Заряд одного гермоэлемента состоит
+      из elevenнадцати одинаковых по размерам и массе цилиндрических шашек зажигательного заряда (см. Изображение 20, 21).
+      Вес шашки – 50 г. Заряд гермоэлемента – вещество в состав которого входит: перхлорат бария, порошок титана, порошок
+      циркония. Общая масса заряда 8 гермоэлементов составляет 4,4 кг.
+
 
       [WATERMARK] t.me/skaz_engineera
-      [WATERMARK] t.me/combat_engineer
+
+      [WATERMARK] t.me/combat_engineer'
+    reference_model: ornith-1.5:35b
   image-description:
-    text: |-
-      ## Overview
-
-      This is a scanned page (page number "6" at top center) from what appears to be a technical or military document written in Russian. It combines prose text with three photographs of a cylindrical military component labeled as warhead "БСТ-52," along with a caption and technical specifications. Two faint watermark-style Telegram URLs appear at the bottom.
-
-      ## Text (transcribed in reading order)
-
-      **Introductory paragraph:**
-      "Фугасное действие обеспечивается свойствами основного заряда боевой части, зажигательное свойствами зарядов гермоэлементов и свойствами зажигательного заряда в кумулятивной выемке боевой части."
-
-      **Photographs and caption:**
-      - **Изображение 15-17. Боевая часть "БСТ-52".**
-      - "1-воспланительный стакан (закрытый прокладкой), 2, 3-заливные горловины, 4-крышка кумулятивной выемки."
-
-      **Technical descriptions:**
-      "Диаметр боевой части – 300 мм, длина – 394 мм."
-
-      "Основной заряд – пластизольное бризантное взрывчатое вещество, в состав которого входит октоген, перхлорат бария, порошок алюминия, этиленгликольдинитрат (предположительно компонент вещества ЛД-70). Масса разрывного заряда 35,4кг."
-
-      "Детонатор – циклическая шашка гексоэгн массой 165 г."
-
-      "Гермоэлемент (см. изображение 19) – изделие, состоящее из заряда и цилиндрического корпуса с крышками, одна из которых имеет шток с резьбой для вкручивания в резьбовое отверстие в крышке боевой части. Заряд одного гермоэлемента состоит из одиннадцати одинаковых по размерам и массе цилиндрических шашек зажигательного заряда (см. Изображение 20, 21). Вес шашки – 50 г. Заряд гермоэлемента – вещество в состав которого входит: перхлорат бария, порошок титана, порошок циркония. Общая масса заряда 8 гермоэлементов составляет 4,4 кг."
-
-      **Footer:**
-      "t.me/skaz_engineera" (left) and "t.me/combat_engineer" (right), both in faint pink text.
-
-      ## Photographs
-
-      The three images show a pale blue-grey cylindrical metal object, viewed from different angles, with a metric ruler placed below each for scale.
-
-      - **Top photo:** The cylinder lies horizontally. Faint black stenciled markings are visible on its surface, reading (approximately) "БСТ-52," "20.ЮМ0," "1-УР-26," "320," and "Н.3м," repeated in a second column.
-      - **Bottom-left photo:** A top-down view of the flat circular end cap, showing concentric machined rings. Four small holes ring the perimeter. Red arrows with numbers label features:
-        - **1** → the central white circular plug.
-        - **2** → a small hole near the upper edge.
-        - **3** → another small hole near the lower edge.
-        The word "ЗАКЛЕПКА" (rivet) is faintly stenciled on the surface.
-      - **Bottom-right photo:** A similar circular view, but here a raised brass/gold-colored central component is visible, surrounded by bolts. Red arrow **4** points to this central part.
-
-      ## Note on legibility
-
-      The stenciled markings on the cylinder and the "ЗАКЛЕПКА" label are faint and slightly difficult to read precisely; I have transcribed them as they appear but some characters may be imprecise.
+    text: "## Overview\n\nThis is a scanned page (page number \"6\" at top center) from what appears to be a technical or\
+      \ military document written in Russian. It combines prose text with three photographs of a cylindrical military component\
+      \ labeled as warhead \"БСТ-52,\" along with a caption and technical specifications. Two faint watermark-style Telegram\
+      \ URLs appear at the bottom.\n\n## Text (transcribed in reading order)\n\n**Introductory paragraph:**\n\"Фугасное действие\
+      \ обеспечивается свойствами основного заряда боевой части, зажигательное свойствами зарядов гермоэлементов и свойствами\
+      \ зажигательного заряда в кумулятивной выемке боевой части.\"\n\n**Photographs and caption:**\n- **Изображение 15-17.\
+      \ Боевая часть \"БСТ-52\".**\n- \"1-воспланительный стакан (закрытый прокладкой), 2, 3-заливные горловины, 4-крышка\
+      \ кумулятивной выемки.\"\n\n**Technical descriptions:**\n\"Диаметр боевой части – 300 мм, длина – 394 мм.\"\n\n\"Основной\
+      \ заряд – пластизольное бризантное взрывчатое вещество, в состав которого входит октоген, перхлорат бария, порошок алюминия,\
+      \ этиленгликольдинитрат (предположительно компонент вещества ЛД-70). Масса разрывного заряда 35,4кг.\"\n\n\"Детонатор\
+      \ – циклическая шашка гексоэгн массой 165 г.\"\n\n\"Гермоэлемент (см. изображение 19) – изделие, состоящее из заряда\
+      \ и цилиндрического корпуса с крышками, одна из которых имеет шток с резьбой для вкручивания в резьбовое отверстие в\
+      \ крышке боевой части. Заряд одного гермоэлемента состоит из одиннадцати одинаковых по размерам и массе цилиндрических\
+      \ шашек зажигательного заряда (см. Изображение 20, 21). Вес шашки – 50 г. Заряд гермоэлемента – вещество в состав которого\
+      \ входит: перхлорат бария, порошок титана, порошок циркония. Общая масса заряда 8 гермоэлементов составляет 4,4 кг.\"\
+      \n\n**Footer:**\n\"t.me/skaz_engineera\" (left) and \"t.me/combat_engineer\" (right), both in faint pink text.\n\n##\
+      \ Photographs\n\nThe three images show a pale blue-grey cylindrical metal object, viewed from different angles, with\
+      \ a metric ruler placed below each for scale.\n\n- **Top photo:** The cylinder lies horizontally. Faint black stenciled\
+      \ markings are visible on its surface, reading (approximately) \"БСТ-52,\" \"20.ЮМ0,\" \"1-УР-26,\" \"320,\" and \"\
+      Н.3м,\" repeated in a second column.\n- **Bottom-left photo:** A top-down view of the flat circular end cap, showing\
+      \ concentric machined rings. Four small holes ring the perimeter. Red arrows with numbers label features:\n  - **1**\
+      \ → the central white circular plug.\n  - **2** → a small hole near the upper edge.\n  - **3** → another small hole\
+      \ near the lower edge.\n  The word \"ЗАКЛЕПКА\" (rivet) is faintly stenciled on the surface.\n- **Bottom-right photo:**\
+      \ A similar circular view, but here a raised brass/gold-colored central component is visible, surrounded by bolts. Red\
+      \ arrow **4** points to this central part.\n\n## Note on legibility\n\nThe stenciled markings on the cylinder and the\
+      \ \"ЗАКЛЕПКА\" label are faint and slightly difficult to read precisely; I have transcribed them as they appear but\
+      \ some characters may be imprecise."
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      It looks like you've shared a page from a Russian-language technical document describing the characteristics of a **"BST-52" (БСТ-52)** warhead. There's no question included, so let me know what you'd like me to do. In the meantime, here's a brief overview of what the page covers:
+    text: 'It looks like you''ve shared a page from a Russian-language technical document describing the characteristics of
+      a **"BST-52" (БСТ-52)** warhead. There''s no question included, so let me know what you''d like me to do. In the meantime,
+      here''s a brief overview of what the page covers:
+
 
       ## Summary of the content
 
+
       **Main charge (Основной заряд):**
-      - A plasticized brisant explosive composed of octogen (HMX), barium perchlorate, aluminum powder, and ethylene glycol dinitrate (likely a component of ЛД-70 explosive)
+
+      - A plasticized brisant explosive composed of octogen (HMX), barium perchlorate, aluminum powder, and ethylene glycol
+      dinitrate (likely a component of ЛД-70 explosive)
+
       - Detonator: a cylindrical HEXOГH pellet weighing 165 g
+
       - Charge mass: 35.4 kg
 
+
       **Hermetic elements (Гермоэлемент):**
+
       - Contain incendiary charges made of 11 identical cylindrical pellets (50 g each)
+
       - Composition: barium perchlorate, titanium powder, zirconium powder
+
       - Total mass of 8 hermetic elements: 4.4 kg
 
+
       **Physical dimensions:**
+
       - Diameter: 300 mm
+
       - Length: 394 mm
 
+
       **Image 15-17** shows the warhead with labels:
+
       1. Primer cup (sealed with gasket)
+
       2, 3. Filling necks
+
       4. Cumulative hollow cover
+
 
       ---
 
+
       How can I help? For example, I could:
+
       - **Translate** the full text into English (or another language)
+
       - **Explain** any of the technical terms or concepts
+
       - **Summarize** specific sections
 
-      Just let me know what you're looking for.
+
+      Just let me know what you''re looking for.'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a page from a document.
+    text: 'The image is a page from a document.
+
       The image is in portrait orientation.
+
       The page contains black Cyrillic text on a white background.
+
       The page contains three color photographs.
+
       The page number 6 is at the top center of the page.
+
       The top photograph shows a light-colored horizontal cylinder.
+
       The cylinder has printed text on its surface.
+
       A scale ruler is below the top photograph.
+
       The bottom-left photograph shows a circular metallic disc with concentric rings.
+
       The bottom-right photograph shows a circular metallic disc with a central dome.
+
       Each photograph has a scale ruler below it.
+
       There are 4 red arrows in the photographs.
+
       The labels 1, 2, 3, and 4 are printed in red.
+
       Red label 1 is on the bottom-left disc.
+
       Red label 2 is on the bottom-left disc.
+
       Red label 3 is on the bottom-left disc.
+
       Red label 4 is on the bottom-right disc.
+
       Red arrow 1 points to an item on the bottom-left disc.
+
       Red arrow 2 points to an item on the bottom-left disc.
+
       Red arrow 3 points to an item on the bottom-left disc.
+
       Red arrow 4 points to the central dome of the bottom-right disc.
+
       The caption below the photographs reads "Изображение 15-17. Боевая часть "БСТ-52"."
+
       The legend text reads "1-восалительный стакан (закрытый прокладкой), 2, 3-заливные горловины, 4-крышка кумлятивной выемки."
-      The top paragraph reads "Фугасное действие обеспечивается свойствами основного заряда боевой части, зажигательное свойствами зарядов гермоэлементов и свойствами зажигательного заряда в кумлятивной выемке боевой части."
+
+      The top paragraph reads "Фугасное действие обеспечивается свойствами основного заряда боевой части, зажигательное свойствами
+      зарядов гермоэлементов и свойствами зажигательного заряда в кумлятивной выемке боевой части."
+
       A line reads "Диаметр боевой части – 300 мм, длина – 394 мм."
+
       A line reads "Детонатор – цилиндрическая шашка гексоэн массой 165 г."
+
       A line reads "Общая масса заряда 8 гермоэлементов составляет 4,4 кг."
+
       Text at the bottom left reads "t.me/skaz_engineera".
+
       Text at the bottom right reads "t.me/combat_engineer".
-      The bottom URLs are printed in pink.
+
+      The bottom URLs are printed in pink.'
+    reference_model: ornith-1.5:35b

@@ -5,52 +5,125 @@ prompts:
   json-bboxes:
     items:
     - text: НАРОДНЫЙ
-      bbox: [207, 340, 385, 366]
-      polygon: [[207, 340], [385, 340], [385, 366], [207, 366]]
+      bbox:
+      - 207
+      - 340
+      - 385
+      - 366
+      polygon:
+      - - 207
+        - 340
+      - - 385
+        - 340
+      - - 385
+        - 366
+      - - 207
+        - 366
     - text: ФРОНТ
-      bbox: [238, 368, 353, 394]
-      polygon: [[238, 368], [353, 368], [353, 394], [238, 394]]
+      bbox:
+      - 238
+      - 368
+      - 353
+      - 394
+      polygon:
+      - - 238
+        - 368
+      - - 353
+        - 368
+      - - 353
+        - 394
+      - - 238
+        - 394
     - text: Всё для победы!
-      bbox: [458, 308, 682, 432]
-      polygon: [[458, 308], [682, 308], [682, 432], [458, 432]]
+      bbox:
+      - 458
+      - 308
+      - 682
+      - 432
+      polygon:
+      - - 458
+        - 308
+      - - 682
+        - 308
+      - - 682
+        - 432
+      - - 458
+        - 432
     - text: ↓ прямая связь с авторами ↓
-      bbox: [268, 718, 683, 749]
-      polygon: [[268, 718], [683, 718], [683, 749], [268, 749]]
+      bbox:
+      - 268
+      - 718
+      - 683
+      - 749
+      polygon:
+      - - 268
+        - 718
+      - - 683
+        - 718
+      - - 683
+        - 749
+      - - 268
+        - 749
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      НАРОДНЫЙ
+    text: 'НАРОДНЫЙ
+
       ФРОНТ
 
+
       [WATERMARK]Всё для
+
       победы!
 
-      ↓ прямая связь с авторами ↓
-  image-description:
-    text: |-
-      ## Overview
 
-      This is a vertically oriented graphic poster on a flat, muted olive-gray background. It combines logos, heraldic imagery, and Cyrillic text, arranged in a loose vertical composition with a QR code at the bottom. The design appears to be promotional or informational material associated with Russian state/military messaging.
+      ↓ прямая связь с авторами ↓'
+    reference_model: ornith-1.5:35b
+  image-description:
+    text: '## Overview
+
+
+      This is a vertically oriented graphic poster on a flat, muted olive-gray background. It combines logos, heraldic imagery,
+      and Cyrillic text, arranged in a loose vertical composition with a QR code at the bottom. The design appears to be promotional
+      or informational material associated with Russian state/military messaging.
+
 
       ## Top section
 
+
       - **Upper left:** A white geometric symbol resembling a stylized "H" or cross, formed from curved and straight edges.
-      - **Upper right:** The emblem of the Russian Ministry of Defense — a silver double-headed eagle wearing a crown, holding a sword, with a red shield on its chest depicting St. George on horseback slaying a dragon.
+
+      - **Upper right:** The emblem of the Russian Ministry of Defense — a silver double-headed eagle wearing a crown, holding
+      a sword, with a red shield on its chest depicting St. George on horseback slaying a dragon.
+
 
       ## Middle section
 
+
       Two paired elements sit below the top logos:
 
-      - **Left:** The text "НАРОДНЫЙ ФРОНТ" (People's Front) in bold, white, uppercase letters, stacked on two lines.
-      - **Right:** The calligraphic slogan "Всё для победы!" (Everything for victory!) in white script, overlaid on two rough red brushstroke shapes.
+
+      - **Left:** The text "НАРОДНЫЙ ФРОНТ" (People''s Front) in bold, white, uppercase letters, stacked on two lines.
+
+      - **Right:** The calligraphic slogan "Всё для победы!" (Everything for victory!) in white script, overlaid on two rough
+      red brushstroke shapes.
+
 
       ## Bottom section
 
-      - Below the middle elements, centered text reads: "↓ прямая связь с авторами ↓" (direct contact with the authors), flanked by downward-pointing arrows on each side.
+
+      - Below the middle elements, centered text reads: "↓ прямая связь с авторами ↓" (direct contact with the authors), flanked
+      by downward-pointing arrows on each side.
+
       - At the very bottom is a standard white QR code.
+
 
       ## Notes
 
-      The imagery and Russian-language text identify this as propaganda-adjacent material tied to Russian state campaigns (the "Народный фронт" / People's Front organization and the "Всё для победы!" war slogan). The QR code's destination cannot be determined from the image itself.
+
+      The imagery and Russian-language text identify this as propaganda-adjacent material tied to Russian state campaigns
+      (the "Народный фронт" / People''s Front organization and the "Всё для победы!" war slogan). The QR code''s destination
+      cannot be determined from the image itself.'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | artwork'
@@ -75,6 +148,7 @@ prompts:
     - '[TEXT] logo 2 | content | ФРОНТ'
     - '[TEXT] logo 3 | content | Всё для победы!'
     - '[TEXT] text | content | ↓ прямая связь с авторами ↓'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | artwork'
@@ -97,46 +171,84 @@ prompts:
     - '[TEXT] text 2 | content | Всё для победы!'
     - '[TEXT] text 3 | content | ↓ прямая связь с авторами ↓'
     - '[STYLE] image | dominant colors | green, white, red'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      This appears to be a poster combining several Russian state-associated symbols and slogans. Here's what I can identify in the image:
+    text: 'This appears to be a poster combining several Russian state-associated symbols and slogans. Here''s what I can
+      identify in the image:
+
 
       **Top section:**
-      - A white geometric logo (left) paired with the text **"НАРОДНЫЙ ФРОНТ"** ("People's Front") — this is the logo of the "Alliance of the People's Front named after V.I. Lenin," a Russian civil-society organization.
+
+      - A white geometric logo (left) paired with the text **"НАРОДНЫЙ ФРОНТ"** ("People''s Front") — this is the logo of
+      the "Alliance of the People''s Front named after V.I. Lenin," a Russian civil-society organization.
+
       - The **Russian Ministry of Defense emblem** (right) — the double-headed eagle with a shield depicting St. George.
 
+
       **Middle section:**
-      - The slogan **"Всё для победы!"** ("Everything for Victory!") rendered in white script over a red brushstroke. This is a pro-war rallying cry associated with Russian wartime propaganda.
+
+      - The slogan **"Всё для победы!"** ("Everything for Victory!") rendered in white script over a red brushstroke. This
+      is a pro-war rallying cry associated with Russian wartime propaganda.
+
 
       **Bottom section:**
+
       - The text **"↓ прямая связь с авторами ↓"** ("direct contact with the authors")
+
       - A **QR code**
+
 
       ---
 
-      **Context worth noting:** These elements together form Russian wartime propaganda. The "Всё для победы!" slogan and the combination of military symbols are used to promote support for Russia's war against Ukraine. The "Народный фронт" organization is a state-aligned group that has supported the war effort.
 
-      If you have a specific question about the image — such as what it's for, how the QR code works, or something else — let me know and I can help further.
+      **Context worth noting:** These elements together form Russian wartime propaganda. The "Всё для победы!" slogan and
+      the combination of military symbols are used to promote support for Russia''s war against Ukraine. The "Народный фронт"
+      organization is a state-aligned group that has supported the war effort.
+
+
+      If you have a specific question about the image — such as what it''s for, how the QR code works, or something else —
+      let me know and I can help further.'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a designed graphic.
+    text: 'The image is a designed graphic.
+
       The image is in portrait orientation.
+
       The image is in color.
+
       The background is a solid dark gray-green color.
+
       Logo 1 is a white abstract mark in the top-left of the image.
+
       Logo 1 has a stylized H shape.
+
       The coat of arms is in the top-right of the image.
+
       The coat of arms has a two-headed eagle.
+
       The two-headed eagle holds a sword.
+
       The coat of arms has a crown at the top.
+
       The coat of arms has a red shield in the center.
+
       The shield shows a knight on a horse.
+
       The text "НАРОДНЫЙ ФРОНТ" is in white.
+
       The text "НАРОДНЫЙ ФРОНТ" is below logo 1.
+
       The text "Всё для победы!" is in white script.
+
       The text "Всё для победы!" is over a red brushstroke.
+
       The text "Всё для победы!" is in the center-right of the image.
+
       The text "↓ прямая связь с авторами ↓" is in white.
+
       The text "↓ прямая связь с авторами ↓" is in the lower part of the image.
+
       There is one QR code in the image.
-      The QR code is at the bottom of the image.
+
+      The QR code is at the bottom of the image.'
+    reference_model: ornith-1.5:35b

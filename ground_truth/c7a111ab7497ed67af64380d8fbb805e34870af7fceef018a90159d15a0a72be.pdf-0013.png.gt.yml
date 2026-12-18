@@ -5,131 +5,470 @@ prompts:
   json-bboxes:
     items:
     - text: '14'
-      bbox: [482, 45, 498, 63]
-      polygon: [[482, 45], [498, 45], [498, 63], [482, 63]]
+      bbox:
+      - 482
+      - 45
+      - 498
+      - 63
+      polygon:
+      - - 482
+        - 45
+      - - 498
+        - 45
+      - - 498
+        - 63
+      - - 482
+        - 63
     - text: 44. Готовые впечатляющие элементы боевой части
-      bbox: [80, 228, 555, 246]
-      polygon: [[80, 228], [555, 228], [555, 246], [80, 246]]
+      bbox:
+      - 80
+      - 228
+      - 555
+      - 246
+      polygon:
+      - - 80
+        - 228
+      - - 555
+        - 228
+      - - 555
+        - 246
+      - - 80
+        - 246
     - text: «ТБЧ-50М».
-      bbox: [245, 251, 370, 269]
-      polygon: [[245, 251], [370, 251], [370, 269], [245, 269]]
+      bbox:
+      - 245
+      - 251
+      - 370
+      - 269
+      polygon:
+      - - 245
+        - 251
+      - - 370
+        - 251
+      - - 370
+        - 269
+      - - 245
+        - 269
     - text: 45. Термобарический заряд в
-      bbox: [575, 228, 700, 246]
-      polygon: [[575, 228], [700, 228], [700, 246], [575, 246]]
+      bbox:
+      - 575
+      - 228
+      - 700
+      - 246
+      polygon:
+      - - 575
+        - 228
+      - - 700
+        - 228
+      - - 700
+        - 246
+      - - 575
+        - 246
     - text: ' корпусе боевой'
-      bbox: [655, 251, 790, 269]
-      polygon: [[655, 251], [790, 251], [790, 269], [655, 269]]
+      bbox:
+      - 655
+      - 251
+      - 790
+      - 269
+      polygon:
+      - - 655
+        - 251
+      - - 790
+        - 251
+      - - 790
+        - 269
+      - - 655
+        - 269
     - text: ' части «ТБЧ-50М».'
-      bbox: [640, 274, 805, 292]
-      polygon: [[640, 274], [805, 274], [805, 292], [640, 292]]
+      bbox:
+      - 640
+      - 274
+      - 805
+      - 292
+      polygon:
+      - - 640
+        - 274
+      - - 805
+        - 274
+      - - 805
+        - 292
+      - - 640
+        - 292
     - text: Тербарический заряд боевой части – взрывчатое вещество серого цвета в
-      bbox: [65, 300, 935, 318]
-      polygon: [[65, 300], [935, 300], [935, 318], [65, 318]]
+      bbox:
+      - 65
+      - 300
+      - 935
+      - 318
+      polygon:
+      - - 65
+        - 300
+      - - 935
+        - 300
+      - - 935
+        - 318
+      - - 65
+        - 318
     - text: агрегатном состоянии густой жидкости (см. рисунок 45). В состав взрывчатого
-      bbox: [65, 320, 935, 338]
-      polygon: [[65, 320], [935, 320], [935, 338], [65, 338]]
+      bbox:
+      - 65
+      - 320
+      - 935
+      - 338
+      polygon:
+      - - 65
+        - 320
+      - - 935
+        - 320
+      - - 935
+        - 338
+      - - 65
+        - 338
     - text: вещества входят изопролнитрат, метилиодид, этиленгликольдинитрат
-      bbox: [65, 340, 935, 358]
-      polygon: [[65, 340], [935, 340], [935, 358], [65, 358]]
+      bbox:
+      - 65
+      - 340
+      - 935
+      - 358
+      polygon:
+      - - 65
+        - 340
+      - - 935
+        - 340
+      - - 935
+        - 358
+      - - 65
+        - 358
     - text: (предположительно компонент вещества ЛД-70), перхлорат бария и алюминий. При
-      bbox: [65, 360, 935, 378]
-      polygon: [[65, 360], [935, 360], [935, 378], [65, 378]]
+      bbox:
+      - 65
+      - 360
+      - 935
+      - 378
+      polygon:
+      - - 65
+        - 360
+      - - 935
+        - 360
+      - - 935
+        - 378
+      - - 65
+        - 378
     - text: нахождении на открытом воздухе (в разгерметизированном корпусе боевой части или
-      bbox: [65, 380, 935, 398]
-      polygon: [[65, 380], [935, 380], [935, 398], [65, 398]]
+      bbox:
+      - 65
+      - 380
+      - 935
+      - 398
+      polygon:
+      - - 65
+        - 380
+      - - 935
+        - 380
+      - - 935
+        - 398
+      - - 65
+        - 398
     - text: отдельно от корпуса) растворители улетучиваются из взрывчатого вещества и оно
-      bbox: [65, 400, 935, 418]
-      polygon: [[65, 400], [935, 400], [935, 418], [65, 418]]
+      bbox:
+      - 65
+      - 400
+      - 935
+      - 418
+      polygon:
+      - - 65
+        - 400
+      - - 935
+        - 400
+      - - 935
+        - 418
+      - - 65
+        - 418
     - text: переходит в твердое агрегатное состояние.
-      bbox: [65, 420, 490, 438]
-      polygon: [[65, 420], [490, 420], [490, 438], [65, 438]]
+      bbox:
+      - 65
+      - 420
+      - 490
+      - 438
+      polygon:
+      - - 65
+        - 420
+      - - 490
+        - 420
+      - - 490
+        - 438
+      - - 65
+        - 438
     - text: Основной детонатор (см. изображение 46) – цилиндрическая шашка окфола
-      bbox: [65, 450, 935, 468]
-      polygon: [[65, 450], [935, 450], [935, 468], [65, 468]]
+      bbox:
+      - 65
+      - 450
+      - 935
+      - 468
+      polygon:
+      - - 65
+        - 450
+      - - 935
+        - 450
+      - - 935
+        - 468
+      - - 65
+        - 468
     - text: массой 3 кг с зажигательным гнездом под дополнительный детонатор взывателя в
-      bbox: [65, 470, 935, 488]
-      polygon: [[65, 470], [935, 470], [935, 488], [65, 488]]
+      bbox:
+      - 65
+      - 470
+      - 935
+      - 488
+      polygon:
+      - - 65
+        - 470
+      - - 935
+        - 470
+      - - 935
+        - 488
+      - - 65
+        - 488
     - text: центре торцевой части.
-      bbox: [65, 490, 300, 508]
-      polygon: [[65, 490], [300, 490], [300, 508], [65, 508]]
+      bbox:
+      - 65
+      - 490
+      - 300
+      - 508
+      polygon:
+      - - 65
+        - 490
+      - - 300
+        - 490
+      - - 300
+        - 508
+      - - 65
+        - 508
     - text: 46. Основной детонатор боевой части «ТБЧ-50М».
-      bbox: [180, 760, 660, 778]
-      polygon: [[180, 760], [660, 760], [660, 778], [180, 778]]
+      bbox:
+      - 180
+      - 760
+      - 660
+      - 778
+      polygon:
+      - - 180
+        - 760
+      - - 660
+        - 760
+      - - 660
+        - 778
+      - - 180
+        - 778
     - text: Боевая часть "ТБЧ-50М" снаряжается донным электронным взывателем с
-      bbox: [65, 780, 935, 798]
-      polygon: [[65, 780], [935, 780], [935, 798], [65, 798]]
+      bbox:
+      - 65
+      - 780
+      - 935
+      - 798
+      polygon:
+      - - 65
+        - 780
+      - - 935
+        - 780
+      - - 935
+        - 798
+      - - 65
+        - 798
     - text: предохранительно-исполнительным механизмом НУ-17.
-      bbox: [65, 800, 640, 818]
-      polygon: [[65, 800], [640, 800], [640, 818], [65, 818]]
+      bbox:
+      - 65
+      - 800
+      - 640
+      - 818
+      polygon:
+      - - 65
+        - 800
+      - - 640
+        - 800
+      - - 640
+        - 818
+      - - 65
+        - 818
     - text: Однотактая осколочно-термобарическая боевой части повышенной
-      bbox: [65, 840, 935, 858]
-      polygon: [[65, 840], [935, 840], [935, 858], [65, 858]]
+      bbox:
+      - 65
+      - 840
+      - 935
+      - 858
+      polygon:
+      - - 65
+        - 840
+      - - 935
+        - 840
+      - - 935
+        - 858
+      - - 65
+        - 858
     - text: мощности(см. изображение 47-49) состоит из корпуса, готовых поражающих
-      bbox: [65, 860, 935, 878]
-      polygon: [[65, 860], [935, 860], [935, 878], [65, 878]]
+      bbox:
+      - 65
+      - 860
+      - 935
+      - 878
+      polygon:
+      - - 65
+        - 860
+      - - 935
+        - 860
+      - - 935
+        - 878
+      - - 65
+        - 878
     - text: элементов, термобарического заряда, трех гермоэлементов и детонатора.
-      bbox: [65, 880, 780, 898]
-      polygon: [[65, 880], [780, 880], [780, 898], [65, 898]]
+      bbox:
+      - 65
+      - 880
+      - 780
+      - 898
+      polygon:
+      - - 65
+        - 880
+      - - 780
+        - 880
+      - - 780
+        - 898
+      - - 65
+        - 898
     - text: t.me/skaz_engineera
-      bbox: [120, 980, 345, 995]
-      polygon: [[120, 980], [345, 980], [345, 995], [120, 995]]
+      bbox:
+      - 120
+      - 980
+      - 345
+      - 995
+      polygon:
+      - - 120
+        - 980
+      - - 345
+        - 980
+      - - 345
+        - 995
+      - - 120
+        - 995
     - text: t.me/combate_engineer
-      bbox: [640, 980, 880, 995]
-      polygon: [[640, 980], [880, 980], [880, 995], [640, 995]]
+      bbox:
+      - 640
+      - 980
+      - 880
+      - 995
+      polygon:
+      - - 640
+        - 980
+      - - 880
+        - 980
+      - - 880
+        - 995
+      - - 640
+        - 995
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      14
+    text: '14
+
 
       44. Готовые впечатляющие элементы боевой части «ТБЧ-50М».
 
+
       45. Термобарический заряд в корпусе боевой части «ТБЧ-50М».
 
-      Тербарический заряд боевой части – взрывчатое вещество серого цвета в агрегатном состоянии густой жидкости (см. рисунок 45). В состав взрывчатого вещества входят изопропилнитрат, метилиодид, этиленгликольдинитрат (предположительно компонент вещества ЛД-70), перхорат бария и алюминий. При нахождении на открытом воздухе (в разгерметизированном корпусе боевой части или отдельно от корпуса) растворители улетучиваются из взрывчатого вещества и оно переходит в твердое агрегатное состояние.
 
-      Основной детонатор (см. изображение 46) – цилиндрическая шашка окфола массой 3 кг с зажигательным гнездом под дополнительный детонатор взрывателя в центре торцевой части.
+      Тербарический заряд боевой части – взрывчатое вещество серого цвета в агрегатном состоянии густой жидкости (см. рисунок
+      45). В состав взрывчатого вещества входят изопропилнитрат, метилиодид, этиленгликольдинитрат (предположительно компонент
+      вещества ЛД-70), перхорат бария и алюминий. При нахождении на открытом воздухе (в разгерметизированном корпусе боевой
+      части или отдельно от корпуса) растворители улетучиваются из взрывчатого вещества и оно переходит в твердое агрегатное
+      состояние.
+
+
+      Основной детонатор (см. изображение 46) – цилиндрическая шашка окфола массой 3 кг с зажигательным гнездом под дополнительный
+      детонатор взрывателя в центре торцевой части.
+
 
       46. Основной детонатор боевой части «ТБЧ-50М».
 
+
       Боевая часть "ТБЧ-50M" снаряжается донным электронным взрывателем с предохранительно-исполнительным механизмом НУ-17.
 
-      Однотакная осколочно-термобарическая боевая часть повышенной мощности(см. изображение 47-49) состоит из корпуса, готовых поражающих элементов, термобаричного заряда, трех гермоэлементов и детонатора.
+
+      Однотакная осколочно-термобарическая боевая часть повышенной мощности(см. изображение 47-49) состоит из корпуса, готовых
+      поражающих элементов, термобаричного заряда, трех гермоэлементов и детонатора.
+
 
       [WATERMARK] t.me/skaz_engineera
-      [WATERMARK] t.me/combat_engineer
-  image-description:
-    text: |-
-      ## Overview
 
-      This is a scanned document page (page **14**) in Russian, appearing to be from a technical reference on munitions. It describes the warhead designated **«ТББЧ-50М»** (TBBCh-50M), a one-cycle fragment-thermobaric warhead. The page contains three numbered photographs (Figures 44–46) interspersed with explanatory Russian text, plus footer links.
+      [WATERMARK] t.me/combat_engineer'
+    reference_model: ornith-1.5:35b
+  image-description:
+    text: '## Overview
+
+
+      This is a scanned document page (page **14**) in Russian, appearing to be from a technical reference on munitions. It
+      describes the warhead designated **«ТББЧ-50М»** (TBBCh-50M), a one-cycle fragment-thermobaric warhead. The page contains
+      three numbered photographs (Figures 44–46) interspersed with explanatory Russian text, plus footer links.
+
 
       ## Figures and Captions
 
-      **Figure 44** (top left): Four dark, roughly spherical objects arranged in a horizontal row above a yellow ruler marked in centimeters (visible numbers 3–7, with millimeter subdivisions). Each sphere appears to be about 1 cm in diameter and has a dark, slightly mottled surface.
+
+      **Figure 44** (top left): Four dark, roughly spherical objects arranged in a horizontal row above a yellow ruler marked
+      in centimeters (visible numbers 3–7, with millimeter subdivisions). Each sphere appears to be about 1 cm in diameter
+      and has a dark, slightly mottled surface.
+
       *Caption:* «44. Готовые впечатляющие элементы боевой части «ТББЧ-50М».»
 
-      **Figure 45** (top right): A circular container opening viewed from above, showing a gray, paste-like substance inside with a thin rod or stick resting across it.
+
+      **Figure 45** (top right): A circular container opening viewed from above, showing a gray, paste-like substance inside
+      with a thin rod or stick resting across it.
+
       *Caption:* «45. Термобарический заряд в корпусе боевой части «ТББЧ-50М».»
 
-      **Figure 46** (center/lower): A large cylinder wrapped in tan/beige material with pink-orange ends, lying on a dark, textured surface. A ruler placed below it indicates a length of roughly 55 cm.
+
+      **Figure 46** (center/lower): A large cylinder wrapped in tan/beige material with pink-orange ends, lying on a dark,
+      textured surface. A ruler placed below it indicates a length of roughly 55 cm.
+
       *Caption:* «46. Основной детонатор боевой части «ТББЧ-50М».»
+
 
       ## Document Text (transcribed in reading order)
 
-      > Термобарический заряд боевой части – взрывчее вещество серого цвета в агентном состоянии густой жидкости (см. рисунок 45). В состав взрывчатого вещества входят изопропилнитрат, метилениодид, этиленгликольдинитрат (предположительно компонент вещества ЛД-70), перхлорат бария и алюминий. При нахождении на открытом воздухе (в разгерметизированном корпусе боевой части или отдельно от корпуса) растворители улетучиваются из взрывчатого вещества и оно переходит в твердый агентное состояние.
 
-      > Основной детонатор (см. изображение 46) – цилиндрическая шашка окфола массой 3 кг с зажигательным гнездо под дополнительный детонатор взывателя в центре торцевой части.
+      > Термобарический заряд боевой части – взрывчее вещество серого цвета в агентном состоянии густой жидкости (см. рисунок
+      45). В состав взрывчатого вещества входят изопропилнитрат, метилениодид, этиленгликольдинитрат (предположительно компонент
+      вещества ЛД-70), перхлорат бария и алюминий. При нахождении на открытом воздухе (в разгерметизированном корпусе боевой
+      части или отдельно от корпуса) растворители улетучиваются из взрывчатого вещества и оно переходит в твердый агентное
+      состояние.
+
+
+      > Основной детонатор (см. изображение 46) – цилиндрическая шашка окфола массой 3 кг с зажигательным гнездо под дополнительный
+      детонатор взывателя в центре торцевой части.
+
 
       > [Below Figure 46]
+
       > Боевая часть "ТББЧ-50М" снаряжается донным электронным взывателем с предохранительно-исполнительным механизмом НУ-17.
 
-      > **Одноктактная осколочно-термобарическая боевая часть повышенной мощности** (см. изображение 47-49) состоит из корпуса, готовых поражающих элементов, термобарического заряда, трех гермоэлементов и детонатора.
+
+      > **Одноктактная осколочно-термобарическая боевая часть повышенной мощности** (см. изображение 47-49) состоит из корпуса,
+      готовых поражающих элементов, термобарического заряда, трех гермоэлементов и детонатора.
+
 
       ## Notes on the text
-      - The words «агентном» and «твердый агентное состояние» read literally from the page; they appear to be typographical errors for the standard technical terms «агрегатном» and «твердое агрегатное состояние» (state of aggregation). I have transcribed them as they appear.
-      - A few words show likely scanning/OCR artifacts (e.g., «взрывчее» for «врывчее/взрывчее», «гнездо» for «гнездо», «взывателем» for «взывателем»).
+
+      - The words «агентном» and «твердый агентное состояние» read literally from the page; they appear to be typographical
+      errors for the standard technical terms «агрегатном» and «твердое агрегатное состояние» (state of aggregation). I have
+      transcribed them as they appear.
+
+      - A few words show likely scanning/OCR artifacts (e.g., «взрывчее» for «врывчее/взрывчее», «гнездо» for «гнездо», «взывателем»
+      for «взывателем»).
+
 
       ## Footer
-      Two pale pink Telegram links appear at the bottom: **t.me/skaz_engineera** (left) and **t.me/combat_engineer** (right). A faint watermark image is visible in the top-right corner.
+
+      Two pale pink Telegram links appear at the bottom: **t.me/skaz_engineera** (left) and **t.me/combat_engineer** (right).
+      A faint watermark image is visible in the top-right corner.'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | scanned document'
@@ -177,6 +516,7 @@ prompts:
     - '[TEXT] caption 46 | content | 46. Основной детонатор боевой части «ТБЧ-50М».'
     - '[TEXT] watermark | content | t.me/skaz_engineera'
     - '[TEXT] watermark | content | t.me/combat_engineer'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | scanned document'
@@ -215,52 +555,94 @@ prompts:
     - '[TEXT] caption 46 | content | 46. Основой детонатор боиой части “ТБЧ-50М”.'
     - '[WATERMARK] watermark 1 | content | t.me/skaz_engineera'
     - '[WATERMARK] watermark 2 | content | t.me/combat_engineer'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      This appears to be page 14 of a technical document about the **ТБЧ-50М (TBC-50M)** warhead, a Russian fragment-thermobaric munition. The page contains three figures with captions and descriptive text in Russian.
+    text: 'This appears to be page 14 of a technical document about the **ТБЧ-50М (TBC-50M)** warhead, a Russian fragment-thermobaric
+      munition. The page contains three figures with captions and descriptive text in Russian.
 
-      Here's a summary of what's shown:
+
+      Here''s a summary of what''s shown:
+
 
       **Figures:**
+
       - **Figure 44** – "Ready casting/impact elements of the TBC-50M warhead" (dark spheres shown next to a ruler)
+
       - **Figure 45** – "Thermobaric charge in the body of the TBC-50M warhead"
+
       - **Figure 46** – "Main detonator of the TBC-50M warhead" (a cylindrical charge)
 
+
       **Text content (translated):**
-      - Describes the thermobaric charge as a gray explosive in a thick-liquid aggregate state, composed of isopropylnitrate, methylene iodide, ethylene glycol dinitrate (a proposed component of LD-70), barium perchlorate, and aluminum. It notes that when exposed to air (in a decompressed warhead body), the solvents evaporate and the substance hardens.
-      - Describes the main detonator as a 3 kg cylindrical Okfol charge with an igniting well for the additional detonator-explosive in the center of the end face.
+
+      - Describes the thermobaric charge as a gray explosive in a thick-liquid aggregate state, composed of isopropylnitrate,
+      methylene iodide, ethylene glycol dinitrate (a proposed component of LD-70), barium perchlorate, and aluminum. It notes
+      that when exposed to air (in a decompressed warhead body), the solvents evaporate and the substance hardens.
+
+      - Describes the main detonator as a 3 kg cylindrical Okfol charge with an igniting well for the additional detonator-explosive
+      in the center of the end face.
+
       - Notes the warhead is armed with a bottom electronic detonator with the NU-17 safety-execution mechanism.
+
       - Describes it as a single-impact fragment-thermobaric warhead of increased power.
+
 
       At the bottom there are two Telegram references: `t.me/skaz_engineera` and `t.me/combat_engineer`.
 
-      Is there something specific you'd like help with? For example, I could:
+
+      Is there something specific you''d like help with? For example, I could:
+
       - **Translate** the full Russian text to English
+
       - **Explain** the technical details of how this type of warhead works
+
       - **Help analyze** the document for a particular purpose
 
-      Let me know what you need.
+
+      Let me know what you need.'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a scanned document page.
+    text: 'The image is a scanned document page.
+
       The image is in color.
+
       The page number is 14.
+
       The page contains embedded photographs and Russian text.
+
       There are 3 embedded images on the page.
+
       Image 44 shows 4 dark spheres.
+
       The spheres are arranged in a horizontal row.
+
       A yellow ruler is below the spheres in image 44.
+
       The ruler shows measurements from 3 to 7 centimeters.
+
       Image 44 is in the top-left of the page.
+
       Image 45 is in the top-right of the page.
+
       Image 45 shows a thermobaric charge inside a metal container.
+
       A metal tool is resting on the charge in image 45.
+
       Image 46 is in the center of the page.
+
       Image 46 shows a large cylindrical object with pink ends.
+
       The cylindrical object in image 46 is tan or beige in color.
+
       A ruler is below the cylindrical object in image 46.
+
       The text below image 44 reads "44. Готовые впечатляющие элементы боевой части «ТБЧ-50М»."
+
       The text below image 45 reads "45. Термобарический заряд в корпусе боевой части «ТБЧ-50М»."
+
       The text below image 46 reads "46. Основной детонатор боевой части «ТБЧ-50М»."
+
       The bottom-left watermark reads "t.me/skaz_engineera".
-      The bottom-right watermark reads "t.me/combat_engineer".
+
+      The bottom-right watermark reads "t.me/combat_engineer".'
+    reference_model: ornith-1.5:35b

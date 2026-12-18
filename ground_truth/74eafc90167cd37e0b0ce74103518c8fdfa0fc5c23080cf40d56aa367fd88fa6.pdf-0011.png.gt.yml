@@ -5,166 +5,580 @@ prompts:
   json-bboxes:
     items:
     - text: Додавши одночасно дві Зони Видимості для свого ретранслятора і для Цілі, можна
-      bbox: [75, 142, 965, 162]
-      polygon: [75, 142, 965, 142, 965, 162, 75, 162]
+      bbox:
+      - 75
+      - 142
+      - 965
+      - 162
+      polygon:
+      - 75
+      - 142
+      - 965
+      - 142
+      - 965
+      - 162
+      - 75
+      - 162
     - text: зробити аналіз місцевості, дрон буде видно одночасно і нам і ворогу (незафарбовані
-      bbox: [75, 162, 977, 182]
-      polygon: [75, 162, 977, 162, 977, 182, 75, 182]
+      bbox:
+      - 75
+      - 162
+      - 977
+      - 182
+      polygon:
+      - 75
+      - 162
+      - 977
+      - 162
+      - 977
+      - 182
+      - 75
+      - 182
     - text: ділянки), а де тільки нам (зафарбовані тільки рожевим).
-      bbox: [75, 182, 590, 202]
-      polygon: [75, 182, 590, 182, 590, 202, 75, 202]
+      bbox:
+      - 75
+      - 182
+      - 590
+      - 202
+      polygon:
+      - 75
+      - 182
+      - 590
+      - 182
+      - 590
+      - 202
+      - 75
+      - 202
     - text: Сцена 1
-      bbox: [212, 200, 266, 218]
-      polygon: [212, 200, 266, 200, 266, 218, 212, 218]
+      bbox:
+      - 212
+      - 200
+      - 266
+      - 218
+      polygon:
+      - 212
+      - 200
+      - 266
+      - 200
+      - 266
+      - 218
+      - 212
+      - 218
     - text: ФУНКЦІІ КАРТА ТОПО
-      bbox: [648, 198, 825, 215]
-      polygon: [648, 198, 825, 198, 825, 215, 648, 215]
+      bbox:
+      - 648
+      - 198
+      - 825
+      - 215
+      polygon:
+      - 648
+      - 198
+      - 825
+      - 198
+      - 825
+      - 215
+      - 648
+      - 215
     - text: '12.3'
-      bbox: [84, 308, 116, 325]
-      polygon: [84, 308, 116, 308, 116, 325, 84, 325]
+      bbox:
+      - 84
+      - 308
+      - 116
+      - 325
+      polygon:
+      - 84
+      - 308
+      - 116
+      - 308
+      - 116
+      - 325
+      - 84
+      - 325
     - text: 'x: 55-42767 y: 63-51636 h: 175'
-      bbox: [77, 508, 296, 525]
-      polygon: [77, 508, 296, 508, 296, 525, 77, 525]
+      bbox:
+      - 77
+      - 508
+      - 296
+      - 525
+      polygon:
+      - 77
+      - 508
+      - 296
+      - 508
+      - 296
+      - 525
+      - 77
+      - 525
     - text: Приховати Зони Видимості, щоб не
-      bbox: [135, 572, 458, 592]
-      polygon: [135, 572, 458, 572, 458, 592, 135, 592]
+      bbox:
+      - 135
+      - 572
+      - 458
+      - 592
+      polygon:
+      - 135
+      - 572
+      - 458
+      - 572
+      - 458
+      - 592
+      - 135
+      - 592
     - text: видаляти і користуватися ними
-      bbox: [75, 595, 458, 615]
-      polygon: [75, 595, 458, 595, 458, 615, 75, 615]
+      bbox:
+      - 75
+      - 595
+      - 458
+      - 615
+      polygon:
+      - 75
+      - 595
+      - 458
+      - 595
+      - 458
+      - 615
+      - 75
+      - 615
     - text: в майбутньому, можна в розділі Розвідка
-      bbox: [75, 618, 458, 638]
-      polygon: [75, 618, 458, 618, 458, 638, 75, 638]
+      bbox:
+      - 75
+      - 618
+      - 458
+      - 638
+      polygon:
+      - 75
+      - 618
+      - 458
+      - 618
+      - 458
+      - 638
+      - 75
+      - 638
     - text: розкрити налаштування (кнопка з
-      bbox: [75, 641, 458, 661]
-      polygon: [75, 641, 458, 641, 458, 661, 75, 661]
+      bbox:
+      - 75
+      - 641
+      - 458
+      - 661
+      polygon:
+      - 75
+      - 641
+      - 458
+      - 641
+      - 458
+      - 661
+      - 75
+      - 661
     - text: трикутником до низу) і зняти галочку з
-      bbox: [75, 664, 458, 684]
-      polygon: [75, 664, 458, 664, 458, 684, 75, 684]
+      bbox:
+      - 75
+      - 664
+      - 458
+      - 684
+      polygon:
+      - 75
+      - 664
+      - 458
+      - 664
+      - 458
+      - 684
+      - 75
+      - 684
     - text: «Показувати зони видимості».
-      bbox: [75, 687, 335, 707]
-      polygon: [75, 687, 335, 687, 335, 707, 75, 707]
+      bbox:
+      - 75
+      - 687
+      - 335
+      - 707
+      polygon:
+      - 75
+      - 687
+      - 335
+      - 687
+      - 335
+      - 707
+      - 75
+      - 707
     - text: Після цього внизу карти з'явлення
-      bbox: [135, 710, 458, 730]
-      polygon: [135, 710, 458, 710, 458, 730, 135, 730]
+      bbox:
+      - 135
+      - 710
+      - 458
+      - 730
+      polygon:
+      - 135
+      - 710
+      - 458
+      - 710
+      - 458
+      - 730
+      - 135
+      - 730
     - text: іконка з повним переліком фільтрів і
-      bbox: [75, 733, 458, 753]
-      polygon: [75, 733, 458, 733, 458, 753, 75, 753]
+      bbox:
+      - 75
+      - 733
+      - 458
+      - 753
+      polygon:
+      - 75
+      - 733
+      - 458
+      - 733
+      - 458
+      - 753
+      - 75
+      - 753
     - text: швидким доступом до них. Крім об'єктів
-      bbox: [75, 756, 458, 776]
-      polygon: [75, 756, 458, 756, 458, 776, 75, 776]
+      bbox:
+      - 75
+      - 756
+      - 458
+      - 776
+      polygon:
+      - 75
+      - 756
+      - 458
+      - 756
+      - 458
+      - 776
+      - 75
+      - 776
     - text: тактики, їх видимість можна керувати з
-      bbox: [75, 779, 458, 799]
-      polygon: [75, 779, 458, 779, 458, 799, 75, 799]
+      bbox:
+      - 75
+      - 779
+      - 458
+      - 799
+      polygon:
+      - 75
+      - 779
+      - 458
+      - 779
+      - 458
+      - 799
+      - 75
+      - 799
     - text: меню КАРТА/Додатково/Показувати
-      bbox: [75, 802, 458, 822]
-      polygon: [75, 802, 458, 802, 458, 822, 75, 822]
+      bbox:
+      - 75
+      - 802
+      - 458
+      - 822
+      polygon:
+      - 75
+      - 802
+      - 458
+      - 802
+      - 458
+      - 822
+      - 75
+      - 822
     - text: тактику.
-      bbox: [75, 825, 165, 845]
-      polygon: [75, 825, 165, 825, 165, 845, 75, 845]
+      bbox:
+      - 75
+      - 825
+      - 165
+      - 845
+      polygon:
+      - 75
+      - 825
+      - 165
+      - 825
+      - 165
+      - 845
+      - 75
+      - 845
     - text: ФУНКЦІІ КАРТА ТОПО
-      bbox: [745, 578, 890, 592]
-      polygon: [745, 578, 890, 578, 890, 592, 745, 592]
+      bbox:
+      - 745
+      - 578
+      - 890
+      - 592
+      polygon:
+      - 745
+      - 578
+      - 890
+      - 578
+      - 890
+      - 592
+      - 745
+      - 592
     - text: Розвідка
-      bbox: [745, 598, 798, 612]
-      polygon: [745, 598, 798, 598, 798, 612, 745, 612]
+      bbox:
+      - 745
+      - 598
+      - 798
+      - 612
+      polygon:
+      - 745
+      - 598
+      - 798
+      - 598
+      - 798
+      - 612
+      - 745
+      - 612
     - text: Показувати розвідку
-      bbox: [748, 618, 868, 632]
-      polygon: [748, 618, 868, 618, 868, 632, 748, 632]
+      bbox:
+      - 748
+      - 618
+      - 868
+      - 632
+      polygon:
+      - 748
+      - 618
+      - 868
+      - 618
+      - 868
+      - 632
+      - 748
+      - 632
     - text: Малювати напрямок сектора
-      bbox: [748, 638, 885, 652]
-      polygon: [748, 638, 885, 638, 885, 652, 748, 652]
+      bbox:
+      - 748
+      - 638
+      - 885
+      - 652
+      polygon:
+      - 748
+      - 638
+      - 885
+      - 638
+      - 885
+      - 652
+      - 748
+      - 652
     - text: розвідки на карті
-      bbox: [748, 652, 845, 666]
-      polygon: [748, 652, 845, 652, 845, 666, 748, 666]
+      bbox:
+      - 748
+      - 652
+      - 845
+      - 666
+      polygon:
+      - 748
+      - 652
+      - 845
+      - 652
+      - 845
+      - 666
+      - 748
+      - 666
     - text: Показувати зони видимості
-      bbox: [748, 672, 885, 686]
-      polygon: [748, 672, 885, 672, 885, 686, 748, 686]
+      bbox:
+      - 748
+      - 672
+      - 885
+      - 686
+      polygon:
+      - 748
+      - 672
+      - 885
+      - 672
+      - 885
+      - 686
+      - 748
+      - 686
     - text: Напрям
-      bbox: [748, 692, 795, 706]
-      polygon: [748, 692, 795, 692, 795, 706, 748, 706]
+      bbox:
+      - 748
+      - 692
+      - 795
+      - 706
+      polygon:
+      - 748
+      - 692
+      - 795
+      - 692
+      - 795
+      - 706
+      - 748
+      - 706
     - text: Сектор
-      bbox: [748, 706, 795, 720]
-      polygon: [748, 706, 795, 706, 795, 720, 748, 720]
+      bbox:
+      - 748
+      - 706
+      - 795
+      - 720
+      polygon:
+      - 748
+      - 706
+      - 795
+      - 706
+      - 795
+      - 720
+      - 748
+      - 720
     - text: Зона видимості
-      bbox: [748, 722, 835, 736]
-      polygon: [748, 722, 835, 722, 835, 736, 748, 736]
+      bbox:
+      - 748
+      - 722
+      - 835
+      - 736
+      polygon:
+      - 748
+      - 722
+      - 835
+      - 722
+      - 835
+      - 736
+      - 748
+      - 736
     - text: Зона видимості 1
-      bbox: [748, 742, 835, 756]
-      polygon: [748, 742, 835, 742, 835, 756, 748, 756]
+      bbox:
+      - 748
+      - 742
+      - 835
+      - 756
+      polygon:
+      - 748
+      - 742
+      - 835
+      - 742
+      - 835
+      - 756
+      - 748
+      - 756
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      Додавши одночасно дві Зони Видимості для свого ретранслятора і для Цілі, можна зробити аналіз місцевості, дрон буде видно одночасно і нам і ворогу (незафарбовані ділянки), а де тільки нам (зафарбовані тільки рожевим).
+    text: 'Додавши одночасно дві Зони Видимості для свого ретранслятора і для Цілі, можна зробити аналіз місцевості, дрон
+      буде видно одночасно і нам і ворогу (незафарбовані ділянки), а де тільки нам (зафарбовані тільки рожевим).
+
 
       Сцена 1
+
       ФУНКЦІЯ КАРТА ТОПО
 
+
       [WATERMARK] На видимості 1
+
       КСП 2
+
       [WATERMARK] Бронетехніка
+
       WATERMARK] Зона видимості 2
+
       x: 55-42767 y: 63-51636 h: 175
 
-      Приховати Зони Видимості, щоб не видаляти і користуватися ними в майбутньому, можна в розділі Розвідка розкрити налаштування (кнопка з трикутником до низу) і зняти галочку з «Показувати зони видимості».
 
-      Після цього внизу карти з'явиться іконка з повним переліком фільтрів і швидким доступом до них. Крім об'єктів тактики, їх видимістю можно керувати з меню КАРТА/Додатково/Показувати тактику.
+      Приховати Зони Видимості, щоб не видаляти і користуватися ними в майбутньому, можна в розділі Розвідка розкрити налаштування
+      (кнопка з трикутником до низу) і зняти галочку з «Показувати зони видимості».
+
+
+      Після цього внизу карти з''явиться іконка з повним переліком фільтрів і швидким доступом до них. Крім об''єктів тактики,
+      їх видимістю можно керувати з меню КАРТА/Додатково/Показувати тактику.
+
 
       [WATERMARK] ФУНКЦІЯ КАРТА ТОПО
+
       [WATERMARK] Розвідка
+
       Показувати розвідку
+
       Малювати напрям сектора розвідки на карті
+
       [WATERMARK] Показувати зони видимості
+
       Напрям +
+
       Сектор +
+
       Зона видимості +
+
       [WATERMARK] Зона видимості 1
+
       r 10,0м, Р-8000,0м, Проз... 10%
 
-      [WATERMARK] (diagonal watermark text "BEREGYA" repeated across the image)
-  image-description:
-    text: |-
-      ## Overview
 
-      This is a Ukrainian-language instructional document (likely a tutorial or guide) about using a mapping application's visibility-zone feature. It combines explanatory text with two interface screenshots illustrating how to add, analyze, and hide "Зони Видимості" (Visibility Zones). A diagonal "BEREGEN" watermark is repeated across the entire page, and a shield-and-eye logo sits at the top center.
+      [WATERMARK] (diagonal watermark text "BEREGYA" repeated across the image)'
+    reference_model: ornith-1.5:35b
+  image-description:
+    text: '## Overview
+
+
+      This is a Ukrainian-language instructional document (likely a tutorial or guide) about using a mapping application''s
+      visibility-zone feature. It combines explanatory text with two interface screenshots illustrating how to add, analyze,
+      and hide "Зони Видимості" (Visibility Zones). A diagonal "BEREGEN" watermark is repeated across the entire page, and
+      a shield-and-eye logo sits at the top center.
+
 
       ---
+
 
       ## Header
 
+
       A thin horizontal band with a yellow underline and a shield emblem containing an eye/symbol, centered at the top.
+
 
       ## Introductory text
 
-      > Додавши одночасно дві Зони Видимості для свого ретранслятора і для Цілі, можна зробити аналіз місцевості, дрон буде видно одночасно і нам і ворогу (незафарбовані ділянки), а де тільки нам (зафарбовані тільки рожевим).
 
-      *(Translation gist: By adding two Visibility Zones at once—for your repeater and for the Target—you can analyze terrain where the drone is visible to both you and the enemy (unshaded areas) and where it's visible only to you (shaded only in pink).)*
+      > Додавши одночасно дві Зони Видимості для свого ретранслятора і для Цілі, можна зробити аналіз місцевості, дрон буде
+      видно одночасно і нам і ворогу (незафарбовані ділянки), а де тільки нам (зафарбовані тільки рожевим).
+
+
+      *(Translation gist: By adding two Visibility Zones at once—for your repeater and for the Target—you can analyze terrain
+      where the drone is visible to both you and the enemy (unshaded areas) and where it''s visible only to you (shaded only
+      in pink).)*
+
 
       ## Top screenshot
 
+
       A map application view showing:
-      - **Top toolbar:** a hamburger menu, a "Сцена 1" (Scene 1) button with a person icon, a speech-bubble icon; on the right, a search icon followed by "ФУНКЦІІ КАРТА ТОПО," a camera icon, and a three-dot menu.
-      - **Left toolbar:** a set of icons (plus, compass/measure tool, pin, location dot, target reticle, map), plus zoom controls labeled "12.3."
-      - **Map content:** two large overlapping translucent circles—a **blue** circle on the left and a **pink** circle on the right—superimposed over a topographic map with grid lines, roads, water bodies, and place labels.
-      - **In-map labels:** a blue triangle marked "КСП 2," text reading "На видимості 1," and "Бронетхніка / Зона видимості 2."
+
+      - **Top toolbar:** a hamburger menu, a "Сцена 1" (Scene 1) button with a person icon, a speech-bubble icon; on the right,
+      a search icon followed by "ФУНКЦІІ КАРТА ТОПО," a camera icon, and a three-dot menu.
+
+      - **Left toolbar:** a set of icons (plus, compass/measure tool, pin, location dot, target reticle, map), plus zoom controls
+      labeled "12.3."
+
+      - **Map content:** two large overlapping translucent circles—a **blue** circle on the left and a **pink** circle on
+      the right—superimposed over a topographic map with grid lines, roads, water bodies, and place labels.
+
+      - **In-map labels:** a blue triangle marked "КСП 2," text reading "На видимості 1," and "Бронетхніка / Зона видимості
+      2."
+
       - **Bottom bar:** coordinates "x: 55-42767 y: 63-51636 h: 175" and a scale bar labeled "2 KM."
+
 
       ## Middle text
 
-      > Приховати Зони Видимості, щоб не видаляти і користуватися ними в майбутньому, можна в розділі Розвідка розкрити налаштування (кнопка з трикутником до низу) і зняти галочку з «Показувати зони видимості».
 
-      > Після цього внизу з'явиться іконка з повним переліком фільтрів і швидким доступом до них. Крім об'єктів тактики, їх видимість можно керувати з меню КАРТА/Додатково/Показувати тактику.
+      > Приховати Зони Видимості, щоб не видаляти і користуватися ними в майбутньому, можна в розділі Розвідка розкрити налаштування
+      (кнопка з трикутником до низу) і зняти галочку з «Показувати зони видимості».
+
+
+      > Після цього внизу з''явиться іконка з повним переліком фільтрів і швидким доступом до них. Крім об''єктів тактики,
+      їх видимість можно керувати з меню КАРТА/Додатково/Показувати тактику.
+
 
       ## Bottom screenshot
 
+
       A smaller map view (green terrain) with a right-side menu panel:
+
       - **Panel title:** "Розвідка" (highlighted in a red box).
-      - **Toggle options:** "Показувати розвідку" (on), "Малювати напрям сектора розвідки на карті" (on), and "Показувати зони видимості" (off, highlighted in a red box), each with a toggle switch.
-      - **Expandable entries below:** "Напрям +," "Сектор +," "Зона видимості +," and a populated "Зона видимості 1" with details "r: 10,0м, R: 8000,0м, Проз.: 10%."
-      - **Annotations:** red arrows point from the toggles/menu to interface buttons, and a button with three horizontal lines is highlighted in a red box at the bottom right.
+
+      - **Toggle options:** "Показувати розвідку" (on), "Малювати напрям сектора розвідки на карті" (on), and "Показувати
+      зони видимості" (off, highlighted in a red box), each with a toggle switch.
+
+      - **Expandable entries below:** "Напрям +," "Сектор +," "Зона видимості +," and a populated "Зона видимості 1" with
+      details "r: 10,0м, R: 8000,0м, Проз.: 10%."
+
+      - **Annotations:** red arrows point from the toggles/menu to interface buttons, and a button with three horizontal lines
+      is highlighted in a red box at the bottom right.
+
       - Red tactical markers (circles, polygons) are visible on the map itself.
+
 
       ---
 
-      **Note on limitations:** Some on-map place labels and small in-interface text are small and partially obscured by the watermark; those are not transcribed. All Ukrainian text above was transcribed as shown.
+
+      **Note on limitations:** Some on-map place labels and small in-interface text are small and partially obscured by the
+      watermark; those are not transcribed. All Ukrainian text above was transcribed as shown.'
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | document'
@@ -207,6 +621,7 @@ prompts:
     - '[TEXT] UI | content | Зона видимості 1'
     - '[TEXT] UI | content | 10,0м, Р-8000,0м, Проз.: 10%'
     - '[WATERMARK] watermark | content | BEREGIN'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | photograph'
@@ -238,63 +653,113 @@ prompts:
     - '[WATERMARK] watermark 1 | location | across entire image'
     - '[WATERMARK] watermark 1 | content | BEREGINY'
     - '[LIMITATION] screenshot 2 | obstruction | partially covered by text'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      # Overview
+    text: '# Overview
 
-      This appears to be a tutorial/guide document (in Ukrainian) for a mapping or tactical reconnaissance application. It explains how to use **"Зони Видимості"** (Visibility Zones) for terrain analysis.
+
+      This appears to be a tutorial/guide document (in Ukrainian) for a mapping or tactical reconnaissance application. It
+      explains how to use **"Зони Видимості"** (Visibility Zones) for terrain analysis.
+
 
       ## Content Summary
 
+
       **Main concept (top paragraph):**
-      By adding two Visibility Zones simultaneously — one for your **repeater** (ретранслятор) and one for the **target** (Ціль) — you can analyze terrain to determine:
+
+      By adding two Visibility Zones simultaneously — one for your **repeater** (ретранслятор) and one for the **target**
+      (Ціль) — you can analyze terrain to determine:
+
       - Areas where a drone is visible to **both** you and the enemy (unshaded areas)
-      - Areas where it's visible **only to you** (shaded in pink)
+
+      - Areas where it''s visible **only to you** (shaded in pink)
+
 
       **Second section (hiding zones):**
+
       To hide Visibility Zones *without deleting them* (so you can reuse them later):
+
       1. Go to the **Розвідка** (Reconnaissance) section
+
       2. Expand the settings (button with a downward triangle)
+
       3. Uncheck **"Показувати зони видимості"** (Show visibility zones)
 
+
       **Third section (filters):**
-      After doing this, an icon appears at the bottom of the map with the full list of filters and quick access. Visibility of tactical objects can also be managed via **КАРТА/Додатково/Показувати тактику** (MAP/Additional/Show tactics).
+
+      After doing this, an icon appears at the bottom of the map with the full list of filters and quick access. Visibility
+      of tactical objects can also be managed via **КАРТА/Додатково/Показувати тактику** (MAP/Additional/Show tactics).
+
 
       ---
 
-      **Note on context:** This looks like military/tactical documentation related to drone reconnaissance and line-of-sight analysis. The watermark suggests it's from an organization.
 
-      Is there something specific you'd like me to do with this — for example:
+      **Note on context:** This looks like military/tactical documentation related to drone reconnaissance and line-of-sight
+      analysis. The watermark suggests it''s from an organization.
+
+
+      Is there something specific you''d like me to do with this — for example:
+
       - Translate the full text to English?
+
       - Explain any particular part in more detail?
+
       - Help with something related to this software?
 
-      Just let me know what you need!
+
+      Just let me know what you need!'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a screenshot.
+    text: 'The image is a screenshot.
+
       The image is in portrait orientation.
+
       The image is in color.
+
       The image contains Ukrainian text.
+
       A shield logo is at the top of the image.
+
       A yellow line runs below the shield logo.
+
       There are two map interfaces in the image.
+
       The first map is in the upper portion of the image.
+
       The second map is in the lower-right portion of the image.
+
       A blue circle is on the first map.
+
       A pink circle is on the first map.
+
       The blue circle overlaps the pink circle.
+
       The watermark reads "BEREHNII".
+
       The watermark is repeated diagonally across the image.
+
       Coordinate text is at the bottom of the first map.
+
       The coordinate text reads "x: 55-42767 y: 63-51636 h: 175".
+
       The first map has a toolbar at the top.
+
       The toolbar text reads "Сцена 1".
+
       The toolbar text reads "ФУНКЦІІ КАРТА ТОПО".
+
       A paragraph of text is below the first map.
+
       A paragraph of text is to the left of the second map.
+
       The second map has a side panel on the right.
+
       The side panel contains toggle switches.
+
       The side panel text reads "Показувати зони видимості".
+
       A red circle highlights a button on the second map.
-      A red arrow points from a button to the side panel.
+
+      A red arrow points from a button to the side panel.'
+    reference_model: ornith-1.5:35b

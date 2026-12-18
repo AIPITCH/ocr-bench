@@ -12,6 +12,7 @@ import statistics
 import sys
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
+from types import SimpleNamespace
 from typing import Any
 
 from . import __version__
@@ -32,6 +33,7 @@ class Settings:
     models: list[str] | None = None   # filters (None = all)
     prompts: list[str] | None = None
     files: list[str] | None = None
+    sample_keys: set[tuple] | None = None
     preview_chars: int = 160
     dry_run: bool = False
 
@@ -81,6 +83,8 @@ def build_samples(reports: list[RunReport], gt: GroundTruth, settings: Settings)
         if settings.ignore_hash:
             bad_files = set()
         for r in report.results:
+            if settings.sample_keys is not None and (r.model, r.prompt, r.file, r.iteration) not in settings.sample_keys:
+                continue
             if settings.models and r.model not in settings.models:
                 continue
             if settings.prompts and r.prompt not in settings.prompts:
@@ -255,6 +259,62 @@ def aggregate(samples: list[Sample], metrics: list[Metric], gt: GroundTruth, rep
     return summary, per_file
 
 
+def merge_evaluation(target, data, gt, reports, settings):
+    """Keep unselected scores and rebuild the report from the combined samples."""
+    def metric_specs(report):
+        return {m["name"]: (m["config"], m["values"], m["primary"], m["higher_is_better"])
+                for m in report["metrics"]}
+
+    if metric_specs(target) != metric_specs(data):
+        raise ValueError("metrics or metric options differ from --target")
+    for name, value in data["settings"].items():
+        if name != "filters" and target["settings"][name] != value:
+            raise ValueError("{} differs from --target".format(name))
+
+    def key(s):
+        return s["model"], s["prompt"], s["file"], s["iteration"]
+
+    incoming = {key(s): s for s in data["samples"]}
+    if len(incoming) != len(data["samples"]):
+        raise ValueError("duplicate samples in source run")
+    samples = target["samples"][:]
+    occurrences = Counter(key(s) for s in samples)
+    replaced = 0
+    for i, old in enumerate(samples):
+        if key(old) in incoming:
+            new = incoming.pop(key(old))
+            if occurrences[key(old)] > 1:
+                raise ValueError("ambiguous sample in --target: {}".format(key(old)))
+            samples[i] = new
+            replaced += 1
+    samples.extend(incoming.values())
+    _log("Added {} sample(s), updated {} sample(s)".format(len(incoming), replaced))
+    data["samples"] = samples
+    counts = data["counts"]
+    counts.update(target["counts"])
+    counts["results"] += len(incoming)
+    counts["evaluated"] = len(samples)
+    counts["failed"] = counts["failed_skipped"] + sum(s["status"] != "ok" for s in samples)
+    data["warnings"] = sorted(set(target["warnings"] + data["warnings"]))
+    for field in ("model", "prompt", "file"):
+        data["settings"]["filters"][field + "s"] = sorted({s[field] for s in samples})
+
+    for section, field, keys in (("inputs", "run_reports", ("run_id",)),
+                                 ("resources", "models", ("run_id", "model"))):
+        rows = target[section][field] + data[section][field]
+        data[section][field] = list({tuple(r[k] for k in keys): r for r in rows}.values())
+
+    # Only the fields used by aggregate are needed, not the original OCR responses.
+    rows = [SimpleNamespace(key=key(s)[:3], **s) for s in samples]
+    metrics = [SimpleNamespace(**m) for m in data["metrics"]]
+    summary, data["per_file"] = aggregate(rows, metrics, gt, reports, settings)
+    expected = {r["prompt"]: r["files_with_ground_truth"] for r in target["summary"]}
+    for row in summary:
+        row["files_with_ground_truth"] = max(row["files_with_ground_truth"], expected.get(row["prompt"], 0),
+                                             len({s["file"] for s in samples if s["prompt"] == row["prompt"]}))
+    data["summary"] = summary
+
+
 def _local_gpus():
     try:
         raw = subprocess.check_output(
@@ -353,6 +413,7 @@ def evaluate(reports: list[RunReport], gt: GroundTruth, metrics: list[Metric], s
                              "models": list(r.models), "prompts": list(r.prompts),
                              "files": len(r.files), "gpus": r.gpus, "dry_run": r.dry_run} for r in reports],
             "ground_truth": {"source_count": len(gt.sources), "sha256": gt.sha256,
+                             "reference_models": sorted(gt.reference_models),
                              "images": len(gt.images), "entries": len(gt.raw_entries)},
         },
         "settings": {"dry_run": settings.dry_run, "normalization": settings.normalization.as_dict(), "failures": settings.failures,

@@ -5,156 +5,530 @@ prompts:
   json-bboxes:
     items:
     - text: Сцена 2
-      bbox: [195, 148, 243, 163]
-      polygon: [[195, 148], [243, 148], [243, 163], [195, 163]]
+      bbox:
+      - 195
+      - 148
+      - 243
+      - 163
+      polygon:
+      - - 195
+        - 148
+      - - 243
+        - 148
+      - - 243
+        - 163
+      - - 195
+        - 163
     - text: ФУНКЦІЇ КАРТОПО
-      bbox: [610, 148, 745, 162]
-      polygon: [[610, 148], [745, 148], [745, 162], [610, 162]]
+      bbox:
+      - 610
+      - 148
+      - 745
+      - 162
+      polygon:
+      - - 610
+        - 148
+      - - 745
+        - 148
+      - - 745
+        - 162
+      - - 610
+        - 162
     - text: Дальність 6 716 м, максимальна висота рельєфу 184 м
-      bbox: [110, 178, 470, 192]
-      polygon: [[110, 178], [470, 178], [470, 192], [110, 192]]
+      bbox:
+      - 110
+      - 178
+      - 470
+      - 192
+      polygon:
+      - - 110
+        - 178
+      - - 470
+        - 178
+      - - 470
+        - 192
+      - - 110
+        - 192
     - text: Зріз висот
-      bbox: [400, 195, 480, 210]
-      polygon: [[400, 195], [480, 195], [480, 210], [400, 210]]
+      bbox:
+      - 400
+      - 195
+      - 480
+      - 210
+      polygon:
+      - - 400
+        - 195
+      - - 480
+        - 195
+      - - 480
+        - 210
+      - - 400
+        - 210
     - text: '180'
-      bbox: [110, 230, 130, 245]
-      polygon: [[110, 230], [130, 230], [130, 245], [110, 245]]
+      bbox:
+      - 110
+      - 230
+      - 130
+      - 245
+      polygon:
+      - - 110
+        - 230
+      - - 130
+        - 230
+      - - 130
+        - 245
+      - - 110
+        - 245
     - text: '170'
-      bbox: [110, 270, 130, 285]
-      polygon: [[110, 270], [130, 270], [130, 285], [110, 285]]
+      bbox:
+      - 110
+      - 270
+      - 130
+      - 285
+      polygon:
+      - - 110
+        - 270
+      - - 130
+        - 270
+      - - 130
+        - 285
+      - - 110
+        - 285
     - text: '160'
-      bbox: [110, 310, 130, 325]
-      polygon: [[110, 310], [130, 310], [130, 325], [110, 325]]
+      bbox:
+      - 110
+      - 310
+      - 130
+      - 325
+      polygon:
+      - - 110
+        - 310
+      - - 130
+        - 310
+      - - 130
+        - 325
+      - - 110
+        - 325
     - text: '150'
-      bbox: [110, 350, 130, 365]
-      polygon: [[110, 350], [130, 350], [130, 365], [110, 365]]
+      bbox:
+      - 110
+      - 350
+      - 130
+      - 365
+      polygon:
+      - - 110
+        - 350
+      - - 130
+        - 350
+      - - 130
+        - 365
+      - - 110
+        - 365
     - text: '0'
-      bbox: [148, 385, 158, 397]
-      polygon: [[148, 385], [158, 385], [158, 397], [148, 397]]
+      bbox:
+      - 148
+      - 385
+      - 158
+      - 397
+      polygon:
+      - - 148
+        - 385
+      - - 158
+        - 385
+      - - 158
+        - 397
+      - - 148
+        - 397
     - text: 1 км
-      bbox: [225, 385, 245, 397]
-      polygon: [[225, 385], [245, 385], [245, 397], [225, 397]]
+      bbox:
+      - 225
+      - 385
+      - 245
+      - 397
+      polygon:
+      - - 225
+        - 385
+      - - 245
+        - 385
+      - - 245
+        - 397
+      - - 225
+        - 397
     - text: 2 км
-      bbox: [305, 385, 325, 397]
-      polygon: [[305, 385], [325, 385], [325, 397], [305, 397]]
+      bbox:
+      - 305
+      - 385
+      - 325
+      - 397
+      polygon:
+      - - 305
+        - 385
+      - - 325
+        - 385
+      - - 325
+        - 397
+      - - 305
+        - 397
     - text: 3 км
-      bbox: [385, 385, 405, 397]
-      polygon: [[385, 385], [405, 385], [405, 397], [385, 397]]
+      bbox:
+      - 385
+      - 385
+      - 405
+      - 397
+      polygon:
+      - - 385
+        - 385
+      - - 405
+        - 385
+      - - 405
+        - 397
+      - - 385
+        - 397
     - text: 4 км
-      bbox: [465, 385, 485, 397]
-      polygon: [[465, 385], [485, 385], [485, 397], [465, 397]]
+      bbox:
+      - 465
+      - 385
+      - 485
+      - 397
+      polygon:
+      - - 465
+        - 385
+      - - 485
+        - 385
+      - - 485
+        - 397
+      - - 465
+        - 397
     - text: 5 км
-      bbox: [545, 385, 565, 397]
-      polygon: [[545, 385], [565, 385], [565, 397], [545, 397]]
+      bbox:
+      - 545
+      - 385
+      - 565
+      - 397
+      polygon:
+      - - 545
+        - 385
+      - - 565
+        - 385
+      - - 565
+        - 397
+      - - 545
+        - 397
     - text: 6 км
-      bbox: [625, 385, 645, 397]
-      polygon: [[625, 385], [645, 385], [645, 397], [625, 397]]
+      bbox:
+      - 625
+      - 385
+      - 645
+      - 397
+      polygon:
+      - - 625
+        - 385
+      - - 645
+        - 385
+      - - 645
+        - 397
+      - - 625
+        - 397
     - text: 7 км
-      bbox: [705, 385, 725, 397]
-      polygon: [[705, 385], [725, 385], [725, 397], [705, 397]]
+      bbox:
+      - 705
+      - 385
+      - 725
+      - 397
+      polygon:
+      - - 705
+        - 385
+      - - 725
+        - 385
+      - - 725
+        - 397
+      - - 705
+        - 397
     - text: 6 716
-      bbox: [675, 385, 695, 397]
-      polygon: [[675, 385], [695, 385], [695, 397], [675, 397]]
+      bbox:
+      - 675
+      - 385
+      - 695
+      - 397
+      polygon:
+      - - 675
+        - 385
+      - - 695
+        - 385
+      - - 695
+        - 397
+      - - 675
+        - 397
     - text: Рельєф | Пряма видимість | Межі зрізу
-      bbox: [110, 405, 350, 418]
-      polygon: [[110, 405], [350, 405], [350, 418], [110, 418]]
+      bbox:
+      - 110
+      - 405
+      - 350
+      - 418
+      polygon:
+      - - 110
+        - 405
+      - - 350
+        - 405
+      - - 350
+        - 418
+      - - 110
+        - 418
     - text: 'Обрана позиція: дальність 1 650 м, висота 149 м'
-      bbox: [110, 420, 430, 435]
-      polygon: [[110, 420], [430, 420], [430, 435], [110, 435]]
+      bbox:
+      - 110
+      - 420
+      - 430
+      - 435
+      polygon:
+      - - 110
+        - 420
+      - - 430
+        - 420
+      - - 430
+        - 435
+      - - 110
+        - 435
     - text: натисність на зріз висот і на кнопку,
-      bbox: [150, 445, 540, 462]
-      polygon: [[150, 445], [540, 445], [540, 462], [150, 462]]
+      bbox:
+      - 150
+      - 445
+      - 540
+      - 462
+      polygon:
+      - - 150
+        - 445
+      - - 540
+        - 445
+      - - 540
+        - 462
+      - - 150
+        - 462
     - text: щоб перейти до цього місця на карті
-      bbox: [150, 465, 500, 482]
-      polygon: [[150, 465], [500, 465], [500, 482], [150, 482]]
+      bbox:
+      - 150
+      - 465
+      - 500
+      - 482
+      polygon:
+      - - 150
+        - 465
+      - - 500
+        - 465
+      - - 500
+        - 482
+      - - 150
+        - 482
     - text: Розрахунок прямої видимості
-      bbox: [490, 515, 740, 535]
-      polygon: [[490, 515], [740, 515], [740, 535], [490, 535]]
+      bbox:
+      - 490
+      - 515
+      - 740
+      - 535
+      polygon:
+      - - 490
+        - 515
+      - - 740
+        - 515
+      - - 740
+        - 535
+      - - 490
+        - 535
     - text: 'Пряма видимість ICHУЕ, якщо:'
-      bbox: [150, 570, 440, 588]
-      polygon: [[150, 570], [440, 570], [440, 588], [150, 588]]
+      bbox:
+      - 150
+      - 570
+      - 440
+      - 588
+      polygon:
+      - - 150
+        - 570
+      - - 440
+        - 570
+      - - 440
+        - 588
+      - - 150
+        - 588
     - text: підняти початкову позицію на 3,0 м
-      bbox: [150, 592, 440, 610]
-      polygon: [[150, 592], [440, 592], [440, 610], [150, 610]]
+      bbox:
+      - 150
+      - 592
+      - 440
+      - 610
+      polygon:
+      - - 150
+        - 592
+      - - 440
+        - 592
+      - - 440
+        - 610
+      - - 150
+        - 610
     - text: підняти цільову позицію на 21,4 м
-      bbox: [150, 614, 440, 632]
-      polygon: [[150, 614], [440, 614], [440, 632], [150, 632]]
+      bbox:
+      - 150
+      - 614
+      - 440
+      - 632
+      polygon:
+      - - 150
+        - 614
+      - - 440
+        - 614
+      - - 440
+        - 632
+      - - 150
+        - 632
     - text: Підняти початкову позицію
-      bbox: [150, 672, 360, 690]
-      polygon: [[150, 672], [360, 672], [360, 690], [150, 690]]
+      bbox:
+      - 150
+      - 672
+      - 360
+      - 690
+      polygon:
+      - - 150
+        - 672
+      - - 360
+        - 672
+      - - 360
+        - 690
+      - - 150
+        - 690
     - text: Підняти цільову позицію
-      bbox: [150, 694, 360, 712]
-      polygon: [[150, 694], [360, 694], [360, 712], [150, 712]]
+      bbox:
+      - 150
+      - 694
+      - 360
+      - 712
+      polygon:
+      - - 150
+        - 694
+      - - 360
+        - 694
+      - - 360
+        - 712
+      - - 150
+        - 712
     - text: 0 м
-      bbox: [720, 672, 750, 690]
-      polygon: [[720, 672], [750, 672], [750, 690], [720, 690]]
+      bbox:
+      - 720
+      - 672
+      - 750
+      - 690
+      polygon:
+      - - 720
+        - 672
+      - - 750
+        - 672
+      - - 750
+        - 690
+      - - 720
+        - 690
     - text: 0 м
-      bbox: [720, 694, 750, 712]
-      polygon: [[720, 694], [750, 694], [750, 712], [720, 712]]
+      bbox:
+      - 720
+      - 694
+      - 750
+      - 712
+      polygon:
+      - - 720
+        - 694
+      - - 750
+        - 694
+      - - 750
+        - 712
+      - - 720
+        - 712
     - text: Розrahувати
-      bbox: [425, 725, 540, 745]
-      polygon: [[425, 725], [540, 725], [540, 745], [425, 745]]
+      bbox:
+      - 425
+      - 725
+      - 540
+      - 745
+      polygon:
+      - - 425
+        - 725
+      - - 540
+        - 725
+      - - 540
+        - 745
+      - - 425
+        - 745
+    reference_model: ornith-1.5:35b
   plain-text-ocr:
-    text: |-
-      Сцена 2
+    text: 'Сцена 2
+
       ФУНКЦІІ КАРТА ТОПО
+
       Дальність 6 716 м, максимальна висота рельєфу 184 м
+
       Зріз висот
+
       180
+
       170
+
       160
+
       150
+
       0  1 км  2 км  3 км  4 км  5 км  6 км  6 716  7 км
+
       Рельєв | Пряма видимість | Межі зрізу
+
       Обрана позиція: дальність 1 650 м, висота 149 м
+
       натисність на зріз висот і на кнопку,
+
       щоб перейти до цього місця на карті
+
       Розрахунок прямої видимості
+
       Пряма видимість ІСНУЄ, якщо:
+
       підняти початкову позицію на 3,0 м
+
       підняти цільову позицію на 21,4 м
+
       Підняти початкову позицію
+
       0 м
+
       Підняти цільову позицію
+
       0 м
+
       Розрахувати
 
-      [WATERMARK] BEGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI
+
+      [WATERMARK] BEGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI
+      BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI BEREGINI
+      BEREGINI BEREGINI'
+    reference_model: ornith-1.5:35b
   image-description:
-    text: |-
-      ## Overview
-
-      This is a screenshot of a terrain-analysis mapping application, annotated with colorful instructional arrows and text in Ukrainian. The image appears to be a tutorial showing how to use the direct-visibility calculation feature. A diagonal "BEREGINI" watermark repeats across the entire frame, with a shield-and-eye logo centered at the top.
-
-      ## Upper Section: Cross-Section Chart
-
-      A window titled **"Зріз висот"** (Height cross-section) displays a terrain elevation profile:
-
-      - **Header info:** "Дальність 6 716 м, максимальна висота рельєфу 184 м" (Distance 6,716 m, maximum terrain elevation 184 m).
-      - **Y-axis:** elevation values 150, 160, 170, 180.
-      - **X-axis:** distance markers from 0 to 7 км (km).
-      - **Chart content:** Blue shaded area represents terrain (Рельєф); a yellow diagonal line represents direct visibility (Пряма видимість); a purple curved line and vertical red lines mark cross-section boundaries (Межі зрізу).
-      - **Legend:** "Рельєф | Прямата видимість | Межі зрізу".
-      - **Selected position box:** "Обрана позиція: дальність 1 650 м, висота 149 м" (Selected position: distance 1,650 m, height 149 m).
-      - A toolbar with zoom controls (1:1, arrows) and navigation buttons runs along the right and bottom edges.
-
-      ## Lower Section: Popup Window
-
-      A dialog box titled **"Розрахунок прямої видимості"** (Direct visibility calculation) is shown:
-
-      - Result text: "Пряма видимість ІСНУЄ, якщо: підняти початкову позицію на 3,0 м; підняти цільову позицію на 21,4 м" (Direct visibility EXISTS if: raise the starting position by 3.0 m; raise the target position by 21.4 m).
-      - Two input fields:
-        - "Підняти початкову позицію" (Raise starting position) — set to **0 м**
-        - "Підняти цільову позицію" (Raise target position) — set to **0 м**
-      - A gray button labeled **"Розрахувати"** (Calculate).
-
-      ## Annotations (Instructional Overlays)
-
-      Colored arrows and text connect the two sections to explain the workflow:
-      - A **red box** highlights a calculator icon in the chart's toolbar.
-      - **Red arrows** trace from that calculator icon down to the popup window.
-      - A **green circle** marks a point on the chart, with a **green arrow** pointing to a navigation button.
-      - **Green text** reads: "натисність на зріз висот і на кнопку, щоб перейти до цього місця на карті" (press on the height cross-section and the button to navigate to this location on the map). Note: "натисність" appears to be a typo for "натисніть" (press).
+    text: "## Overview\n\nThis is a screenshot of a terrain-analysis mapping application, annotated with colorful instructional\
+      \ arrows and text in Ukrainian. The image appears to be a tutorial showing how to use the direct-visibility calculation\
+      \ feature. A diagonal \"BEREGINI\" watermark repeats across the entire frame, with a shield-and-eye logo centered at\
+      \ the top.\n\n## Upper Section: Cross-Section Chart\n\nA window titled **\"Зріз висот\"** (Height cross-section) displays\
+      \ a terrain elevation profile:\n\n- **Header info:** \"Дальність 6 716 м, максимальна висота рельєфу 184 м\" (Distance\
+      \ 6,716 m, maximum terrain elevation 184 m).\n- **Y-axis:** elevation values 150, 160, 170, 180.\n- **X-axis:** distance\
+      \ markers from 0 to 7 км (km).\n- **Chart content:** Blue shaded area represents terrain (Рельєф); a yellow diagonal\
+      \ line represents direct visibility (Пряма видимість); a purple curved line and vertical red lines mark cross-section\
+      \ boundaries (Межі зрізу).\n- **Legend:** \"Рельєф | Прямата видимість | Межі зрізу\".\n- **Selected position box:**\
+      \ \"Обрана позиція: дальність 1 650 м, висота 149 м\" (Selected position: distance 1,650 m, height 149 m).\n- A toolbar\
+      \ with zoom controls (1:1, arrows) and navigation buttons runs along the right and bottom edges.\n\n## Lower Section:\
+      \ Popup Window\n\nA dialog box titled **\"Розрахунок прямої видимості\"** (Direct visibility calculation) is shown:\n\
+      \n- Result text: \"Пряма видимість ІСНУЄ, якщо: підняти початкову позицію на 3,0 м; підняти цільову позицію на 21,4\
+      \ м\" (Direct visibility EXISTS if: raise the starting position by 3.0 m; raise the target position by 21.4 m).\n- Two\
+      \ input fields:\n  - \"Підняти початкову позицію\" (Raise starting position) — set to **0 м**\n  - \"Підняти цільову\
+      \ позицію\" (Raise target position) — set to **0 м**\n- A gray button labeled **\"Розрахувати\"** (Calculate).\n\n##\
+      \ Annotations (Instructional Overlays)\n\nColored arrows and text connect the two sections to explain the workflow:\n\
+      - A **red box** highlights a calculator icon in the chart's toolbar.\n- **Red arrows** trace from that calculator icon\
+      \ down to the popup window.\n- A **green circle** marks a point on the chart, with a **green arrow** pointing to a navigation\
+      \ button.\n- **Green text** reads: \"натисність на зріз висот і на кнопку, щоб перейти до цього місця на карті\" (press\
+      \ on the height cross-section and the button to navigate to this location on the map). Note: \"натисність\" appears\
+      \ to be a typo for \"натисніть\" (press)."
+    reference_model: ornith-1.5:35b
   image-facts:
     facts:
     - '[TYPE] image | kind | screenshot'
@@ -213,6 +587,7 @@ prompts:
     - '[UI] dialog | state | open'
     - '[UI] calculator button | state | highlighted'
     - '[LIMITATION] chart | obstruction | watermark text'
+    reference_model: ornith-1.5:35b
   image-facts-json:
     facts:
     - '[TYPE] image | kind | screenshot'
@@ -255,62 +630,114 @@ prompts:
     - '[DATA] chart y-axis | value | 180'
     - '[DATA] chart x-axis | value | 1 км'
     - '[DATA] chart x-axis | value | 7 км'
+    reference_model: ornith-1.5:35b
   empty:
-    text: |-
-      I can see this is a screenshot of a terrain/line-of-sight analysis tool (appears to be from a Ukrainian application, possibly related to "Berehynia" given the watermark). It includes instructional annotations. Let me break down what's shown:
+    text: 'I can see this is a screenshot of a terrain/line-of-sight analysis tool (appears to be from a Ukrainian application,
+      possibly related to "Berehynia" given the watermark). It includes instructional annotations. Let me break down what''s
+      shown:
+
 
       ## Top section — Elevation profile (Зріз висот)
-      - Shows a **terrain cross-section graph** with elevation on the Y-axis (150–180+ m) and distance on the X-axis (up to ~7 km)
+
+      - Shows a **terrain cross-section graph** with elevation on the Y-axis (150–180+ m) and distance on the X-axis (up to
+      ~7 km)
+
       - Key data: **"Дальність 6 716 м, максимальна висота рельефу 184 м"** (Distance 6,716 m, max terrain elevation 184 m)
+
       - Legend: **Рельєф** (terrain) | **Пряма видимість** (line of sight) | **Межі зрізу** (section boundaries)
+
       - Selected position marker: **"Обрана позиція: дальність 1 650 м, висота 149 м"**
 
-      The green annotation instructs: press on the elevation profile and on the target button to navigate to that location on the map.
+
+      The green annotation instructs: press on the elevation profile and on the target button to navigate to that location
+      on the map.
+
 
       ## Bottom section — Line of sight calculation (Розрахунок прямої видимості)
+
       This dialog tells you what elevation changes are needed to achieve clear visibility:
+
       - **"Пряма видимість відсутня, якщо:"** (Line of sight is blocked if:)
+
       - Raise the starting position by **3.0 m**
+
       - Raise the target position by **21.4 m**
+
       - Two input fields (currently set to 0 m) plus a **"Розрахувати"** (Calculate) button
+
 
       ---
 
-      I'm not sure what you'd like me to do with this. Could you let me know your question? For example, I can:
+
+      I''m not sure what you''d like me to do with this. Could you let me know your question? For example, I can:
+
       - **Translate** any part into English
+
       - **Explain** how the line-of-sight feature works
+
       - **Describe** a specific element in more detail
 
-      Just let me know, and I can respond in Ukrainian or English depending on your preference.
+
+      Just let me know, and I can respond in Ukrainian or English depending on your preference.'
+    reference_model: ornith-1.5:35b
   image-facts-unstructured:
-    text: |-
-      The image is a screenshot.
+    text: 'The image is a screenshot.
+
       The image is in portrait orientation.
+
       The image is in color.
+
       A chart window is in the upper portion of the image.
+
       A dialog box is in the lower portion of the image.
+
       A "BEREGINI" watermark is repeated diagonally across the image.
+
       The chart window has a dark header bar.
+
       The header bar contains the text "Сцена 2".
+
       The header bar contains the text "ФУНКЦІЇ КАРТА ТОПО".
+
       The chart title reads "Зріз висот".
+
       A text label above the chart reads "Дальність 6 716 м, максимальна висота рельфу 184 м".
+
       The chart displays a blue filled terrain profile.
+
       The chart has a purple line.
+
       The chart has a yellow line.
+
       The chart legend contains the text "Рельєф".
+
       The chart legend contains the text "Пряма видимість".
+
       The chart legend contains the text "Межі зрізу".
+
       A selected position label reads "Обрана позиція: дальність 1 650 м, висота 149 м".
+
       A green instruction line reads "натисніть на зрізі висот і на кнопку, щоб перейти до цього місця на карті".
+
       The dialog box title reads "Розрахунок прямої видимості".
+
       A line in the dialog box reads "Пряма видимість IЧУЄ, якщо:".
+
       A line in the dialog box reads "підняти початкову позицію на 3,0 м".
+
       A line in the dialog box reads "підняти цільову позицію на 21,4 м".
+
       The dialog box contains the text "Підняти початкову позицію".
+
       The dialog box contains the value "0 м".
+
       The dialog box contains the text "Підняти цільову позицію".
+
       The dialog box contains a button that reads "Розрахувати".
+
       A red arrow points from a calculator button to the dialog box.
+
       A green arrow points from the chart to a control in the dialog box.
-      The image has thin black borders at the top and bottom.
+
+      The image has thin black borders at the top and bottom.'
+    reference_model: ornith-1.5:35b
