@@ -244,12 +244,14 @@ Four files in the output directory:
   (`Format OK`: valid JSON / fact lines for structured prompts) and average time
   per image, followed by a per-image matrix (± = spread over iterations,
   ⚠ = a failed iteration).
-- `<stem>.html`: the same summary as a standalone web page (one file, no
-  external resources, light/dark theme): coverage cards, warnings, metrics,
-  then for every prompt the model ranking and the per-image matrix with scores
-  coloured from worst (red) to best (green) over the metric range, and a
-  collapsed table of all samples (scores, status, beginning of the answer,
-  parsing notes). Click a column header to sort a table.
+- `<stem>.html`: a standalone light/dark report that works offline. Use the
+  sidebar (the **Contents** menu on small screens) to jump to a prompt,
+  metric definitions or resource measurements. Each ranking shows primary
+  scores by default. Check **Show secondary scores** for the other values.
+  Select a model name or an image under **Scores by image** to inspect its
+  samples. Filter by model or status, or search filenames, answer previews
+  and notes. Sorting a column applies to the whole filtered set, displayed
+  25 samples at a time. **Clear filters** restores all samples for the prompt.
 - `<stem>.json`: everything, for further processing: inputs (run paths and hashes,
   ground-truth counts and hash), resources, settings, metric descriptions with resolved
   configuration, counts, warnings, `summary` (per prompt and model), `per_file`
