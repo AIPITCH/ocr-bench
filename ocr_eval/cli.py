@@ -93,7 +93,7 @@ def cmd_evaluate(args) -> int:
             return 2
     settings = Settings(normalization=norm, failures=args.failures, include_drafts=args.include_drafts,
                         ignore_hash=args.ignore_hash, models=_csv(args.models), prompts=_csv(args.prompts),
-                        files=_csv(args.files))
+                        files=_csv(args.files), dry_run=args.dry_run)
     sys.stderr.write("####\nRun report(s): {}\nGround truth: {}\nMetrics: {}\n####\n".format(
         ", ".join(args.result_file), f"{len(gt.sources)} files, {len(gt.images)} images, {len(gt.raw_entries)} entries",
         ", ".join(m.name for m in metrics)))
@@ -103,7 +103,7 @@ def cmd_evaluate(args) -> int:
         sys.stderr.write("Nothing to evaluate: {} result(s) without ground truth (check file names / prompt names), "
                          "{} with draft references only, {} with a changed image.\n".format(
                              c.get("no_ground_truth", 0), c.get("draft_only", 0), c.get("hash_mismatch", 0)))
-    stem = args.name or "{}_comparison".format("+".join(r.run_id for r in reports))
+    stem = args.name or "{}_comparison{}".format("+".join(r.run_id for r in reports), "_dry_run" if args.dry_run else "")
     paths = write_all(data, Path(args.output), stem)
     for w in data["warnings"]:
         sys.stderr.write("warning: " + w + "\n")
@@ -377,6 +377,7 @@ def build_parser() -> argparse.ArgumentParser:
     sub = ap.add_subparsers(dest="command", required=True)
 
     e = sub.add_parser("evaluate", help="score run report(s) against a ground truth")
+    e.add_argument("-d", "--dry-run", action="store_true", help="write mock metric values without scoring")
     e.add_argument("-f", "--result-file", nargs="+", required=True, help="run_results/<ts>_run_results.json (one or more)")
     e.add_argument("-g", "--ground-truth", nargs="+", required=True, help="ground-truth file(s) or directory(ies)")
     e.add_argument("-o", "--output", default="eval_results", help="output directory (default: eval_results)")

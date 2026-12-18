@@ -47,6 +47,7 @@ The first run after ocr_hub start downloading required models from Hugging Face
 |---|---|
 | `-f A.json [B.json ...]` | one or more run reports (results of the same model are pooled) |
 | `-g DIR_OR_FILE ...` | ground truth |
+| `-d`, `--dry-run` | generate reproducible mock scores without running metrics or contacting the hub; default stem: `<run ids>_comparison_dry_run` |
 | `-o DIR`, `-n STEM` | output directory (default `eval_results/`) and file stem (default `<run ids>_comparison`) |
 | `-M NAME` (repeatable) | metrics to run, in order; default `embeddinggemma2`, `embeddinggemma2_facts`, `bertscore`, `spice` |
 | `-c compare_metrics.yml` | metric options and text normalisation (see the commented file) |
@@ -200,15 +201,19 @@ counts (its index is recorded in `best_reference`).
 
 ## Comparison report
 
-The Markdown and HTML headers show ground-truth file, image and entry counts
-without source paths. GPU configuration distinguishes the run host (NVML in
-new run.py reports) from the evaluation host (optional nvidia-smi). Neither
-inventory establishes which device a remote hub used. Older run reports do
-not need to be regenerated; unavailable measurements are shown as missing.
-When only model VRAM allocations are recorded, the largest reported allocation
-is shown separately, not as device capacity. Runs marked `dry_run: true` are
-identified in warnings and sample notes. Evaluation still runs the requested
-metrics on the mock responses.
+The Markdown and HTML headers show ground-truth file, image and entry counts.
+GPU configuration lists only the evaluation machine's GPU devices (optional
+nvidia-smi). Run GPU metadata remains in the JSON inputs.
+
+```bash
+./compare.py evaluate -d -f run_results/1797356830_run_results.json -g ground_truth/
+```
+
+`evaluate --dry-run` uses the normal input validation, filtering and aggregation
+but substitutes mock metric values. The HTML and Markdown headers, JSON
+`settings.dry_run` and CSV sample notes identify the preview. Rankings are
+illustrative only. This is independent of `run.py --dry-run`, which mocks OCR
+responses, not metric values.
 
 Model resource statistics cover the complete OCR run for each selected model,
 including failed tasks and results outside the evaluation filters. VRAM is

@@ -73,21 +73,10 @@ def _resources(data, *, as_html=False):
     def gib(n):
         return _f(n / 2**30, 2) if n is not None else "-"
 
-    hosts = [("run.py " + r["run_id"], r.get("gpus"), r["run_id"]) for r in data["inputs"]["run_reports"]]
-    hosts.append(("Evaluation", resources["evaluation_gpus"], None))
-    gpu_rows = []
-    for host, devices, run_id in hosts:
-        if not devices:
-            allocation = max((m["max_vram_bytes"] for m in resources["models"]
-                              if m["run_id"] == run_id and m["max_vram_bytes"] is not None), default=None)
-            label = "Not recorded or unavailable"
-            if allocation is not None:
-                label = f"Unknown GPU; largest model allocation: {gib(allocation)} GiB"
-            gpu_rows.append([host, "-", label, "-", "-"])
-        for d in devices or []:
-            gpu_rows.append([host, d["index"], d["name"], gib(d["total_bytes"]), d["driver"]])
-    section("GPU configuration", "NVIDIA devices on each host, not necessarily used by a remote inference server.",
-            ["Host", "GPU", "Device", "Total VRAM (GiB)", "Driver"], gpu_rows)
+    gpu_rows = [[d["index"], d["name"], gib(d["total_bytes"]), d["driver"]]
+                for d in resources["evaluation_gpus"]]
+    section("GPU configuration", "NVIDIA devices on the evaluation machine.",
+            ["GPU", "Device", "Total VRAM (GiB)", "Driver"], gpu_rows or [["-", "Unavailable", "-", "-"]])
     rows = []
     for m in resources["models"]:
         t = m["task_seconds"]
@@ -114,6 +103,8 @@ def _resources(data, *, as_html=False):
 def render_markdown(data: dict) -> str:
     metrics = data["metrics"]
     out = ["# OCR bench: comparison with ground truth", ""]
+    if data["settings"].get("dry_run"):
+        out += ["**EVALUATION DRY RUN: mock metric values, not measured scores.**", ""]
     inp = data["inputs"]
     for r in inp["run_reports"]:
         out.append("- Run report: `{}` (run {}, {} model(s), {} prompt(s), {} file(s))".format(
@@ -312,6 +303,7 @@ def render_html(data: dict) -> str:
            "<title>OCR bench comparison {}</title>".format(_h(", ".join(r["run_id"] for r in inp["run_reports"]))),
            "<style>" + HTML_STYLE + "</style></head><body><main>",
            "<h1>OCR bench: comparison with ground truth</h1>",
+           '<strong class="bad">EVALUATION DRY RUN: mock metric values, not measured scores.</strong>' if st.get("dry_run") else "",
            "<p>Generated {} by ocr-eval {}. Failed runs (error/timeout) {}.</p>".format(
                _h(data["generated_at"]), _h(data["tool"]["version"]),
                "scored as empty answers" if st["failures"] == "empty" else "left out of the averages"), "<ul>"]

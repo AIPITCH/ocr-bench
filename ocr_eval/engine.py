@@ -7,6 +7,7 @@ import csv
 import subprocess
 import time
 import math
+import random
 import statistics
 import sys
 from collections import Counter, defaultdict
@@ -32,6 +33,7 @@ class Settings:
     prompts: list[str] | None = None
     files: list[str] | None = None
     preview_chars: int = 160
+    dry_run: bool = False
 
 
 @dataclass
@@ -304,10 +306,25 @@ def evaluate(reports: list[RunReport], gt: GroundTruth, metrics: list[Metric], s
             metrics.insert(metrics.index(cosine) + 1 if cosine else len(metrics), matcher)
         if not other_samples:
             metrics = [m for m in metrics if m.name != "embeddinggemma2"]
-        keys = list(dict.fromkeys((s.candidate_text or "", ref) for s in fact_samples for ref in s.references))
-        facts = [(split_facts(c, r"\n+"), split_facts(r, r"\n+")) for c, r in keys]
-        alignments = dict(zip(keys, matcher.match(facts)))
+        if not settings.dry_run:
+            keys = list(dict.fromkeys((s.candidate_text or "", ref) for s in fact_samples for ref in s.references))
+            facts = [(split_facts(c, r"\n+"), split_facts(r, r"\n+")) for c, r in keys]
+            alignments = dict(zip(keys, matcher.match(facts)))
+    if settings.dry_run:
+        warnings.append("EVALUATION DRY RUN: mock metric values, not measured scores.")
+        rng = random.Random(42)
+        for s in samples:
+            s.notes.append("EVALUATION DRY RUN: mock metric values")
     for m in metrics:
+        if settings.dry_run:
+            group = other_samples if m.name == "embeddinggemma2" else samples
+            if m.name not in selected:  # automatically added fact matcher
+                group = fact_samples
+            lo, hi = m.value_range or (0.0, 1.0)
+            for s in group:
+                if m.applies_to(s.format):
+                    s.scores[m.name] = {v: rng.uniform(lo, hi) for v in m.values}
+            continue
         try:
             if fact_samples and m.name in builtin:
                 if m.name != "embeddinggemma2":
@@ -338,7 +355,7 @@ def evaluate(reports: list[RunReport], gt: GroundTruth, metrics: list[Metric], s
             "ground_truth": {"source_count": len(gt.sources), "sha256": gt.sha256,
                              "images": len(gt.images), "entries": len(gt.raw_entries)},
         },
-        "settings": {"normalization": settings.normalization.as_dict(), "failures": settings.failures,
+        "settings": {"dry_run": settings.dry_run, "normalization": settings.normalization.as_dict(), "failures": settings.failures,
                      "include_drafts": settings.include_drafts, "ignore_hash": settings.ignore_hash,
                      "filters": {"models": settings.models, "prompts": settings.prompts, "files": settings.files}},
         "metrics": [getattr(m, "_info_cache", m.info()) for m in metrics],
