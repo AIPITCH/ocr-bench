@@ -21,3 +21,9 @@ prompt_specs:
   image-facts-unstructured:
     format: text
     prompt_sha256: bf8f343fffbf41f508c619a6e45ca339d7925801ba93324955af8abccef21182
+  image-facts-structured:
+    format: fact_lines
+    prompt_sha256: 5a283cb7e0b7a4abcfd6fd22c9506c4a38e0b7b4f50a7bbde418743c8222199f
+  short-summary:
+    format: text
+    prompt_sha256: 416a34a5bd7f6ade8b081fe95ac7d7c9bca5895024bdc4a7f11a09faf41d9e1e
