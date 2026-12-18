@@ -301,7 +301,7 @@ def pynvml_init() -> int:
 
 parser = argparse.ArgumentParser()
 parser.add_argument("-w", "--workers", type = int, help = "Limit concurrent requests per model (default: automatic)")
-parser.add_argument("-d", "--dry-run", help = "Dry run, only list files & models", action = "store_true")
+parser.add_argument("-d", "--dry-run", help = "List inputs and write mock results without inference", action = "store_true")
 parser.add_argument("-m", "--all-models", help = "Select all models", action = "store_true")
 parser.add_argument("-f", "--all-files", help = "Select all files", action = "store_true")
 parser.add_argument("-p", "--all-prompts", help = "Select all prompts", action = "store_true")
@@ -320,9 +320,17 @@ loader = Client(host = ollama_url, timeout = ollama_loader_timeout)
 results = {}
 def main() -> int:
 
-    ollama_version = get_ollama_version()
-    models = get_available_models()
-    models += get_ocr_hub_models()
+    models = []
+    try:
+        ollama_version = get_ollama_version()
+        models = get_available_models()
+        models += get_ocr_hub_models()
+    except (SystemExit, requests.RequestException):
+        if not args.dry_run:
+            raise
+        print("Incomplete model discovery; continuing with mock responses.")
+        ollama_version = None
+        models = models or [dict(name="mock", model="mock")]
     if len(models) < 1:
         print("\nNo models available, exiting...")
         sys.exit(1)
@@ -393,9 +401,6 @@ def main() -> int:
             print("\nNo prompts selected, exiting...")
             sys.exit(1)
 
-    if args.dry_run:
-        sys.exit(0)
-
     files = convert_pdfs(files, pdf_zoom_factor)
     
     results["files"] = [
@@ -404,6 +409,8 @@ def main() -> int:
     ]
 
     results["input"] = input_type
+    results["dry_run"] = args.dry_run
+    results["gpus"] = gpus
     results["models"] = models
     results["prompts"] = prompts
     results["results"] = []
@@ -416,6 +423,23 @@ def main() -> int:
             task_id = secrets.token_hex(4)
         task_ids.add(task_id)
         return task_id
+
+    if args.dry_run:
+        mock = {
+            "bbox_items": {"items": [{"text": "Dry run", "bbox": [0, 0, 100, 50]}]},
+            "fact_lines": "[TYPE] image | kind | dry run",
+            "fact_json": {"facts": [{"category": "TYPE", "subject": "image", "attribute": "kind",
+                                     "value": "dry run", "certainty": "high"}]},
+        }
+        for model, iteration, prompt, file in itertools.product(models, range(1, iterations + 1), prompts, files):
+            results["results"].append(dict(
+                task_id=new_task_id(), model=model["model"], file=file["path"].name,
+                prompt=prompt["name"], iteration=iteration, status="ok",
+                model_response=mock.get(prompt.get("format"), "Dry run: mock response"),
+                start_time=datetime.datetime.now().strftime("%Y/%m/%d %H:%M:%S.%f"),
+                image_time_spent=None, vram_usage=None))
+        write_results(results)
+        return 0
 
     for model in models:
         model_name = model['model']
@@ -502,6 +526,7 @@ if __name__ == '__main__':
         main()
     except KeyboardInterrupt:
         write_results(results)
-        unload_models("", loader)
+        if not args.dry_run:
+            unload_models("", loader)
         print('Interrupted!')
         sys.exit(1)
