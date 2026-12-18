@@ -91,7 +91,7 @@ function setupSamples(section) {
     matches = rows.filter(row => {
       const cells = row.cells;
       return (!model.value || cells[0].textContent === model.value)
-        && (!status.value || cells[3].firstChild.textContent === status.value)
+        && (!status.value || cells[3].firstChild.textContent.trim() === status.value)
         && (!query || [cells[1], cells[cells.length - 2], cells[cells.length - 1]]
           .some(cell => cell.textContent.toLowerCase().includes(query)));
     });
