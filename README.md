@@ -2,6 +2,9 @@
 
 OCR tools and models benchmarking framework in the context of AIL-project.
 
+The [Quarto book](docs/index.qmd) presents the project and archives the committed benchmark and evaluation reports. To render it locally, install [Quarto](https://quarto.org/) and Python 3, then run `python3 docs/publish_results.py` from the repository root. The output is in `docs/_book/`.
+
+The book layout follows the [MISP User Guide](https://github.com/MISP/misp-book) and uses the [AIPITCH project logo](https://aipitch.eu/). For publication, select **GitHub Actions** as the source in **Settings → Pages**. The workflow renders pull requests and publishes successful builds from `main`.
 
 ## Installation & setup
 

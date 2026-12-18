@@ -1,0 +1,5 @@
+/.quarto/
+/_book/
+/_results-index.qmd
+
+**/*.quarto_ipynb
