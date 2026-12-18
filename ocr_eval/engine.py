@@ -3,6 +3,9 @@
 from __future__ import annotations
 
 import datetime
+import csv
+import subprocess
+import time
 import math
 import statistics
 import sys
@@ -69,6 +72,8 @@ def build_samples(reports: list[RunReport], gt: GroundTruth, settings: Settings)
     warnings: list[str] = []
     drafts: set[tuple[str, str]] = set()      # (image, prompt) whose references are all draft: true
     for report in reports:
+        if report.dry_run:
+            warnings.append(f"DRY RUN: {report.run_id} contains mock responses, not benchmark measurements.")
         w, bad_files = check_against_report(gt, report)
         warnings += w
         if settings.ignore_hash:
@@ -109,6 +114,8 @@ def build_samples(reports: list[RunReport], gt: GroundTruth, settings: Settings)
                 if settings.failures == "skip":
                     counts["failed_skipped"] += 1
                     continue
+            if report.dry_run:
+                notes.append("DRY RUN: mock response")
             counts["evaluated"] += 1
             samples.append(Sample(
                 run_id=r.run_id, model=r.model, file=r.file, prompt=r.prompt, iteration=r.iteration,
@@ -160,12 +167,16 @@ def run_metric(metric: Metric, samples: list[Sample], alignments=None) -> None:
             keys = list(dict.fromkeys(key for _, _, matches in aligned for key in matches))
             matched = [Pair(Parsed(c), Parsed(r), c, r) for c, r in keys]
             scores = dict(zip(keys, metric.score(matched)))
-        values = [fact_scores(n, m, matches, scores) for n, m, matches in aligned]
+        values = [None if scores is not None and any(math.isnan(scores[k][metric.primary]) for k in matches)
+                  else fact_scores(n, m, matches, scores) for n, m, matches in aligned]
     per_sample: dict[int, list[tuple[int, dict]]] = defaultdict(list)
     counters = Counter()
     for si, pi in index:
         ri = counters[si]
         counters[si] += 1
+        if values[pi] is None or math.isnan(values[pi][metric.primary]):
+            samples[si].notes.append(f"{metric.name}: reference {ri + 1} unavailable; excluded from scoring")
+            continue
         per_sample[si].append((ri, values[pi]))
     for si, lst in per_sample.items():
         pick = max if metric.higher_is_better else min
@@ -242,7 +253,38 @@ def aggregate(samples: list[Sample], metrics: list[Metric], gt: GroundTruth, rep
     return summary, per_file
 
 
+def _local_gpus():
+    try:
+        raw = subprocess.check_output(
+            ["nvidia-smi", "--query-gpu=index,name,memory.total,driver_version", "--format=csv,noheader,nounits"],
+            stderr=subprocess.DEVNULL, timeout=4, text=True)
+        return [dict(index=int(i), name=name, total_bytes=int(mib) * 2**20, driver=driver)
+                for i, name, mib, driver in csv.reader(raw.splitlines(), skipinitialspace=True)]
+    except (OSError, subprocess.SubprocessError, ValueError, csv.Error):
+        return []
+
+
+def _resource_rows(reports, settings):
+    for report in reports:
+        groups = defaultdict(list)
+        for result in report.results:
+            if not settings.models or result.model in settings.models:
+                groups[result.model].append(result)
+        for model, results in groups.items():
+            meta = report.models.get(model, {})
+            times = [r.image_time_spent for r in results if r.image_time_spent is not None]
+            stats = _stats(times)
+            if times:
+                stats["median"] = statistics.median(times)
+            yield dict(run_id=report.run_id, model=model, results=len(results),
+                       max_vram_bytes=max((r.vram_usage for r in results if r.vram_usage is not None), default=None),
+                       load_seconds=meta.get("load_time_spent"), run_seconds=meta.get("run_time_spent"),
+                       task_seconds=stats)
+
+
 def evaluate(reports: list[RunReport], gt: GroundTruth, metrics: list[Metric], settings: Settings) -> dict[str, Any]:
+    local_gpus = _local_gpus()
+    started = time.perf_counter()
     samples, counts, warnings = build_samples(reports, gt, settings)
     warnings = list(gt.warnings) + warnings
     _log("{} sample(s) to evaluate ({} result(s) in run report(s))".format(len(samples), counts.get("results", 0)))
@@ -280,14 +322,20 @@ def evaluate(reports: list[RunReport], gt: GroundTruth, metrics: list[Metric], s
             m.teardown()
             m._info_cache = info  # type: ignore[attr-defined]
     summary, per_file = aggregate(samples, metrics, gt, reports, settings)
+    peak = None
+    if sys.platform in ("linux", "darwin"):
+        import resource
+        peak = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss * (1024 if sys.platform == "linux" else 1)
     return {
+        "resources": {"models": list(_resource_rows(reports, settings)), "evaluation_gpus": local_gpus,
+                      "evaluation_seconds": time.perf_counter() - started, "evaluator_peak_rss_bytes": peak},
         "tool": {"name": "ocr-eval", "version": __version__},
         "generated_at": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
         "inputs": {
             "run_reports": [{"path": str(r.path), "run_id": r.run_id, "sha256": r.sha256,
                              "models": list(r.models), "prompts": list(r.prompts),
-                             "files": len(r.files)} for r in reports],
-            "ground_truth": {"sources": [str(p) for p in gt.sources], "sha256": gt.sha256,
+                             "files": len(r.files), "gpus": r.gpus, "dry_run": r.dry_run} for r in reports],
+            "ground_truth": {"source_count": len(gt.sources), "sha256": gt.sha256,
                              "images": len(gt.images), "entries": len(gt.raw_entries)},
         },
         "settings": {"normalization": settings.normalization.as_dict(), "failures": settings.failures,

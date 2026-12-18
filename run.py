@@ -279,7 +279,7 @@ def write_results(results: dict) -> None:
         print("\nNo results to save")
 
 
-def pynvml_init() -> int:
+def pynvml_init(gpus) -> int:
     try:
         nvmlInit()
     except NVMLError as e:
@@ -291,6 +291,8 @@ def pynvml_init() -> int:
     for i in range(deviceCount):
         handle = nvmlDeviceGetHandleByIndex(i)
         info = nvmlDeviceGetMemoryInfo(handle)
+        gpus.append(dict(index=i, name=str(nvmlDeviceGetName(handle)), total_bytes=info.total,
+                         driver=str(nvmlSystemGetDriverVersion())))
         print('\tDevice {} : {} /Total mem: {:.2f}GB /Used mem: {:.2f}GB /Free mem: {:.2f}GB'.format(i, nvmlDeviceGetName(handle), info.total/pow(1024,3), info.used/pow(1024,3), info.free/pow(1024,3)))
     print()
     visible = os.environ.get('CUDA_VISIBLE_DEVICES')
@@ -339,7 +341,8 @@ def main() -> int:
     if ollama_version:
         print("Ollama version: {}".format(ollama_version))
     print("ocr_hub: {}".format(ocr_hub_url))
-    ollama_workers = pynvml_init()
+    gpus = []
+    ollama_workers = pynvml_init(gpus)
 
     if args.dry_run:
         print("Dry run mode...\n")

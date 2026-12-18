@@ -95,7 +95,8 @@ def cmd_evaluate(args) -> int:
                         ignore_hash=args.ignore_hash, models=_csv(args.models), prompts=_csv(args.prompts),
                         files=_csv(args.files))
     sys.stderr.write("####\nRun report(s): {}\nGround truth: {}\nMetrics: {}\n####\n".format(
-        ", ".join(args.result_file), ", ".join(args.ground_truth), ", ".join(m.name for m in metrics)))
+        ", ".join(args.result_file), f"{len(gt.sources)} files, {len(gt.images)} images, {len(gt.raw_entries)} entries",
+        ", ".join(m.name for m in metrics)))
     data = evaluate(reports, gt, metrics, settings)
     if not data["samples"]:
         c = data["counts"]

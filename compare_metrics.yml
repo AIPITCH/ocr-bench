@@ -30,6 +30,7 @@ metrics:
     window_overlap: 128
     batch_size: 16
   spice:                      # computed by ocr_hub's spice module (must be running)
+    batch_size: 128           # maximum distinct nonempty pairs per HTTP request
     hub_url: http://127.0.0.1:8080   # spaCy model: see
     model: spice                     # ocr_hub/llama-swap/models.d/spice.yaml
     synsets: true                    # false = exact lemmas only (SPICE -noSynsets)

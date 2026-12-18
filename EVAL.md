@@ -117,8 +117,15 @@ LLAMA_SWAP=llama-swap/llama-swap ./start.sh
 
 Dry-run:
 ```.bash
-$ ./run.py -d|--dry-run
+$ ./run.py -d # or ./run.py --dry-run
 ```
+
+Lists inputs and writes a run report with `dry_run: true` and one mock
+response per model, file, prompt and iteration. Discovery still runs; if
+services are unavailable, a mock model can be used. No models are loaded
+or queried for inference. Task timings and VRAM allocations are left
+unmeasured. The report can be passed to `compare.py evaluate`; its scores
+are for testing the report pipeline only.
 
 Regular run:
 ```.bash

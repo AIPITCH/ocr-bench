@@ -200,6 +200,37 @@ counts (its index is recorded in `best_reference`).
 
 ## Comparison report
 
+The Markdown and HTML headers show ground-truth file, image and entry counts
+without source paths. GPU configuration distinguishes the run host (NVML in
+new run.py reports) from the evaluation host (optional nvidia-smi). Neither
+inventory establishes which device a remote hub used. Older run reports do
+not need to be regenerated; unavailable measurements are shown as missing.
+When only model VRAM allocations are recorded, the largest reported allocation
+is shown separately, not as device capacity. Runs marked `dry_run: true` are
+identified in warnings and sample notes. Evaluation still runs the requested
+metrics on the mock responses.
+
+Model resource statistics cover the complete OCR run for each selected model,
+including failed tasks and results outside the evaluation filters. VRAM is
+the maximum reported model allocation, not a measured peak. Load and execution
+are separate wall times. Per-task timings can overlap across workers.
+Evaluator elapsed time includes scoring and aggregation, not report rendering.
+Peak RSS covers the evaluator process, not the hub or GPU.
+
+HTML uses the same red-to-green scale for prompt scores, coverage and
+success rates. For memory and time, lower values are greener within each
+column (within each prompt for average time). Missing or constant resource
+measurements have no comparative shading.
+
+SPICE sends at most 128 distinct nonempty pairs per request by default.
+Use `-s spice.batch_size=64` to lower this limit. Restart the SPICE backend
+after updating to activate iterative conjunction traversal. On HTTP 413 or
+HTTP 500 with a recursion error, the client halves the affected request
+until it succeeds or isolates one pair. Unscorable comparisons are flagged
+and excluded, never replaced with zero. For fact prompts, one unavailable
+matched fact invalidates that reference's SPICE score. Other references and
+metrics remain eligible. Other HTTP failures still surface as errors.
+
 Four files in the output directory:
 
 - `<stem>.md`: human summary. Metric settings, coverage, warnings, then, for
@@ -214,8 +245,8 @@ Four files in the output directory:
   coloured from worst (red) to best (green) over the metric range, and a
   collapsed table of all samples (scores, status, beginning of the answer,
   parsing notes). Click a column header to sort a table.
-- `<stem>.json`: everything, for further processing: inputs (paths + sha256 of
-  run reports and ground truth), settings, metric descriptions with resolved
+- `<stem>.json`: everything, for further processing: inputs (run paths and hashes,
+  ground-truth counts and hash), resources, settings, metric descriptions with resolved
   configuration, counts, warnings, `summary` (per prompt and model), `per_file`
   (per prompt, model and image, aggregated over iterations), and `samples`
   (one per run result: scores, chosen reference, parsing notes, answer preview).

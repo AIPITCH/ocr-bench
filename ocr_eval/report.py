@@ -33,6 +33,7 @@ class RunResult:
     response: Any
     image_time_spent: float | None = None
     error_message: str | None = None
+    vram_usage: int | None = None
 
 
 @dataclass
@@ -44,6 +45,8 @@ class RunReport:
     models: dict[str, dict]           # model name -> model info
     prompts: dict[str, dict]          # prompt name -> {"name", "prompt", ...}
     results: list[RunResult] = field(default_factory=list)
+    gpus: list[dict] = field(default_factory=list)
+    dry_run: bool = False
 
 
 def prompt_sha256(prompt_text: str | None) -> str:
@@ -74,6 +77,7 @@ def load_report(path: str | Path, legacy_prompt: str | None = None) -> RunReport
             response=r.get("model_response"),
             image_time_spent=r.get("image_time_spent"),
             error_message=r.get("error_message"),
+            vram_usage=r.get("vram_usage"),
         ))
     return RunReport(
         path=path,
@@ -83,4 +87,6 @@ def load_report(path: str | Path, legacy_prompt: str | None = None) -> RunReport
         models={(m.get("model") or m.get("name")): m for m in data["models"]},
         prompts=prompts,
         results=results,
+        gpus=data.get("gpus") or [],
+        dry_run=data.get("dry_run", False),
     )

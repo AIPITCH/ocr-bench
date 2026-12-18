@@ -44,6 +44,73 @@ def _metric_label(m: dict, value: str) -> str:
     return "{} {}".format(m["label"], value)
 
 
+def _ground_truth(g):
+    count = g.get("source_count", len(g.get("sources", [])))
+    return f"Ground truth: {count} file(s), {g['images']} image(s), {g['entries']} entries"
+
+
+def _resources(data, *, as_html=False):
+    resources = data.get("resources")
+    if not resources:
+        return []
+    out = []
+
+    def section(title, note, headers, rows, colors=None):
+        if as_html:
+            out.append(f"<h2>{title}</h2><p>{_h(note)}</p>")
+            def cell(i, j, value):
+                style = colors[j][i] if colors and j in colors else ""
+                return f"<td{style}>{_h(value)}</td>"
+            out.append(_table([f"<th>{_h(h)}</th>" for h in headers],
+                              ["<tr>" + "".join(cell(i, j, x) for j, x in enumerate(row)) + "</tr>"
+                               for i, row in enumerate(rows)]))
+        else:
+            out.extend(["## " + title, "", note, "", "| " + " | ".join(headers) + " |",
+                        "|" + "---|" * len(headers)])
+            out.extend("| " + " | ".join(map(_esc, row)) + " |" for row in rows)
+            out.append("")
+
+    def gib(n):
+        return _f(n / 2**30, 2) if n is not None else "-"
+
+    hosts = [("run.py " + r["run_id"], r.get("gpus"), r["run_id"]) for r in data["inputs"]["run_reports"]]
+    hosts.append(("Evaluation", resources["evaluation_gpus"], None))
+    gpu_rows = []
+    for host, devices, run_id in hosts:
+        if not devices:
+            allocation = max((m["max_vram_bytes"] for m in resources["models"]
+                              if m["run_id"] == run_id and m["max_vram_bytes"] is not None), default=None)
+            label = "Not recorded or unavailable"
+            if allocation is not None:
+                label = f"Unknown GPU; largest model allocation: {gib(allocation)} GiB"
+            gpu_rows.append([host, "-", label, "-", "-"])
+        for d in devices or []:
+            gpu_rows.append([host, d["index"], d["name"], gib(d["total_bytes"]), d["driver"]])
+    section("GPU configuration", "NVIDIA devices on each host, not necessarily used by a remote inference server.",
+            ["Host", "GPU", "Device", "Total VRAM (GiB)", "Driver"], gpu_rows)
+    rows = []
+    for m in resources["models"]:
+        t = m["task_seconds"]
+        rows.append([m["run_id"], m["model"], gib(m["max_vram_bytes"]), _f(m["load_seconds"]),
+                     _f(m["run_seconds"]), f"{t['n']}/{m['results']}"] +
+                    [_f(t.get(k)) for k in ("min", "mean", "median", "max", "std")])
+    colors = {}
+    if as_html:
+        for j in (2, 3, 4, 6, 7, 8, 9, 10):
+            colors[j] = _cost_colors([float(row[j]) if row[j] != "-" else None for row in rows])
+        colors[5] = [_heat(m["task_seconds"]["n"] / m["results"], {}) for m in resources["models"]]
+    section("Model resource statistics",
+            "Full OCR runs for selected models, before prompt, file or ground-truth filtering. "
+            "VRAM is the largest reported allocation, not a monitored peak. Execution excludes loading. "
+            "Task times include failures and may overlap. Missing measurements appear as '-'.",
+            ["Run", "Model", "VRAM (GiB)", "Load (s)", "Execution (s)", "Timed / total",
+             "Min (s)", "Mean (s)", "Median (s)", "Max (s)", "SD (s)"], rows, colors)
+    note = "Evaluation wall time (before rendering): {} s. Evaluator peak RAM (RSS, excluding hub): {} GiB.".format(
+        _f(resources["evaluation_seconds"]), gib(resources["evaluator_peak_rss_bytes"]))
+    out.extend([f"<p>{note}</p>"] if as_html else [note, ""])
+    return out
+
+
 def render_markdown(data: dict) -> str:
     metrics = data["metrics"]
     out = ["# OCR bench: comparison with ground truth", ""]
@@ -52,15 +119,14 @@ def render_markdown(data: dict) -> str:
         out.append("- Run report: `{}` (run {}, {} model(s), {} prompt(s), {} file(s))".format(
             r["path"], r["run_id"], len(r["models"]), len(r["prompts"]), r["files"]))
     g = inp["ground_truth"]
-    out.append("- Ground truth: {} ({} image(s), {} entr(y/ies), sha256 `{}`)".format(
-        ", ".join("`{}`".format(s) for s in g["sources"][:5]) + (" ..." if len(g["sources"]) > 5 else ""),
-        g["images"], g["entries"], g["sha256"][:12]))
+    out.append("- " + _ground_truth(g))
     out.append("- Generated: {} by ocr-eval {}".format(data["generated_at"], data["tool"]["version"]))
     st = data["settings"]
     out.append("- Failed runs (error/timeout): {}".format(
         "scored as empty answers" if st["failures"] == "empty" else "left out of the averages"))
     out.append("")
 
+    out += _resources(data)
     out += ["## Metrics", ""]
     out.append("| Metric | Description | Values | Range | Settings |")
     out.append("|---|---|---|---|---|")
@@ -221,6 +287,14 @@ def _heat(v, m: dict) -> str:
     return ' style="background: hsla({:.0f}, 65%, 50%, 0.28)"'.format(120 * t)
 
 
+def _cost_colors(values):
+    measured = [v for v in values if v is not None]
+    if not measured or min(measured) == max(measured):
+        return [""] * len(values)
+    scale = {"range": (min(measured), max(measured)), "higher_is_better": False}
+    return [_heat(v, scale) for v in values]
+
+
 def _table(head: list[str], rows: list[str], sortable: bool = True) -> str:
     return '<div class="wrap"><table{}><thead><tr>{}</tr></thead><tbody>{}</tbody></table></div>'.format(
         ' class="sortable"' if sortable else "", "".join(head), "".join(rows))
@@ -245,9 +319,7 @@ def render_html(data: dict) -> str:
         out.append("<li>Run report <code>{}</code> (run {}, {} model(s), {} prompt(s), {} file(s))</li>".format(
             _h(r["path"]), _h(r["run_id"]), len(r["models"]), len(r["prompts"]), r["files"]))
     g = inp["ground_truth"]
-    out.append("<li>Ground truth {} ({} image(s), {} entr(y/ies), sha256 <code>{}</code>)</li></ul>".format(
-        ", ".join("<code>{}</code>".format(_h(s)) for s in g["sources"][:5]) + (" ..." if len(g["sources"]) > 5 else ""),
-        g["images"], g["entries"], _h(g["sha256"][:12])))
+    out.append("<li>" + _h(_ground_truth(g)) + "</li></ul>")
     out.append("<nav>" + "".join('<a href="#p-{0}">{0}</a>'.format(_h(p)) for p in prompts) + "</nav>")
 
     out.append('<h2>Coverage</h2><div class="cards">')
@@ -259,6 +331,7 @@ def render_html(data: dict) -> str:
         out.append('<h2>Warnings</h2><ul class="warn">' + "".join("<li>{}</li>".format(_h(w)) for w in data["warnings"])
                    + "</ul>")
 
+    out += _resources(data, as_html=True)
     out.append("<h2>Metrics</h2>")
     rows = []
     for m in metrics:
@@ -286,11 +359,14 @@ def render_html(data: dict) -> str:
         head += ["<th>{}</th>".format(_h(_metric_label(m, v))) for m in metrics for v in m["values"]]
         head.append("<th>Avg time (s)</th>")
         trs = []
-        for r in rows:
+        times = _cost_colors([r["mean_image_time_spent"] for r in rows])
+        for r, time_color in zip(rows, times):
+            coverage = r["files"] / r["files_with_ground_truth"] if r["files_with_ground_truth"] else None
             cells = ["<td>{}</td>".format(r.get("rank", {}).get(first["name"], "-") if first else "-"),
                      '<td class="l"><code>{}</code></td>'.format(_h(r["model"])),
-                     "<td>{}/{}</td>".format(r["files"], r["files_with_ground_truth"]),
-                     "<td>{}</td>".format(_pct(r["ok_rate"])), "<td>{}</td>".format(_pct(r["format_ok_rate"]))]
+                     "<td{}>{}/{}</td>".format(_heat(coverage, {}), r["files"], r["files_with_ground_truth"]),
+                     "<td{}>{}</td>".format(_heat(r["ok_rate"], {}), _pct(r["ok_rate"])),
+                     "<td{}>{}</td>".format(_heat(r["format_ok_rate"], {}), _pct(r["format_ok_rate"]))]
             for m in metrics:
                 for v in m["values"]:
                     s = r["scores"].get(m["name"], {}).get(v, {})
@@ -300,8 +376,8 @@ def render_html(data: dict) -> str:
                         cells.append('<td data-v="{}"{}><b>{}</b> <span class="sd">± {}</span></td>'.format(
                             s["mean"], _heat(s["mean"], m), _f(s["mean"]), _f(s["std"])))
                     else:
-                        cells.append('<td data-v="{}">{}</td>'.format(s["mean"], _f(s["mean"])))
-            cells.append("<td>{}</td>".format(_f(r["mean_image_time_spent"], 1)))
+                        cells.append('<td data-v="{}"{}>{}</td>'.format(s["mean"], _heat(s["mean"], m), _f(s["mean"])))
+            cells.append("<td{}>{}</td>".format(time_color, _f(r["mean_image_time_spent"], 1)))
             trs.append("<tr>" + "".join(cells) + "</tr>")
         out.append(_table(head, trs))
 

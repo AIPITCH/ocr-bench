@@ -227,9 +227,11 @@ class SPICEBackend(Backend):
     @staticmethod
     def _with_conj(toks) -> list:
         """Conjuncts share the relation of the first one, as in CoreNLP's CC-processed dependencies."""
-        out, todo = [], list(toks)
-        while todo:
-            t = todo.pop(0)
+        out, todo, seen = [], list(toks), set()
+        for t in todo:  # list iterator includes children appended below
+            if t.i in seen:
+                continue
+            seen.add(t.i)
             out.append(t)
             todo += [c for c in t.children if c.dep_ == "conj"]
         return out
@@ -239,10 +241,15 @@ class SPICEBackend(Backend):
         return [t for t in toks if self._is_noun(t)] if nouns else toks
 
     def _subjects(self, tok, dep="nsubj") -> list:
-        subj = self._children(tok, (dep,))
-        if not subj and tok.dep_ == "conj" and not any(c.dep_.startswith("nsubj") for c in tok.children):
-            return self._subjects(tok.head, dep)   # "a man stands and smiles": smile has subject man
-        return subj
+        # Inherit the subject along conjunctions without consuming stack frames.
+        seen = set()
+        while tok.i not in seen:
+            seen.add(tok.i)
+            subj = self._children(tok, (dep,))
+            if subj or tok.dep_ != "conj" or any(c.dep_.startswith("nsubj") for c in tok.children):
+                return subj
+            tok = tok.head
+        return []
 
     def _predicate(self, tok) -> str:
         prt = [c.text.lower() for c in tok.children if c.dep_ == "prt"]

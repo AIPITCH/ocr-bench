@@ -25,7 +25,7 @@ most numbers, and on other languages only lemmas can match.
 from __future__ import annotations
 
 import json
-import os
+import math
 import urllib.error
 import urllib.request
 
@@ -46,6 +46,7 @@ class SPICE(Metric):
     default_config = {
         "hub_url": "http://127.0.0.1:8080",   # ocr_hub (llama-swap, or ollama_api.py on :11435)
         "model": "spice",                     # hub model id
+        "batch_size": 128,
         "synsets": True,               # WordNet synonym matching (false = exact lemmas, SPICE -noSynsets)
         "subset": "all",               # all, object, attribute, relation, color, count, size (SPICE -subset)
     }
@@ -57,8 +58,21 @@ class SPICE(Metric):
         return d
 
     def compute(self, pairs):
+        size = self.config["batch_size"]
+        if type(size) is not int or size < 1:
+            raise ValueError("spice.batch_size must be a positive integer")
+        out = []
+        for start in range(0, len(pairs), size):
+            out.extend(self._batch(pairs[start:start + size]))
+        missing = sum(math.isnan(row[self.primary]) for row in out)
+        if missing:
+            self.warnings.append(f"SPICE: {missing} of {len(pairs)} distinct nonempty pairs unavailable "
+                                 "after splitting (RecursionError or HTTP 413). See sample notes.")
+        return out
+
+    def _batch(self, pairs):
         cfg = self.config
-        options = {k: v for k, v in cfg.items() if k not in ("hub_url", "model")}
+        options = {k: v for k, v in cfg.items() if k not in ("hub_url", "model", "batch_size")}
         body = {"model": cfg["model"], "ocr_options": options,
                 "candidates": [p.candidate_text for p in pairs], "references": [p.reference_text for p in pairs]}
         headers = {"Content-Type": "application/json"}
@@ -69,10 +83,26 @@ class SPICE(Metric):
             with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
                 res = json.load(r)
         except urllib.error.HTTPError as e:
+            with e:
+                detail = e.read(2048).decode("utf-8", "replace")[:500]
+            recursion = e.code == 500 and ("RecursionError" in detail or "maximum recursion depth" in detail)
+            if recursion or e.code == 413:
+                mid = len(pairs) // 2
+                if mid:
+                    return self._batch(pairs[:mid]) + self._batch(pairs[mid:])
+                # Internal sentinel only. The engine omits this comparison, not a zero.
+                return [dict.fromkeys(self.values, float("nan"))]
             raise RuntimeError("{}: {} answered HTTP {}: {}".format(
-                self.name, url, e.code, e.read().decode("utf-8", "replace")[:500])) from e
+                self.name, url, e.code, detail)) from e
         except (urllib.error.URLError, OSError) as e:
             raise RuntimeError("{}: cannot reach ocr_hub at {} ({}). Start it (make start_ocr_hub) or set "
                                "{}.hub_url".format(self.name, url, getattr(e, "reason", e), self.name)) from e
-        self._runtime = res.get("comparison_info") or {}
-        return [{k: d[k] for k in self.values} for d in sorted(res["data"], key=lambda d: d["index"])]
+        rows = sorted(res["data"], key=lambda d: d["index"])
+        if [d["index"] for d in rows] != list(range(len(pairs))):
+            raise RuntimeError("spice: invalid or missing response indices")
+        info = dict(res.get("comparison_info") or {})
+        totals = getattr(self, "_runtime", {}).get("batch_tuple_totals", {})
+        for key, count in info.pop("tuples", {}).items():
+            totals[key] = totals.get(key, 0) + count
+        self._runtime = dict(info, batch_tuple_totals=totals)
+        return [{k: d[k] for k in self.values} for d in rows]
