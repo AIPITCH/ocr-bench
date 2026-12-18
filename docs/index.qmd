@@ -1,0 +1,20 @@
+---
+title: "Project overview"
+---
+
+OCR Bench is an AIPITCH benchmarking framework for optical character recognition (OCR) tools and models in the context of the AIL project. It runs models against the same sample documents and prompts, records their answers and timings, and evaluates the answers against ground truth.
+
+## What the benchmark covers
+
+The framework supports tasks such as locating text, transcribing it, recognizing text in natural scenes, and extracting information from documents. The benchmark runner discovers models from Ollama and OCR Hub. The evaluation pipeline compares recorded answers with reference annotations and produces summaries and per-sample scores.
+
+## Explore the results
+
+The [results archive](results.qmd) contains the evaluation reports, downloadable scores, and the original run reports. The evaluation reports describe the models, prompts, metrics, and test samples included in each comparison.
+
+## Run the benchmark
+
+- [Installation and setup](https://github.com/AIPITCH/ocr-bench#installation--setup)
+- [Running an evaluation](https://github.com/AIPITCH/ocr-bench/blob/main/EVAL.md)
+- [Ground truth format](https://github.com/AIPITCH/ocr-bench/blob/main/GROUND_TRUTH.md)
+- [Comparison metrics and reports](https://github.com/AIPITCH/ocr-bench/blob/main/COMPARE.md)

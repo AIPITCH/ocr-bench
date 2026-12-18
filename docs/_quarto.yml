@@ -1,0 +1,38 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: OCR Bench
+  author: AIPITCH
+  favicon: assets/aipitch-logo.jpg
+  repo-url: https://github.com/AIPITCH/ocr-bench
+  repo-branch: main
+  repo-subdir: docs
+  repo-actions: [edit, issue]
+  search: true
+  sidebar:
+    logo: assets/aipitch-logo.jpg
+    style: docked
+    collapse-level: 1
+  page-footer:
+    left: "[AIPITCH](https://aipitch.eu/)"
+    right: "Built with [Quarto](https://quarto.org)"
+  chapters:
+    - index.qmd
+    - results.qmd
+
+format:
+  html:
+    grid:
+      sidebar-width: 260px
+      body-width: 850px
+      margin-width: 220px
+    theme:
+      light: [cosmo, assets/book.scss]
+      dark: [darkly, assets/book.scss]
+    toc: true
+    toc-depth: 3
+    code-copy: true
+    code-overflow: wrap
+    number-sections: false
