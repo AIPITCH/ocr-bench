@@ -1,24 +1,30 @@
-healthCheckTimeout: 900
+# llama-swap v283 reads this only globally (per-model values are ignored);
+# Molmo3-8B downloads 35 GB on first start
+healthCheckTimeout: 3600
 models:
-  indra-ocr:
+  "indra-ocr:1.25m":
+    aliases: ["indra-ocr"]
     cmd: >-
       ${env.OCR_HUB}/models/indra-ocr/.venv/bin/ocrserve
       --app-dir ${env.OCR_HUB}/models/indra-ocr --backend backend:IndraBackend
       --model-id ${MODEL_ID} --port ${PORT}
     capabilities: {in: [image, text], out: [text]}
-  easyocr:
+  "easyocr:24.6m":
+    aliases: ["easyocr"]
     cmd: >-
       ${env.OCR_HUB}/models/easyocr/.venv/bin/ocrserve
       --app-dir ${env.OCR_HUB}/models/easyocr --backend backend:EasyOCRBackend
       --model-id ${MODEL_ID} --port ${PORT}
     capabilities: {in: [image, text], out: [text]}
-  trocr-printed:
+  "trocr-printed:61.4m":
+    aliases: ["trocr-printed"]
     cmd: >-
       ${env.OCR_HUB}/models/trocr/.venv/bin/ocrserve
       --app-dir ${env.OCR_HUB}/models/trocr --backend backend:TrOCRBackend
       --model-id ${MODEL_ID} --port ${PORT}
     capabilities: {in: [image, text], out: [text]}
-  teleocr:
+  "teleocr:1.2b":
+    aliases: ["teleocr"]
     cmd: >-
       ${env.OCR_HUB}/models/teleocr/.venv/bin/ocrserve
       --app-dir ${env.OCR_HUB}/models/teleocr --backend backend:TeleOCRBackend

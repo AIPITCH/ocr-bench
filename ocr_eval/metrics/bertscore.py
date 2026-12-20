@@ -19,7 +19,7 @@ the baselines of the other available languages are within 0.03):
 
 The model does not run in this process: it is the ``bertscore`` module of
 ocr_hub (``ocr_hub/models/bertscore``, its own environment), reached on
-``/upstream/bertscore/v1/compare``. It has the ocr_hub ``comparison`` capability,
+``/upstream/bertscore:561m/v1/compare``. It has the ocr_hub ``comparison`` capability,
 so only this tool uses it (``run.py`` does not offer it). The hub must be
 running (``make start_ocr_hub``). Model settings (model_type, num_layers,
 max_length, device, dtype) are set on the hub side, in
@@ -49,7 +49,7 @@ class BERTScore(Metric):
     value_range = (0.0, 1.0)
     default_config = {
         "hub_url": "http://127.0.0.1:8080",   # ocr_hub (llama-swap, or ollama_api.py on :11435)
-        "model": "bertscore",                 # hub model id
+        "model": "bertscore:561m",                 # hub model id
         "idf": False,                  # idf weights computed on the ground-truth references
         "rescale_with_baseline": True, # raw scores of unrelated texts are ~0.85 (xlm-roberta-large): rescale to ~0
         "lang": "en",                  # baseline of rescale_with_baseline (e.g. "en", "fr", "de"; no "ru")

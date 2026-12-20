@@ -1,5 +1,6 @@
 models:
-  bertscore:
+  "bertscore:561m":
+    aliases: ["bertscore"]
     cmd: >-
       ${env.OCR_HUB}/models/bertscore/.venv/bin/ocrserve
       --app-dir ${env.OCR_HUB}/models/bertscore --backend backend:BERTScoreBackend

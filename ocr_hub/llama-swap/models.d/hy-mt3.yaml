@@ -3,7 +3,8 @@
 # Needs llama.cpp on PATH:  curl -LsSf https://llama.app/install.sh | sh
 # The first start downloads the weights (Q4_K_M: 19.5 GB; Q8_0: 32.8 GB).
 models:
-  "hy-mt3":
+  "hy-mt3:30b":
+    aliases: ["hy-mt3"]
     name: "Hy-MT3 30B-A3B (translation, llama.cpp)"
     description: "Text translation between 102 languages; tolerant to OCR errors"
     macros:

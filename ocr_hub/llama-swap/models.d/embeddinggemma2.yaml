@@ -1,5 +1,6 @@
 models:
-  embeddinggemma2:
+  "embeddinggemma2:740m":
+    aliases: ["embeddinggemma2"]
     cmd: >-
       ${env.OCR_HUB}/models/embeddinggemma2/.venv/bin/ocrserve
       --app-dir ${env.OCR_HUB}/models/embeddinggemma2 --backend backend:EmbeddingGemmaBackend

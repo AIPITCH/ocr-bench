@@ -1,0 +1,7 @@
+models:
+  "molmo3:8b":
+    aliases: ["molmo3-8b"]
+    cmd: >-
+      bash "${env.OCR_HUB}/models/molmo3-8b/start.sh"
+      --model-id ${MODEL_ID} --port ${PORT}
+    capabilities: {in: [image, text], out: [text]}

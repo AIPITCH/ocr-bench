@@ -10,6 +10,9 @@ from .backend import Backend, OCRResult
 
 
 def gpu_backend(backend):
+    # Molmo3 uses Accelerate to place one model across visible GPUs by default.
+    if backend.name == "molmo3-8b" and backend.options.get("device", "auto") == "auto":
+        return backend
     gpu = str(backend.options.get("gpu", "auto")).lower()
     if backend.options.get("device", "auto") not in ("auto", "cuda") or gpu in ("false", "no", "0"):
         return backend
@@ -19,7 +22,7 @@ def gpu_backend(backend):
             count = cupy.cuda.runtime.getDeviceCount()
         except (ImportError, OSError, RuntimeError):
             return backend
-    elif backend.name in ("easyocr", "trocr", "teleocr", "unlimited-ocr", "embeddinggemma2", "bertscore"):
+    elif backend.name in ("easyocr", "trocr", "teleocr", "unlimited-ocr", "molmo3-8b", "embeddinggemma2", "bertscore"):
         import torch
         count = torch.cuda.device_count() if torch.cuda.is_available() else 0
     else:

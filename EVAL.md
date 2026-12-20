@@ -6,13 +6,15 @@ Models come from both Ollama (`ollama_url`, default `http://localhost:11434`) an
 ocr_hub (`ocr_hub_url`, default `http://localhost:11435`, i.e. ocr_hub's
 `ollama_api.py`); both URLs are set at the top of `run.py` and both
 instances must be reachable.
-ocr_hub models show up as `<model>@ocr_hub` (e.g. `teleocr:photo@ocr_hub`,
-`easyocr:json@ocr_hub`). The OCR-only ones (`indra-ocr`, `trocr-*`, `easyocr`) ignore the
+ocr_hub models show up as `<model>:<size>@ocr_hub` (e.g. `teleocr:1.2b@ocr_hub`,
+`easyocr:24.6m@ocr_hub`). The OCR-only ones (`indra-ocr:1.25m`, `trocr-*`, `easyocr:24.6m`) ignore the
 prompt and always answer text or markdown (JSON prompts are stored as text). Their
 VRAM usage is not reported (`null`).
-Text-only ocr_hub models (the `hy-mt3` translation model) are only offered for
+[`molmo3:8b@ocr_hub`](ocr_hub/README.md#ai2-molmo3-8b) accepts image prompts
+and defaults to transcription for the empty prompt.
+Text-only ocr_hub models (the `hy-mt3:30b` translation model) are only offered for
 text input, the other ocr_hub models (OCR) only for image input. ocr_hub's
-`embeddinggemma2` module is not listed, and its `bertscore` and `spice` modules have
+`embeddinggemma2:740m` module is not listed, and its `bertscore:561m` and `spice:lg` modules have
 the `comparison` capability, which `run.py` skips: all three are only used by `compare.py`.
 
 ## Parallel requests
@@ -31,8 +33,8 @@ hex digits, including leading zeros. IDs are unique within a run across all mode
 Setup and model summaries have no task ID.
 
 ```text
-[task 09fa27bc] [0%] Processing page.png with trocr-printed@ocr_hub (prompt: empty, iteration: 1/1)
-[task a73c4e10] [0%] Processing scan.png with trocr-printed@ocr_hub (prompt: empty, iteration: 1/1)
+[task 09fa27bc] [0%] Processing page.png with trocr-printed:61.4m@ocr_hub (prompt: empty, iteration: 1/1)
+[task a73c4e10] [0%] Processing scan.png with trocr-printed:61.4m@ocr_hub (prompt: empty, iteration: 1/1)
 [task 09fa27bc] [50%] Time spent on this image: 0:00:02.000456
 [task a73c4e10] [50%] Timeout!
 [task a73c4e10] [100%] Time spent on this image: 0:04:00.000123
@@ -53,7 +55,9 @@ Setup and model summaries have no task ID.
 
 `run.py` limits each Ollama or hub inference request to **240 seconds**
 by default. Partial response data does not restart the deadline. Time in
-the worker queue and model loading are separate (hub loading: 900 seconds).
+the worker queue and model loading are separate (hub loading: 900 seconds
+by default; Molmo3 gets 3600 seconds plus 60 seconds of client margin,
+matching the hub's global llama-swap `healthCheckTimeout`).
 The hub proxy gets up to one second less to return a timeout within the
 client deadline. There is no extra client grace period.
 
@@ -75,6 +79,11 @@ to `image`). Only the models supporting it are then offered (Ollama capabilities
 of `samples` (`image_extensions`: `.png`, `.jpg`, `.jpeg`, `.pdf`; `text_extensions`:
 `.txt`, `.md`). With text input, the file content is appended to the prompt (after
 an empty line) and no image is sent. The run report records it in `input`.
+
+PDF pages are saved beside the PDF as `<file>.pdf-0000.png`, etc. If a page
+is already selected from a previous run, the new rendering replaces it in the
+task list, including its hash. Different filenames with identical content are
+still separate inputs. Selected model and prompt names must each be unique.
 
 ## Prompts
 
@@ -106,7 +115,7 @@ Run setup from the hub directory. It also downloads and extracts llama-swap.
 cd ocr_hub
 ```
 
-Optional, for the `hy-mt3` translation module only: install llama.cpp
+Optional, for the `hy-mt3:30b` translation module only: install llama.cpp
 (`curl -LsSf https://llama.app/install.sh | sh`), see `ocr_hub/README.md`.
 
 Setup then start ocr_hub server
@@ -182,8 +191,8 @@ $ ./sum_result.py -f run_results/1764686400_run_results.json
 ## Comparison with a ground truth
 
 Run reports can be scored against reference answers (EmbeddingGemma 2 cosine
-similarity and fact-level precision / recall, BERTScore and SPICE, computed by ocr_hub's `embeddinggemma2`,
-`bertscore` and `spice` modules, pluggable metrics) with `./compare.py`, which
+similarity and fact-level precision / recall, BERTScore and SPICE, computed by ocr_hub's `embeddinggemma2:740m`,
+`bertscore:561m` and `spice:lg` modules, pluggable metrics) with `./compare.py`, which
 can also convert a run report into a ground truth (`report-to-gt`): see
 [COMPARE.md](COMPARE.md) for usage and [GROUND_TRUTH.md](GROUND_TRUTH.md) for
 the ground-truth format.

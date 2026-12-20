@@ -19,6 +19,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
@@ -31,6 +32,7 @@ HOP_BY_HOP = {"connection", "keep-alive", "transfer-encoding", "te", "trailer", 
 
 def to_ollama(m: dict) -> dict:
     mid = m["id"]
+    family, _, tag = mid.partition(":")
     created = m.get("created") or 0
     # llama-swap reports the declared `capabilities.in`; models declaring none are OCR models
     vision = "image" in (m.get("architecture") or {}).get("input_modalities", ["image"])
@@ -48,9 +50,9 @@ def to_ollama(m: dict) -> dict:
         "details": {
             "parent_model": "",
             "format": "ocrserve",
-            "family": mid.split(":", 1)[0],
-            "families": [mid.split(":", 1)[0]],
-            "parameter_size": "",
+            "family": family,
+            "families": [family],
+            "parameter_size": tag.upper() if re.fullmatch(r"\d+(?:\.\d+)?[mb]", tag) else "",
             "quantization_level": "",
         },
     }

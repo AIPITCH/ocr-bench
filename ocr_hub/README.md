@@ -2,17 +2,20 @@
 
 ```
 client (OpenAI SDK, curl, Open WebUI...)
-   │  POST /v1/chat/completions  {"model": "teleocr", messages: [image/PDF parts]}
+   │  POST /v1/chat/completions  {"model": "teleocr:1.2b", messages: [image/PDF parts]}
    ▼
 llama-swap :8080 ── starts / stops model processes on demand, routes on "model"
-   ├─ indra-ocr      models/indra-ocr/.venv   (onnxruntime, CPU)
-   ├─ trocr-*        models/trocr/.venv       (torch + transformers 4.x)
-   ├─ easyocr[:json] models/easyocr/.venv     (EasyOCR, torch, CUDA or CPU)
-   ├─ teleocr[-vllm] models/teleocr/.venv     (torch 2.8, transformers 4.57, vllm 0.11)
-   ├─ embeddinggemma2 models/embeddinggemma2/.venv  (sentence-transformers 6, /v1/embeddings)
-   ├─ bertscore      models/bertscore/.venv   (torch + transformers 5, /v1/compare)
-   ├─ spice          models/spice/.venv       (spaCy + NLTK WordNet, optional CUDA, /v1/compare)
-   └─ hy-mt3         llama.cpp (`llama serve`), no venv  (translation, GGUF)
+   ├─ indra-ocr:1.25m        models/indra-ocr/.venv
+   ├─ trocr-printed:61.4m    models/trocr/.venv
+   ├─ easyocr:24.6m          models/easyocr/.venv
+   ├─ teleocr:1.2b           models/teleocr/.venv
+   ├─ molmo3:8b              models/molmo3-8b/.venv
+   ├─ unlimited-ocr:3.3b     models/unlimited-ocr/.venv
+   ├─ unlimited-ocr-2:3.3b   models/unlimited-ocr-2/.venv
+   ├─ embeddinggemma2:740m   models/embeddinggemma2/.venv  (/v1/embeddings)
+   ├─ bertscore:561m         models/bertscore/.venv        (/v1/compare)
+   ├─ spice:lg               models/spice/.venv            (/v1/compare)
+   └─ hy-mt3:30b             llama.cpp (translation, GGUF)
 ```
 
 Each model folder is an independent **uv project** with its own `.venv` and its own pins.
@@ -31,6 +34,7 @@ core/                     ocrserve: OpenAI-compatible server + Backend base clas
 models/
   indra-ocr/   pyproject.toml + backend.py   (datalab-to/indra-ocr)
   teleocr/     pyproject.toml + backend.py   (XingChen-AGI/TeleOCR)
+  molmo3-8b/   pyproject.toml + backend.py   (allenai/Molmo3-8B)
   unlimited-ocr/   shared backend + Transformers 4.57.1 environment
   unlimited-ocr-2/ Transformers 4.52.1 environment for the second checkpoint
   trocr/       pyproject.toml + backend.py   (any VisionEncoderDecoder STR model)
@@ -93,13 +97,15 @@ Python < 3.13). Indra OCR uses its CPU ONNX pipeline.
 
 ## Multiple GPUs
 
-With two or more visible CUDA devices, `ocrserve` starts a separate copy of
+For replicated backends with two or more visible CUDA devices, `ocrserve` starts a separate copy of
 the active model on each device. Each process sees only its assigned GPU.
 This increases throughput for independent work, not the memory available
 to a single model. A single image is not split across GPUs. If a copy
 cannot load, the hub logs the failure and uses the remaining workers.
 With one GPU or none, the original single-process backend is used.
 
+- **Molmo3-8B:** one worker with automatic placement across visible GPUs by
+  default. See [Molmo3 startup](#ai2-molmo3-8b) for replication and diagnostics.
 - **EasyOCR, TrOCR, TeleOCR and both Unlimited-OCR versions:** requests and
   documents (including rasterized PDF pages) go to available workers. TrOCR
   and EasyOCR now use the default PyTorch wheels and retain CPU fallback.
@@ -121,6 +127,63 @@ Use a single ID to load only one copy. Explicit device choices such as
 replication. The backend's `/health` response reports the request capacity
 as `workers`. See [run.py concurrency](../EVAL.md#parallel-requests).
 
+## Ai2 Molmo3-8B
+
+For an existing installation, stop the hub, then from `ocr_hub/` run:
+
+```bash
+uv sync --no-active --project models/molmo3-8b
+./start.sh
+```
+
+New installations include this environment via `./setup.sh`. The route also
+runs `uv sync` if the model's `.venv/bin/ocrserve` is missing. From another
+terminal in `ocr_hub/`, try `python client_example.py molmo3:8b scan.png`
+or select `molmo3:8b@ocr_hub` in `../run.py -t image`.
+
+The [Ai2 model card](https://huggingface.co/allenai/Molmo3-8B) recommends
+24 GB of GPU memory and about 35 GB of disk for the checkpoint. The first
+request downloads the weights. To pre-download, run
+`models/molmo3-8b/.venv/bin/hf download allenai/Molmo3-8B` before starting
+the hub. llama-swap allows up to 3600 seconds for startup (global
+`healthCheckTimeout` in `llama-swap/config.yaml`; llama-swap ignores
+per-model values, so a lower global value stops the download). For a local
+checkpoint use `MOLMO3_MODEL_ID=/absolute/path/to/checkpoint ./start.sh`.
+
+By default one process loads one whole copy on the visible GPU with the
+most free memory (at least 20 GB, change with `--opt min_free_gb=N`).
+If no GPU has enough, layers are split across GPUs with Transformers
+`device_map="auto"` and Hugging Face Hub kernels (Liger/Triton) are disabled,
+as they may fail across devices. `--opt device=split` forces the split and
+`--opt device=cuda:N` selects a GPU. The backend uses bfloat16 on supported
+GPUs, otherwise float16 on CUDA or float32 on CPU. Only if each GPU can hold
+an entire copy, append `--opt device=cuda` to the route command to replicate.
+
+If loading fails, stop the hub and run the launcher directly from `ocr_hub/`
+to see the device selection and complete error in the terminal:
+
+```bash
+bash models/molmo3-8b/start.sh --model-id molmo3:8b --port 5900
+# In another terminal, wait for status "ok":
+curl http://127.0.0.1:5900/health
+```
+
+If inference fails, `run.py` stores the server's error in `error_message`
+(e.g. `OCR hub HTTP 500: {"detail": ...}`). The full traceback follows
+`inference failed:` in the llama-swap log (`curl http://127.0.0.1:8080/logs`)
+or in the terminal of the direct launcher command above.
+
+If the log reports CUDA unavailable on an NVIDIA machine, check the driver
+and PyTorch build. For systems requiring CUDA 12.8 wheels, stop the hub and
+run `uv sync --no-active --project models/molmo3-8b --index https://download.pytorch.org/whl/cu128`.
+Restart the hub after changing the environment.
+
+Each image or PDF page is processed independently. With no prompt the model
+is asked to transcribe visible text in reading order. Explicit prompts pass
+through unchanged. The backend returns generated text, not video, masks or
+the model's separate spatial grounding outputs. Generation is greedy and
+defaults to 4096 new tokens per page; PDF rendering defaults to 200 DPI.
+
 ## Baidu Unlimited-OCR
 
 From `ocr_hub/`, run `./setup.sh` then `./start.sh`. The routes in
@@ -131,12 +194,12 @@ custom code (`trust_remote_code=True`). See the model cards for
 [Unlimited-OCR-2](https://huggingface.co/baidu/Unlimited-OCR-2).
 
 ```bash
-python client_example.py unlimited-ocr scan.png
-python client_example.py unlimited-ocr-2 report.pdf
+python client_example.py unlimited-ocr:3.3b scan.png
+python client_example.py unlimited-ocr-2:3.3b report.pdf
 ```
 
-In `../run.py -t image`, select `unlimited-ocr@ocr_hub` or
-`unlimited-ocr-2@ocr_hub`. **Image only (no prompt)** sends no instructions:
+In `../run.py -t image`, select `unlimited-ocr:3.3b@ocr_hub` or
+`unlimited-ocr-2:3.3b@ocr_hub`. **Image only (no prompt)** sends no instructions:
 the backend supplies only the required image markers. For a prompted run,
 use e.g. `document parsing.` for v1 or `Multi page parsing.` for v2.
 PDFs are rasterized and processed one page at a time (default 200 dpi).
@@ -155,19 +218,19 @@ own configuration.
 
 ```bash
 curl localhost:8080/v1/models
-python client_example.py indra-ocr scan.png
-python client_example.py teleocr report.pdf
-python client_example.py teleocr:photo phone_picture.jpg
-python client_example.py teleocr:table table_crop.png
-python client_example.py trocr-printed word1.png word2.png
-python client_example.py easyocr street_sign.jpg
+python client_example.py indra-ocr:1.25m scan.png
+python client_example.py teleocr:1.2b report.pdf
+python client_example.py teleocr:1.2b phone_picture.jpg
+python client_example.py teleocr:1.2b table_crop.png
+python client_example.py trocr-printed:61.4m word1.png word2.png
+python client_example.py easyocr:24.6m street_sign.jpg
 ```
 
 Request format = standard OpenAI chat:
 
 ```python
 client.chat.completions.create(
-    model="indra-ocr",
+    model="indra-ocr:1.25m",
     messages=[{"role": "user", "content": [
         {"type": "image_url", "image_url": {"url": "data:image/png;base64,..."}},
         {"type": "file", "file": {"filename": "a.pdf", "file_data": "data:application/pdf;base64,..."}},
@@ -179,20 +242,27 @@ client.chat.completions.create(
 - `choices[0].message.content` holds the text/markdown (pages joined with `---`).
 - `resp.model_extra["ocr"]["pages"]` holds per-page structured data (boxes, blocks, timings).
 - `stream: true` is supported (one chunk), so chat UIs like Open WebUI work.
-- Native multipart: `curl localhost:8080/upstream/indra-ocr/v1/ocr -F files=@a.pdf -F 'options={"format":"json"}'`.
+- Native multipart: `curl localhost:8080/upstream/indra-ocr:1.25m/v1/ocr -F files=@a.pdf -F 'options={"format":"json"}'`.
 - Text parts are passed to the backend as `prompt` (used by prompt-driven VLM backends).
 
-### Aliases (same process, different defaults, no reload)
+### Model IDs and sizes
 
-| id | effect |
-|---|---|
-| `indra-ocr:json` | lines + boxes + layout blocks |
-| `indra-ocr:math` | LaTeX for math lines |
-| `easyocr:json` | lines + boxes + confidences |
-| `teleocr:photo` | Segmentation layout (camera, curved pages) |
-| `teleocr:table` / `:formula` / `:line` | skip layout; whole image is one table / formula / text line |
+Use `model:size` in API requests. Only the benchmark appends `@ocr_hub`.
+Restart the hub after upgrading. Existing environment paths are unchanged;
+the previous route IDs remain aliases and are not listed twice. Use
+`ocr_options` for output formats and task modes, not a second tag.
 
-Made with llama-swap `filters.setParamsByID`, which replaces the request's `ocr_options`.
+Tags use nominal or rounded default checkpoint sizes, not memory requirements.
+See [Indra](https://huggingface.co/datalab-to/indra-ocr),
+[TrOCR](https://huggingface.co/microsoft/trocr-small-printed),
+[TeleOCR](https://huggingface.co/XingChen-AGI/TeleOCR),
+[Unlimited-OCR](https://huggingface.co/api/models/baidu/Unlimited-OCR),
+[Unlimited-OCR-2](https://huggingface.co/api/models/baidu/Unlimited-OCR-2)
+and [XLM-R large](https://huggingface.co/api/models/FacebookAI/xlm-roberta-large).
+EasyOCR counts the default CRAFT detector and English generation-2 recognizer
+together (about 24.6M); other languages may differ. EmbeddingGemma uses the
+full checkpoint size. SPICE uses the size label of its spaCy pipeline
+(`en_core_web_lg`), not a parameter count.
 
 ### Options
 
@@ -202,6 +272,7 @@ Made with llama-swap `filters.setParamsByID`, which replaces the request's `ocr_
 | teleocr | `model_id`, `engine` transformers/vllm, `device`, `dtype`, `attn`, `gpu_memory_utilization`, `max_model_len` | `layout_mode` Detection/Segmentation/Region, `task` text/table/equation/code/seal/char, `drop_paratext`, `format` md/json, `max_new_tokens`, `dpi` |
 | trocr | `model_id`, `device`, `dtype` | `num_beams`, `max_new_tokens` |
 | unlimited-ocr / unlimited-ocr-2 | `model_id`, `version` | `max_new_tokens`, `dpi` |
+| molmo3-8b | `model_id` (checkpoint or local path), `device` (auto/cuda/cpu) | `max_new_tokens`, `dpi` |
 | easyocr | `gpu` auto/true/false, `model_dir`, defaults for request keys | `langs` (e.g. `fr,de,en`), `format` text/json, `paragraph`, `decoder` greedy/beamsearch/wordbeamsearch, `beam_width`, `min_conf`, `dpi` |
 
 Set a positive generation limit with `--opt max_new_tokens=1024` or
@@ -222,15 +293,14 @@ bottom, left to right).
 must share one recognizer (Latin, Cyrillic, Arabic, Devanagari...; most also accept `en`;
 some, like `ja`, `ko`, `th` or `ch_sim`, only with `en`); an unknown or incompatible list
 gives HTTP 400. One reader is kept per list (up to 4), so several lists share the process.
-A fixed list can get its own alias in `llama-swap/config.yaml` (commented example
-`easyocr:fr`), which `run.py` then offers as `easyocr:fr@ocr_hub`. GPU detection
+For a fixed language list set `--opt langs=fr,en` in `llama-swap/config.yaml`. GPU detection
 is automatic; use `--opt gpu=false` to force CPU.
 
 ## Text modules (not OCR)
 
 The three comparison modules are loaded on demand.
 
-### `embeddinggemma2`: text embeddings
+### `embeddinggemma2:740m`: text embeddings
 
 [EmbeddingGemma 2](https://huggingface.co/google/embeddinggemma-2) in its own env, on the
 OpenAI `/v1/embeddings` route. ocr-bench's `compare.py` uses it for its `embeddinggemma2`
@@ -239,7 +309,7 @@ and `/api/tags`, so only `compare.py` sees it and `run.py` does not offer it.
 
 ```bash
 curl localhost:8080/v1/embeddings -H 'Content-Type: application/json' -d '{
-  "model": "embeddinggemma2", "input": ["Rue de la Gare", "Rue de la gare"],
+  "model": "embeddinggemma2:740m", "input": ["Rue de la Gare", "Rue de la gare"],
   "dimensions": 256, "ocr_options": {"prompt_name": "STS"}}'
 ```
 
@@ -250,11 +320,11 @@ dtype, task prompt and the number of truncated texts.
 |---|---|
 | `model_id`, `revision`, `device`, `dtype`, `max_seq_length` | `prompt_name` (default `STS`, `null` = none), `batch_size`, `truncate_dim` (= OpenAI `dimensions`) |
 
-### `bertscore`: text comparison
+### `bertscore:561m`: text comparison
 
 [BERTScore](https://github.com/Tiiiger/bert_score) (greedy matching of contextual token
 embeddings: precision, recall, F1) in its own env, on the non-OpenAI `/v1/compare` route,
-reached through llama-swap at `/upstream/bertscore/v1/compare`. ocr-bench's `compare.py`
+reached through llama-swap at `/upstream/bertscore:561m/v1/compare`. ocr-bench's `compare.py`
 uses it for its `bertscore` metric (see ../COMPARE.md).
 
 It has the ocr_hub `comparison` capability, besides the `image` and `text` input types:
@@ -265,7 +335,7 @@ then reports it in `/api/tags` with `capabilities: ["comparison"]` only, and `ru
 such models: only `compare.py` uses it.
 
 ```bash
-curl localhost:8080/upstream/bertscore/v1/compare -H 'Content-Type: application/json' -d '{
+curl localhost:8080/upstream/bertscore:561m/v1/compare -H 'Content-Type: application/json' -d '{
   "candidates": ["Rue de la Gare"], "references": ["Rue de la gare"],
   "ocr_options": {"idf": false}}'
 ```
@@ -277,7 +347,7 @@ model, layer, max length, device, baseline and the number of truncated texts.
 |---|---|
 | `model_type` (default `xlm-roberta-large`), `num_layers`, `max_length`, `device`, `dtype` | `idf`, `rescale_with_baseline`, `lang`, `baseline_path`, `long_text` (`window`/`truncate`), `window_overlap`, `batch_size`, `candidate_chunk` |
 
-### `spice`: text comparison
+### `spice:lg`: text comparison
 
 [SPICE](https://github.com/peteanderson80/SPICE) (Semantic Propositional Image Caption
 Evaluation: both texts parsed into scene-graph tuples, objects / attributes / relations,
@@ -294,7 +364,7 @@ not identical to, the Java ones. It runs on CPU unless GPU parsing is enabled. T
 venv on the first start.
 
 ```bash
-curl localhost:8080/upstream/spice/v1/compare -H 'Content-Type: application/json' -d '{
+curl localhost:8080/upstream/spice:lg/v1/compare -H 'Content-Type: application/json' -d '{
   "candidates": ["Two dogs play with a red ball."], "references": ["Two puppies are playing with a ball."],
   "ocr_options": {"synsets": true, "subset": "all"}}'
 ```
@@ -306,7 +376,7 @@ spaCy and WordNet versions, the options and the number of tuples.
 |---|---|
 | `spacy_model` (default `en_core_web_lg`, must be installed in the venv) | `synsets` (default `true`; `false` = exact lemmas, SPICE `-noSynsets`), `subset` (`all`, `object`, `attribute`, `relation`, `color`, `count`, `size`; SPICE `-subset`) |
 
-### `hy-mt3`: translation
+### `hy-mt3:30b`: translation
 
 [Hy-MT3 30B-A3B GGUF](https://huggingface.co/tencent/Hy-MT3-30B-A3B-GGUF) (102 languages,
 tolerant to OCR errors) served directly by llama.cpp: no venv, no backend, only
@@ -315,7 +385,7 @@ tolerant to OCR errors) served directly by llama.cpp: no venv, no backend, only
 start downloads the weights (`Q4_K_M`, 19.5 GB; macro `quant` selects another one). The
 entry sets the model card's sampling parameters and 8192-token context.
 
-It is listed like the OCR models, so `run.py` offers it as `hy-mt3@ocr_hub`. Its entry
+It is listed like the OCR models, so `run.py` offers it as `hy-mt3:30b@ocr_hub`. Its entry
 declares text-only input (`capabilities.in`), which `ollama_api.py` reports in `/api/tags`
 (no `vision` capability); `run.py` then offers it only for text input and sends it the
 prompt followed by the content of the selected text file.
@@ -325,7 +395,7 @@ language name):
 
 ```bash
 curl localhost:8080/v1/chat/completions -H 'Content-Type: application/json' -d '{
-  "model": "hy-mt3", "messages": [{"role": "user", "content":
+  "model": "hy-mt3:30b", "messages": [{"role": "user", "content":
   "Translate the following text into English. Note that you should only output the translated result without any additional explanation:\n\nRue de la Gare"}]}'
 ```
 

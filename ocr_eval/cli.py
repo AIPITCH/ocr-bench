@@ -77,6 +77,42 @@ def _metric_setup(args) -> tuple[list, Normalization]:
 
 
 # --------------------------------------------------------------------------- commands
+def _hub_names(reports, gt, target, settings):
+    """Match older benchmark IDs to the current routes without changing source files."""
+    root = Path(__file__).resolve().parents[1] / "ocr_hub" / "llama-swap"
+    aliases = {}
+    for path in [root / "config.yaml", *sorted((root / "models.d").glob("*.yaml"))]:
+        if path.is_file():
+            for name, spec in (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("models", {}).items():
+                for alias in spec.get("aliases", []):
+                    if ":" not in alias and ":" in name:
+                        aliases[alias] = name
+
+    def model(name):
+        if name.endswith("@ocr_hub"):
+            base = name.removesuffix("@ocr_hub")
+            return aliases.get(base, base) + "@ocr_hub"
+        return name
+
+    gt.reference_models = {model(m) for m in gt.reference_models}
+    if settings.models:
+        settings.models = [model(m) for m in settings.models]
+    for report in reports:
+        report.models = {model(m): info for m, info in report.models.items()}
+        for result in report.results:
+            result.model = model(result.model)
+    if target:
+        for row in target["samples"] + target["resources"]["models"]:
+            row["model"] = model(row["model"])
+        for run in target["inputs"]["run_reports"]:
+            run["models"] = [model(m) for m in run["models"]]
+        for metric in target["metrics"]:
+            cfg = metric["config"]
+            if cfg.get("model") in aliases and metric["name"] in DEFAULT_METRICS:
+                cfg["model"] = aliases[cfg["model"]]
+    return aliases
+
+
 def cmd_evaluate(args) -> int:
     from .engine import Settings, evaluate, merge_evaluation
     from .render import write_all
@@ -109,15 +145,20 @@ def cmd_evaluate(args) -> int:
             raise ValueError("--target must be an existing evaluation JSON report")
         if target["inputs"]["ground_truth"]["sha256"] != gt.sha256:
             raise ValueError("ground truth differs from --target")
+    elif args.add_new or args.update_existing:
+        raise ValueError("--add-new and --update-existing require --target FILE.json")
+    aliases = _hub_names(reports, gt, target, settings)
+    for metric in metrics:
+        if metric.name in DEFAULT_METRICS and metric.config.get("model") in aliases:
+            metric.config["model"] = aliases[metric.config["model"]]
+    if target:
         existing = {(s["model"], s["prompt"], s["file"], s["iteration"]) for s in target["samples"]}
         incoming = {(r.model, r.prompt, r.file, r.iteration) for r in reports[0].results}
         if not args.add_new:
             settings.sample_keys = incoming & existing
         elif not args.update_existing:
             settings.sample_keys = incoming - existing
-    elif args.add_new or args.update_existing:
-        raise ValueError("--add-new and --update-existing require --target FILE.json")
-    data = evaluate(reports, gt, metrics, settings)
+    data = evaluate(reports, gt, metrics, settings, target)
     if not data["samples"]:
         c = data["counts"]
         sys.stderr.write("Nothing to evaluate: {} result(s) without ground truth (check file names / prompt names), "

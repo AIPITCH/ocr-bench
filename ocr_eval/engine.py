@@ -53,6 +53,7 @@ class Sample:
     references: list[str]
     reference_origins: list[str]
     image_time_spent: float | None
+    task_id: str | None = None
     gt_via: str | None = None
     parsed_candidate: Parsed | None = None          # structured data for non text-only metrics
     parsed_references: list[Parsed] = field(default_factory=list)
@@ -82,7 +83,8 @@ def build_samples(reports: list[RunReport], gt: GroundTruth, settings: Settings)
         warnings += w
         if settings.ignore_hash:
             bad_files = set()
-        for r in report.results:
+        tasks = defaultdict(list)
+        for index, r in enumerate(report.results):
             if settings.sample_keys is not None and (r.model, r.prompt, r.file, r.iteration) not in settings.sample_keys:
                 continue
             if settings.models and r.model not in settings.models:
@@ -123,14 +125,20 @@ def build_samples(reports: list[RunReport], gt: GroundTruth, settings: Settings)
             if report.dry_run:
                 notes.append("DRY RUN: mock response")
             counts["evaluated"] += 1
+            tasks[r.model, r.prompt, r.file, r.iteration].append(r.task_id or "results[{}]".format(index))
             samples.append(Sample(
-                run_id=r.run_id, model=r.model, file=r.file, prompt=r.prompt, iteration=r.iteration,
+                run_id=r.run_id, task_id=r.task_id, model=r.model, file=r.file, prompt=r.prompt, iteration=r.iteration,
                 status=r.status, format=fmt_name, format_ok=fok, notes=notes, candidate_text=cand,
                 references=[norm(ref.parsed.text) for ref in refs],
                 reference_origins=[ref.origin for ref in refs],
                 image_time_spent=r.image_time_spent, gt_via=entry.via,
                 parsed_candidate=parsed, parsed_references=[ref.parsed for ref in refs],
             ))
+        duplicates = ["  model={}, prompt={}, file={}, iteration={}, tasks: {}".format(*key, ", ".join(map(str, ids)))
+                      for key, ids in tasks.items() if len(ids) > 1]
+        if duplicates:
+            raise ValueError("{} duplicate sample group(s) in {}:\n{}".format(
+                len(duplicates), report.path, "\n".join(duplicates[:10])))
     if drafts:
         warnings.append("{} result(s) not evaluated: the ground truth of {} image/prompt entr(y/ies) is still "
                         "marked 'draft: true' (review it, then remove the markers with 'validate-gt "
@@ -259,32 +267,37 @@ def aggregate(samples: list[Sample], metrics: list[Metric], gt: GroundTruth, rep
     return summary, per_file
 
 
-def merge_evaluation(target, data, gt, reports, settings):
-    """Keep unselected scores and rebuild the report from the combined samples."""
-    def metric_specs(report):
+def check_merge(target, samples, metrics, settings):
+    def metric_specs(items):
         return {m["name"]: (m["config"], m["values"], m["primary"], m["higher_is_better"])
-                for m in report["metrics"]}
+                for m in items}
 
-    if metric_specs(target) != metric_specs(data):
+    if metric_specs(target["metrics"]) != metric_specs(m.info() for m in metrics):
         raise ValueError("metrics or metric options differ from --target")
-    for name, value in data["settings"].items():
+    for name, value in settings.items():
         if name != "filters" and target["settings"][name] != value:
             raise ValueError("{} differs from --target".format(name))
+    existing = defaultdict(list)
+    for s in target["samples"]:
+        existing[s["model"], s["prompt"], s["file"], s["iteration"]].append(s.get("task_id") or "run " + str(s["run_id"]))
+    for s in samples:
+        key = (*s.key, s.iteration)
+        if len(existing[key]) > 1:
+            raise ValueError("ambiguous --target: model={}, prompt={}, file={}, iteration={}, tasks: {}".format(
+                *key, ", ".join(map(str, existing[key]))))
 
+
+def merge_evaluation(target, data, gt, reports, settings):
+    """Keep unselected scores and rebuild the report from the combined samples."""
     def key(s):
         return s["model"], s["prompt"], s["file"], s["iteration"]
 
     incoming = {key(s): s for s in data["samples"]}
-    if len(incoming) != len(data["samples"]):
-        raise ValueError("duplicate samples in source run")
     samples = target["samples"][:]
-    occurrences = Counter(key(s) for s in samples)
     replaced = 0
     for i, old in enumerate(samples):
         if key(old) in incoming:
             new = incoming.pop(key(old))
-            if occurrences[key(old)] > 1:
-                raise ValueError("ambiguous sample in --target: {}".format(key(old)))
             samples[i] = new
             replaced += 1
     samples.extend(incoming.values())
@@ -344,7 +357,7 @@ def _resource_rows(reports, settings):
                        task_seconds=stats)
 
 
-def evaluate(reports: list[RunReport], gt: GroundTruth, metrics: list[Metric], settings: Settings) -> dict[str, Any]:
+def evaluate(reports: list[RunReport], gt: GroundTruth, metrics: list[Metric], settings: Settings, target=None) -> dict[str, Any]:
     local_gpus = _local_gpus()
     started = time.perf_counter()
     samples, counts, warnings = build_samples(reports, gt, settings)
@@ -366,10 +379,15 @@ def evaluate(reports: list[RunReport], gt: GroundTruth, metrics: list[Metric], s
             metrics.insert(metrics.index(cosine) + 1 if cosine else len(metrics), matcher)
         if not other_samples:
             metrics = [m for m in metrics if m.name != "embeddinggemma2"]
-        if not settings.dry_run:
-            keys = list(dict.fromkeys((s.candidate_text or "", ref) for s in fact_samples for ref in s.references))
-            facts = [(split_facts(c, r"\n+"), split_facts(r, r"\n+")) for c, r in keys]
-            alignments = dict(zip(keys, matcher.match(facts)))
+    options = {"dry_run": settings.dry_run, "normalization": settings.normalization.as_dict(), "failures": settings.failures,
+               "include_drafts": settings.include_drafts, "ignore_hash": settings.ignore_hash,
+               "filters": {"models": settings.models, "prompts": settings.prompts, "files": settings.files}}
+    if target is not None and samples:
+        check_merge(target, samples, metrics, options)
+    if fact_samples and any(name in selected for name in builtin) and not settings.dry_run:
+        keys = list(dict.fromkeys((s.candidate_text or "", ref) for s in fact_samples for ref in s.references))
+        facts = [(split_facts(c, r"\n+"), split_facts(r, r"\n+")) for c, r in keys]
+        alignments = dict(zip(keys, matcher.match(facts)))
     if settings.dry_run:
         warnings.append("EVALUATION DRY RUN: mock metric values, not measured scores.")
         rng = random.Random(42)
@@ -416,16 +434,14 @@ def evaluate(reports: list[RunReport], gt: GroundTruth, metrics: list[Metric], s
                              "reference_models": sorted(gt.reference_models),
                              "images": len(gt.images), "entries": len(gt.raw_entries)},
         },
-        "settings": {"dry_run": settings.dry_run, "normalization": settings.normalization.as_dict(), "failures": settings.failures,
-                     "include_drafts": settings.include_drafts, "ignore_hash": settings.ignore_hash,
-                     "filters": {"models": settings.models, "prompts": settings.prompts, "files": settings.files}},
+        "settings": options,
         "metrics": [getattr(m, "_info_cache", m.info()) for m in metrics],
         "counts": counts,
         "warnings": sorted(set(warnings)),
         "summary": summary,
         "per_file": per_file,
         "samples": [{
-            "run_id": s.run_id, "model": s.model, "file": s.file, "prompt": s.prompt, "iteration": s.iteration,
+            "run_id": s.run_id, "task_id": s.task_id, "model": s.model, "file": s.file, "prompt": s.prompt, "iteration": s.iteration,
             "status": s.status, "format": s.format, "format_ok": s.format_ok, "notes": s.notes,
             "ground_truth_via": s.gt_via, "references": s.reference_origins,
             "best_reference": s.best_reference, "scores": s.scores, "image_time_spent": s.image_time_spent,

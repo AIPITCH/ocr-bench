@@ -147,7 +147,8 @@ async def hub_chat(model_name: str, prompt: str, image: Path):
         })
     if response.status_code == 504:
         raise requests.Timeout("OCR hub inference timed out")
-    response.raise_for_status()
+    if response.is_error:   # keep the server's error detail
+        raise RuntimeError("OCR hub HTTP {}: {}".format(response.status_code, response.text[:2000]))
     body = response.json()
     # same shape as the ollama client's response (response.message.content)
     return SimpleNamespace(message = SimpleNamespace(content = body['choices'][0]['message']['content']),
@@ -212,20 +213,17 @@ def convert_pdfs(files: list, zoom_factor: int) -> list:
 
     print("Converting PDFs ...")
 
+    images = {file['path']: file for file in files if file['path'].suffix.lower() != '.pdf'}
     for pdf in pdfs:
-        doc = list(pymupdf.open(pdf['path']))
-
-        for _ in trange(len(doc), desc="Processing {} ".format(pdf['path'].name)):
-            page = doc.pop(0)
-            pix = page.get_pixmap(matrix=mat)
-            page_image_name = "{}-{:04d}.png".format(pdf['path'], page.number)
-            pix.save(page_image_name)
-            page_image = Path(page_image_name)
-            files.append({'path': page_image, 'hash': sha256(page_image.read_bytes()).hexdigest()})
-        files = [file for file in files if file['hash'] != pdf['hash']]
+        with pymupdf.open(pdf['path']) as doc:
+            for i in trange(len(doc), desc="Processing {} ".format(pdf['path'].name)):
+                page_image = Path("{}-{:04d}.png".format(pdf['path'], i))
+                doc[i].get_pixmap(matrix=mat).save(str(page_image))
+                # A previous run may already have selected this PNG.
+                images[page_image] = {'path': page_image, 'hash': sha256(page_image.read_bytes()).hexdigest()}
 
     print('done')
-    return files
+    return list(images.values())
 
 
 async def chat(model_name, content, images):
@@ -257,8 +255,11 @@ def load_model(model_name: str, loader: Client):
     model_load_begin_time = datetime.datetime.now()
     if is_hub_model(model_name):
         # llama-swap starts the model and answers once its /health is OK
-        response = requests.get("{}/upstream/{}/health".format(ocr_hub_url, hub_id(model_name)),
-                                timeout = ocr_hub_loader_timeout)
+        model_id = hub_id(model_name)
+        timeout = 3660 if model_id in ("molmo3:8b", "molmo3-8b") else ocr_hub_loader_timeout
+        response = requests.get("{}/upstream/{}/health".format(ocr_hub_url, model_id), timeout = timeout)
+        if not response.ok:
+            print("\nCould not load {}: {}".format(model_name, response.text[:2000]), file=sys.stderr)
         response.raise_for_status()
         workers = response.json().get('workers', 1) if response.text.lstrip().startswith('{') else 1
         return datetime.datetime.now() - model_load_begin_time, None, workers
@@ -405,6 +406,9 @@ def main() -> int:
             sys.exit(1)
 
     files = convert_pdfs(files, pdf_zoom_factor)
+    for label, names in (("model", [m["model"] for m in models]), ("prompt", [p["name"] for p in prompts])):
+        if len(set(names)) != len(names):
+            sys.exit("Duplicate {} name: {}".format(label, next(n for n in names if names.count(n) > 1)))
     
     results["files"] = [
         { 'filename': file['path'].name, 'filepath': str(file['path'].parents[0]), 'filehash': file['hash'] }

@@ -73,10 +73,18 @@ Filters apply to the source only. Skipped results never replace existing scores.
 The evaluator recomputes summaries and ranks from the merged samples, keeps
 the target's skipped counts, and reports evaluation time for the latest operation.
 
+Before scoring, the evaluator checks for duplicate tasks within each source
+run, ambiguous target matches and incompatible scoring options. Checks apply
+to eligible samples after filtering. Diagnostics include model, prompt, file,
+iteration and task IDs (result indexes if IDs are missing). Matching tasks
+from separate runs can still be pooled in a new comparison.
+
 Results whose references are all still `draft: true` are not evaluated: they
 are counted in the "Draft only" column of the coverage table and listed (image
 and prompt) in a warning. When nothing is left to evaluate, `evaluate` says how
 many results had no ground truth, draft references only or a changed image.
+
+### Ground-truth validation
 
 `validate-gt` options:
 
@@ -222,8 +230,7 @@ sample details and resource tables. Markdown uses **GT**. Score colors, ranks
 and CSV values are unchanged.
 
 The evaluator reads `reference_model` from the ground-truth entries and stores
-the names in `inputs.ground_truth.reference_models`. To set the field before
-evaluation, see [convert_gt.py](GROUND_TRUTH.md#setting-the-reference-model).
+the names in `inputs.ground_truth.reference_models`.
 
 GPU configuration lists only the evaluation machine's GPU devices (optional
 nvidia-smi). Run GPU metadata remains in the JSON inputs.

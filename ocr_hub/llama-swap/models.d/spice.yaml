@@ -1,5 +1,6 @@
 models:
-  spice:
+  "spice:lg":
+    aliases: ["spice"]
     cmd: >-
       ${env.OCR_HUB}/models/spice/.venv/bin/ocrserve
       --app-dir ${env.OCR_HUB}/models/spice --backend backend:SPICEBackend

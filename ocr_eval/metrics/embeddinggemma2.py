@@ -69,7 +69,7 @@ class EmbeddingGemma2Similarity(Metric):
     value_range = (-1.0, 1.0)
     default_config = {
         "hub_url": "http://127.0.0.1:8080",   # ocr_hub (llama-swap, or ollama_api.py on :11435)
-        "model": "embeddinggemma2",           # hub model id
+        "model": "embeddinggemma2:740m",           # hub model id
         "prompt_name": "STS",        # symmetric similarity prompt; None = no task prefix
         "batch_size": 8,
         "truncate_dim": None,       # Matryoshka: 512, 256 or 128 for faster / smaller

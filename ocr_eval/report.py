@@ -34,6 +34,7 @@ class RunResult:
     image_time_spent: float | None = None
     error_message: str | None = None
     vram_usage: int | None = None
+    task_id: str | None = None
 
 
 @dataclass
@@ -78,6 +79,7 @@ def load_report(path: str | Path, legacy_prompt: str | None = None) -> RunReport
             image_time_spent=r.get("image_time_spent"),
             error_message=r.get("error_message"),
             vram_usage=r.get("vram_usage"),
+            task_id=r.get("task_id"),
         ))
     return RunReport(
         path=path,

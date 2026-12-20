@@ -6,7 +6,7 @@
 metrics:
   embeddinggemma2:            # computed by ocr_hub's embeddinggemma2 module (must be running)
     hub_url: http://127.0.0.1:8080   # model id / device / dtype / max_seq_length: see
-    model: embeddinggemma2           # ocr_hub/llama-swap/models.d/embeddinggemma2.yaml
+    model: embeddinggemma2:740m           # ocr_hub/llama-swap/models.d/embeddinggemma2.yaml
     prompt_name: STS          # "task: sentence similarity | query: " (symmetric similarity)
     truncate_dim: null        # 512 / 256 / 128 for faster, slightly less precise embeddings
     batch_size: 8
@@ -14,7 +14,7 @@ metrics:
     baseline: 0.76                  # mean cosine of unrelated texts (this model, STS prompt, 768 dims)
   embeddinggemma2_facts:      # also aligns facts for BERTScore and SPICE on these two prompts
     hub_url: http://127.0.0.1:8080
-    model: embeddinggemma2
+    model: embeddinggemma2:740m
     prompt_name: STS
     batch_size: 8
     rescale_with_baseline: true
@@ -22,7 +22,7 @@ metrics:
     threshold: 0.5                  # rescaled cosine for a predicted fact to match a ground-truth fact
   bertscore:                  # computed by ocr_hub's bertscore module (must be running)
     hub_url: http://127.0.0.1:8080   # model_type / num_layers / device / dtype: see
-    model: bertscore                 # ocr_hub/llama-swap/models.d/bertscore.yaml
+    model: bertscore:561m                 # ocr_hub/llama-swap/models.d/bertscore.yaml
     idf: false
     rescale_with_baseline: true     # raw scores of unrelated texts are ~0.85: rescaled to ~0
     lang: en                        # baseline language (en, fr, de, ...; others within 0.03, no ru)
@@ -32,7 +32,7 @@ metrics:
   spice:                      # computed by ocr_hub's spice module (must be running)
     batch_size: 128           # maximum distinct nonempty pairs per HTTP request
     hub_url: http://127.0.0.1:8080   # spaCy model: see
-    model: spice                     # ocr_hub/llama-swap/models.d/spice.yaml
+    model: spice:lg                     # ocr_hub/llama-swap/models.d/spice.yaml
     synsets: true                    # false = exact lemmas only (SPICE -noSynsets)
     subset: all                      # object / attribute / relation / color / count / size
   # cer: {}                         # with --plugin ocr_eval/plugins/cer_metric.py

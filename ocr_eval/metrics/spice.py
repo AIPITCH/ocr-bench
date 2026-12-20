@@ -12,7 +12,7 @@ their semantic tuples are matched (same lemma or WordNet synonym):
 The metric does not run in this process: it is the ``spice`` module of ocr_hub
 (``ocr_hub/models/spice``, its own environment, a Python port of
 https://github.com/peteanderson80/SPICE with spaCy and NLTK's WordNet instead
-of Stanford CoreNLP and Meteor), reached on ``/upstream/spice/v1/compare``. It
+of Stanford CoreNLP and Meteor), reached on ``/upstream/spice:lg/v1/compare``. It
 has the ocr_hub ``comparison`` capability, so only this tool uses it
 (``run.py`` does not offer it). The hub must be running
 (``make start_ocr_hub``). The spaCy model is set on the hub side, in
@@ -45,7 +45,7 @@ class SPICE(Metric):
     value_range = (0.0, 1.0)
     default_config = {
         "hub_url": "http://127.0.0.1:8080",   # ocr_hub (llama-swap, or ollama_api.py on :11435)
-        "model": "spice",                     # hub model id
+        "model": "spice:lg",                     # hub model id
         "batch_size": 128,
         "synsets": True,               # WordNet synonym matching (false = exact lemmas, SPICE -noSynsets)
         "subset": "all",               # all, object, attribute, relation, color, count, size (SPICE -subset)
